@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================================
+   Palette: marigold garland on indigo. Warm paper, never grey.
+   ============================================================ */
+@theme {
+  --color-paper: #fffcf5;
+  --color-paper-2: #fdf4e3;
+  --color-ink: #1a1240;
+  --color-ink-2: #4a4275;
+  --color-saffron: #ff7a18;
+  --color-marigold: #ffb800;
+  --color-rani: #e0218a;
+  --color-tota: #12b886;
+  --color-night: #0f0b22;
+  --color-night-2: #191233;
+
+  /* Theme-aware aliases. These resolve at runtime, so .dark flips them. */
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-sunken: var(--surface-sunken);
+
+  --font-display: var(--font-bricolage), "Trebuchet MS", sans-serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+  --font-deva: var(--font-baloo), var(--font-inter), sans-serif;
+
+  --radius-card: 1.25rem;
+
+  --animate-ticker: ticker 42s linear infinite;
+  --animate-rise: rise 0.5s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+  --animate-stamp: stamp 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+
+  @keyframes ticker {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to   { opacity: 1; transform: none; }
+  }
+  @keyframes stamp {
+    0%   { transform: scale(0.4) rotate(-18deg); opacity: 0; }
+    60%  { transform: scale(1.15) rotate(-8deg); opacity: 1; }
+    100% { transform: scale(1) rotate(-8deg); opacity: 1; }
+  }
+}
+
+/* Semantic surface tokens, flipped by .dark */
+:root {
+  --surface: var(--color-paper);
+  --surface-raised: #ffffff;
+  --surface-sunken: var(--color-paper-2);
+  --text: var(--color-ink);
+  --text-muted: var(--color-ink-2);
+  --line: color-mix(in oklab, var(--color-ink) 12%, transparent);
+  --line-strong: color-mix(in oklab, var(--color-ink) 22%, transparent);
+}
+
+.dark {
+  --surface: var(--color-night);
+  --surface-raised: var(--color-night-2);
+  --surface-sunken: #140f2b;
+  --text: #f6f1ff;
+  --text-muted: #a89ec9;
+  --line: color-mix(in oklab, #ffffff 14%, transparent);
+  --line-strong: color-mix(in oklab, #ffffff 26%, transparent);
+}
+
+@layer base {
+  * {
+    border-color: var(--line);
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    background-color: var(--surface);
+    color: var(--text);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+  ::selection {
+    background: var(--color-marigold);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-saffron);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  input, textarea, select, button { font-family: inherit; }
+}
+
+@layer utilities {
+  .surface        { background-color: var(--surface); }
+  .surface-raised { background-color: var(--surface-raised); }
+  .surface-sunken { background-color: var(--surface-sunken); }
+
+  /* Sticky header: translucent over whichever surface is active. */
+  .surface-blur {
+    background-color: color-mix(in oklab, var(--surface) 88%, transparent);
+    backdrop-filter: blur(12px);
+  }
+
+  /* Signature: block-print border, like a hand-carved bandhani stamp */
+  .rule-print {
+    background-image: repeating-linear-gradient(
+      90deg,
+      var(--color-saffron) 0 10px,
+      transparent 10px 16px,
+      var(--color-rani) 16px 26px,
+      transparent 26px 32px
+    );
+  }
+
+  /* Signature: a strip of cello tape holding the card together */
+  .tape {
+    background: linear-gradient(
+      160deg,
+      color-mix(in oklab, var(--color-marigold) 55%, transparent),
+      color-mix(in oklab, var(--color-marigold) 22%, transparent)
+    );
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
+  }
+
+  .lift {
+    transition: transform 0.22s cubic-bezier(0.2, 0.9, 0.3, 1), box-shadow 0.22s ease;
+  }
+  .lift:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px -18px color-mix(in oklab, var(--color-ink) 55%, transparent);
+  }
+
+  .clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,75 @@
+import Image from "next/image";
+import { categoryOf } from "@/lib/categories";
+import { hashIndex } from "@/lib/utils";
+import type { Jugaad } from "@/lib/types";
+import { cn } from "@/lib/utils";
+
+/**
+ * Photo, video, or — when neither exists — a woven block-print panel built
+ * from the category's own colours. Seeded so a jugaad always looks the same.
+ */
+export function JugaadMedia({
+  jugaad,
+  className,
+  priority = false,
+  sizes = "(max-width: 768px) 100vw, 400px",
+  interactive = true,
+}: {
+  jugaad: Jugaad;
+  className?: string;
+  priority?: boolean;
+  sizes?: string;
+  /** Cards sit inside a link, so their video plays silently without controls. */
+  interactive?: boolean;
+}) {
+  const category = categoryOf(jugaad.category);
+
+  if (jugaad.video_url) {
+    return (
+      <video
+        src={jugaad.video_url}
+        className={cn("h-full w-full object-cover", className)}
+        muted
+        loop
+        playsInline
+        autoPlay={!interactive}
+        controls={interactive}
+        preload="metadata"
+      />
+    );
+  }
+
+  if (jugaad.image_url) {
+    return (
+      <Image
+        src={jugaad.image_url}
+        alt={jugaad.title}
+        fill
+        sizes={sizes}
+        priority={priority}
+        className={cn("object-cover", className)}
+      />
+    );
+  }
+
+  const angle = [135, 45, 200, 315][hashIndex(jugaad.id, 4)];
+
+  return (
+    <div
+      className={cn("relative h-full w-full overflow-hidden", className)}
+      style={{ background: `linear-gradient(${angle}deg, ${category.from}, ${category.to})` }}
+      aria-hidden
+    >
+      <div
+        className="absolute inset-0 opacity-25"
+        style={{
+          backgroundImage:
+            "repeating-linear-gradient(45deg, rgba(255,255,255,.55) 0 2px, transparent 2px 13px), repeating-linear-gradient(-45deg, rgba(0,0,0,.16) 0 2px, transparent 2px 13px)",
+        }}
+      />
+      <span className="absolute inset-0 grid place-items-center text-6xl drop-shadow-lg">
+        {category.emoji}
+      </span>
+    </div>
+  );
+}
