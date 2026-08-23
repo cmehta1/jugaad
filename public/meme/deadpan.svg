@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#3E2BD1"/><stop offset="1" stop-color="#00B4D8"/>
+    </linearGradient>
+    <pattern id="weave" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="2" height="13" fill="#ffffff" opacity=".34"/>
+      <rect y="6" width="13" height="2" fill="#000000" opacity=".10"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#weave)" opacity=".5"/>
+  <path d="M96 336 q 10 -78 104 -78 q 94 0 104 78 l 0 68 l -208 0 z" fill="#241C4D" stroke="#17123A" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M168 262 l 32 40 l 32 -40 l 0 74 l -64 0 z" fill="#100C28" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/>
+  <g transform="translate(200 172)"><ellipse cx="0" cy="6" rx="62" ry="70" fill="#B26B3A" stroke="#17123A" stroke-width="7" stroke-linejoin="round"/><path d="M-64 -10 q 6 -74 64 -74 q 58 0 64 74 q -18 -34 -64 -34 q -46 0 -64 34 z" fill="#221833" stroke="#17123A" stroke-width="7" stroke-linejoin="round"/><path d="M-58 22 q 10 62 58 62 q 48 0 58 -62 q -20 30 -58 30 q -38 0 -58 -30 z" fill="#221833" stroke="#17123A" stroke-width="7" stroke-linejoin="round"/><path d="M-34 -18 q 14 -8 26 2" stroke="#17123A" stroke-width="7" stroke-linejoin="round" fill="none" stroke-linecap="round"/><path d="M8 -16 q 12 -10 26 -2" stroke="#17123A" stroke-width="7" stroke-linejoin="round" fill="none" stroke-linecap="round"/><circle cx="-20" cy="0" r="9" fill="#17123A"/><circle cx="20" cy="0" r="9" fill="#17123A"/><path d="M-22 34 l 44 0" stroke="#17123A" stroke-width="8" stroke-linejoin="round" fill="none" stroke-linecap="round"/></g>
+</svg>

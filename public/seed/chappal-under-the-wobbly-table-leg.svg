@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Chappal under the wobbly table leg">
+  <title>Chappal under the wobbly table leg</title>
+  <defs>
+    <linearGradient id="bg" x1="14.64%" y1="14.64%" x2="85.36%" y2="85.36%">
+      <stop offset="0" stop-color="#FF7A18"/>
+      <stop offset="1" stop-color="#E0218A"/>
+    </linearGradient>
+    <pattern id="weave" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="13" height="13" fill="none"/>
+      <rect width="2" height="13" fill="#ffffff" opacity=".38"/>
+      <rect y="6" width="13" height="2" fill="#000000" opacity=".10"/>
+    </pattern>
+    <pattern id="stamp" width="40" height="40" patternUnits="userSpaceOnUse">
+      <g fill="#FFF8EC" opacity=".38"><path d="M6 20 l 14 -14 l 14 14 l -14 14 Z"/>
+     <path d="M20 2 l 3 5 l -6 0 Z M20 38 l 3 -5 l -6 0 Z"/></g>
+    </pattern>
+  </defs>
+
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#weave)" opacity=".5"/>
+
+  <!-- printed border -->
+  <rect x="0" y="0" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="0" y="274" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="8" y="30" width="384" height="240" fill="none" stroke="#FFF8EC" stroke-width="2" opacity=".45" rx="4"/>
+
+  <!-- the jugaad itself -->
+  <g transform="translate(0 6) scale(0.86) translate(32 20)"><g ><rect x="72" y="96" width="268" height="22" fill="#FFF8EC" stroke="#17123A" stroke-width="6" stroke-linejoin="round" rx="5"/><rect x="96" y="118" width="20" height="116" fill="#FFF8EC" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><rect x="296" y="118" width="20" height="104" fill="#FFF8EC" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><path d="M290 222 c -34 6 -52 16 -52 26 c 0 12 20 18 50 18 c 30 0 48 -8 48 -20 c 0 -10 -16 -20 -46 -24 Z" fill="#FFD24A" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><line x1="240" y1="248" x2="336" y2="248" stroke="#17123A" stroke-width="4" stroke-linecap="round" opacity="0.4"/><path d="M62 130 c -14 8 -14 22 0 30" fill="none" stroke="#FFD24A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M44 122 c -20 14 -20 46 0 60" fill="none" stroke="#FFD24A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/><circle cx="200" cy="76" r="16" fill="#FFD24A" stroke="#17123A" stroke-width="5" stroke-linejoin="round"/></g></g>
+
+  <!-- category caption -->
+  <g transform="translate(20 268)">
+    <text font-family="ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#FFF8EC">
+      <tspan font-weight="800" letter-spacing="2.2" opacity=".95">GHAR</tspan><tspan dx="12" font-family="'Noto Sans Devanagari', 'Nirmala UI', ui-sans-serif, system-ui, sans-serif" opacity=".72">घर</tspan>
+    </text>
+  </g>
+  <circle cx="374" cy="262" r="9" fill="#FFD24A" stroke="#17123A" stroke-width="3"/>
+</svg>

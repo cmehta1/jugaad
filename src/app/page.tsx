@@ -4,10 +4,16 @@ import { Plus } from "lucide-react";
 import { EmptyState } from "@/components/empty-state";
 import { FeedControls } from "@/components/feed-controls";
 import { Hero } from "@/components/hero";
-import { JugaadGrid } from "@/components/jugaad-grid";
+import { FeedWithMore } from "@/components/feed-with-more";
 import { JugaadOfTheDay } from "@/components/jugaad-of-the-day";
 import { Skeleton } from "@/components/ui/skeleton";
-import { getCategoryCounts, getFeed, getJugaadOfTheDay, isDemoMode } from "@/lib/supabase/queries";
+import {
+  getCategoryCounts,
+  getFeed,
+  getFeedCount,
+  getJugaadOfTheDay,
+  isDemoMode,
+} from "@/lib/supabase/queries";
 import type { SortKey } from "@/lib/types";
 
 export const revalidate = 60;
@@ -20,8 +26,9 @@ export default async function HomePage({ searchParams }: { searchParams: SearchP
     ? (sort as SortKey)
     : "trending";
 
-  const [feed, potd, counts] = await Promise.all([
+  const [feed, matching, potd, counts] = await Promise.all([
     getFeed({ q, cat, sort: sortKey }),
+    getFeedCount({ q, cat }),
     getJugaadOfTheDay(),
     getCategoryCounts(),
   ]);
@@ -50,7 +57,10 @@ export default async function HomePage({ searchParams }: { searchParams: SearchP
           <h2 className="text-2xl sm:text-3xl">
             {q ? `Jugaads for “${q}”` : cat ? "Filtered feed" : "All jugaads"}
           </h2>
-          <span className="text-sm font-semibold text-muted">{feed.length} results</span>
+          {/* The total the filter matches, not the size of the first page. */}
+          <span className="text-sm font-semibold text-muted">
+            {matching} {matching === 1 ? "result" : "results"}
+          </span>
         </div>
 
         <Suspense fallback={<Skeleton className="h-12 w-full" />}>
@@ -58,7 +68,18 @@ export default async function HomePage({ searchParams }: { searchParams: SearchP
         </Suspense>
 
         <div className="mt-8">
-          {feed.length > 0 ? <JugaadGrid jugaads={feed} /> : <EmptyState query={q} />}
+          {feed.length > 0 ? (
+            <FeedWithMore
+              key={`${q}|${cat}|${sortKey}`}
+              initial={feed}
+              total={matching}
+              q={q}
+              cat={cat}
+              sort={sortKey}
+            />
+          ) : (
+            <EmptyState query={q} />
+          )}
         </div>
       </section>
 

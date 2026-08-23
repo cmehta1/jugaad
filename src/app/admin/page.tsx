@@ -3,8 +3,8 @@ import { categoryOf } from "@/lib/categories";
 import { supabaseAdmin } from "@/lib/supabase/server";
 import type { Jugaad } from "@/lib/types";
 import { timeAgo } from "@/lib/utils";
-import { isModerator, moderate } from "./actions";
-import { PasscodeForm } from "./moderation-console";
+import { currentAdmin, isModerator, listAdmins, moderate } from "./actions";
+import { AdminList, PasscodeForm } from "./moderation-console";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Moderation", robots: { index: false } };
@@ -26,6 +26,7 @@ export default async function AdminPage() {
     .limit(100);
 
   const queue = (data ?? []) as Jugaad[];
+  const [admins, me] = await Promise.all([listAdmins(), currentAdmin()]);
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-12">
@@ -62,6 +63,12 @@ export default async function AdminPage() {
                   </div>
                   <h2 className="mt-1 text-lg leading-snug">{jugaad.title}</h2>
                   <p className="mt-1 text-sm leading-relaxed text-muted">{jugaad.description}</p>
+                  {jugaad.suggested_category && (
+                    <p className="mt-2 inline-flex items-center gap-1.5 rounded-md border border-dashed border-saffron px-2 py-1 text-xs font-bold text-saffron">
+                      Proposed category: “{jugaad.suggested_category}”
+                    </p>
+                  )}
+
                   {jugaad.problem_tags.length > 0 && (
                     <p className="mt-2 text-xs text-muted">{jugaad.problem_tags.map((t) => `#${t}`).join("  ")}</p>
                   )}
@@ -88,6 +95,7 @@ export default async function AdminPage() {
           );
         })}
       </ul>
+      <AdminList admins={admins} me={me} />
     </div>
   );
 }

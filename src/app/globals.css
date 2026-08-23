@@ -76,6 +76,10 @@
     border-color: var(--line);
   }
   html {
+    /* A single too-wide element must not drag the whole page sideways.
+       `clip` rather than `hidden` so it does not create a scroll container
+       (which would break `position: sticky` in the header). */
+    overflow-x: clip;
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
   }

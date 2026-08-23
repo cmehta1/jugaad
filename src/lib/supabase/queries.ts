@@ -1,7 +1,8 @@
 import "server-only";
 import { supabaseServer } from "./server";
 import { DEMO_JUGAADS } from "@/lib/demo-data";
-import type { Jugaad, LeaderboardRow, SortKey } from "@/lib/types";
+import { searchDemo } from "@/lib/search";
+import type { Jugaad, LeaderboardRow, Profile, SortKey } from "@/lib/types";
 
 /**
  * Until Supabase is configured the site runs on the bundled seed rows, so
@@ -17,17 +18,15 @@ export function isDemoMode() {
   return !isConfigured();
 }
 
-function demoFeed(opts: { q?: string; cat?: string; sort?: SortKey; limit?: number }) {
-  const q = (opts.q ?? "").trim().toLowerCase();
-  let rows = DEMO_JUGAADS.filter((j) => {
-    if (opts.cat && j.category !== opts.cat) return false;
-    if (!q) return true;
-    return (
-      j.title.toLowerCase().includes(q) ||
-      j.description.toLowerCase().includes(q) ||
-      j.problem_tags.some((t) => t.includes(q))
-    );
-  });
+function demoFeed(opts: { q?: string; cat?: string; sort?: SortKey; limit?: number; offset?: number }) {
+  const q = (opts.q ?? "").trim();
+  const inCategory = DEMO_JUGAADS.filter((j) => !opts.cat || j.category === opts.cat);
+
+  // searchDemo mirrors the search_jugaads RPC and returns rows already ordered
+  // by relevance; with a query that ordering wins over the sort control.
+  const from = opts.offset ?? 0;
+  let rows = searchDemo(inCategory, q);
+  if (q) return rows.slice(from, from + (opts.limit ?? PAGE_SIZE));
 
   const score = (j: Jugaad) => {
     const hours = (Date.now() - new Date(j.created_at).getTime()) / 3.6e6;
@@ -38,10 +37,19 @@ function demoFeed(opts: { q?: string; cat?: string; sort?: SortKey; limit?: numb
   else if (opts.sort === "top") rows = [...rows].sort((a, b) => b.upvotes - a.upvotes);
   else rows = [...rows].sort((a, b) => score(b) - score(a));
 
-  return rows.slice(0, opts.limit ?? 40);
+  return rows.slice(from, from + (opts.limit ?? PAGE_SIZE));
 }
 
-export async function getFeed(opts: { q?: string; cat?: string; sort?: SortKey; limit?: number }) {
+/** One screenful. Divisible by 2, 3 and 4 so no grid row is left ragged. */
+export const PAGE_SIZE = 24;
+
+export async function getFeed(opts: {
+  q?: string;
+  cat?: string;
+  sort?: SortKey;
+  limit?: number;
+  offset?: number;
+}) {
   if (isDemoMode()) return demoFeed(opts);
 
   const supabase = await supabaseServer();
@@ -49,16 +57,38 @@ export async function getFeed(opts: { q?: string; cat?: string; sort?: SortKey; 
     q: opts.q ?? "",
     cat: opts.cat ?? null,
     sort: opts.sort ?? "trending",
-    lim: opts.limit ?? 40,
-    off: 0,
+    lim: opts.limit ?? PAGE_SIZE,
+    off: opts.offset ?? 0,
   });
   if (error) throw error;
   return (data ?? []) as Jugaad[];
 }
 
+/**
+ * How many rows the current filter matches in total — not how many were
+ * fetched. The feed header used to print the page size and call it a result
+ * count, which was correct only while the whole database fitted on one page.
+ */
+export async function getFeedCount(opts: { q?: string; cat?: string }): Promise<number> {
+  if (isDemoMode()) {
+    const inCategory = DEMO_JUGAADS.filter((j) => !opts.cat || j.category === opts.cat);
+    return searchDemo(inCategory, opts.q ?? "").length;
+  }
+
+  const supabase = await supabaseServer();
+  const { data, error } = await supabase.rpc("count_jugaads", {
+    q: opts.q ?? "",
+    cat: opts.cat ?? null,
+  });
+  if (error) throw error;
+  return Number(data ?? 0);
+}
+
 export async function getJugaadOfTheDay(): Promise<Jugaad | null> {
   if (isDemoMode()) {
-    const day = Math.floor(Date.now() / 86_400_000);
+    // Match the SQL: the day boundary is midnight in India, not UTC.
+    const ist = new Date(Date.now() + 5.5 * 3600_000);
+    const day = Math.floor(ist.getTime() / 86_400_000);
     return DEMO_JUGAADS[day % DEMO_JUGAADS.length] ?? null;
   }
 
@@ -74,6 +104,62 @@ export async function getJugaad(id: string): Promise<Jugaad | null> {
   const supabase = await supabaseServer();
   const { data } = await supabase.from("jugaads").select("*").eq("id", id).maybeSingle();
   return (data as Jugaad) ?? null;
+}
+
+/**
+ * Everything on /me: the visitor's profile, what they submitted (pending and
+ * rejected included), and the jugaads they upvoted or ticked as tried.
+ *
+ * No filter on user_id is strictly needed for submissions — the select policy
+ * already narrows to `status = 'approved' or user_id = auth.uid()` — but we
+ * scope it explicitly so the intent survives a policy edit. Votes are narrowed
+ * by their own policy to the caller's rows.
+ */
+export async function getMyJugaads(): Promise<{
+  profile: Profile | null;
+  jugaads: Jugaad[];
+  upvoted: Jugaad[];
+  tried: Jugaad[];
+  isAnonymous: boolean;
+} | null> {
+  if (isDemoMode()) return null;
+
+  const supabase = await supabaseServer();
+  const { data: auth } = await supabase.auth.getUser();
+  if (!auth.user) return null;
+
+  const [{ data: profile }, { data: jugaads }, { data: votes }] = await Promise.all([
+    supabase.from("profiles").select("*").eq("id", auth.user.id).maybeSingle(),
+    supabase
+      .from("jugaads")
+      .select("*")
+      .eq("user_id", auth.user.id)
+      .order("created_at", { ascending: false }),
+    supabase
+      .from("votes")
+      .select("kind, created_at, jugaad:jugaads(*)")
+      .eq("user_id", auth.user.id)
+      .order("created_at", { ascending: false }),
+  ]);
+
+  // A vote outlives its jugaad being un-approved, in which case RLS returns no
+  // embedded row — drop those rather than rendering a hole in the grid.
+  // Without generated DB types, supabase-js widens an embedded row to an array,
+  // so normalise before use rather than trusting the inferred shape.
+  const rows = (votes ?? []) as unknown as { kind: string; jugaad: Jugaad | Jugaad[] | null }[];
+  const byKind = (kind: "upvote" | "tried") =>
+    rows
+      .filter((v) => v.kind === kind)
+      .map((v) => (Array.isArray(v.jugaad) ? v.jugaad[0] : v.jugaad))
+      .filter((j): j is Jugaad => Boolean(j));
+
+  return {
+    profile: (profile as Profile) ?? null,
+    jugaads: (jugaads ?? []) as Jugaad[],
+    upvoted: byKind("upvote"),
+    tried: byKind("tried"),
+    isAnonymous: Boolean(auth.user.is_anonymous),
+  };
 }
 
 export async function getLeaderboard(): Promise<LeaderboardRow[]> {

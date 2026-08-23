@@ -16,8 +16,10 @@ export function JugaadOfTheDay({ jugaad }: { jugaad: Jugaad }) {
 
   return (
     <section className="mx-auto max-w-7xl px-4 pt-10">
-      <div className="mb-4 flex items-baseline gap-3">
-        <h2 className="text-2xl sm:text-3xl">Jugaad of the day</h2>
+      {/* Three items in one row wrap into a mess on a phone; below sm the
+          Hindi and the date share a line under the heading instead. */}
+      <div className="mb-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        <h2 className="w-full text-2xl sm:w-auto sm:text-3xl">Jugaad of the day</h2>
         <span className="font-deva text-sm text-muted">आज का जुगाड़</span>
         <span className="ml-auto text-sm font-semibold text-muted">{today}</span>
       </div>

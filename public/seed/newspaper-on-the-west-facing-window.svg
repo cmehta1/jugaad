@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Newspaper on the west-facing window">
+  <title>Newspaper on the west-facing window</title>
+  <defs>
+    <linearGradient id="bg" x1="14.64%" y1="85.36%" x2="85.36%" y2="14.64%">
+      <stop offset="0" stop-color="#12B886"/>
+      <stop offset="1" stop-color="#FFB800"/>
+    </linearGradient>
+    <pattern id="weave" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="13" height="13" fill="none"/>
+      <rect width="2" height="13" fill="#ffffff" opacity=".38"/>
+      <rect y="6" width="13" height="2" fill="#000000" opacity=".10"/>
+    </pattern>
+    <pattern id="stamp" width="40" height="40" patternUnits="userSpaceOnUse">
+      <g fill="#FFF8EC" opacity=".38"><path d="M20 4 c 10 8 16 16 16 24 l -32 0 c 0 -8 6 -16 16 -24 Z"/>
+     <circle cx="20" cy="34" r="4"/></g>
+    </pattern>
+  </defs>
+
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#weave)" opacity=".5"/>
+
+  <!-- printed border -->
+  <rect x="0" y="0" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="0" y="274" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="8" y="30" width="384" height="240" fill="none" stroke="#FFF8EC" stroke-width="2" opacity=".45" rx="4"/>
+
+  <!-- the jugaad itself -->
+  <g transform="translate(0 6) scale(0.86) translate(32 20)"><g ><circle cx="320" cy="92" r="40" fill="#FFD24A" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><line x1="320" y1="42" x2="320" y2="24" stroke="#FFD24A" stroke-width="6" stroke-linecap="round" opacity="0.9"/><line x1="355.3553390593274" y1="56.64466094067263" x2="368.0832611206852" y2="43.91673887931477" stroke="#FFD24A" stroke-width="6" stroke-linecap="round" opacity="0.9"/><line x1="370" y1="92" x2="388" y2="92" stroke="#FFD24A" stroke-width="6" stroke-linecap="round" opacity="0.9"/><line x1="355.3553390593274" y1="127.35533905932738" x2="368.0832611206852" y2="140.08326112068522" stroke="#FFD24A" stroke-width="6" stroke-linecap="round" opacity="0.9"/><line x1="320" y1="142" x2="320" y2="160" stroke="#FFD24A" stroke-width="6" stroke-linecap="round" opacity="0.9"/><line x1="284.6446609406726" y1="127.35533905932738" x2="271.9167388793148" y2="140.08326112068522" stroke="#FFD24A" stroke-width="6" stroke-linecap="round" opacity="0.9"/><line x1="270" y1="92" x2="252" y2="92.00000000000001" stroke="#FFD24A" stroke-width="6" stroke-linecap="round" opacity="0.9"/><line x1="284.6446609406726" y1="56.64466094067263" x2="271.9167388793148" y2="43.91673887931477" stroke="#FFD24A" stroke-width="6" stroke-linecap="round" opacity="0.9"/><rect x="70" y="60" width="190" height="200" fill="#FFF8EC" stroke="#17123A" stroke-width="6" stroke-linejoin="round" rx="6"/><line x1="165" y1="66" x2="165" y2="254" stroke="#17123A" stroke-width="6" stroke-linecap="round"/><line x1="76" y1="160" x2="254" y2="160" stroke="#17123A" stroke-width="6" stroke-linecap="round"/><g transform="translate(92 96) rotate(-4)"><rect x="0" y="0" width="150" height="108" fill="#F2E4C8" stroke="#17123A" stroke-width="6" stroke-linejoin="round" rx="4"/><line x1="14" y1="22" x2="136" y2="22" stroke="#17123A" stroke-width="5" stroke-linecap="round" opacity="0.5"/><line x1="14" y1="44" x2="136" y2="44" stroke="#17123A" stroke-width="4" stroke-linecap="round" opacity="0.35"/><line x1="14" y1="62" x2="100" y2="62" stroke="#17123A" stroke-width="4" stroke-linecap="round" opacity="0.35"/><line x1="14" y1="80" x2="136" y2="80" stroke="#17123A" stroke-width="4" stroke-linecap="round" opacity="0.35"/></g><rect x="150" y="88" width="34" height="16" fill="#FFD24A" stroke="#17123A" stroke-width="4" stroke-linejoin="round" rx="2" transform="rotate(-14 167 96)"/></g></g>
+
+  <!-- category caption -->
+  <g transform="translate(20 268)">
+    <text font-family="ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#FFF8EC">
+      <tspan font-weight="800" letter-spacing="2.2" opacity=".95">MAUSAM</tspan><tspan dx="12" font-family="'Noto Sans Devanagari', 'Nirmala UI', ui-sans-serif, system-ui, sans-serif" opacity=".72">मौसम</tspan>
+    </text>
+  </g>
+  <circle cx="374" cy="262" r="9" fill="#FFD24A" stroke="#17123A" stroke-width="3"/>
+</svg>

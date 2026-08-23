@@ -7,6 +7,8 @@ export type Jugaad = {
   image_url: string | null;
   video_url: string | null;
   category: string;
+  /** A tenth category the submitter proposed; moderators decide what to do. */
+  suggested_category: string | null;
   problem_tags: string[];
   upvotes: number;
   tried_count: number;
@@ -20,6 +22,8 @@ export type Profile = {
   id: string;
   display_name: string;
   avatar_emoji: string;
+  /** Google profile photo, when the visitor signed in with Google. */
+  avatar_url: string | null;
   approved_count: number;
   upvotes_received: number;
   created_at: string;
@@ -29,6 +33,7 @@ export type LeaderboardRow = {
   id: string;
   display_name: string;
   avatar_emoji: string;
+  avatar_url: string | null;
   approved_count: number;
   upvotes_received: number;
   score: number;

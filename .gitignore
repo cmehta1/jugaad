@@ -7,3 +7,8 @@ out
 *.tsbuildinfo
 next-env.d.ts
 .vercel
+
+# Screenshots dropped at the repo root while working
+Screenshot*.png
+Screenshot*.jpg
+*.tsbuildinfo

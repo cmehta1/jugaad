@@ -2,14 +2,35 @@
 
 import { cookies } from "next/headers";
 import { revalidatePath } from "next/cache";
-import { supabaseAdmin } from "@/lib/supabase/server";
+import { supabaseAdmin, supabaseServer } from "@/lib/supabase/server";
 
 const COOKIE = "jugaad_admin";
 
+/** The signed-in account, if it is on the admins list. */
+export async function currentAdmin(): Promise<string | null> {
+  const supabase = await supabaseServer();
+  const { data } = await supabase.auth.getUser();
+  const email = data.user?.email?.toLowerCase();
+  if (!email || data.user?.is_anonymous) return null;
+
+  const { data: row } = await supabaseAdmin()
+    .from("admins")
+    .select("email")
+    .eq("email", email)
+    .maybeSingle();
+
+  return row ? email : null;
+}
+
+/**
+ * Two ways in, on purpose. The passcode is the bootstrap — it is how the first
+ * person gets in on a fresh deployment, before any account is on the list.
+ * After that, signing in with an authorised account is the everyday route.
+ */
 export async function isModerator() {
   const passcode = process.env.ADMIN_PASSCODE;
-  if (!passcode) return false;
-  return (await cookies()).get(COOKIE)?.value === passcode;
+  if (passcode && (await cookies()).get(COOKIE)?.value === passcode) return true;
+  return Boolean(await currentAdmin());
 }
 
 export async function signInModerator(_prev: string | null, formData: FormData) {
@@ -30,6 +51,11 @@ export async function signInModerator(_prev: string | null, formData: FormData) 
   return null;
 }
 
+export async function signOutModerator() {
+  (await cookies()).delete(COOKIE);
+  revalidatePath("/admin");
+}
+
 export async function moderate(formData: FormData) {
   if (!(await isModerator())) throw new Error("Not authorised");
 
@@ -42,4 +68,50 @@ export async function moderate(formData: FormData) {
 
   revalidatePath("/admin");
   revalidatePath("/");
+}
+
+// ---------------------------------------------------------------- admins
+
+export async function listAdmins() {
+  if (!(await isModerator())) throw new Error("Not authorised");
+  const { data } = await supabaseAdmin()
+    .from("admins")
+    .select("email, added_by, created_at")
+    .order("created_at", { ascending: true });
+  return data ?? [];
+}
+
+export async function addAdmin(_prev: string | null, formData: FormData) {
+  if (!(await isModerator())) return "Not authorised.";
+
+  const email = String(formData.get("email") ?? "").trim().toLowerCase();
+  // Deliberately permissive — this only decides who may open a console, and an
+  // address that never signs in simply never matches anything.
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return "That does not look like an email address.";
+
+  const { error } = await supabaseAdmin()
+    .from("admins")
+    .upsert({ email, added_by: (await currentAdmin()) ?? "passcode" }, { onConflict: "email" });
+  if (error) return error.message;
+
+  revalidatePath("/admin");
+  return null;
+}
+
+export async function removeAdmin(formData: FormData) {
+  if (!(await isModerator())) throw new Error("Not authorised");
+
+  const email = String(formData.get("email") ?? "").toLowerCase();
+  const me = await currentAdmin();
+
+  // Removing yourself while you are the only account admin would lock the
+  // console to the passcode alone. Refuse it rather than repair it later.
+  const { data: all } = await supabaseAdmin().from("admins").select("email");
+  if (me && email === me && (all ?? []).length <= 1) {
+    throw new Error("You are the only admin — add another before removing yourself.");
+  }
+
+  const { error } = await supabaseAdmin().from("admins").delete().eq("email", email);
+  if (error) throw error;
+  revalidatePath("/admin");
 }

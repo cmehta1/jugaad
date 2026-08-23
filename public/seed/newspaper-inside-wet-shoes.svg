@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Newspaper inside wet shoes">
+  <title>Newspaper inside wet shoes</title>
+  <defs>
+    <linearGradient id="bg" x1="96.98%" y1="67.10%" x2="3.02%" y2="32.90%">
+      <stop offset="0" stop-color="#12B886"/>
+      <stop offset="1" stop-color="#FFB800"/>
+    </linearGradient>
+    <pattern id="weave" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="13" height="13" fill="none"/>
+      <rect width="2" height="13" fill="#ffffff" opacity=".38"/>
+      <rect y="6" width="13" height="2" fill="#000000" opacity=".10"/>
+    </pattern>
+    <pattern id="stamp" width="40" height="40" patternUnits="userSpaceOnUse">
+      <g fill="#FFF8EC" opacity=".38"><path d="M20 6 c 9 0 14 6 14 14 c 0 8 -5 14 -14 14 c -9 0 -14 -6 -14 -14 c 0 -8 5 -14 14 -14 Z M20 13 c -4 0 -7 3 -7 7 c 0 4 3 7 7 7 c 4 0 7 -3 7 -7 c 0 -4 -3 -7 -7 -7 Z"/>
+     <path d="M20 0 l 4 6 l -8 0 Z M20 40 l 4 -6 l -8 0 Z M0 20 l 6 4 l 0 -8 Z M40 20 l -6 4 l 0 -8 Z"/></g>
+    </pattern>
+  </defs>
+
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#weave)" opacity=".5"/>
+
+  <!-- printed border -->
+  <rect x="0" y="0" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="0" y="274" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="8" y="30" width="384" height="240" fill="none" stroke="#FFF8EC" stroke-width="2" opacity=".45" rx="4"/>
+
+  <!-- the jugaad itself -->
+  <g transform="translate(0 6) scale(0.86) translate(32 20)"><g ><path d="M78 176 c 40 -8 62 6 84 24 c 22 18 62 22 96 22 c 22 0 30 10 30 22 l -210 0 c -14 0 -20 -8 -20 -20 Z" fill="#FFF8EC" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><path d="M96 178 c 0 -22 4 -34 10 -44" fill="none" stroke="#17123A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><line x1="120" y1="210" x2="178" y2="210" stroke="#17123A" stroke-width="5" stroke-linecap="round" opacity="0.4"/><g transform="translate(102 84) rotate(-10)"><path d="M0 20 l 26 -20 l 30 12 l 24 -12 l 10 30 l -18 24 l -34 -6 l -30 12 Z" fill="#F2E4C8" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><line x1="18" y1="22" x2="66" y2="16" stroke="#17123A" stroke-width="4" stroke-linecap="round" opacity="0.4"/><line x1="24" y1="40" x2="72" y2="34" stroke="#17123A" stroke-width="4" stroke-linecap="round" opacity="0.4"/></g><path d="M268 107.6 c 9 8.8 9 12.8 0 16 c -9 -3.2 -9 -7.2 0 -16" fill="#FFD24A"/><path d="M304 138.9 c 9 7.699999999999999 9 11.2 0 14 c -9 -2.8 -9 -6.3 0 -14" fill="#FFD24A"/><path d="M262 78 c 18 -14 40 -6 44 14" fill="none" stroke="#FFD24A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/></g></g>
+
+  <!-- category caption -->
+  <g transform="translate(20 268)">
+    <text font-family="ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#FFF8EC">
+      <tspan font-weight="800" letter-spacing="2.2" opacity=".95">MAUSAM</tspan><tspan dx="12" font-family="'Noto Sans Devanagari', 'Nirmala UI', ui-sans-serif, system-ui, sans-serif" opacity=".72">मौसम</tspan>
+    </text>
+  </g>
+  <circle cx="374" cy="262" r="9" fill="#FFD24A" stroke="#17123A" stroke-width="3"/>
+</svg>

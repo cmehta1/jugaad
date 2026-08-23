@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Plus, Trophy } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "./theme-toggle";
+import { UserMenu } from "./user-menu";
 
 export function SiteHeader() {
   return (
@@ -16,7 +17,7 @@ export function SiteHeader() {
 
         <span className="ml-1 hidden font-deva text-sm text-muted sm:block">जुगाड़ का घर</span>
 
-        <div className="ml-auto flex items-center gap-1.5">
+        <div className="ml-auto flex items-center gap-1 sm:gap-1.5">
           <Link href="/leaderboard">
             <Button variant="ghost" size="sm" className="hidden sm:inline-flex">
               <Trophy /> Leaderboard
@@ -26,9 +27,15 @@ export function SiteHeader() {
             </Button>
           </Link>
           <ThemeToggle />
+          <UserMenu />
+          {/* Icon-only below sm: the logo, three icons and a labelled button do
+              not fit on a 390px phone, and the overflow shifts the whole page. */}
           <Link href="/submit">
-            <Button size="sm" className="h-10 px-4">
+            <Button size="sm" className="hidden h-10 px-4 sm:inline-flex">
               <Plus /> Add jugaad
+            </Button>
+            <Button size="icon" aria-label="Add jugaad" className="sm:hidden">
+              <Plus />
             </Button>
           </Link>
         </div>

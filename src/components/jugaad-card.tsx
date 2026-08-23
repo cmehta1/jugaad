@@ -10,7 +10,7 @@ export function JugaadCard({ jugaad, priority = false }: { jugaad: Jugaad; prior
   const category = categoryOf(jugaad.category);
 
   return (
-    <article className="lift surface-raised group relative mb-5 break-inside-avoid overflow-hidden rounded-card border border-line">
+    <article className="lift surface-raised group relative flex h-full flex-col overflow-hidden rounded-card border border-line">
       {/* the strip of tape that holds every jugaad together */}
       <span
         aria-hidden
@@ -26,35 +26,43 @@ export function JugaadCard({ jugaad, priority = false }: { jugaad: Jugaad; prior
           </span>
         </div>
 
+        {/* Clamped so a long title cannot push the rest of the card around. */}
         <div className="p-4 pb-2">
-          <h3 className="text-lg leading-snug text-balance group-hover:text-saffron">
+          <h3 className="clamp-2 text-lg leading-snug text-balance group-hover:text-saffron">
             {jugaad.title}
           </h3>
           <p className="clamp-3 mt-1.5 text-sm leading-relaxed text-muted">{jugaad.description}</p>
         </div>
       </Link>
 
-      {jugaad.problem_tags.length > 0 && (
-        <div className="flex flex-wrap gap-1.5 px-4 pt-1">
-          {jugaad.problem_tags.slice(0, 3).map((tag) => (
-            <Link
-              key={tag}
-              href={`/?q=${encodeURIComponent(tag)}`}
-              className="surface-sunken rounded-md px-2 py-0.5 text-[11px] font-semibold text-muted hover:text-saffron"
-            >
-              #{tag}
-            </Link>
-          ))}
+      {/* mt-auto pins this block to the bottom, so the actions and byline line
+          up across a row however long the title and tags above them run. */}
+      <div className="mt-auto">
+        {jugaad.problem_tags.length > 0 && (
+          <div className="flex flex-wrap gap-1.5 px-4 pt-1">
+            {jugaad.problem_tags.slice(0, 3).map((tag) => (
+              <Link
+                key={tag}
+                href={`/?q=${encodeURIComponent(tag)}`}
+                // 21px tall was an unhittable target on a phone; min-h-8 gives
+                // it a real touch area without changing the desktop rhythm.
+                className="surface-sunken inline-flex min-h-8 items-center rounded-md px-2.5 py-1 text-[11px] font-semibold text-muted hover:text-saffron sm:min-h-0 sm:px-2 sm:py-0.5"
+              >
+                #{tag}
+              </Link>
+            ))}
+          </div>
+        )}
+
+        <div className="flex items-center justify-between gap-2 p-4 pt-3">
+          <VoteButtons jugaad={jugaad} size="sm" />
+          <ShareButton id={jugaad.id} title={jugaad.title} compact />
         </div>
-      )}
 
-      <div className="flex items-center justify-between gap-2 p-4 pt-3">
-        <VoteButtons jugaad={jugaad} size="sm" />
-        <ShareButton id={jugaad.id} title={jugaad.title} compact />
-      </div>
-
-      <div className="border-t border-line px-4 py-2.5 text-xs text-muted">
-        by <span className="font-semibold">{jugaad.submitter_name}</span> · {timeAgo(jugaad.created_at)}
+        <div className="truncate border-t border-line px-4 py-2.5 text-xs text-muted">
+          by <span className="font-semibold">{jugaad.submitter_name}</span> ·{" "}
+          {timeAgo(jugaad.created_at)}
+        </div>
       </div>
     </article>
   );

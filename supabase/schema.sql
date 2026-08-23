@@ -4,6 +4,8 @@
 -- =====================================================================
 
 create extension if not exists pgcrypto;
+-- Trigram matching, so a typo like "jugad" still finds "jugaad".
+create extension if not exists pg_trgm;
 
 -- ---------------------------------------------------------------- profiles
 create table if not exists public.profiles (
@@ -14,6 +16,10 @@ create table if not exists public.profiles (
   upvotes_received integer not null default 0,
   created_at       timestamptz not null default now()
 );
+
+-- Google sign-in supplies a real name and photo; keep them on the profile so
+-- the leaderboard and cards can show them without touching auth.users.
+alter table public.profiles add column if not exists avatar_url text;
 
 -- ---------------------------------------------------------------- jugaads
 create table if not exists public.jugaads (
@@ -55,11 +61,33 @@ create index if not exists votes_user_idx on public.votes (user_id);
 --  Triggers
 -- =====================================================================
 
+-- Name and photo as Google hands them over. Anonymous users have neither, and
+-- fall back to the column defaults.
+create or replace function public.identity_name(u auth.users)
+returns text language sql immutable as $$
+  select coalesce(
+    nullif(u.raw_user_meta_data->>'full_name', ''),
+    nullif(u.raw_user_meta_data->>'name', ''),
+    nullif(split_part(coalesce(u.email, ''), '@', 1), ''),
+    'Anonymous Jugaadu'
+  );
+$$;
+
+create or replace function public.identity_avatar(u auth.users)
+returns text language sql immutable as $$
+  select coalesce(
+    nullif(u.raw_user_meta_data->>'avatar_url', ''),
+    nullif(u.raw_user_meta_data->>'picture', '')
+  );
+$$;
+
 -- Every auth user (including anonymous ones) gets a profile.
 create or replace function public.handle_new_user()
 returns trigger language plpgsql security definer set search_path = public as $$
 begin
-  insert into public.profiles (id) values (new.id) on conflict (id) do nothing;
+  insert into public.profiles (id, display_name, avatar_url)
+  values (new.id, public.identity_name(new), public.identity_avatar(new))
+  on conflict (id) do nothing;
   return new;
 end;
 $$;
@@ -68,6 +96,40 @@ drop trigger if exists on_auth_user_created on auth.users;
 create trigger on_auth_user_created
   after insert on auth.users
   for each row execute function public.handle_new_user();
+
+-- An anonymous visitor who later signs in with Google updates the same row.
+-- Only overwrite a name the user has not chosen for themselves.
+create or replace function public.handle_user_identity_update()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  if new.raw_user_meta_data is distinct from old.raw_user_meta_data
+     or new.email is distinct from old.email then
+    update public.profiles p set
+      display_name = case
+        when p.display_name = 'Anonymous Jugaadu' then public.identity_name(new)
+        else p.display_name
+      end,
+      avatar_url = coalesce(public.identity_avatar(new), p.avatar_url)
+    where p.id = new.id;
+  end if;
+  return new;
+end;
+$$;
+
+drop trigger if exists on_auth_user_identity_update on auth.users;
+create trigger on_auth_user_identity_update
+  after update on auth.users
+  for each row execute function public.handle_user_identity_update();
+
+-- Backfill for profiles created before Google sign-in existed.
+update public.profiles p set
+  display_name = case
+    when p.display_name = 'Anonymous Jugaadu' then public.identity_name(u)
+    else p.display_name
+  end,
+  avatar_url = coalesce(p.avatar_url, public.identity_avatar(u))
+from auth.users u
+where u.id = p.id;
 
 -- Keep denormalised counters honest.
 create or replace function public.sync_vote_counts()
@@ -129,6 +191,26 @@ create trigger on_jugaad_status_change
   after insert or update of status on public.jugaads
   for each row execute function public.sync_approved_count();
 
+-- ---------------------------------------------------------------- admins
+-- Who may open the moderation console. Keyed by email rather than user id so
+-- you can authorise someone before they have ever signed in — the row is
+-- matched when they do.
+--
+-- ADMIN_PASSCODE still works, and is the bootstrap: the first person uses it
+-- to get in and add themselves here. After that, accounts are the real gate
+-- and the passcode is a fallback you can rotate or remove.
+create table if not exists public.admins (
+  email      text primary key,
+  added_by   text,
+  created_at timestamptz not null default now()
+);
+
+alter table public.admins enable row level security;
+-- No policy at all: this table is readable and writable only through the
+-- service-role key, which lives on the server. The anon key cannot see who
+-- the moderators are.
+drop policy if exists "admins are self-service" on public.admins;
+
 -- =====================================================================
 --  Row Level Security
 -- =====================================================================
@@ -162,15 +244,103 @@ create policy "retract own votes"      on public.votes for delete using (auth.ui
 --  Read APIs
 -- =====================================================================
 
--- Deterministic per-day pick, same for everyone, no cron needed.
+-- Deterministic per-day pick, same for everyone, no cron job and no stored
+-- state: the date is part of the sort key, so the pick changes by itself at
+-- midnight. Asia/Kolkata rather than the server's UTC, or it would rotate at
+-- 5:30am for the people this site is for.
 create or replace function public.jugaad_of_the_day()
 returns setof public.jugaads
 language sql stable security definer set search_path = public as $$
   select * from public.jugaads
   where status = 'approved'
-  order by md5(id::text || current_date::text)
+  order by md5(id::text || ((now() at time zone 'Asia/Kolkata')::date)::text)
   limit 1;
 $$;
+
+-- ---------------------------------------------------------------- search
+--
+-- People search for the problem in their own words, and those words are often
+-- neither the title nor a tag: they type "ghar", or "kitchen", or "power cut"
+-- with the words the other way round, or they misspell it. A single ILIKE over
+-- title and description answered none of those, so search runs off a purpose-
+-- built document per jugaad instead.
+
+-- Category vocabulary. The ids are already the Hinglish words people type;
+-- this adds the English and Devanagari ways of asking for the same thing.
+create table if not exists public.categories (
+  id       text primary key,
+  label    text not null,
+  hindi    text not null,
+  synonyms text[] not null default '{}'
+);
+
+insert into public.categories (id, label, hindi, synonyms) values
+  ('ghar',     'Ghar',     'घर',        array['home','house','repair','furniture','wall','door']),
+  ('rasoi',    'Rasoi',    'रसोई',      array['kitchen','food','cooking','khana','utensil','gas']),
+  ('bijli',    'Bijli',    'बिजली',     array['power','electricity','current','gadget','light','wifi']),
+  ('paani',    'Paani',    'पानी',      array['water','plumbing','tap','nal','leak','tank']),
+  ('mausam',   'Mausam',   'मौसम',      array['weather','garmi','heat','summer','baarish','rain','cold']),
+  ('gaadi',    'Gaadi',    'गाड़ी',     array['bike','car','scooter','vehicle','petrol','tyre']),
+  ('safety',   'Suraksha', 'सुरक्षा',   array['safety','health','medical','first aid','injury','mosquito']),
+  ('paisa',    'Paisa',    'पैसा',      array['money','save','cheap','budget','free','sasta']),
+  ('rozmarra', 'Rozmarra', 'रोज़मर्रा', array['everyday','daily','life','routine'])
+on conflict (id) do update
+  set label = excluded.label, hindi = excluded.hindi, synonyms = excluded.synonyms;
+
+alter table public.categories enable row level security;
+drop policy if exists "categories are public" on public.categories;
+create policy "categories are public" on public.categories for select using (true);
+
+-- Two derived columns per jugaad: one for word matching, one for fuzzy.
+-- Someone whose jugaad fits none of the nine can propose a name for a tenth.
+-- The row still files under a real category so it renders correctly; the
+-- proposal rides along for a moderator to accept, re-file, or ignore.
+alter table public.jugaads add column if not exists suggested_category text
+  check (suggested_category is null or char_length(suggested_category) between 2 and 30);
+
+alter table public.jugaads add column if not exists search_text text;
+alter table public.jugaads add column if not exists search_doc  tsvector;
+
+-- Weights decide what a hit is worth: title beats tags, tags beat category,
+-- category beats the body text. search_path includes `extensions` because
+-- Supabase installs pg_trgm there, not in public.
+create or replace function public.build_search(j public.jugaads)
+returns table (txt text, doc tsvector)
+language sql stable set search_path = public, extensions as $$
+  select
+    concat_ws(' ', j.title, array_to_string(j.problem_tags, ' '), j.category,
+              c.label, array_to_string(c.synonyms, ' '), j.description),
+    setweight(to_tsvector('english', coalesce(j.title, '')), 'A')
+    || setweight(to_tsvector('english', array_to_string(j.problem_tags, ' ')), 'B')
+    || setweight(to_tsvector('english',
+         concat_ws(' ', j.category, c.label, c.hindi, array_to_string(c.synonyms, ' '))), 'C')
+    || setweight(to_tsvector('english', coalesce(j.description, '')), 'D')
+  from (select 1) one
+  left join public.categories c on c.id = j.category;
+$$;
+
+create or replace function public.sync_search_columns()
+returns trigger language plpgsql security definer set search_path = public, extensions as $$
+declare r record;
+begin
+  select * into r from public.build_search(new);
+  new.search_text := r.txt;
+  new.search_doc  := r.doc;
+  return new;
+end;
+$$;
+
+drop trigger if exists on_jugaad_search_sync on public.jugaads;
+create trigger on_jugaad_search_sync
+  before insert or update of title, description, problem_tags, category on public.jugaads
+  for each row execute function public.sync_search_columns();
+
+-- Backfill by touching every row, which fires the trigger above. Simpler than
+-- duplicating the logic, and it repairs rows loaded before this existed.
+update public.jugaads set title = title;
+
+create index if not exists jugaads_search_doc_idx  on public.jugaads using gin (search_doc);
+create index if not exists jugaads_search_trgm_idx on public.jugaads using gin (search_text gin_trgm_ops);
 
 -- Search + filter + sort in one round trip.
 create or replace function public.search_jugaads(
@@ -181,40 +351,89 @@ create or replace function public.search_jugaads(
   off   integer default 0
 )
 returns setof public.jugaads
-language sql stable security definer set search_path = public as $$
+language sql stable security definer set search_path = public, extensions as $$
+  with args as (
+    select
+      btrim(coalesce(q, ''))                                  as raw,
+      websearch_to_tsquery('english', btrim(coalesce(q, ''))) as tsq
+  )
   select j.*
-  from public.jugaads j
+  from public.jugaads j, args a
   where j.status = 'approved'
     and (cat is null or cat = '' or j.category = cat)
     and (
-      q is null or q = ''
-      or j.title ilike '%' || q || '%'
-      or j.description ilike '%' || q || '%'
-      or exists (select 1 from unnest(j.problem_tags) t where t ilike '%' || q || '%')
+      a.raw = ''
+      -- stemmed, order-independent word match ("cut power" finds "power cut")
+      or j.search_doc @@ a.tsq
+      -- substring, so a partial word lands while someone is still typing
+      or j.search_text ilike '%' || a.raw || '%'
+      -- fuzzy, so "jugad" still finds "jugaad"
+      or word_similarity(a.raw, j.search_text) > 0.6
     )
   order by
+    -- With a query, relevance leads and the chosen sort breaks ties.
+    case when a.raw = '' then 0 else
+        ts_rank_cd('{0.1,0.3,0.6,1.0}'::float4[], j.search_doc, a.tsq) * 10
+      + (case when j.title ilike '%' || a.raw || '%' then 3 else 0 end)
+      + (case when j.category = lower(a.raw) then 2 else 0 end)
+      + word_similarity(a.raw, j.title)
+    end desc,
     case when sort = 'new' then extract(epoch from j.created_at) end desc nulls last,
     case when sort = 'top' then j.upvotes end desc nulls last,
     case when sort = 'trending'
       then (j.upvotes + j.tried_count * 2)::numeric
            / power(extract(epoch from (now() - j.created_at)) / 3600 + 2, 0.8)
     end desc nulls last,
-    j.created_at desc
-  limit least(lim, 60) offset off;
+    j.created_at desc,
+    -- Last resort, and not optional: without a unique final key, rows that tie
+    -- come back in arbitrary order and offset paging then shows one row twice
+    -- while skipping another entirely.
+    j.id
+  limit least(lim, 120) offset greatest(off, 0);
+$$;
+
+-- How many rows the same filter matches, so the feed can say "40 of 132" and
+-- know whether a "load more" button belongs on the page. The predicate is a
+-- copy of the one in search_jugaads — if you change one, change both, or the
+-- count and the results will quietly disagree.
+create or replace function public.count_jugaads(
+  q   text default '',
+  cat text default null
+)
+returns bigint
+language sql stable security definer set search_path = public, extensions as $$
+  with args as (
+    select
+      btrim(coalesce(q, ''))                                  as raw,
+      websearch_to_tsquery('english', btrim(coalesce(q, ''))) as tsq
+  )
+  select count(*)
+  from public.jugaads j, args a
+  where j.status = 'approved'
+    and (cat is null or cat = '' or j.category = cat)
+    and (
+      a.raw = ''
+      or j.search_doc @@ a.tsq
+      or j.search_text ilike '%' || a.raw || '%'
+      or word_similarity(a.raw, j.search_text) > 0.6
+    );
 $$;
 
 -- Leaderboard. Aggregated, no personal data beyond a display name.
+-- Signature changed (avatar_url added), so drop the old one first.
+drop function if exists public.leaderboard(integer);
 create or replace function public.leaderboard(lim integer default 25)
 returns table (
   id uuid,
   display_name text,
   avatar_emoji text,
+  avatar_url text,
   approved_count integer,
   upvotes_received integer,
   score integer
 )
 language sql stable security definer set search_path = public as $$
-  select p.id, p.display_name, p.avatar_emoji, p.approved_count, p.upvotes_received,
+  select p.id, p.display_name, p.avatar_emoji, p.avatar_url, p.approved_count, p.upvotes_received,
          (p.approved_count * 10 + p.upvotes_received) as score
   from public.profiles p
   where p.approved_count > 0 or p.upvotes_received > 0
@@ -231,7 +450,7 @@ language sql stable security definer set search_path = public as $$
 $$;
 
 grant execute on function public.jugaad_of_the_day, public.search_jugaads,
-                          public.leaderboard, public.category_counts
+                          public.count_jugaads, public.leaderboard, public.category_counts
   to anon, authenticated;
 
 -- =====================================================================

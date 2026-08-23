@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Whistle in the overhead tank pipe">
+  <title>Whistle in the overhead tank pipe</title>
+  <defs>
+    <linearGradient id="bg" x1="85.36%" y1="14.64%" x2="14.64%" y2="85.36%">
+      <stop offset="0" stop-color="#00B4D8"/>
+      <stop offset="1" stop-color="#12B886"/>
+    </linearGradient>
+    <pattern id="weave" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="13" height="13" fill="none"/>
+      <rect width="2" height="13" fill="#ffffff" opacity=".38"/>
+      <rect y="6" width="13" height="2" fill="#000000" opacity=".10"/>
+    </pattern>
+    <pattern id="stamp" width="40" height="40" patternUnits="userSpaceOnUse">
+      <g fill="#FFF8EC" opacity=".38"><path d="M20 4 c 10 8 16 16 16 24 l -32 0 c 0 -8 6 -16 16 -24 Z"/>
+     <circle cx="20" cy="34" r="4"/></g>
+    </pattern>
+  </defs>
+
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#weave)" opacity=".5"/>
+
+  <!-- printed border -->
+  <rect x="0" y="0" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="0" y="274" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="8" y="30" width="384" height="240" fill="none" stroke="#FFF8EC" stroke-width="2" opacity=".45" rx="4"/>
+
+  <!-- the jugaad itself -->
+  <g transform="translate(0 6) scale(0.86) translate(32 20)"><g ><path d="M64 62 l 152 0 l 0 96 l -152 0 Z" fill="#FFF8EC" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><ellipse cx="140" cy="62" rx="76" ry="20" fill="#FFD24A" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><rect x="124" y="158" width="32" height="76" fill="#FFF8EC" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><path d="M124 234 c 0 24 22 30 44 30 l 30 0" fill="none" stroke="#FFF8EC" stroke-width="32" stroke-linejoin="round" stroke-linecap="round"/><path d="M124 234 c 0 24 22 30 44 30 l 30 0" fill="none" stroke="#17123A" stroke-width="32" stroke-linejoin="round" stroke-linecap="round" opacity="0"/><rect x="108" y="150" width="64" height="16" fill="#FFF8EC" stroke="#17123A" stroke-width="6" stroke-linejoin="round" rx="4"/><circle cx="228" cy="264" r="26" fill="#FFD24A" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><rect x="240" y="250" width="34" height="16" fill="#FFD24A" stroke="#17123A" stroke-width="5" stroke-linejoin="round" rx="4"/><path d="M288 238 a 20 20 0 0 1 0 40" fill="none" stroke="#FFD24A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M288 218 a 40 40 0 0 1 0 80" fill="none" stroke="#FFD24A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M288 198 a 60 60 0 0 1 0 120" fill="none" stroke="#FFD24A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M140 185.6 c 9 8.8 9 12.8 0 16 c -9 -3.2 -9 -7.2 0 -16" fill="#FFD24A"/></g></g>
+
+  <!-- category caption -->
+  <g transform="translate(20 268)">
+    <text font-family="ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#FFF8EC">
+      <tspan font-weight="800" letter-spacing="2.2" opacity=".95">PAANI</tspan><tspan dx="12" font-family="'Noto Sans Devanagari', 'Nirmala UI', ui-sans-serif, system-ui, sans-serif" opacity=".72">पानी</tspan>
+    </text>
+  </g>
+  <circle cx="374" cy="262" r="9" fill="#FFD24A" stroke="#17123A" stroke-width="3"/>
+</svg>

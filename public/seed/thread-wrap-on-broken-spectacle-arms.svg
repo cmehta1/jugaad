@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Thread wrap on broken spectacle arms">
+  <title>Thread wrap on broken spectacle arms</title>
+  <defs>
+    <linearGradient id="bg" x1="96.98%" y1="67.10%" x2="3.02%" y2="32.90%">
+      <stop offset="0" stop-color="#FFB800"/>
+      <stop offset="1" stop-color="#12B886"/>
+    </linearGradient>
+    <pattern id="weave" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="13" height="13" fill="none"/>
+      <rect width="2" height="13" fill="#ffffff" opacity=".38"/>
+      <rect y="6" width="13" height="2" fill="#000000" opacity=".10"/>
+    </pattern>
+    <pattern id="stamp" width="40" height="40" patternUnits="userSpaceOnUse">
+      <g fill="#FFF8EC" opacity=".38"><path d="M20 4 c 10 8 16 16 16 24 l -32 0 c 0 -8 6 -16 16 -24 Z"/>
+     <circle cx="20" cy="34" r="4"/></g>
+    </pattern>
+  </defs>
+
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#weave)" opacity=".5"/>
+
+  <!-- printed border -->
+  <rect x="0" y="0" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="0" y="274" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="8" y="30" width="384" height="240" fill="none" stroke="#FFF8EC" stroke-width="2" opacity=".45" rx="4"/>
+
+  <!-- the jugaad itself -->
+  <g transform="translate(0 6) scale(0.86) translate(32 20)"><g ><ellipse cx="122" cy="168" rx="52" ry="42" fill="#FFD24A" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><ellipse cx="248" cy="168" rx="52" ry="42" fill="#FFD24A" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><path d="M174 162 c 10 -12 22 -12 32 0" fill="none" stroke="#17123A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M70 152 c -22 -8 -34 -2 -40 10" fill="none" stroke="#17123A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M300 152 c 24 -8 38 0 46 12" fill="none" stroke="#17123A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M306 140 c 6 12 4 20 -2 26" fill="none" stroke="#17123A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M315 143 c 6 12 4 20 -2 26" fill="none" stroke="#17123A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M324 146 c 6 12 4 20 -2 26" fill="none" stroke="#17123A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M333 149 c 6 12 4 20 -2 26" fill="none" stroke="#17123A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M342 152 c 6 12 4 20 -2 26" fill="none" stroke="#17123A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M351 155 c 6 12 4 20 -2 26" fill="none" stroke="#17123A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="342" cy="246" r="26" fill="#FFF8EC" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><circle cx="342" cy="246" r="9" fill="#17123A" stroke="none"/><path d="M330 224 c -20 -22 -12 -44 6 -56" fill="none" stroke="#17123A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/></g></g>
+
+  <!-- category caption -->
+  <g transform="translate(20 268)">
+    <text font-family="ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#FFF8EC">
+      <tspan font-weight="800" letter-spacing="2.2" opacity=".95">PAISA</tspan><tspan dx="12" font-family="'Noto Sans Devanagari', 'Nirmala UI', ui-sans-serif, system-ui, sans-serif" opacity=".72">पैसा</tspan>
+    </text>
+  </g>
+  <circle cx="374" cy="262" r="9" fill="#FFD24A" stroke="#17123A" stroke-width="3"/>
+</svg>

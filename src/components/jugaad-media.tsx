@@ -40,6 +40,10 @@ export function JugaadMedia({
   }
 
   if (jugaad.image_url) {
+    // The bundled seed art is SVG. The optimiser rejects SVG unless the whole
+    // app opts into `dangerouslyAllowSVG`, which would also apply to uploaded
+    // media — so skip optimisation for vectors instead. They are ~3KB already.
+    const isVector = jugaad.image_url.endsWith(".svg");
     return (
       <Image
         src={jugaad.image_url}
@@ -47,6 +51,7 @@ export function JugaadMedia({
         fill
         sizes={sizes}
         priority={priority}
+        unoptimized={isVector}
         className={cn("object-cover", className)}
       />
     );

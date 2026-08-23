@@ -15,10 +15,15 @@ export function VoteButtons({ jugaad, size = "md" }: { jugaad: Jugaad; size?: "s
   const upvoted = has(jugaad.id, "upvote");
   const triedIt = has(jugaad.id, "tried");
 
+  // whitespace-nowrap + shrink-0: on a narrow card the label used to wrap onto
+  // a second line and shove the count past the card's edge.
   const base = cn(
-    "inline-flex items-center gap-1.5 rounded-full border font-bold transition-colors",
+    "inline-flex shrink-0 items-center gap-1.5 rounded-full border font-bold whitespace-nowrap transition-colors",
     size === "sm" ? "h-8 px-3 text-xs" : "h-9 px-3.5 text-sm"
   );
+
+  // Cards are too narrow for the full sentence; the detail page is not.
+  const triedLabel = size === "sm" ? (triedIt ? "Tried" : "Tried?") : triedIt ? "Tried it" : "I tried this";
 
   return (
     <div className="flex items-center gap-2">
@@ -46,6 +51,7 @@ export function VoteButtons({ jugaad, size = "md" }: { jugaad: Jugaad; size?: "s
       <button
         type="button"
         aria-pressed={triedIt}
+        aria-label={triedIt ? "You tried this jugaad" : "Mark that you tried this jugaad"}
         onClick={async (e) => {
           e.preventDefault();
           e.stopPropagation();
@@ -65,7 +71,7 @@ export function VoteButtons({ jugaad, size = "md" }: { jugaad: Jugaad; size?: "s
         )}
       >
         <CheckCircle2 className={size === "sm" ? "size-3.5" : "size-4"} />
-        {triedIt ? "Tried it" : "I tried this"}
+        {triedLabel}
         {tried > 0 && <span className="opacity-70">{compactNumber(tried)}</span>}
 
         {stamped && (

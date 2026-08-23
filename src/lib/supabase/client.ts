@@ -34,3 +34,53 @@ export async function ensureSession() {
   if (error) throw error;
   return signedIn.session;
 }
+
+/**
+ * Google sign-in. An anonymous visitor is *upgraded* where possible, so the
+ * upvotes they already cast stay theirs; if manual linking is switched off in
+ * the Supabase dashboard we fall back to a plain sign-in, which starts a fresh
+ * identity. Either way the visitor lands back on the page they left.
+ */
+export async function signInWithGoogle(next = "/") {
+  const supabase = supabaseBrowser();
+  const redirectTo = `${window.location.origin}/auth/callback?next=${encodeURIComponent(next)}`;
+  const options = {
+    redirectTo,
+    // Refresh tokens only arrive with consent + offline access.
+    queryParams: { access_type: "offline", prompt: "consent" },
+  };
+
+  const { data: current } = await supabase.auth.getUser();
+  if (current.user?.is_anonymous) {
+    const { error } = await supabase.auth.linkIdentity({ provider: "google", options });
+    if (!error) return;
+    // Manual linking disabled, or this Google account is already a user here.
+    await supabase.auth.signOut();
+  }
+
+  const { error } = await supabase.auth.signInWithOAuth({ provider: "google", options });
+  if (error) throw error;
+}
+
+/**
+ * Email sign-in, no password. Supabase mails a link; clicking it lands on
+ * /auth/callback exactly like the Google flow does.
+ *
+ * Needs SMTP configured in Supabase — the built-in sender is rate limited to a
+ * couple of messages an hour and is explicitly for testing only.
+ */
+export async function signInWithEmail(email: string, next = "/") {
+  const supabase = supabaseBrowser();
+  const { error } = await supabase.auth.signInWithOtp({
+    email: email.trim(),
+    options: {
+      emailRedirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(next)}`,
+      shouldCreateUser: true,
+    },
+  });
+  if (error) throw error;
+}
+
+export async function signOut() {
+  await supabaseBrowser().auth.signOut();
+}

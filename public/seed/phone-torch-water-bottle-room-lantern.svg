@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Phone torch + water bottle = room lantern">
+  <title>Phone torch + water bottle = room lantern</title>
+  <defs>
+    <linearGradient id="bg" x1="14.64%" y1="14.64%" x2="85.36%" y2="85.36%">
+      <stop offset="0" stop-color="#3E2BD1"/>
+      <stop offset="1" stop-color="#00B4D8"/>
+    </linearGradient>
+    <pattern id="weave" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="13" height="13" fill="none"/>
+      <rect width="2" height="13" fill="#ffffff" opacity=".38"/>
+      <rect y="6" width="13" height="2" fill="#000000" opacity=".10"/>
+    </pattern>
+    <pattern id="stamp" width="40" height="40" patternUnits="userSpaceOnUse">
+      <g fill="#FFF8EC" opacity=".38"><path d="M20 6 c 9 0 14 6 14 14 c 0 8 -5 14 -14 14 c -9 0 -14 -6 -14 -14 c 0 -8 5 -14 14 -14 Z M20 13 c -4 0 -7 3 -7 7 c 0 4 3 7 7 7 c 4 0 7 -3 7 -7 c 0 -4 -3 -7 -7 -7 Z"/>
+     <path d="M20 0 l 4 6 l -8 0 Z M20 40 l 4 -6 l -8 0 Z M0 20 l 6 4 l 0 -8 Z M40 20 l -6 4 l 0 -8 Z"/></g>
+    </pattern>
+  </defs>
+
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#weave)" opacity=".5"/>
+
+  <!-- printed border -->
+  <rect x="0" y="0" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="0" y="274" width="400" height="26" fill="url(#stamp)"/>
+  <rect x="8" y="30" width="384" height="240" fill="none" stroke="#FFF8EC" stroke-width="2" opacity=".45" rx="4"/>
+
+  <!-- the jugaad itself -->
+  <g transform="translate(0 6) scale(0.86) translate(32 20)"><g ><circle cx="200" cy="128" r="92" fill="#FFD24A" opacity="0.28" stroke="none"/><line x1="200" y1="32" x2="200" y2="4" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><line x1="248" y1="44.86156123669389" x2="262" y2="20.612849930729595" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><line x1="283.1384387633061" y1="80" x2="307.3871500692704" y2="66" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><line x1="296" y1="128" x2="324" y2="128" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><line x1="283.1384387633061" y1="176" x2="307.38715006927043" y2="189.99999999999997" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><line x1="248" y1="211.1384387633061" x2="262" y2="235.3871500692704" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><line x1="200" y1="224" x2="200" y2="252" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><line x1="151.99999999999997" y1="211.1384387633061" x2="137.99999999999997" y2="235.38715006927038" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><line x1="116.8615612366939" y1="176.00000000000003" x2="92.61284993072962" y2="190.00000000000006" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><line x1="104" y1="128" x2="76" y2="128.00000000000003" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><line x1="116.86156123669389" y1="79.99999999999999" x2="92.61284993072961" y2="65.99999999999999" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><line x1="151.99999999999994" y1="44.8615612366939" x2="137.99999999999994" y2="20.612849930729624" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" opacity="0.75"/><path d="M170 54 l 60 0 l 0 26 c 18 12 22 26 22 44 l 0 78 l -104 0 l 0 -78 c 0 -18 4 -32 22 -44 Z" fill="#FFF8EC" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/><rect x="174" y="122" width="52" height="76" fill="#FFD24A" opacity="0.5" stroke="none"/><rect x="172" y="40" width="56" height="18" fill="#FFD24A" stroke="#17123A" stroke-width="6" stroke-linejoin="round" rx="4"/><path d="M182 138 c 12 -10 24 10 36 0" fill="none" stroke="#17123A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/><rect x="150" y="204" width="100" height="58" fill="#FFF8EC" stroke="#17123A" stroke-width="6" stroke-linejoin="round" rx="10"/><circle cx="200" cy="233" r="13" fill="#FFD24A" stroke="#17123A" stroke-width="5" stroke-linejoin="round"/></g></g>
+
+  <!-- category caption -->
+  <g transform="translate(20 268)">
+    <text font-family="ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#FFF8EC">
+      <tspan font-weight="800" letter-spacing="2.2" opacity=".95">BIJLI</tspan><tspan dx="12" font-family="'Noto Sans Devanagari', 'Nirmala UI', ui-sans-serif, system-ui, sans-serif" opacity=".72">बिजली</tspan>
+    </text>
+  </g>
+  <circle cx="374" cy="262" r="9" fill="#FFD24A" stroke="#17123A" stroke-width="3"/>
+</svg>

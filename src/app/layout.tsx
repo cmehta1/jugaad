@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
 import { Baloo_2, Bricolage_Grotesque, Inter } from "next/font/google";
 import { Toaster } from "sonner";
@@ -52,12 +53,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       suppressHydrationWarning
+      data-scroll-behavior="smooth"
       className={`${bricolage.variable} ${inter.variable} ${baloo.variable}`}
     >
       <body>
         <ThemeProvider>
           <VotesProvider>
-            <AuthBootstrap />
+            {/* Reads search params, so it must not block static rendering. */}
+            <Suspense fallback={null}>
+              <AuthBootstrap />
+            </Suspense>
             <SiteHeader />
             <main>{children}</main>
             <SiteFooter />

@@ -11,15 +11,19 @@ export function ThemeToggle() {
   useEffect(() => setMounted(true), []);
 
   const dark = resolvedTheme === "dark";
+  // The server has no idea which theme the visitor prefers, so anything that
+  // depends on it must render identically until mount — the label included, or
+  // React reports a hydration mismatch on every page load.
+  const showDark = mounted && dark;
 
   return (
     <Button
       variant="ghost"
       size="icon"
-      aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
+      aria-label={showDark ? "Switch to light mode" : "Switch to dark mode"}
       onClick={() => setTheme(dark ? "light" : "dark")}
     >
-      {mounted && dark ? <Moon /> : <Sun />}
+      {showDark ? <Moon /> : <Sun />}
     </Button>
   );
 }

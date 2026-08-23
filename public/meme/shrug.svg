@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#FF7A18"/><stop offset="1" stop-color="#E0218A"/>
+    </linearGradient>
+    <pattern id="weave" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="2" height="13" fill="#ffffff" opacity=".34"/>
+      <rect y="6" width="13" height="2" fill="#000000" opacity=".10"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#weave)" opacity=".5"/>
+  <path d="M104 330 q 8 -74 96 -74 q 88 0 96 74 l 0 74 l -192 0 z" fill="#FFF3DC" stroke="#17123A" stroke-width="7" stroke-linejoin="round"/>
+  <g transform="translate(200 168)"><ellipse cx="0" cy="6" rx="62" ry="70" fill="#C97F45" stroke="#17123A" stroke-width="7" stroke-linejoin="round"/><path d="M-64 -10 q 6 -74 64 -74 q 58 0 64 74 q -18 -34 -64 -34 q -46 0 -64 34 z" fill="#17123A" stroke="#17123A" stroke-width="7" stroke-linejoin="round"/><path d="M-36 -30 q 13 -10 28 -4" stroke="#17123A" stroke-width="7" stroke-linejoin="round" fill="none" stroke-linecap="round"/><path d="M8 -34 q 15 -6 28 4" stroke="#17123A" stroke-width="7" stroke-linejoin="round" fill="none" stroke-linecap="round"/><circle cx="-20" cy="0" r="13" fill="#FFF8EC" stroke="#17123A" stroke-width="5" stroke-linejoin="round"/><circle cx="-20" cy="0" r="6" fill="#17123A"/>
+           <circle cx="20" cy="0" r="13" fill="#FFF8EC" stroke="#17123A" stroke-width="5" stroke-linejoin="round"/><circle cx="20" cy="0" r="6" fill="#17123A"/><path d="M-13 32 q 13 12 26 0" stroke="#17123A" stroke-width="7" stroke-linejoin="round" fill="none" stroke-linecap="round"/></g>
+  <g transform="translate(116 316)"><path d="M0 0 q -44 26 -58 62" stroke="#17123A" stroke-width="16" stroke-linejoin="round" fill="none" stroke-linecap="round"/><path d="M-58 62 q -18 -14 -30 -4 q 10 22 30 26 q 22 4 26 -12 z" fill="#C97F45" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/></g>
+  <g transform="translate(284 316)"><path d="M0 0 q 44 26 58 62" stroke="#17123A" stroke-width="16" stroke-linejoin="round" fill="none" stroke-linecap="round"/><path d="M58 62 q 18 -14 30 -4 q -10 22 -30 26 q -22 4 -26 -12 z" fill="#C97F45" stroke="#17123A" stroke-width="6" stroke-linejoin="round"/></g>
+</svg>

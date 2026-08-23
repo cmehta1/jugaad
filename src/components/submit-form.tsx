@@ -26,9 +26,15 @@ export function SubmitForm() {
   const [title, setTitle] = useState(params.get("title") ?? "");
   const [description, setDescription] = useState("");
   const [category, setCategory] = useState<string>("");
+  // "Something else" keeps the row on a real category so it still renders,
+  // while carrying the submitter's proposed name to the moderation queue.
+  const [suggested, setSuggested] = useState("");
+  const [proposing, setProposing] = useState(false);
   const [tags, setTags] = useState<string[]>([]);
   const [tagDraft, setTagDraft] = useState("");
   const [name, setName] = useState("");
+  /** Non-null once we know the visitor signed in with Google or email. */
+  const [account, setAccount] = useState<{ name: string; email: string | null } | null>(null);
   const [file, setFile] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -46,7 +52,9 @@ export function SubmitForm() {
 
   const isVideo = file?.type.startsWith("video/") ?? false;
   const canContinue =
-    title.trim().length >= 5 && description.trim().length >= 10 && category !== "";
+    title.trim().length >= 5 &&
+    description.trim().length >= 10 &&
+    (category !== "" || suggested.trim().length >= 2);
 
   async function pickFile(e: React.ChangeEvent<HTMLInputElement>) {
     const picked = e.target.files?.[0];
@@ -73,6 +81,25 @@ export function SubmitForm() {
     setTags((t) => [...t, tag]);
     setTagDraft("");
   }
+
+  // A signed-in person already told us their name; asking again is friction,
+  // and letting them type a different one makes the byline meaningless.
+  useEffect(() => {
+    if (!isSupabaseConfigured()) return;
+    supabaseBrowser()
+      .auth.getUser()
+      .then(({ data }) => {
+        const u = data.user;
+        if (!u || u.is_anonymous) return;
+        const meta = u.user_metadata ?? {};
+        const display =
+          (meta.full_name as string) || (meta.name as string) || u.email?.split("@")[0] || "";
+        if (!display) return;
+        setAccount({ name: display, email: u.email ?? null });
+        setName(display);
+      })
+      .catch(() => {});
+  }, []);
 
   async function submit() {
     if (!isSupabaseConfigured()) {
@@ -107,7 +134,8 @@ export function SubmitForm() {
       const { error } = await supabase.from("jugaads").insert({
         title: title.trim(),
         description: description.trim(),
-        category,
+        category: category || "rozmarra",
+        suggested_category: suggested.trim() || null,
         problem_tags: tags,
         image_url,
         video_url,
@@ -117,7 +145,9 @@ export function SubmitForm() {
       });
       if (error) throw error;
 
-      if (name.trim()) {
+      // Only a name the visitor typed themselves should overwrite the profile;
+      // an account name is already there and rewriting it is a no-op at best.
+      if (!account && name.trim()) {
         await supabase.from("profiles").update({ display_name: submitterName }).eq("id", userId);
       }
 
@@ -323,7 +353,40 @@ export function SubmitForm() {
               <span aria-hidden>{c.emoji}</span> {c.label}
             </button>
           ))}
+
+          <button
+            type="button"
+            onClick={() => {
+              setProposing((p) => !p);
+              setCategory("");
+            }}
+            className={cn(
+              "inline-flex items-center gap-1.5 rounded-full border border-dashed px-3.5 py-2 text-sm font-bold transition",
+              proposing
+                ? "border-saffron text-saffron"
+                : "border-line-strong surface-raised hover:border-saffron"
+            )}
+          >
+            <span aria-hidden>➕</span> Something else
+          </button>
         </div>
+
+        {proposing && (
+          <div className="mt-3 rounded-xl border border-dashed border-line-strong surface-sunken p-3">
+            <Label htmlFor="suggested">What would you call it?</Label>
+            <Input
+              id="suggested"
+              value={suggested}
+              maxLength={30}
+              onChange={(e) => setSuggested(e.target.value)}
+              placeholder="Shaadi, Kheti, Padhai…"
+            />
+            <p className="mt-2 text-xs text-muted">
+              We will file it under Rozmarra for now. If enough people ask for the same one, it
+              becomes a real category.
+            </p>
+          </div>
+        )}
       </div>
 
       {/* Tags */}
@@ -363,17 +426,33 @@ export function SubmitForm() {
         <p className="mt-1.5 text-xs text-muted">Up to 6. These are what people search for.</p>
       </div>
 
-      {/* Name */}
-      <div>
-        <Label htmlFor="name">Your name on the card</Label>
-        <Input
-          id="name"
-          value={name}
-          maxLength={40}
-          onChange={(e) => setName(e.target.value)}
-          placeholder="Anonymous Jugaadu"
-        />
-      </div>
+      {/* Name — asked for only when we do not already know it. */}
+      {account ? (
+        <div className="surface-sunken flex flex-wrap items-center gap-2 rounded-xl border border-line p-3 text-sm">
+          <span className="text-muted">Posting as</span>
+          <span className="font-display font-extrabold">{account.name}</span>
+          {account.email && <span className="text-xs text-muted">({account.email})</span>}
+          <Link href="/me" className="ml-auto text-xs font-semibold text-saffron hover:underline">
+            My jugaads
+          </Link>
+        </div>
+      ) : (
+        <div>
+          <Label htmlFor="name">Your name on the card</Label>
+          <Input
+            id="name"
+            value={name}
+            maxLength={40}
+            onChange={(e) => setName(e.target.value)}
+            placeholder="Anonymous Jugaadu"
+          />
+          <p className="mt-2 text-xs text-muted">
+            Posting anonymously. Leave it blank and the card says “Anonymous Jugaadu”.{" "}
+            <span className="font-semibold">Sign in</span> instead and your jugaads follow you to
+            any device.
+          </p>
+        </div>
+      )}
 
       <Button size="lg" className="w-full" disabled={!canContinue || busy} onClick={() => setStep("preview")}>
         Preview card

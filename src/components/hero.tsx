@@ -6,9 +6,40 @@ import { Search } from "lucide-react";
 import { PROBLEM_PROMPTS } from "@/lib/categories";
 
 /**
- * The thesis of the site: you arrive with a problem, not a browsing mood.
- * The ticker underneath is live — every problem is a real search.
+ * The wall behind the headline: things people actually say when a jugaad
+ * works. Three faces on purpose — the display face for the loud ones,
+ * Devanagari for the ones that only land in Hindi, body italic for the
+ * muttered asides.
+ *
+ * Laid out in two lanes rather than scattered. The headline column is 768px
+ * wide and centred, which leaves roughly 300px down each side; every phrase is
+ * sized to fit its lane and slotted at a fixed vertical rhythm so none of them
+ * collide with each other or with the headline. Scattering them freely looked
+ * better in theory and produced thirteen overlaps in practice.
+ *
+ * Side lanes only exist once the viewport is wider than the 768px headline
+ * column plus room to breathe, so they start at xl. Below that — phones and
+ * tablets both — it is two short phrases above the kicker and nothing else.
  */
+const SAYINGS = [
+  // --- phone + desktop
+  { t: "Chal jayega",             f: "font-display font-extrabold", s: "text-base xl:text-4xl", pos: "top-[2%] left-[5%] xl:top-[53%] xl:left-auto xl:right-[7%]",   rot: -5 },
+  { t: "Ho jayega",               f: "font-display font-extrabold", s: "text-base xl:text-3xl", pos: "top-[2%] right-[5%] xl:top-[80%] xl:right-[10%]",               rot: 6 },
+
+  // --- left lane, desktop only
+  { t: "America kya kehta tha?",  f: "font-display font-extrabold", s: "xl:text-xl",  pos: "hidden xl:block xl:top-[7%] sm:left-[2%]",  rot: -6 },
+  { t: "जुगाड़ ही जीवन है",        f: "font-deva font-bold",         s: "xl:text-2xl", pos: "hidden xl:block xl:top-[25%] sm:left-[3%]", rot: -4 },
+  { t: "Mummy ka nuskha",         f: "font-display font-extrabold", s: "xl:text-2xl", pos: "hidden xl:block xl:top-[43%] sm:left-[2%]", rot: 5 },
+  { t: "YouTube pe dekha tha",    f: "font-body italic",            s: "xl:text-lg",  pos: "hidden xl:block xl:top-[61%] sm:left-[4%]", rot: 3 },
+  { t: "देसी दिमाग",               f: "font-deva font-bold",         s: "xl:text-3xl", pos: "hidden xl:block xl:top-[78%] sm:left-[3%]", rot: 7 },
+
+  // --- right lane, desktop only
+  { t: "Hum karte hain prabandh", f: "font-display font-extrabold", s: "xl:text-lg",   pos: "hidden xl:block xl:top-[8%] sm:right-[2%]",  rot: 5 },
+  { t: "aap chinta mat kijiye",   f: "font-body italic",             s: "xl:text-base", pos: "hidden xl:block xl:top-[21%] sm:right-[4%]", rot: 5 },
+  { t: "काम चल जाएगा",             f: "font-deva font-bold",          s: "xl:text-2xl",  pos: "hidden xl:block xl:top-[37%] sm:right-[3%]", rot: -4 },
+  { t: "Tape laga do",            f: "font-body font-bold",          s: "xl:text-2xl",  pos: "hidden xl:block xl:top-[69%] sm:right-[5%]", rot: 6 },
+];
+
 export function Hero({ total }: { total: number }) {
   const router = useRouter();
   const params = useSearchParams();
@@ -24,8 +55,29 @@ export function Hero({ total }: { total: number }) {
   }
 
   return (
-    <section className="relative overflow-hidden border-b border-line surface-sunken">
-      <div className="mx-auto max-w-3xl px-4 pt-14 pb-10 text-center sm:pt-20">
+    <section className="relative isolate overflow-hidden border-b border-line surface-sunken">
+      {/* Decoration only, so aria-hidden. The balance to hold here is that the
+          sayings have to be legible enough to read but never compete with the
+          headline — hence a strong tint on the words and a tight scrim that
+          only clears the very centre. */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 overflow-hidden select-none">
+        {SAYINGS.map(({ t, f, s: size, pos, rot }) => (
+          <span
+            key={t}
+            data-saying
+            className={`absolute whitespace-nowrap text-ink/30 dark:text-white/25 ${f} ${size} ${pos}`}
+            style={{ transform: `rotate(${rot}deg)` }}
+          >
+            {t}
+          </span>
+        ))}
+
+        {/* Scrim: clears a tight ellipse under the headline and search box, and
+            leaves the corners alone so the words there stay readable. */}
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_78%_44%_at_50%_42%,var(--surface-sunken)_50%,color-mix(in_oklab,var(--surface-sunken)_74%,transparent)_76%,transparent_100%)] sm:bg-[radial-gradient(ellipse_46%_54%_at_50%_44%,var(--surface-sunken)_46%,color-mix(in_oklab,var(--surface-sunken)_72%,transparent)_72%,transparent_100%)]" />
+      </div>
+
+      <div className="relative mx-auto max-w-3xl px-4 pt-14 pb-10 text-center sm:pt-20">
         <p className="animate-rise font-deva text-sm font-bold tracking-widest text-saffron uppercase">
           हर मुश्किल का देसी हल
         </p>
