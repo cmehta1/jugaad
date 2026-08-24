@@ -66,8 +66,16 @@ export default async function JugaadPage({ params }: { params: Params }) {
 
       <h1 className="mt-3 text-4xl leading-[1.05] text-balance sm:text-5xl">{jugaad.title}</h1>
 
-      <div className="relative mt-6 aspect-[16/10] overflow-hidden rounded-card border border-line">
-        <JugaadMedia jugaad={jugaad} priority sizes="(max-width: 768px) 100vw, 768px" />
+      {/* Taller on a phone, where portrait photos are the norm, and
+          object-contain so the whole frame is visible. The sunken backdrop
+          makes the letterboxing read as deliberate rather than broken. */}
+      <div className="surface-sunken relative mt-6 aspect-[4/5] overflow-hidden rounded-card border border-line sm:aspect-[16/10]">
+        <JugaadMedia
+          jugaad={jugaad}
+          priority
+          fit="contain"
+          sizes="(max-width: 768px) 100vw, 768px"
+        />
       </div>
 
       <div className="mt-6 flex flex-wrap items-center gap-2">

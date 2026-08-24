@@ -14,6 +14,7 @@ export function JugaadMedia({
   priority = false,
   sizes = "(max-width: 768px) 100vw, 400px",
   interactive = true,
+  fit = "cover",
 }: {
   jugaad: Jugaad;
   className?: string;
@@ -21,6 +22,12 @@ export function JugaadMedia({
   sizes?: string;
   /** Cards sit inside a link, so their video plays silently without controls. */
   interactive?: boolean;
+  /**
+   * Cards crop to a uniform grid; the detail page must not. A portrait photo
+   * in a 16/10 box with object-cover shows only a horizontal slice of itself,
+   * which is exactly the frame the photographer did not choose.
+   */
+  fit?: "cover" | "contain";
 }) {
   const category = categoryOf(jugaad.category);
 
@@ -28,7 +35,7 @@ export function JugaadMedia({
     return (
       <video
         src={jugaad.video_url}
-        className={cn("h-full w-full object-cover", className)}
+        className={cn("h-full w-full", fit === "contain" ? "object-contain" : "object-cover", className)}
         muted
         loop
         playsInline
@@ -52,7 +59,7 @@ export function JugaadMedia({
         sizes={sizes}
         priority={priority}
         unoptimized={isVector}
-        className={cn("object-cover", className)}
+        className={cn(fit === "contain" ? "object-contain" : "object-cover", className)}
       />
     );
   }
