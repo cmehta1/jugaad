@@ -5,6 +5,8 @@ export type Jugaad = {
   title: string;
   description: string;
   image_url: string | null;
+  /** Every photo, first one included. Empty on rows predating multi-photo. */
+  image_urls: string[];
   video_url: string | null;
   category: string;
   /** A tenth category the submitter proposed; moderators decide what to do. */

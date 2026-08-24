@@ -84,3 +84,24 @@ export function AdminList({
     </section>
   );
 }
+
+
+/**
+ * Deleting is permanent and takes the uploaded media with it, so it asks
+ * first. A server action cannot prompt, hence the client wrapper.
+ */
+export function DeleteButton({ title }: { title: string }) {
+  return (
+    <button
+      type="submit"
+      onClick={(e) => {
+        if (!confirm(`Delete “${title}” permanently? This also removes its photos and cannot be undone.`)) {
+          e.preventDefault();
+        }
+      }}
+      className="h-9 rounded-full px-4 text-sm font-bold text-rani hover:bg-rani/10"
+    >
+      Delete
+    </button>
+  );
+}

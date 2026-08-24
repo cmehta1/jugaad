@@ -6,6 +6,7 @@ import { JugaadGrid } from "@/components/jugaad-grid";
 import { JugaadMedia } from "@/components/jugaad-media";
 import { ShareButton } from "@/components/share-button";
 import { VoteButtons } from "@/components/vote-buttons";
+import Image from "next/image";
 import { categoryOf } from "@/lib/categories";
 import { getFeed, getJugaad } from "@/lib/supabase/queries";
 import { timeAgo } from "@/lib/utils";
@@ -38,6 +39,9 @@ export default async function JugaadPage({ params }: { params: Params }) {
   if (!jugaad || jugaad.status !== "approved") notFound();
 
   const category = categoryOf(jugaad.category);
+  // image_urls holds every photo including the cover; rows created before the
+  // gallery existed have an empty array and only image_url.
+  const extraPhotos = (jugaad.image_urls ?? []).filter((u) => u && u !== jugaad.image_url);
   const related = (await getFeed({ cat: jugaad.category, sort: "top", limit: 9 })).filter(
     (j) => j.id !== jugaad.id
   );
@@ -69,6 +73,9 @@ export default async function JugaadPage({ params }: { params: Params }) {
       {/* Taller on a phone, where portrait photos are the norm, and
           object-contain so the whole frame is visible. The sunken backdrop
           makes the letterboxing read as deliberate rather than broken. */}
+      {/* The cover, then any extra photos underneath. object-contain because a
+          phone photo is portrait and cropping it to a landscape box shows a
+          strip of the middle — not the frame the photographer chose. */}
       <div className="surface-sunken relative mt-6 aspect-[4/5] overflow-hidden rounded-card border border-line sm:aspect-[16/10]">
         <JugaadMedia
           jugaad={jugaad}
@@ -77,6 +84,25 @@ export default async function JugaadPage({ params }: { params: Params }) {
           sizes="(max-width: 768px) 100vw, 768px"
         />
       </div>
+
+      {extraPhotos.length > 0 && (
+        <div className="mt-3 grid grid-cols-2 gap-3">
+          {extraPhotos.map((url, n) => (
+            <div
+              key={url}
+              className="surface-sunken relative aspect-[4/3] overflow-hidden rounded-xl border border-line"
+            >
+              <Image
+                src={url}
+                alt={`${jugaad.title} — photo ${n + 2}`}
+                fill
+                sizes="(max-width: 768px) 50vw, 380px"
+                className="object-contain"
+              />
+            </div>
+          ))}
+        </div>
+      )}
 
       <div className="mt-6 flex flex-wrap items-center gap-2">
         <VoteButtons jugaad={jugaad} />

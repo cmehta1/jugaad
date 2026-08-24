@@ -70,6 +70,39 @@ export async function moderate(formData: FormData) {
   revalidatePath("/");
 }
 
+/**
+ * Permanent, and it takes the uploaded media with it — an orphaned object in
+ * the bucket still counts against the 1 GB free tier forever.
+ */
+export async function removeJugaad(formData: FormData) {
+  if (!(await isModerator())) throw new Error("Not authorised");
+
+  const id = String(formData.get("id"));
+  const admin = supabaseAdmin();
+
+  const { data: row } = await admin
+    .from("jugaads")
+    .select("image_url, image_urls, video_url")
+    .eq("id", id)
+    .maybeSingle();
+
+  if (row) {
+    // Only our own bucket's objects; a seed jugaad's /seed/*.svg is bundled
+    // with the app and must not be touched.
+    const urls = [row.image_url, row.video_url, ...(row.image_urls ?? [])].filter(
+      (u): u is string => Boolean(u) && String(u).includes("/jugaad-media/")
+    );
+    const paths = [...new Set(urls.map((u) => u.split("/jugaad-media/")[1]).filter(Boolean))];
+    if (paths.length) await admin.storage.from("jugaad-media").remove(paths);
+  }
+
+  const { error } = await admin.from("jugaads").delete().eq("id", id);
+  if (error) throw error;
+
+  revalidatePath("/admin");
+  revalidatePath("/");
+}
+
 // ---------------------------------------------------------------- admins
 
 export async function listAdmins() {

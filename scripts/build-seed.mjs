@@ -58,6 +58,7 @@ const all = SOURCE.map((j, i) => {
     // Only the originals have a drawing; the rest fall through to the
     // category panel JugaadMedia draws when image_url is null.
     image_url: j.art && existsSync(`public${artPath}`) ? artPath : null,
+    image_urls: [],
     video_url: null,
     category: j.category,
     suggested_category: null,

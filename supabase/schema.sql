@@ -292,6 +292,12 @@ drop policy if exists "categories are public" on public.categories;
 create policy "categories are public" on public.categories for select using (true);
 
 -- Two derived columns per jugaad: one for word matching, one for fuzzy.
+-- A jugaad often needs two pictures: the thing, and the thing in use. The
+-- first one stays in image_url because cards, the OG image and every existing
+-- row depend on it; the rest live here. A plain array rather than a join table
+-- because the cap is three and there is nothing else to say about each photo.
+alter table public.jugaads add column if not exists image_urls text[] not null default '{}';
+
 -- Someone whose jugaad fits none of the nine can propose a name for a tenth.
 -- The row still files under a real category so it renders correctly; the
 -- proposal rides along for a moderator to accept, re-file, or ignore.

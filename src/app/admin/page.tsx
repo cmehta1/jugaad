@@ -3,13 +3,18 @@ import { categoryOf } from "@/lib/categories";
 import { supabaseAdmin } from "@/lib/supabase/server";
 import type { Jugaad } from "@/lib/types";
 import { timeAgo } from "@/lib/utils";
-import { currentAdmin, isModerator, listAdmins, moderate } from "./actions";
-import { AdminList, PasscodeForm } from "./moderation-console";
+import { currentAdmin, isModerator, listAdmins, moderate, removeJugaad } from "./actions";
+import { AdminList, DeleteButton, PasscodeForm } from "./moderation-console";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Moderation", robots: { index: false } };
 
-export default async function AdminPage() {
+export default async function AdminPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ q?: string }>;
+}) {
+  const { q } = await searchParams;
   if (!(await isModerator())) {
     return (
       <div className="px-4 py-20">
@@ -27,6 +32,20 @@ export default async function AdminPage() {
 
   const queue = (data ?? []) as Jugaad[];
   const [admins, me] = await Promise.all([listAdmins(), currentAdmin()]);
+
+  // The queue only holds pending and rejected rows, so approved jugaads are
+  // otherwise unreachable here — and those are the ones that need taking down.
+  const term = (q ?? "").trim();
+  const { data: found } = term
+    ? await supabaseAdmin()
+        .from("jugaads")
+        .select("*")
+        .eq("status", "approved")
+        .ilike("title", `%${term}%`)
+        .order("created_at", { ascending: false })
+        .limit(20)
+    : { data: null };
+  const results = (found ?? []) as Jugaad[];
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-12">
@@ -75,26 +94,81 @@ export default async function AdminPage() {
                 </div>
               </div>
 
-              <div className="flex gap-2 border-t border-line p-3">
+              {/* Actions follow the row's current state. Offering "Reject" on an
+                  already-rejected jugaad was a no-op button that looked like a
+                  working control. */}
+              <div className="flex flex-wrap gap-2 border-t border-line p-3">
                 <form action={moderate}>
                   <input type="hidden" name="id" value={jugaad.id} />
                   <input type="hidden" name="status" value="approved" />
                   <button className="h-9 rounded-full bg-tota px-4 text-sm font-bold text-white">
-                    Approve
+                    {jugaad.status === "rejected" ? "Approve after all" : "Approve"}
                   </button>
                 </form>
-                <form action={moderate}>
+
+                {jugaad.status === "pending" && (
+                  <form action={moderate}>
+                    <input type="hidden" name="id" value={jugaad.id} />
+                    <input type="hidden" name="status" value="rejected" />
+                    <button className="h-9 rounded-full border-2 border-line-strong px-4 text-sm font-bold hover:border-rani hover:text-rani">
+                      Reject
+                    </button>
+                  </form>
+                )}
+
+                <form action={removeJugaad} className="ml-auto">
                   <input type="hidden" name="id" value={jugaad.id} />
-                  <input type="hidden" name="status" value="rejected" />
-                  <button className="h-9 rounded-full border-2 border-line-strong px-4 text-sm font-bold hover:border-rani hover:text-rani">
-                    Reject
-                  </button>
+                  <DeleteButton title={jugaad.title} />
                 </form>
               </div>
             </li>
           );
         })}
       </ul>
+      <section className="surface-raised mt-14 rounded-card border border-line p-6">
+        <h2 className="text-xl">Find a live jugaad</h2>
+        <p className="mt-1 text-sm text-muted">
+          Search anything already approved — to take it down, or to put it back in the queue.
+        </p>
+
+        <form className="mt-4 flex flex-wrap gap-2">
+          <input
+            name="q"
+            defaultValue={term}
+            placeholder="Search by title…"
+            className="min-w-0 flex-1 rounded-full border border-line surface-sunken px-4 py-2 text-sm outline-none focus:border-saffron"
+          />
+          <button className="h-10 rounded-full bg-ink px-5 text-sm font-bold text-paper dark:bg-white dark:text-ink">
+            Search
+          </button>
+        </form>
+
+        {term && (
+          <ul className="mt-5 divide-y divide-[var(--line)]">
+            {results.length === 0 && (
+              <li className="py-3 text-sm text-muted">Nothing approved matches “{term}”.</li>
+            )}
+            {results.map((j) => (
+              <li key={j.id} className="flex flex-wrap items-center gap-3 py-3">
+                <span className="min-w-0 flex-1 truncate text-sm font-semibold">{j.title}</span>
+                <span className="text-xs text-muted">{j.submitter_name}</span>
+                <form action={moderate}>
+                  <input type="hidden" name="id" value={j.id} />
+                  <input type="hidden" name="status" value="pending" />
+                  <button className="h-8 rounded-full border border-line px-3 text-xs font-bold hover:border-saffron">
+                    Unpublish
+                  </button>
+                </form>
+                <form action={removeJugaad}>
+                  <input type="hidden" name="id" value={j.id} />
+                  <DeleteButton title={j.title} />
+                </form>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+
       <AdminList admins={admins} me={me} />
     </div>
   );

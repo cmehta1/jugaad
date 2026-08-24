@@ -17,7 +17,7 @@ export default function SubmitPage() {
         </p>
         <h1 className="mt-2 text-4xl text-balance sm:text-5xl">Add your jugaad</h1>
         <p className="mx-auto mt-3 max-w-sm text-muted">
-          One photo or clip, one line, and how you actually do it. That is the whole form.
+          A photo or two, one line, and how you actually do it. That is the whole form.
         </p>
       </header>
 
