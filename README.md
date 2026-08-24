@@ -83,7 +83,9 @@ Then back in Supabase:
 
    A redirect URL that isn't on this list is silently refused, and the visitor lands back on the homepage with an error toast.
 
-8. Optional, but nice: **Authentication → Sign In / Providers → Manual Linking → Enable.** With it on, a visitor who voted anonymously and *then* signs in keeps those votes, because the app calls `linkIdentity` before falling back to a plain sign-in. Without it, signing in starts a fresh identity and the anonymous votes stay behind.
+8. **Email sign-in is off by default.** Supabase's built-in mailer allows only a couple of messages an hour project-wide, so a magic link works for the first visitor and silently fails for the rest. To turn it on: configure custom SMTP (Resend's free tier is 3,000/month) under **Project Settings → Authentication → SMTP Settings**, then set `NEXT_PUBLIC_ENABLE_EMAIL_SIGNIN=true`. Until then the sign-in panel offers Google only.
+
+9. Optional, but nice: **Authentication → Sign In / Providers → Manual Linking → Enable.** With it on, a visitor who voted anonymously and *then* signs in keeps those votes, because the app calls `linkIdentity` before falling back to a plain sign-in. Without it, signing in starts a fresh identity and the anonymous votes stay behind.
 
 ### 4. Add your keys
 

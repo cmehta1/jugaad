@@ -19,7 +19,16 @@ function GoogleMark() {
   );
 }
 
-/** Google or email, wherever we ask someone to identify themselves. */
+/**
+ * Email sign-in is off until custom SMTP is configured. Supabase's built-in
+ * mailer allows only a couple of messages an hour project-wide, so the magic
+ * link works for the first visitor and silently fails for everyone after —
+ * worse than not offering it. Set NEXT_PUBLIC_ENABLE_EMAIL_SIGNIN=true once
+ * Resend (or any SMTP) is wired up in Supabase.
+ */
+const EMAIL_SIGNIN_ENABLED = process.env.NEXT_PUBLIC_ENABLE_EMAIL_SIGNIN === "true";
+
+/** Google, and optionally email, wherever we ask someone to identify themselves. */
 export function SignInPanel({ next = "/", compact = false }: { next?: string; compact?: boolean }) {
   const [email, setEmail] = useState("");
   const [busy, setBusy] = useState(false);
@@ -32,7 +41,7 @@ export function SignInPanel({ next = "/", compact = false }: { next?: string; co
     return false;
   }
 
-  if (sent) {
+  if (sent && EMAIL_SIGNIN_ENABLED) {
     return (
       <div className="surface-sunken rounded-xl border border-line p-5 text-center">
         <p className="text-3xl" aria-hidden>📬</p>
@@ -67,44 +76,55 @@ export function SignInPanel({ next = "/", compact = false }: { next?: string; co
         <GoogleMark /> Continue with Google
       </Button>
 
-      <div className="my-4 flex items-center gap-3 text-xs font-semibold text-muted">
-        <span className="h-px flex-1 bg-[var(--line)]" />
-        or
-        <span className="h-px flex-1 bg-[var(--line)]" />
-      </div>
+      {EMAIL_SIGNIN_ENABLED && (
+        <>
+          <div className="my-4 flex items-center gap-3 text-xs font-semibold text-muted">
+            <span className="h-px flex-1 bg-[var(--line)]" />
+            or
+            <span className="h-px flex-1 bg-[var(--line)]" />
+          </div>
 
-      <form
-        onSubmit={async (e) => {
-          e.preventDefault();
-          if (!guard()) return;
-          setBusy(true);
-          try {
-            await signInWithEmail(email, next);
-            setSent(true);
-          } catch (err) {
-            toast.error(err instanceof Error ? err.message : "Could not send the link");
-          } finally {
-            setBusy(false);
-          }
-        }}
-      >
-        <Label htmlFor="signin-email">Email</Label>
-        <Input
-          id="signin-email"
-          type="email"
-          required
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          placeholder="you@gmail.com"
-          autoComplete="email"
-        />
-        <Button type="submit" size="lg" className="mt-3 w-full" disabled={busy || !email.trim()}>
-          <Mail /> {busy ? "Sending…" : "Email me a link"}
-        </Button>
-        <p className="mt-2 text-center text-xs text-muted">
-          No password. We mail you a link that signs you in.
+          <form
+            onSubmit={async (e) => {
+              e.preventDefault();
+              if (!guard()) return;
+              setBusy(true);
+              try {
+                await signInWithEmail(email, next);
+                setSent(true);
+              } catch (err) {
+                toast.error(err instanceof Error ? err.message : "Could not send the link");
+              } finally {
+                setBusy(false);
+              }
+            }}
+          >
+            <Label htmlFor="signin-email">Email</Label>
+            <Input
+              id="signin-email"
+              type="email"
+              required
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="you@gmail.com"
+              autoComplete="email"
+            />
+            <Button type="submit" size="lg" className="mt-3 w-full" disabled={busy || !email.trim()}>
+              <Mail /> {busy ? "Sending…" : "Email me a link"}
+            </Button>
+            <p className="mt-2 text-center text-xs text-muted">
+              No password. We mail you a link that signs you in.
+            </p>
+          </form>
+        </>
+      )}
+
+      {!EMAIL_SIGNIN_ENABLED && (
+        <p className="mt-3 text-center text-xs text-muted">
+          We only ask for your name and photo. No posts, no contacts, nothing else.
         </p>
-      </form>
+      )}
+
     </div>
   );
 }
