@@ -293,8 +293,11 @@ export function SubmitForm() {
           ) : (
             <span className="flex flex-col items-center gap-2 text-muted">
               {busy ? <Loader2 className="size-6 animate-spin" /> : <Camera className="size-6" />}
-              <span className="text-sm font-semibold">Tap to add a photo</span>
+              {/* Video has always been accepted; the button only ever said "photo",
+                  so nobody knew at the moment they were choosing. */}
+              <span className="text-sm font-semibold">Tap to add a photo or video</span>
               <span className="text-xs">Optional — we draw a card for you if you skip it</span>
+              <span className="text-xs opacity-80">Video up to 8 MB, about 20 seconds</span>
             </span>
           )}
         </button>
