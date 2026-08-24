@@ -35,3 +35,18 @@ export function hashIndex(seed: string, buckets: number): number {
 
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "http://localhost:3000";
+
+/**
+ * Devanagari and Latin need different faces: the display font (Bricolage) has
+ * no Devanagari glyphs, so Hindi text set in it falls back to whatever the OS
+ * happens to have — a different weight and colour to everything around it.
+ * Baloo 2 covers both scripts, so anything containing Devanagari uses it.
+ */
+export function hasDevanagari(text: string): boolean {
+  return /[\u0900-\u097F]/.test(text);
+}
+
+/** Pick the right family for a string that may be in either script. */
+export function scriptFont(text: string): string {
+  return hasDevanagari(text) ? "font-deva" : "";
+}

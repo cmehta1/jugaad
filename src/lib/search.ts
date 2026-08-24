@@ -24,7 +24,10 @@ function documentFor(j: Jugaad): { title: string; tags: string; category: string
 function tokenize(s: string): string[] {
   return s
     .toLowerCase()
-    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    // \p{M} matters: Devanagari vowel signs and the nukta are combining marks,
+    // not letters. Dropping them shatters प्याज़ into प / य / ज, and single
+    // letters then prefix-match almost every row in the corpus.
+    .replace(/[^\p{L}\p{N}\p{M}\s]/gu, " ")
     .split(/\s+/)
     .filter(Boolean);
 }

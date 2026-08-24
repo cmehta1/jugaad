@@ -3,6 +3,7 @@
  *
  *   scripts/core-jugaads.mjs   the 28 originals, each with hand-drawn art
  *   scripts/more-jugaads.mjs   the long tail, drawn on category panels
+ *   scripts/desi-jugaads*.mjs  Hindi and Hinglish, same treatment
  *        |
  *        +--> supabase/seed.sql        production
  *        +--> src/lib/demo-data.ts     offline fallback
@@ -13,6 +14,8 @@ import { writeFileSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { CORE_JUGAADS } from "./core-jugaads.mjs";
 import { MORE_JUGAADS } from "./more-jugaads.mjs";
+import { DESI_JUGAADS } from "./desi-jugaads.mjs";
+import { DESI_JUGAADS_2 } from "./desi-jugaads-2.mjs";
 
 const slugify = (t) =>
   t.toLowerCase().replace(/['']/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 48);
@@ -34,6 +37,8 @@ const dateFor = (i) => new Date(START + i * 6 * 3600_000).toISOString().replace(
 const all = [
   ...CORE_JUGAADS.map((j) => ({ ...j, tags: j.problem_tags, up: j.upvotes, tried: j.tried_count })),
   ...MORE_JUGAADS.map((j) => ({ ...j, description: j.desc, art: false })),
+  ...DESI_JUGAADS.map((j) => ({ ...j, description: j.desc, art: false })),
+  ...DESI_JUGAADS_2.map((j) => ({ ...j, description: j.desc, art: false })),
 ].map((j, i) => {
   const slug = slugify(j.title);
   const artPath = `/seed/${slug}.svg`;

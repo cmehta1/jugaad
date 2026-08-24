@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { categoryOf } from "@/lib/categories";
-import { timeAgo } from "@/lib/utils";
+import { cn, scriptFont, timeAgo } from "@/lib/utils";
 import type { Jugaad } from "@/lib/types";
 import { JugaadMedia } from "./jugaad-media";
 import { VoteButtons } from "./vote-buttons";
@@ -28,10 +28,17 @@ export function JugaadCard({ jugaad, priority = false }: { jugaad: Jugaad; prior
 
         {/* Clamped so a long title cannot push the rest of the card around. */}
         <div className="p-4 pb-2">
-          <h3 className="clamp-2 text-lg leading-snug text-balance group-hover:text-saffron">
+          <h3
+            className={cn(
+              "clamp-2 text-lg leading-snug text-balance group-hover:text-saffron",
+              scriptFont(jugaad.title)
+            )}
+          >
             {jugaad.title}
           </h3>
-          <p className="clamp-3 mt-1.5 text-sm leading-relaxed text-muted">{jugaad.description}</p>
+          <p className={cn("clamp-3 mt-1.5 text-sm leading-relaxed text-muted", scriptFont(jugaad.description))}>
+            {jugaad.description}
+          </p>
         </div>
       </Link>
 
