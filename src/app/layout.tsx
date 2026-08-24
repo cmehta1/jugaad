@@ -74,15 +74,73 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   );
 }
 
+/** Where to find the person who built this. */
+const SOCIALS = [
+  { href: "https://chetas.dev/", label: "Portfolio", handle: "chetas.dev", icon: GlobeIcon },
+  { href: "https://www.linkedin.com/in/chetasmehta", label: "LinkedIn", handle: "chetasmehta", icon: LinkedInIcon },
+  { href: "https://x.com/chetas2", label: "X", handle: "@chetas2", icon: XIcon },
+];
+
+function GlobeIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden className="size-4">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18" />
+    </svg>
+  );
+}
+
+function LinkedInIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden className="size-4">
+      <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.4 8.65 21 11.1 21 14.3V21h-4v-6c0-1.43-.03-3.27-2-3.27-2 0-2.3 1.56-2.3 3.17V21H9z" />
+    </svg>
+  );
+}
+
+function XIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden className="size-4">
+      <path d="M17.53 3h3.02l-6.6 7.54L21.75 21h-6.06l-4.75-6.2L5.5 21H2.47l7.06-8.07L2.25 3h6.22l4.29 5.67L17.53 3zm-1.06 16.2h1.67L7.6 4.71H5.8l10.67 14.49z" />
+    </svg>
+  );
+}
+
 function SiteFooter() {
   return (
     <footer className="mt-20 border-t border-line surface-sunken">
-      <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-10 text-sm text-muted sm:flex-row sm:items-center">
-        <p>
-          <span className="font-display font-extrabold">jugaad.fyi</span> — built by people who have
-          fixed things with a rubber band.
-        </p>
-        <p className="font-deva sm:ml-auto">जो है, उसी में हो जाएगा</p>
+      <div className="mx-auto max-w-7xl px-4 py-10 text-sm text-muted">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+          <p>
+            <span className="font-display font-extrabold">jugaad.fyi</span> — built by people who
+            have fixed things with a rubber band.
+          </p>
+          <p className="font-deva sm:ml-auto">जो है, उसी में हो जाएगा</p>
+        </div>
+
+        <div className="mt-6 flex flex-col gap-3 border-t border-line pt-6 sm:flex-row sm:items-center">
+          <p className="font-semibold">
+            Built by <span className="text-[var(--text)]">Chetas Mehta</span>
+          </p>
+          <ul className="flex flex-wrap items-center gap-2 sm:ml-auto">
+            {SOCIALS.map(({ href, label, handle, icon: Icon }) => (
+              <li key={href}>
+                <a
+                  href={href}
+                  target="_blank"
+                  // noreferrer alongside noopener: the tab this opens should not
+                  // be told where its visitor came from.
+                  rel="me noopener noreferrer"
+                  aria-label={`${label}: ${handle}`}
+                  className="surface-raised inline-flex min-h-9 items-center gap-2 rounded-full border border-line px-3 font-semibold transition-colors hover:border-saffron hover:text-saffron"
+                >
+                  <Icon />
+                  <span>{handle}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </footer>
   );
