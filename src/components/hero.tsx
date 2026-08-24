@@ -1,8 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
+import { Button } from "@/components/ui/button";
 import { useEffect, useState } from "react";
-import { Search } from "lucide-react";
+import { Plus, Search } from "lucide-react";
 import { PROBLEM_PROMPTS } from "@/lib/categories";
 
 /**
@@ -115,6 +117,21 @@ export function Hero({ total }: { total: number }) {
             Find hack
           </button>
         </form>
+
+        {/* The other half of the proposition, right where the eye already is.
+            The header button is a 40px icon on a phone and the footer CTA is
+            several screens down; on mobile this is the only prompt to
+            contribute that anyone actually sees. */}
+        <div className="animate-rise mt-5 flex flex-col items-center gap-2">
+          <p className="text-sm text-muted">
+            Koi jugaad aata hai jo yahan nahi hai?
+          </p>
+          <Link href="/submit">
+            <Button size="lg" variant="ink" className="px-7">
+              <Plus /> Add your jugaad
+            </Button>
+          </Link>
+        </div>
       </div>
 
       {/* Signature: the problem ticker. Everything on it is one tap from a fix. */}

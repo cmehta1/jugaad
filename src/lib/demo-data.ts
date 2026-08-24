@@ -24,7 +24,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-01T10:00:00Z"
+    "created_at": "2026-06-10T10:00:00Z"
   },
   {
     "id": "76d22bc3-d513-01b5-b39e-0f83a7863c3d",
@@ -45,7 +45,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-01T16:00:00Z"
+    "created_at": "2026-06-10T16:00:00Z"
   },
   {
     "id": "c1866b05-ad50-c09f-6ad4-93101e1ddc5b",
@@ -66,7 +66,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-01T22:00:00Z"
+    "created_at": "2026-06-10T22:00:00Z"
   },
   {
     "id": "955ea1d1-80a7-7318-85be-fb05d79d3807",
@@ -87,7 +87,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T04:00:00Z"
+    "created_at": "2026-06-11T04:00:00Z"
   },
   {
     "id": "f80e5bd6-342d-a72a-b287-2d3710bd1a38",
@@ -108,7 +108,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T10:00:00Z"
+    "created_at": "2026-06-11T10:00:00Z"
   },
   {
     "id": "b73acbd7-0ba4-8a7b-620d-b17e7a3331f5",
@@ -129,7 +129,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T16:00:00Z"
+    "created_at": "2026-06-11T16:00:00Z"
   },
   {
     "id": "2eef9aee-bebb-3c82-efd4-7a71a7b726f3",
@@ -150,7 +150,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T22:00:00Z"
+    "created_at": "2026-06-11T22:00:00Z"
   },
   {
     "id": "eb484a1a-a87f-fb8f-d8dc-c79dbc29eb32",
@@ -171,7 +171,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T04:00:00Z"
+    "created_at": "2026-06-12T04:00:00Z"
   },
   {
     "id": "3050be21-74ff-49ce-1255-735321b2c36b",
@@ -192,7 +192,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T10:00:00Z"
+    "created_at": "2026-06-12T10:00:00Z"
   },
   {
     "id": "5096ba20-e72b-5a11-3e87-106e2f37afc5",
@@ -213,7 +213,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T16:00:00Z"
+    "created_at": "2026-06-12T16:00:00Z"
   },
   {
     "id": "8a48b62d-eb2d-7e55-6ec9-2b35bfd8afe7",
@@ -234,7 +234,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T22:00:00Z"
+    "created_at": "2026-06-12T22:00:00Z"
   },
   {
     "id": "8c2fff99-93fb-d49b-efa7-c529db07d53f",
@@ -255,7 +255,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T04:00:00Z"
+    "created_at": "2026-06-13T04:00:00Z"
   },
   {
     "id": "4b8b9121-4f4a-be73-a3c6-19212ee80310",
@@ -276,7 +276,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T10:00:00Z"
+    "created_at": "2026-06-13T10:00:00Z"
   },
   {
     "id": "154ee946-afdc-dfa8-ae61-d8fd29c91a91",
@@ -297,7 +297,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T16:00:00Z"
+    "created_at": "2026-06-13T16:00:00Z"
   },
   {
     "id": "481309d0-c2c4-713f-d15e-39b615971bc7",
@@ -318,7 +318,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T22:00:00Z"
+    "created_at": "2026-06-13T22:00:00Z"
   },
   {
     "id": "15f25bf9-d1ab-1dcb-1d76-7c2564ec6dde",
@@ -339,7 +339,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T04:00:00Z"
+    "created_at": "2026-06-14T04:00:00Z"
   },
   {
     "id": "7f7f4100-99b2-7f34-777b-0e981fa26f3d",
@@ -360,7 +360,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T10:00:00Z"
+    "created_at": "2026-06-14T10:00:00Z"
   },
   {
     "id": "dd07c376-18e3-a329-5dcd-f9ce06e5771f",
@@ -381,7 +381,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T16:00:00Z"
+    "created_at": "2026-06-14T16:00:00Z"
   },
   {
     "id": "a44a6874-9321-1eb0-ea45-a2fa0104e1ef",
@@ -402,7 +402,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T22:00:00Z"
+    "created_at": "2026-06-14T22:00:00Z"
   },
   {
     "id": "e0572cff-e4f5-6209-1aa3-857d9aa94005",
@@ -423,7 +423,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-06T04:00:00Z"
+    "created_at": "2026-06-15T04:00:00Z"
   },
   {
     "id": "7b74cadb-b47b-7390-ca0a-8259155471a9",
@@ -444,7 +444,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-06T10:00:00Z"
+    "created_at": "2026-06-15T10:00:00Z"
   },
   {
     "id": "8ea31588-142d-f63b-09ae-36c2b6f07f43",
@@ -465,7 +465,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-06T16:00:00Z"
+    "created_at": "2026-06-15T16:00:00Z"
   },
   {
     "id": "af7efd89-4329-5811-891f-deca884c29e1",
@@ -486,7 +486,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-06T22:00:00Z"
+    "created_at": "2026-06-15T22:00:00Z"
   },
   {
     "id": "ad9936eb-d00b-2abf-4157-1102239eca11",
@@ -507,7 +507,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T04:00:00Z"
+    "created_at": "2026-06-16T04:00:00Z"
   },
   {
     "id": "598d40f2-5542-e1e9-24e2-d6fd453e7fa4",
@@ -528,7 +528,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T10:00:00Z"
+    "created_at": "2026-06-16T10:00:00Z"
   },
   {
     "id": "a72fe063-1fc2-831c-34bc-8d1b8d5bfee1",
@@ -549,7 +549,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T16:00:00Z"
+    "created_at": "2026-06-16T16:00:00Z"
   },
   {
     "id": "bc31bfd0-3d02-66dd-bab3-09ec6c7bcc7d",
@@ -570,7 +570,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T22:00:00Z"
+    "created_at": "2026-06-16T22:00:00Z"
   },
   {
     "id": "fb89e529-7acd-b347-72dd-ed3bc18290ba",
@@ -591,7 +591,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T04:00:00Z"
+    "created_at": "2026-06-17T04:00:00Z"
   },
   {
     "id": "12a513a5-9b07-0810-cbde-c1d1e6105bfd",
@@ -612,7 +612,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T10:00:00Z"
+    "created_at": "2026-06-17T10:00:00Z"
   },
   {
     "id": "89ea7997-f2f2-ede7-cf93-c280140cb41c",
@@ -633,7 +633,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T16:00:00Z"
+    "created_at": "2026-06-17T16:00:00Z"
   },
   {
     "id": "26aeebed-d00f-f799-6e4e-105fab55c6a8",
@@ -654,7 +654,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T22:00:00Z"
+    "created_at": "2026-06-17T22:00:00Z"
   },
   {
     "id": "44657e7a-e31b-8ffb-fa79-ac8636967a8b",
@@ -675,7 +675,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T04:00:00Z"
+    "created_at": "2026-06-18T04:00:00Z"
   },
   {
     "id": "8f99a274-7259-7d78-2f43-c27263781436",
@@ -696,7 +696,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T10:00:00Z"
+    "created_at": "2026-06-18T10:00:00Z"
   },
   {
     "id": "7bc68b35-72ed-3487-108c-1e9c75abf04c",
@@ -717,7 +717,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T16:00:00Z"
+    "created_at": "2026-06-18T16:00:00Z"
   },
   {
     "id": "8eabbc7d-a2f0-fc47-7806-273eadb3ccfd",
@@ -738,7 +738,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T22:00:00Z"
+    "created_at": "2026-06-18T22:00:00Z"
   },
   {
     "id": "b8a13005-99ae-ae2b-f8fa-0a11b4eeca3e",
@@ -759,7 +759,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T04:00:00Z"
+    "created_at": "2026-06-19T04:00:00Z"
   },
   {
     "id": "f46ec585-5a14-2fd4-97b6-46a7c8c39499",
@@ -780,7 +780,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T10:00:00Z"
+    "created_at": "2026-06-19T10:00:00Z"
   },
   {
     "id": "363e38be-1581-cdd1-f7a7-8e115a42b7dd",
@@ -800,7 +800,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T16:00:00Z"
+    "created_at": "2026-06-19T16:00:00Z"
   },
   {
     "id": "9d66e19e-44bd-7612-9bf8-e00f7c8f511a",
@@ -821,7 +821,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T22:00:00Z"
+    "created_at": "2026-06-19T22:00:00Z"
   },
   {
     "id": "a99dc354-6625-8847-87dd-3b889311dd77",
@@ -842,7 +842,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T04:00:00Z"
+    "created_at": "2026-06-20T04:00:00Z"
   },
   {
     "id": "0c0b729c-bff5-3d64-ce76-7847f9ad04ce",
@@ -863,7 +863,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T10:00:00Z"
+    "created_at": "2026-06-20T10:00:00Z"
   },
   {
     "id": "95cdf800-ce08-ead0-6bb3-59c670d06296",
@@ -884,7 +884,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T16:00:00Z"
+    "created_at": "2026-06-20T16:00:00Z"
   },
   {
     "id": "8209cf2d-0b8c-630f-7e56-3689ba6e63c2",
@@ -905,7 +905,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T22:00:00Z"
+    "created_at": "2026-06-20T22:00:00Z"
   },
   {
     "id": "2a57d6b8-7a40-dce0-41e8-12ee28dda44a",
@@ -926,7 +926,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T04:00:00Z"
+    "created_at": "2026-06-21T04:00:00Z"
   },
   {
     "id": "a53703e4-0527-3c5a-d0fb-53b61916fb30",
@@ -947,7 +947,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T10:00:00Z"
+    "created_at": "2026-06-21T10:00:00Z"
   },
   {
     "id": "fe341099-ce4c-9cf9-3c08-24be2ee05087",
@@ -968,7 +968,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T16:00:00Z"
+    "created_at": "2026-06-21T16:00:00Z"
   },
   {
     "id": "c209c82f-5a25-7b36-67d2-2b1fc1628819",
@@ -989,7 +989,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T22:00:00Z"
+    "created_at": "2026-06-21T22:00:00Z"
   },
   {
     "id": "3c793621-75d7-166d-7097-cad859884fa5",
@@ -1010,7 +1010,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T04:00:00Z"
+    "created_at": "2026-06-22T04:00:00Z"
   },
   {
     "id": "6c56ab9d-2890-021e-7cd5-06c8d210cb96",
@@ -1031,7 +1031,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T10:00:00Z"
+    "created_at": "2026-06-22T10:00:00Z"
   },
   {
     "id": "90038f16-9884-b0e7-47c9-531460fa18bb",
@@ -1052,7 +1052,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T16:00:00Z"
+    "created_at": "2026-06-22T16:00:00Z"
   },
   {
     "id": "f65b5815-262c-9f05-533d-0178b9c8ea99",
@@ -1073,7 +1073,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T22:00:00Z"
+    "created_at": "2026-06-22T22:00:00Z"
   },
   {
     "id": "ca5edc3d-c84b-8682-189c-6a92b983f51d",
@@ -1094,7 +1094,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T04:00:00Z"
+    "created_at": "2026-06-23T04:00:00Z"
   },
   {
     "id": "46a8db49-3767-2a0d-78b0-7435eb50ec0d",
@@ -1115,7 +1115,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T10:00:00Z"
+    "created_at": "2026-06-23T10:00:00Z"
   },
   {
     "id": "615008d4-a7b1-c27f-1c80-f51bafb4434e",
@@ -1136,7 +1136,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T16:00:00Z"
+    "created_at": "2026-06-23T16:00:00Z"
   },
   {
     "id": "c7576fbe-e4dd-eea5-49af-ad4877a9c48f",
@@ -1157,7 +1157,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T22:00:00Z"
+    "created_at": "2026-06-23T22:00:00Z"
   },
   {
     "id": "49af7e67-3998-f3fe-4b6e-e7822213fd4b",
@@ -1178,7 +1178,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T04:00:00Z"
+    "created_at": "2026-06-24T04:00:00Z"
   },
   {
     "id": "f7f0194b-daf8-9038-7053-2432fc9e12fa",
@@ -1199,7 +1199,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T10:00:00Z"
+    "created_at": "2026-06-24T10:00:00Z"
   },
   {
     "id": "8095a93d-25d5-2861-ae3f-71ae0501ea83",
@@ -1220,7 +1220,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T16:00:00Z"
+    "created_at": "2026-06-24T16:00:00Z"
   },
   {
     "id": "9c0c6c5c-d7ed-f7f6-7d7c-34be32e4e7b8",
@@ -1241,7 +1241,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T22:00:00Z"
+    "created_at": "2026-06-24T22:00:00Z"
   },
   {
     "id": "110acb81-c961-3b1a-7ec9-73e7ff80daab",
@@ -1262,7 +1262,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T04:00:00Z"
+    "created_at": "2026-06-25T04:00:00Z"
   },
   {
     "id": "a896beba-ecc2-81d2-a41b-d268ba2276c4",
@@ -1283,7 +1283,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T10:00:00Z"
+    "created_at": "2026-06-25T10:00:00Z"
   },
   {
     "id": "7c341479-0e12-e9a1-f80c-738f2e3c42a6",
@@ -1304,7 +1304,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T16:00:00Z"
+    "created_at": "2026-06-25T16:00:00Z"
   },
   {
     "id": "3d6aac3d-e4c1-c74c-a90c-db2a411285c5",
@@ -1325,7 +1325,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T22:00:00Z"
+    "created_at": "2026-06-25T22:00:00Z"
   },
   {
     "id": "0bb7cca1-5d1e-7559-b58e-245117eaa92f",
@@ -1346,7 +1346,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T04:00:00Z"
+    "created_at": "2026-06-26T04:00:00Z"
   },
   {
     "id": "70a0714e-5e4d-46b3-bdd0-e822585dd76f",
@@ -1367,7 +1367,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T10:00:00Z"
+    "created_at": "2026-06-26T10:00:00Z"
   },
   {
     "id": "24e8a525-a989-b108-42ae-398cc71778db",
@@ -1388,7 +1388,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T16:00:00Z"
+    "created_at": "2026-06-26T16:00:00Z"
   },
   {
     "id": "d050aa67-5f93-49e0-6a12-e72453c4aeea",
@@ -1409,7 +1409,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T22:00:00Z"
+    "created_at": "2026-06-26T22:00:00Z"
   },
   {
     "id": "3e7ef00d-bf9d-769d-9200-4ff5650bafd8",
@@ -1430,7 +1430,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T04:00:00Z"
+    "created_at": "2026-06-27T04:00:00Z"
   },
   {
     "id": "079c20cc-870d-f1f3-23fb-39d54e787bdb",
@@ -1451,7 +1451,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T10:00:00Z"
+    "created_at": "2026-06-27T10:00:00Z"
   },
   {
     "id": "b3c86695-8ecf-2503-6d82-0c2265ea008a",
@@ -1472,7 +1472,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T16:00:00Z"
+    "created_at": "2026-06-27T16:00:00Z"
   },
   {
     "id": "5eb127b0-746c-1adf-7cce-103aa3c9830f",
@@ -1493,7 +1493,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T22:00:00Z"
+    "created_at": "2026-06-27T22:00:00Z"
   },
   {
     "id": "907b3e0d-1397-de68-8a9f-629c766d4dd9",
@@ -1514,7 +1514,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T04:00:00Z"
+    "created_at": "2026-06-28T04:00:00Z"
   },
   {
     "id": "bf86aad9-7d49-6979-f486-ff0f13e76a4f",
@@ -1535,7 +1535,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T10:00:00Z"
+    "created_at": "2026-06-28T10:00:00Z"
   },
   {
     "id": "4a238918-44ac-eaa4-1798-cf08a20dd6c7",
@@ -1556,7 +1556,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T16:00:00Z"
+    "created_at": "2026-06-28T16:00:00Z"
   },
   {
     "id": "6c5d32d7-3b54-a0a8-fdba-b052a5934743",
@@ -1577,7 +1577,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T22:00:00Z"
+    "created_at": "2026-06-28T22:00:00Z"
   },
   {
     "id": "11b97f42-2efa-74f5-7d0e-3960766574cc",
@@ -1598,7 +1598,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T04:00:00Z"
+    "created_at": "2026-06-29T04:00:00Z"
   },
   {
     "id": "aae071f2-3814-6ac0-7db6-dd66958de93a",
@@ -1619,7 +1619,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T10:00:00Z"
+    "created_at": "2026-06-29T10:00:00Z"
   },
   {
     "id": "9a2ff042-ca0a-c118-6f7a-80ac8d872390",
@@ -1640,7 +1640,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T16:00:00Z"
+    "created_at": "2026-06-29T16:00:00Z"
   },
   {
     "id": "5156b94b-6de5-7be0-b62f-011cea1b03c7",
@@ -1661,7 +1661,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T22:00:00Z"
+    "created_at": "2026-06-29T22:00:00Z"
   },
   {
     "id": "3cf17d76-f42f-876e-f970-a2d720098584",
@@ -1682,7 +1682,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T04:00:00Z"
+    "created_at": "2026-06-30T04:00:00Z"
   },
   {
     "id": "c04c4d5d-9aab-2cf9-e129-594a2c0bed97",
@@ -1703,7 +1703,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T10:00:00Z"
+    "created_at": "2026-06-30T10:00:00Z"
   },
   {
     "id": "b901a760-07ed-002d-80ed-31afaba8619d",
@@ -1724,7 +1724,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T16:00:00Z"
+    "created_at": "2026-06-30T16:00:00Z"
   },
   {
     "id": "f6757057-6fb1-89d8-a402-af4308c0f64f",
@@ -1745,7 +1745,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T22:00:00Z"
+    "created_at": "2026-06-30T22:00:00Z"
   },
   {
     "id": "2b4eb511-b8b5-c16c-a979-2569e6ef1c0d",
@@ -1766,7 +1766,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T04:00:00Z"
+    "created_at": "2026-07-01T04:00:00Z"
   },
   {
     "id": "ef5641c2-c717-897a-8371-a08d21663da1",
@@ -1787,7 +1787,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T10:00:00Z"
+    "created_at": "2026-07-01T10:00:00Z"
   },
   {
     "id": "c4d345f8-8a49-7b57-fee8-174b710db960",
@@ -1808,7 +1808,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T16:00:00Z"
+    "created_at": "2026-07-01T16:00:00Z"
   },
   {
     "id": "e7f4f075-063d-7949-0550-a30d5a35bc77",
@@ -1829,7 +1829,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T22:00:00Z"
+    "created_at": "2026-07-01T22:00:00Z"
   },
   {
     "id": "f7a4da54-9821-6148-b5b6-b84cb225e482",
@@ -1850,7 +1850,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T04:00:00Z"
+    "created_at": "2026-07-02T04:00:00Z"
   },
   {
     "id": "766b3b4e-a95a-0ba5-9dd0-a7be81501fa6",
@@ -1871,7 +1871,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T10:00:00Z"
+    "created_at": "2026-07-02T10:00:00Z"
   },
   {
     "id": "f2080966-d446-2fd8-f9f9-ce8e77e18ade",
@@ -1892,7 +1892,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T16:00:00Z"
+    "created_at": "2026-07-02T16:00:00Z"
   },
   {
     "id": "fb453e85-cddc-1b52-82e3-3e1c03d09536",
@@ -1913,7 +1913,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T22:00:00Z"
+    "created_at": "2026-07-02T22:00:00Z"
   },
   {
     "id": "10dcfcea-8d12-f0df-6bb0-08e971493870",
@@ -1934,7 +1934,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T04:00:00Z"
+    "created_at": "2026-07-03T04:00:00Z"
   },
   {
     "id": "0d3aef29-1506-6706-b632-e33699af2ec6",
@@ -1955,7 +1955,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T10:00:00Z"
+    "created_at": "2026-07-03T10:00:00Z"
   },
   {
     "id": "f991bd75-b138-1c10-2c20-059af091002d",
@@ -1976,7 +1976,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T16:00:00Z"
+    "created_at": "2026-07-03T16:00:00Z"
   },
   {
     "id": "b2cb30dd-05dd-d5b1-afa0-aa172529b52a",
@@ -1997,7 +1997,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T22:00:00Z"
+    "created_at": "2026-07-03T22:00:00Z"
   },
   {
     "id": "ee61a9d0-4d66-e69b-ec0d-cb89d170146d",
@@ -2018,7 +2018,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T04:00:00Z"
+    "created_at": "2026-07-04T04:00:00Z"
   },
   {
     "id": "c556b27f-dd00-5a41-4048-d426d9cdc9e4",
@@ -2039,7 +2039,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T10:00:00Z"
+    "created_at": "2026-07-04T10:00:00Z"
   },
   {
     "id": "45ae582a-6651-96a3-1715-d8ab661d81d7",
@@ -2060,7 +2060,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T16:00:00Z"
+    "created_at": "2026-07-04T16:00:00Z"
   },
   {
     "id": "444752dc-d417-79c0-8028-005db1c20587",
@@ -2081,7 +2081,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T22:00:00Z"
+    "created_at": "2026-07-04T22:00:00Z"
   },
   {
     "id": "bb7919f7-a023-2f9c-f941-7941e13e4005",
@@ -2102,7 +2102,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T04:00:00Z"
+    "created_at": "2026-07-05T04:00:00Z"
   },
   {
     "id": "e732301d-7269-6463-e764-f7115ba5d05d",
@@ -2123,7 +2123,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T10:00:00Z"
+    "created_at": "2026-07-05T10:00:00Z"
   },
   {
     "id": "02ba0b0d-2f45-8b3b-179e-719c51090cda",
@@ -2144,7 +2144,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T16:00:00Z"
+    "created_at": "2026-07-05T16:00:00Z"
   },
   {
     "id": "4d6ea9cc-b0b9-6c35-b47f-64487d072e0c",
@@ -2165,7 +2165,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T22:00:00Z"
+    "created_at": "2026-07-05T22:00:00Z"
   },
   {
     "id": "1263d344-6653-4199-6c4a-3d801d7af21e",
@@ -2186,7 +2186,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T04:00:00Z"
+    "created_at": "2026-07-06T04:00:00Z"
   },
   {
     "id": "e395e46b-b5e0-c131-c112-3f4df6d94b30",
@@ -2207,7 +2207,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T10:00:00Z"
+    "created_at": "2026-07-06T10:00:00Z"
   },
   {
     "id": "751d7850-9a47-04dd-99bf-2a8dd99895c1",
@@ -2228,7 +2228,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T16:00:00Z"
+    "created_at": "2026-07-06T16:00:00Z"
   },
   {
     "id": "89aef57e-d271-92a7-a05b-5d87a21e3214",
@@ -2249,7 +2249,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T22:00:00Z"
+    "created_at": "2026-07-06T22:00:00Z"
   },
   {
     "id": "55185bea-1c2e-42cb-ceb2-f2f2c6238e1d",
@@ -2270,7 +2270,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T04:00:00Z"
+    "created_at": "2026-07-07T04:00:00Z"
   },
   {
     "id": "a3598b66-cc77-774b-e94e-d85e2f193d99",
@@ -2291,7 +2291,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T10:00:00Z"
+    "created_at": "2026-07-07T10:00:00Z"
   },
   {
     "id": "a8d3f7ad-12f8-7731-1537-7d00b1d0158b",
@@ -2312,7 +2312,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T16:00:00Z"
+    "created_at": "2026-07-07T16:00:00Z"
   },
   {
     "id": "e522c76c-4ea3-5793-058c-b4421673b8e9",
@@ -2333,7 +2333,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T22:00:00Z"
+    "created_at": "2026-07-07T22:00:00Z"
   },
   {
     "id": "d9b5359e-b43a-00ca-eaf7-319819aaa4e9",
@@ -2354,7 +2354,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T04:00:00Z"
+    "created_at": "2026-07-08T04:00:00Z"
   },
   {
     "id": "0af8cfb1-d81d-4e0d-28f3-995f26cc856b",
@@ -2375,7 +2375,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T10:00:00Z"
+    "created_at": "2026-07-08T10:00:00Z"
   },
   {
     "id": "70a2623c-97d8-8344-c9fb-345258e1230b",
@@ -2396,7 +2396,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T16:00:00Z"
+    "created_at": "2026-07-08T16:00:00Z"
   },
   {
     "id": "e2ef7016-0723-c7ed-d7ff-db3f1b471fda",
@@ -2417,7 +2417,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T22:00:00Z"
+    "created_at": "2026-07-08T22:00:00Z"
   },
   {
     "id": "6df32e27-ec85-1e2a-1f8c-de6c6cfcb85b",
@@ -2438,7 +2438,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T04:00:00Z"
+    "created_at": "2026-07-09T04:00:00Z"
   },
   {
     "id": "d4bda171-d58c-3b94-e6a2-7ff1466bbef6",
@@ -2459,7 +2459,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T10:00:00Z"
+    "created_at": "2026-07-09T10:00:00Z"
   },
   {
     "id": "e6c8227d-4bb0-4d4d-5c0e-46f711b911a9",
@@ -2480,7 +2480,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T16:00:00Z"
+    "created_at": "2026-07-09T16:00:00Z"
   },
   {
     "id": "eba40572-78d1-6a61-8a15-34605d135465",
@@ -2501,7 +2501,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T22:00:00Z"
+    "created_at": "2026-07-09T22:00:00Z"
   },
   {
     "id": "6507e033-acf7-d176-6561-5948389f3ae9",
@@ -2522,7 +2522,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T04:00:00Z"
+    "created_at": "2026-07-10T04:00:00Z"
   },
   {
     "id": "a8279e1b-d8a2-671b-66b5-ba235b24bd73",
@@ -2543,7 +2543,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T10:00:00Z"
+    "created_at": "2026-07-10T10:00:00Z"
   },
   {
     "id": "cd390f47-1642-4689-613d-7b3e87aaa08e",
@@ -2564,7 +2564,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T16:00:00Z"
+    "created_at": "2026-07-10T16:00:00Z"
   },
   {
     "id": "364d24cf-f6fe-de66-87e2-996281dbe85a",
@@ -2585,7 +2585,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T22:00:00Z"
+    "created_at": "2026-07-10T22:00:00Z"
   },
   {
     "id": "b33411cc-b6c7-2f10-2968-41407c070b7f",
@@ -2606,7 +2606,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T04:00:00Z"
+    "created_at": "2026-07-11T04:00:00Z"
   },
   {
     "id": "d24b8fc7-0852-bfb6-0c96-da1c88aea62b",
@@ -2627,7 +2627,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T10:00:00Z"
+    "created_at": "2026-07-11T10:00:00Z"
   },
   {
     "id": "0a2e8a3b-2c81-7637-c305-5496479ec1ff",
@@ -2648,7 +2648,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T16:00:00Z"
+    "created_at": "2026-07-11T16:00:00Z"
   },
   {
     "id": "d9e65e41-773e-b862-a106-4a3ace9c34e0",
@@ -2669,7 +2669,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T22:00:00Z"
+    "created_at": "2026-07-11T22:00:00Z"
   },
   {
     "id": "8bc44bcf-b41b-b6a9-404b-8e842c9ef85a",
@@ -2690,7 +2690,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-02T04:00:00Z"
+    "created_at": "2026-07-12T04:00:00Z"
   },
   {
     "id": "53892f24-7c4f-16ac-c508-ec4c0f7ae580",
@@ -2711,7 +2711,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-02T10:00:00Z"
+    "created_at": "2026-07-12T10:00:00Z"
   },
   {
     "id": "b5863956-0b10-4569-0835-e2dc480489c0",
@@ -2732,7 +2732,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-02T16:00:00Z"
+    "created_at": "2026-07-12T16:00:00Z"
   },
   {
     "id": "139f2d48-47f6-49d3-0a48-8993d92938f2",
@@ -2753,7 +2753,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-02T22:00:00Z"
+    "created_at": "2026-07-12T22:00:00Z"
   },
   {
     "id": "b906b871-dff5-b8e2-bfe8-a648eaa4679a",
@@ -2774,7 +2774,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T04:00:00Z"
+    "created_at": "2026-07-13T04:00:00Z"
   },
   {
     "id": "33d61e9d-8236-8b75-c420-55df50b4506b",
@@ -2795,7 +2795,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T10:00:00Z"
+    "created_at": "2026-07-13T10:00:00Z"
   },
   {
     "id": "ee12c909-ec5c-4e66-e06f-fd262fa5d644",
@@ -2816,7 +2816,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T16:00:00Z"
+    "created_at": "2026-07-13T16:00:00Z"
   },
   {
     "id": "cd9fe841-d2e3-a041-53a0-3f824430d629",
@@ -2837,7 +2837,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T22:00:00Z"
+    "created_at": "2026-07-13T22:00:00Z"
   },
   {
     "id": "a070867f-f52e-8465-ecda-38e75109421f",
@@ -2858,7 +2858,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T04:00:00Z"
+    "created_at": "2026-07-14T04:00:00Z"
   },
   {
     "id": "6c328c30-4eb7-e2a4-19bb-4d71c4eb05c6",
@@ -2879,7 +2879,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T10:00:00Z"
+    "created_at": "2026-07-14T10:00:00Z"
   },
   {
     "id": "8d2a9602-fc17-5530-78ec-60ea66b4a5ed",
@@ -2900,7 +2900,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T16:00:00Z"
+    "created_at": "2026-07-14T16:00:00Z"
   },
   {
     "id": "4c8ee2bc-f67e-9014-eaf7-8eb46b219cc0",
@@ -2921,7 +2921,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T22:00:00Z"
+    "created_at": "2026-07-14T22:00:00Z"
   },
   {
     "id": "a9f3b53f-e3ce-1c11-c331-8b370c5adfcc",
@@ -2942,7 +2942,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T04:00:00Z"
+    "created_at": "2026-07-15T04:00:00Z"
   },
   {
     "id": "6f202626-8af6-3dd6-4ef8-5808037dab68",
@@ -2963,7 +2963,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T10:00:00Z"
+    "created_at": "2026-07-15T10:00:00Z"
   },
   {
     "id": "7725452a-026d-fd4d-4186-217d7e975bea",
@@ -2984,7 +2984,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T16:00:00Z"
+    "created_at": "2026-07-15T16:00:00Z"
   },
   {
     "id": "3ed3fe3c-26a4-740a-5f6e-3ce70ac69836",
@@ -3005,7 +3005,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T22:00:00Z"
+    "created_at": "2026-07-15T22:00:00Z"
   },
   {
     "id": "a096694b-928c-84b7-0098-665f47d8fa80",
@@ -3026,7 +3026,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T04:00:00Z"
+    "created_at": "2026-07-16T04:00:00Z"
   },
   {
     "id": "388bee0f-1df7-cf9b-3af6-f15f1cabf1da",
@@ -3047,7 +3047,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T10:00:00Z"
+    "created_at": "2026-07-16T10:00:00Z"
   },
   {
     "id": "956a045e-e257-8802-b69a-b901f6de0607",
@@ -3068,7 +3068,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T16:00:00Z"
+    "created_at": "2026-07-16T16:00:00Z"
   },
   {
     "id": "79b8d781-5cd6-01e3-e40d-bd77c7fd8b36",
@@ -3089,7 +3089,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T22:00:00Z"
+    "created_at": "2026-07-16T22:00:00Z"
   },
   {
     "id": "1bf9ff47-540e-8753-3b06-be344348c5a5",
@@ -3110,7 +3110,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T04:00:00Z"
+    "created_at": "2026-07-17T04:00:00Z"
   },
   {
     "id": "e16aed8d-d27b-93b1-d68c-b3c4c4b743b1",
@@ -3131,7 +3131,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T10:00:00Z"
+    "created_at": "2026-07-17T10:00:00Z"
   },
   {
     "id": "01a88923-7c7b-e5fa-6c7b-4f5b42cb0463",
@@ -3152,7 +3152,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T16:00:00Z"
+    "created_at": "2026-07-17T16:00:00Z"
   },
   {
     "id": "1de6fb7c-ae50-a515-7bc6-5448fc9c32ea",
@@ -3173,7 +3173,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T22:00:00Z"
+    "created_at": "2026-07-17T22:00:00Z"
   },
   {
     "id": "e311d527-f381-f01a-87e8-53e831820c4d",
@@ -3194,7 +3194,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T04:00:00Z"
+    "created_at": "2026-07-18T04:00:00Z"
   },
   {
     "id": "ece3f42b-ec1b-78eb-3a85-d75adb8461d1",
@@ -3215,7 +3215,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T10:00:00Z"
+    "created_at": "2026-07-18T10:00:00Z"
   },
   {
     "id": "a03174c2-c44f-b924-fa18-af61347263bb",
@@ -3236,7 +3236,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T16:00:00Z"
+    "created_at": "2026-07-18T16:00:00Z"
   },
   {
     "id": "3be6243c-b818-2130-fa74-d291d3d3e3a9",
@@ -3257,7 +3257,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T22:00:00Z"
+    "created_at": "2026-07-18T22:00:00Z"
   },
   {
     "id": "27e27772-4612-5e68-11c8-6e4ec06597fb",
@@ -3278,7 +3278,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T04:00:00Z"
+    "created_at": "2026-07-19T04:00:00Z"
   },
   {
     "id": "ac0dfb56-f817-55d2-6370-3ea68163ffe0",
@@ -3299,7 +3299,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T10:00:00Z"
+    "created_at": "2026-07-19T10:00:00Z"
   },
   {
     "id": "1a2c5ebc-eb48-c6a9-f294-d1d271f9edca",
@@ -3320,7 +3320,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T16:00:00Z"
+    "created_at": "2026-07-19T16:00:00Z"
   },
   {
     "id": "7cad6d41-8b4b-d3bb-084f-4e1a4033074a",
@@ -3341,7 +3341,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T22:00:00Z"
+    "created_at": "2026-07-19T22:00:00Z"
   },
   {
     "id": "855ba5a1-f528-1f2c-b9e0-72cb78c3c3bf",
@@ -3362,7 +3362,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T04:00:00Z"
+    "created_at": "2026-07-20T04:00:00Z"
   },
   {
     "id": "9cb7958e-d7dc-961c-5080-43d9ae772c58",
@@ -3383,7 +3383,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T10:00:00Z"
+    "created_at": "2026-07-20T10:00:00Z"
   },
   {
     "id": "81dc7236-be6d-d6c7-394a-c6ef487e0a25",
@@ -3404,7 +3404,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T16:00:00Z"
+    "created_at": "2026-07-20T16:00:00Z"
   },
   {
     "id": "06e5f9bd-627d-2a32-7455-14a44a09e299",
@@ -3425,7 +3425,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T22:00:00Z"
+    "created_at": "2026-07-20T22:00:00Z"
   },
   {
     "id": "db74d1fc-3585-2371-b354-8307d5a898d7",
@@ -3446,7 +3446,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T04:00:00Z"
+    "created_at": "2026-07-21T04:00:00Z"
   },
   {
     "id": "54c16ae6-9532-d88c-f8ef-abe8671e0b86",
@@ -3467,7 +3467,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T10:00:00Z"
+    "created_at": "2026-07-21T10:00:00Z"
   },
   {
     "id": "2c1cb9ab-1d05-e0f8-9900-d467ec4b686a",
@@ -3488,7 +3488,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T16:00:00Z"
+    "created_at": "2026-07-21T16:00:00Z"
   },
   {
     "id": "a0b35647-139b-a12c-22c1-81b2f8e28c2d",
@@ -3509,7 +3509,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T22:00:00Z"
+    "created_at": "2026-07-21T22:00:00Z"
   },
   {
     "id": "11026d4d-5538-40d6-deb1-ed54aa49f6b7",
@@ -3530,7 +3530,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T04:00:00Z"
+    "created_at": "2026-07-22T04:00:00Z"
   },
   {
     "id": "b0da51bc-3a12-8802-2be3-25400ca118f4",
@@ -3551,7 +3551,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T10:00:00Z"
+    "created_at": "2026-07-22T10:00:00Z"
   },
   {
     "id": "55d0e574-7c0a-4d18-f373-00740cb1d961",
@@ -3572,7 +3572,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T16:00:00Z"
+    "created_at": "2026-07-22T16:00:00Z"
   },
   {
     "id": "c78c7cbf-b0dd-489c-dc8d-d83815709fb4",
@@ -3593,7 +3593,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T22:00:00Z"
+    "created_at": "2026-07-22T22:00:00Z"
   },
   {
     "id": "35484f17-6f60-ca92-56bc-90212c5329a3",
@@ -3614,7 +3614,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T04:00:00Z"
+    "created_at": "2026-07-23T04:00:00Z"
   },
   {
     "id": "65b846ae-0d27-fd48-3fcd-97c3c954f3ad",
@@ -3635,7 +3635,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T10:00:00Z"
+    "created_at": "2026-07-23T10:00:00Z"
   },
   {
     "id": "7e9d9c93-7741-5d2b-da74-0526b9f5c1cc",
@@ -3656,7 +3656,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T16:00:00Z"
+    "created_at": "2026-07-23T16:00:00Z"
   },
   {
     "id": "232f86c8-d45a-0e93-3cb9-5977983d1cbe",
@@ -3677,7 +3677,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T22:00:00Z"
+    "created_at": "2026-07-23T22:00:00Z"
   },
   {
     "id": "52547383-27cc-7ed8-f077-d59ecd78c8ca",
@@ -3698,7 +3698,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T04:00:00Z"
+    "created_at": "2026-07-24T04:00:00Z"
   },
   {
     "id": "712213e4-8a1f-f13b-6f36-dca848c61a69",
@@ -3719,7 +3719,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T10:00:00Z"
+    "created_at": "2026-07-24T10:00:00Z"
   },
   {
     "id": "8fff8a11-f71f-62c0-b93f-3215016c3920",
@@ -3740,7 +3740,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T16:00:00Z"
+    "created_at": "2026-07-24T16:00:00Z"
   },
   {
     "id": "687b8170-f60e-cde9-e5c9-85c50fa1a1db",
@@ -3761,7 +3761,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T22:00:00Z"
+    "created_at": "2026-07-24T22:00:00Z"
   },
   {
     "id": "4627d467-aa83-99cc-8840-ca1bb52798ad",
@@ -3782,7 +3782,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T04:00:00Z"
+    "created_at": "2026-07-25T04:00:00Z"
   },
   {
     "id": "18cb06cd-da3c-735d-f411-188be265b252",
@@ -3803,7 +3803,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T10:00:00Z"
+    "created_at": "2026-07-25T10:00:00Z"
   },
   {
     "id": "d27f7fb9-ecf1-bc02-d9df-2ba3dd3a85a9",
@@ -3824,7 +3824,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T16:00:00Z"
+    "created_at": "2026-07-25T16:00:00Z"
   },
   {
     "id": "77389b19-76b0-4653-19f1-1eff5c777fc7",
@@ -3845,7 +3845,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T22:00:00Z"
+    "created_at": "2026-07-25T22:00:00Z"
   },
   {
     "id": "d9694f2b-7117-4c4f-c7ca-314b817ff9cc",
@@ -3866,7 +3866,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T04:00:00Z"
+    "created_at": "2026-07-26T04:00:00Z"
   },
   {
     "id": "0f927002-bb05-6706-26f1-b592f40cc474",
@@ -3887,7 +3887,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T10:00:00Z"
+    "created_at": "2026-07-26T10:00:00Z"
   },
   {
     "id": "a5eba1dc-fe1a-dab2-04a7-4beabfbfb1e0",
@@ -3908,7 +3908,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T16:00:00Z"
+    "created_at": "2026-07-26T16:00:00Z"
   },
   {
     "id": "b2a91b08-8ad7-1361-15f1-6c5c9cb7a4a1",
@@ -3929,7 +3929,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T22:00:00Z"
+    "created_at": "2026-07-26T22:00:00Z"
   },
   {
     "id": "da6eab2f-57ab-6413-aea1-a21762aa81b5",
@@ -3950,7 +3950,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T04:00:00Z"
+    "created_at": "2026-07-27T04:00:00Z"
   },
   {
     "id": "3fbb947c-35d5-6509-66e6-afc990e0ae99",
@@ -3971,7 +3971,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T10:00:00Z"
+    "created_at": "2026-07-27T10:00:00Z"
   },
   {
     "id": "e1211995-54dd-2c68-a796-31da82931ffd",
@@ -3992,7 +3992,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T16:00:00Z"
+    "created_at": "2026-07-27T16:00:00Z"
   },
   {
     "id": "d71b6fbd-ff31-1df9-fe43-61b64fb0d8a0",
@@ -4013,7 +4013,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T22:00:00Z"
+    "created_at": "2026-07-27T22:00:00Z"
   },
   {
     "id": "2ca0f9f5-8459-4aea-8019-f7e06047f018",
@@ -4034,7 +4034,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T04:00:00Z"
+    "created_at": "2026-07-28T04:00:00Z"
   },
   {
     "id": "62e288be-0262-37a5-bee4-60c7af72e9ba",
@@ -4055,7 +4055,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T10:00:00Z"
+    "created_at": "2026-07-28T10:00:00Z"
   },
   {
     "id": "ae3af167-ad21-6b1c-057a-5dd5d226634d",
@@ -4076,7 +4076,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T16:00:00Z"
+    "created_at": "2026-07-28T16:00:00Z"
   },
   {
     "id": "1c4888cc-0731-ac87-62bc-c9b48252c881",
@@ -4097,7 +4097,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T22:00:00Z"
+    "created_at": "2026-07-28T22:00:00Z"
   },
   {
     "id": "c1b20266-2891-b1d1-5bb2-fc5b313be422",
@@ -4118,7 +4118,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-19T04:00:00Z"
+    "created_at": "2026-07-29T04:00:00Z"
   },
   {
     "id": "40e5f5ea-df60-8aa9-a860-bfae1ec3fb62",
@@ -4139,7 +4139,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-19T10:00:00Z"
+    "created_at": "2026-07-29T10:00:00Z"
   },
   {
     "id": "5617c242-38df-25e2-42dd-ad195aa8a95a",
@@ -4160,7 +4160,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-19T16:00:00Z"
+    "created_at": "2026-07-29T16:00:00Z"
   },
   {
     "id": "a66e663d-3c4b-bbb2-1c19-e138d1c3e04f",
@@ -4181,7 +4181,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-19T22:00:00Z"
+    "created_at": "2026-07-29T22:00:00Z"
   },
   {
     "id": "67df1c4f-a31f-54f1-aab9-73097ced9abf",
@@ -4202,7 +4202,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-20T04:00:00Z"
+    "created_at": "2026-07-30T04:00:00Z"
   },
   {
     "id": "3c485399-bc2e-cd46-0b11-0ee390efd562",
@@ -4223,7 +4223,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-20T10:00:00Z"
+    "created_at": "2026-07-30T10:00:00Z"
   },
   {
     "id": "ecb2b084-2cd8-a8a2-5462-5c10df915cda",
@@ -4244,7 +4244,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-20T16:00:00Z"
+    "created_at": "2026-07-30T16:00:00Z"
   },
   {
     "id": "b9d0c5c4-c711-a8ea-1c71-eff344077396",
@@ -4265,7 +4265,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-20T22:00:00Z"
+    "created_at": "2026-07-30T22:00:00Z"
   },
   {
     "id": "07275316-095a-58d9-34ba-ec70d15271a7",
@@ -4286,7 +4286,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-21T04:00:00Z"
+    "created_at": "2026-07-31T04:00:00Z"
   },
   {
     "id": "63ca8220-7534-3e9e-1a77-c126d3e23d15",
@@ -4307,7 +4307,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-21T10:00:00Z"
+    "created_at": "2026-07-31T10:00:00Z"
   },
   {
     "id": "f8b3c157-1fd9-8070-bdce-5923002565d3",
@@ -4328,7 +4328,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-21T16:00:00Z"
+    "created_at": "2026-07-31T16:00:00Z"
   },
   {
     "id": "a17e2016-5901-6d8e-8410-f651dff69de5",
@@ -4349,7 +4349,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-21T22:00:00Z"
+    "created_at": "2026-07-31T22:00:00Z"
   },
   {
     "id": "4e8d9782-4de3-8402-5fb9-a1f3988a876c",
@@ -4370,7 +4370,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-22T04:00:00Z"
+    "created_at": "2026-08-01T04:00:00Z"
   },
   {
     "id": "34f4de1d-07df-938e-fca3-982b8612899c",
@@ -4391,7 +4391,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-22T10:00:00Z"
+    "created_at": "2026-08-01T10:00:00Z"
   },
   {
     "id": "1c0f37e4-6a58-641d-afcd-f01180213f4b",
@@ -4412,7 +4412,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-22T16:00:00Z"
+    "created_at": "2026-08-01T16:00:00Z"
   },
   {
     "id": "b97ad226-5354-1a94-8352-65476b07bf85",
@@ -4433,7 +4433,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-22T22:00:00Z"
+    "created_at": "2026-08-01T22:00:00Z"
   },
   {
     "id": "1c08c2f3-24ce-1c2a-85c1-82a36624430d",
@@ -4454,7 +4454,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-23T04:00:00Z"
+    "created_at": "2026-08-02T04:00:00Z"
   },
   {
     "id": "12b97dc0-0e7a-ac99-c510-86b930cd5867",
@@ -4475,7 +4475,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-23T10:00:00Z"
+    "created_at": "2026-08-02T10:00:00Z"
   },
   {
     "id": "3f1f3f9a-6754-7362-3777-e8be6a297614",
@@ -4496,7 +4496,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-23T16:00:00Z"
+    "created_at": "2026-08-02T16:00:00Z"
   },
   {
     "id": "b245f8ef-d3bc-bfda-92e7-2562999e5da7",
@@ -4517,7 +4517,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-23T22:00:00Z"
+    "created_at": "2026-08-02T22:00:00Z"
   },
   {
     "id": "4957c8d9-1e33-c646-ea35-14f1d51748c8",
@@ -4538,7 +4538,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-24T04:00:00Z"
+    "created_at": "2026-08-03T04:00:00Z"
   },
   {
     "id": "26f6c741-5891-2611-2e74-cf5b875f5a40",
@@ -4559,7 +4559,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-24T10:00:00Z"
+    "created_at": "2026-08-03T10:00:00Z"
   },
   {
     "id": "4184c552-ad7d-0671-45ac-626012dbbb18",
@@ -4580,7 +4580,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-24T16:00:00Z"
+    "created_at": "2026-08-03T16:00:00Z"
   },
   {
     "id": "1e348663-6558-a8fb-fa91-2974ee0c29c5",
@@ -4601,7 +4601,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-24T22:00:00Z"
+    "created_at": "2026-08-03T22:00:00Z"
   },
   {
     "id": "e692d78f-6b51-8924-228b-13384064c10c",
@@ -4622,7 +4622,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-25T04:00:00Z"
+    "created_at": "2026-08-04T04:00:00Z"
   },
   {
     "id": "e10890c9-39c6-bd1b-feda-10e2048bcc8d",
@@ -4643,7 +4643,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-25T10:00:00Z"
+    "created_at": "2026-08-04T10:00:00Z"
   },
   {
     "id": "12e61e0c-bd7b-4ba0-9fa9-40b23ed5ec00",
@@ -4664,7 +4664,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-25T16:00:00Z"
+    "created_at": "2026-08-04T16:00:00Z"
   },
   {
     "id": "c80f487f-1d12-e0b0-3fce-383e2eb6edde",
@@ -4685,7 +4685,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-25T22:00:00Z"
+    "created_at": "2026-08-04T22:00:00Z"
   },
   {
     "id": "7a3cbeec-0318-dc94-f8fb-2a0478f41357",
@@ -4706,7 +4706,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-26T04:00:00Z"
+    "created_at": "2026-08-05T04:00:00Z"
   },
   {
     "id": "f00420c5-cf42-0142-b202-df4f4ac9a7b8",
@@ -4727,7 +4727,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-26T10:00:00Z"
+    "created_at": "2026-08-05T10:00:00Z"
   },
   {
     "id": "5b1f6c48-3030-da41-3387-79289e41d23b",
@@ -4748,7 +4748,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-26T16:00:00Z"
+    "created_at": "2026-08-05T16:00:00Z"
   },
   {
     "id": "9b2f3811-f26a-683e-5be9-78af4d0a1285",
@@ -4769,7 +4769,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-26T22:00:00Z"
+    "created_at": "2026-08-05T22:00:00Z"
   },
   {
     "id": "1a901ceb-6aab-8b44-bd41-f26c9b0071b1",
@@ -4790,7 +4790,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-27T04:00:00Z"
+    "created_at": "2026-08-06T04:00:00Z"
   },
   {
     "id": "46a8892f-fe4b-578f-fc8f-34db7c89fc88",
@@ -4811,7 +4811,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-27T10:00:00Z"
+    "created_at": "2026-08-06T10:00:00Z"
   },
   {
     "id": "8c744c16-8748-da70-8895-90a5f7a0716b",
@@ -4832,7 +4832,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-27T16:00:00Z"
+    "created_at": "2026-08-06T16:00:00Z"
   },
   {
     "id": "727b6344-3f49-7a75-9fa1-370d765bea94",
@@ -4853,7 +4853,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-27T22:00:00Z"
+    "created_at": "2026-08-06T22:00:00Z"
   },
   {
     "id": "3fa283b1-5523-9d8d-0a10-1a72a16cdb10",
@@ -4874,7 +4874,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-28T04:00:00Z"
+    "created_at": "2026-08-07T04:00:00Z"
   },
   {
     "id": "c29f8ef9-9e46-5bb9-eb43-8ba3a2171d44",
@@ -4895,7 +4895,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-28T10:00:00Z"
+    "created_at": "2026-08-07T10:00:00Z"
   },
   {
     "id": "3b972732-eb71-1127-d20b-cd15bdfdbaf6",
@@ -4916,7 +4916,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-28T16:00:00Z"
+    "created_at": "2026-08-07T16:00:00Z"
   },
   {
     "id": "1f460fa2-f098-b5ee-26f0-2325eed4dd3f",
@@ -4937,7 +4937,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-28T22:00:00Z"
+    "created_at": "2026-08-07T22:00:00Z"
   },
   {
     "id": "2ae19c4e-f81c-0eac-b77d-8cd01ee16337",
@@ -4958,7 +4958,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-29T04:00:00Z"
+    "created_at": "2026-08-08T04:00:00Z"
   },
   {
     "id": "bab068a4-52ff-f072-16f2-7d663b77b38d",
@@ -4979,7 +4979,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-29T10:00:00Z"
+    "created_at": "2026-08-08T10:00:00Z"
   },
   {
     "id": "b4ded5d8-d796-658f-ad91-b8fce255383a",
@@ -5000,7 +5000,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-29T16:00:00Z"
+    "created_at": "2026-08-08T16:00:00Z"
   },
   {
     "id": "76c780d1-701d-cddb-b425-793e4201e9fb",
@@ -5021,7 +5021,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-29T22:00:00Z"
+    "created_at": "2026-08-08T22:00:00Z"
   },
   {
     "id": "365494ec-f0cf-e36a-49f9-d32c6cd53a44",
@@ -5042,7 +5042,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-30T04:00:00Z"
+    "created_at": "2026-08-09T04:00:00Z"
   },
   {
     "id": "bf4ead88-d6ea-85e1-ff8d-3cbcd39e08e8",
@@ -5063,7 +5063,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-30T10:00:00Z"
+    "created_at": "2026-08-09T10:00:00Z"
   },
   {
     "id": "6656d10d-3a3f-630b-4205-0cf20a7dd037",
@@ -5084,7 +5084,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-30T16:00:00Z"
+    "created_at": "2026-08-09T16:00:00Z"
   },
   {
     "id": "ef57f42e-117b-bd41-cd7a-f4055b82d47e",
@@ -5105,7 +5105,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-30T22:00:00Z"
+    "created_at": "2026-08-09T22:00:00Z"
   },
   {
     "id": "e57cab2c-bcab-9319-f573-83e312372c32",
@@ -5126,7 +5126,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-31T04:00:00Z"
+    "created_at": "2026-08-10T04:00:00Z"
   },
   {
     "id": "b09e9f10-69c5-6df2-e0ac-b09f32e91402",
@@ -5147,7 +5147,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-31T10:00:00Z"
+    "created_at": "2026-08-10T10:00:00Z"
   },
   {
     "id": "74ffea22-0894-c33d-fd76-d510ba69bb14",
@@ -5168,7 +5168,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-31T16:00:00Z"
+    "created_at": "2026-08-10T16:00:00Z"
   },
   {
     "id": "fda1406a-720a-7390-d565-0319b61fc8f5",
@@ -5189,7 +5189,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-31T22:00:00Z"
+    "created_at": "2026-08-10T22:00:00Z"
   },
   {
     "id": "15f0b95c-4d14-6b65-51e5-2a23dd145f21",
@@ -5210,7 +5210,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-01T04:00:00Z"
+    "created_at": "2026-08-11T04:00:00Z"
   },
   {
     "id": "5b6b9b1a-bbcf-23ae-4399-401b658cc07f",
@@ -5231,7 +5231,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-01T10:00:00Z"
+    "created_at": "2026-08-11T10:00:00Z"
   },
   {
     "id": "293939f9-5562-e290-28e6-05fae92aa5a3",
@@ -5252,7 +5252,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-01T16:00:00Z"
+    "created_at": "2026-08-11T16:00:00Z"
   },
   {
     "id": "4649d8bc-b785-7c97-cfc9-5b088ed5be8b",
@@ -5273,7 +5273,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-01T22:00:00Z"
+    "created_at": "2026-08-11T22:00:00Z"
   },
   {
     "id": "54613454-d87e-0bff-ef25-b8650076d64a",
@@ -5294,7 +5294,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-02T04:00:00Z"
+    "created_at": "2026-08-12T04:00:00Z"
   },
   {
     "id": "8b6e06a0-b978-1da7-3f37-67ee9a07c74c",
@@ -5315,7 +5315,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-02T10:00:00Z"
+    "created_at": "2026-08-12T10:00:00Z"
   },
   {
     "id": "ef2b5848-acd3-8e76-6716-66b4de1f2f2f",
@@ -5336,7 +5336,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-02T16:00:00Z"
+    "created_at": "2026-08-12T16:00:00Z"
   },
   {
     "id": "ef66b4c0-feb2-a261-e7d7-ed697cbad4d3",
@@ -5357,7 +5357,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-02T22:00:00Z"
+    "created_at": "2026-08-12T22:00:00Z"
   },
   {
     "id": "60b08457-1867-0dbe-c0af-2f417a038609",
@@ -5378,7 +5378,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-03T04:00:00Z"
+    "created_at": "2026-08-13T04:00:00Z"
   },
   {
     "id": "3d8f8f8c-e40a-bad2-d684-453d0d95b23f",
@@ -5399,7 +5399,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-03T10:00:00Z"
+    "created_at": "2026-08-13T10:00:00Z"
   },
   {
     "id": "00742004-5ca9-86cd-fdcc-91c1f9ac221e",
@@ -5420,7 +5420,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-03T16:00:00Z"
+    "created_at": "2026-08-13T16:00:00Z"
   },
   {
     "id": "aebc9ce6-afba-d8db-ec9b-2325cb830b34",
@@ -5441,7 +5441,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-03T22:00:00Z"
+    "created_at": "2026-08-13T22:00:00Z"
   },
   {
     "id": "7cf95906-e347-009a-789b-4aa4c700ff7a",
@@ -5462,7 +5462,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-04T04:00:00Z"
+    "created_at": "2026-08-14T04:00:00Z"
   },
   {
     "id": "658d2fa2-d451-6b73-b4dc-2727a9acddf1",
@@ -5483,7 +5483,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-04T10:00:00Z"
+    "created_at": "2026-08-14T10:00:00Z"
   },
   {
     "id": "2fe106d9-529f-65bf-f27c-9c9e69ef8212",
@@ -5504,7 +5504,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-04T16:00:00Z"
+    "created_at": "2026-08-14T16:00:00Z"
   },
   {
     "id": "1a8ec264-51bd-693d-0fd7-23e45a62133c",
@@ -5525,7 +5525,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-04T22:00:00Z"
+    "created_at": "2026-08-14T22:00:00Z"
   },
   {
     "id": "a6c4ab72-a796-2b0c-dcd0-7368039e2426",
@@ -5546,7 +5546,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-05T04:00:00Z"
+    "created_at": "2026-08-15T04:00:00Z"
   },
   {
     "id": "45e28232-141a-ddf7-298e-986405bb4eb5",
@@ -5567,7 +5567,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-05T10:00:00Z"
+    "created_at": "2026-08-15T10:00:00Z"
   },
   {
     "id": "ff398434-a199-8edc-7d15-461e23b747aa",
@@ -5588,7 +5588,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-05T16:00:00Z"
+    "created_at": "2026-08-15T16:00:00Z"
   },
   {
     "id": "b455db7e-d635-4013-03cd-8becc449a8f3",
@@ -5609,7 +5609,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-05T22:00:00Z"
+    "created_at": "2026-08-15T22:00:00Z"
   },
   {
     "id": "d8d9c1f3-bee1-5585-5723-25919ecea2be",
@@ -5630,7 +5630,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-06T04:00:00Z"
+    "created_at": "2026-08-16T04:00:00Z"
   },
   {
     "id": "f6ce677a-82dd-d6df-ca2b-8843b0d2ca3e",
@@ -5651,7 +5651,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-06T10:00:00Z"
+    "created_at": "2026-08-16T10:00:00Z"
   },
   {
     "id": "1db1e356-5e68-2473-dc88-31b0defb261e",
@@ -5672,7 +5672,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-06T16:00:00Z"
+    "created_at": "2026-08-16T16:00:00Z"
   },
   {
     "id": "44d850c1-52bb-ea8a-3b56-5085eb07bff9",
@@ -5693,7 +5693,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-06T22:00:00Z"
+    "created_at": "2026-08-16T22:00:00Z"
   },
   {
     "id": "4fe4a305-6516-2a0d-662e-bd654457f8c5",
@@ -5714,7 +5714,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-07T04:00:00Z"
+    "created_at": "2026-08-17T04:00:00Z"
   },
   {
     "id": "2d6e71bf-faf7-44ef-56d9-2395ceb0e4bd",
@@ -5735,7 +5735,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-07T10:00:00Z"
+    "created_at": "2026-08-17T10:00:00Z"
   },
   {
     "id": "2ad082f6-9e65-efc2-ff18-3997dcada1e2",
@@ -5756,7 +5756,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-07T16:00:00Z"
+    "created_at": "2026-08-17T16:00:00Z"
   },
   {
     "id": "8491699c-8036-be33-1f92-117c474aff47",
@@ -5777,7 +5777,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-07T22:00:00Z"
+    "created_at": "2026-08-17T22:00:00Z"
   },
   {
     "id": "3545bdbf-57ac-8ada-dddb-ac617084ddba",
@@ -5798,7 +5798,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-08T04:00:00Z"
+    "created_at": "2026-08-18T04:00:00Z"
   },
   {
     "id": "748111ac-f3dc-793a-be72-9cc40ca8d504",
@@ -5819,7 +5819,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-08T10:00:00Z"
+    "created_at": "2026-08-18T10:00:00Z"
   },
   {
     "id": "32ef5fc2-0045-b932-60d6-103fbe8aaf27",
@@ -5840,7 +5840,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-08T16:00:00Z"
+    "created_at": "2026-08-18T16:00:00Z"
   },
   {
     "id": "ec5bf871-bb96-f37d-ad00-a66f604085e5",
@@ -5861,7 +5861,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-08T22:00:00Z"
+    "created_at": "2026-08-18T22:00:00Z"
   },
   {
     "id": "750f110e-f2fb-7d4b-3a84-f27cc1f99f40",
@@ -5882,7 +5882,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-09T04:00:00Z"
+    "created_at": "2026-08-19T04:00:00Z"
   },
   {
     "id": "5c7ce159-c1e7-7f50-d389-4172d08bbe8b",
@@ -5903,7 +5903,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-09T10:00:00Z"
+    "created_at": "2026-08-19T10:00:00Z"
   },
   {
     "id": "dacad82e-5f7a-d666-8e85-865ff1406a1a",
@@ -5924,7 +5924,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-09T16:00:00Z"
+    "created_at": "2026-08-19T16:00:00Z"
   },
   {
     "id": "e9548d0f-2f4a-c766-6b00-0099fac256c4",
@@ -5945,7 +5945,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-09T22:00:00Z"
+    "created_at": "2026-08-19T22:00:00Z"
   },
   {
     "id": "c51907fb-479c-da4b-88f8-5ac87ac5dc6c",
@@ -5966,7 +5966,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-10T04:00:00Z"
+    "created_at": "2026-08-20T04:00:00Z"
   },
   {
     "id": "d7eaebc5-6ddc-89fa-341a-21edd43e9c98",
@@ -5987,6 +5987,6 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-09-10T10:00:00Z"
+    "created_at": "2026-08-20T10:00:00Z"
   }
 ];

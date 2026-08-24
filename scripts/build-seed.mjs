@@ -28,18 +28,27 @@ function idFor(title) {
 
 /**
  * Spread created_at back in time so "trending" and "new" have something to
- * sort by. Letting the column default to now() gave all 132 rows an identical
+ * sort by. Letting the column default to now() gave every row an identical
  * timestamp, which broke the sort tiebreak and made every card the same age.
+ *
+ * Counted BACKWARDS from a fixed recent date, never forwards. Stepping forward
+ * from a start date put 70 rows in the future once the list passed 220 entries,
+ * and a future created_at makes the trending expression raise a negative number
+ * to a fractional power — Postgres 2201F, and every page 500s.
  */
-const START = Date.UTC(2026, 6, 1, 10, 0, 0);
-const dateFor = (i) => new Date(START + i * 6 * 3600_000).toISOString().replace(".000Z", "Z");
+const NEWEST = Date.UTC(2026, 7, 20, 10, 0, 0);
+const dateFor = (i, total) =>
+  new Date(NEWEST - (total - 1 - i) * 6 * 3600_000).toISOString().replace(".000Z", "Z");
 
-const all = [
+const SOURCE = [
   ...CORE_JUGAADS.map((j) => ({ ...j, tags: j.problem_tags, up: j.upvotes, tried: j.tried_count })),
   ...MORE_JUGAADS.map((j) => ({ ...j, description: j.desc, art: false })),
   ...DESI_JUGAADS.map((j) => ({ ...j, description: j.desc, art: false })),
   ...DESI_JUGAADS_2.map((j) => ({ ...j, description: j.desc, art: false })),
-].map((j, i) => {
+];
+const ALL_COUNT = SOURCE.length;
+
+const all = SOURCE.map((j, i) => {
   const slug = slugify(j.title);
   const artPath = `/seed/${slug}.svg`;
   return {
@@ -62,7 +71,7 @@ const all = [
     status: "approved",
     user_id: null,
     submitter_name: "Jugaad.fyi",
-    created_at: dateFor(i),
+    created_at: dateFor(i, ALL_COUNT),
   };
 });
 

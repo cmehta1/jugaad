@@ -381,8 +381,12 @@ language sql stable security definer set search_path = public, extensions as $$
     case when sort = 'new' then extract(epoch from j.created_at) end desc nulls last,
     case when sort = 'top' then j.upvotes end desc nulls last,
     case when sort = 'trending'
+      -- greatest(..., 0) is load-bearing: a created_at in the future makes the
+      -- age negative, and power(negative, 0.8) is undefined in Postgres
+      -- (SQLSTATE 2201F). Seed data once drifted forwards and took every page
+      -- down with a 500. Clamp rather than trust the data.
       then (j.upvotes + j.tried_count * 2)::numeric
-           / power(extract(epoch from (now() - j.created_at)) / 3600 + 2, 0.8)
+           / power(greatest(extract(epoch from (now() - j.created_at)) / 3600, 0) + 2, 0.8)
     end desc nulls last,
     j.created_at desc,
     -- Last resort, and not optional: without a unique final key, rows that tie

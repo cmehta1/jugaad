@@ -271,7 +271,10 @@ export function SubmitForm() {
           id="media"
           type="file"
           accept="image/*,video/mp4,video/quicktime,video/webm"
-          capture="environment"
+          // No `capture` attribute on purpose. Setting it forces the camera
+          // straight open on a phone and removes the gallery option entirely —
+          // but most jugaads are photographed before the person sits down to
+          // write one up. Without it the phone offers camera *and* gallery.
           onChange={pickFile}
           className="sr-only"
         />
