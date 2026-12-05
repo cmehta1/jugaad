@@ -429,6 +429,60 @@ language sql stable security definer set search_path = public, extensions as $$
     );
 $$;
 
+-- Rows and the total in one round trip. The feed needs both on every render,
+-- and two RPCs to Mumbai cost two network round trips — roughly 350ms each
+-- from outside India, which is most of the page's latency at this size. The
+-- window function computes the count over the same filtered set, so the two
+-- can never disagree the way separate queries could.
+create or replace function public.search_jugaads_page(
+  q     text default '',
+  cat   text default null,
+  sort  text default 'trending',
+  lim   integer default 24,
+  off   integer default 0
+)
+returns table (jugaad public.jugaads, total bigint)
+language sql stable security definer set search_path = public, extensions as $$
+  with args as (
+    select
+      btrim(coalesce(q, ''))                                  as raw,
+      websearch_to_tsquery('english', btrim(coalesce(q, ''))) as tsq
+  ),
+  matched as (
+    select j.*,
+           case when a.raw = '' then 0 else
+               ts_rank_cd('{0.1,0.3,0.6,1.0}'::float4[], j.search_doc, a.tsq) * 10
+             + (case when j.title ilike '%' || a.raw || '%' then 3 else 0 end)
+             + (case when j.category = lower(a.raw) then 2 else 0 end)
+             + word_similarity(a.raw, j.title)
+           end as relevance
+    from public.jugaads j, args a
+    where j.status = 'approved'
+      and (cat is null or cat = '' or j.category = cat)
+      and (
+        a.raw = ''
+        or j.search_doc @@ a.tsq
+        or j.search_text ilike '%' || a.raw || '%'
+        or word_similarity(a.raw, j.search_text) > 0.6
+      )
+  )
+  select m::public.jugaads, count(*) over () as total
+  from matched m
+  order by
+    m.relevance desc,
+    case when sort = 'new' then extract(epoch from m.created_at) end desc nulls last,
+    case when sort = 'top' then m.upvotes end desc nulls last,
+    case when sort = 'trending'
+      then (m.upvotes + m.tried_count * 2)::numeric
+           / power(greatest(extract(epoch from (now() - m.created_at)) / 3600, 0) + 2, 0.8)
+    end desc nulls last,
+    m.created_at desc,
+    m.id
+  limit least(lim, 120) offset greatest(off, 0);
+$$;
+
+grant execute on function public.search_jugaads_page to anon, authenticated;
+
 -- Leaderboard. Aggregated, no personal data beyond a display name.
 -- Signature changed (avatar_url added), so drop the old one first.
 drop function if exists public.leaderboard(integer);
@@ -470,7 +524,12 @@ grant execute on function public.jugaad_of_the_day, public.search_jugaads,
 insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
 values (
   'jugaad-media', 'jugaad-media', true, 8388608,
-  array['image/jpeg','image/png','image/webp','image/gif','video/mp4','video/quicktime','video/webm']
+  -- Photos only. Video is no longer accepted: a feed of clips exhausts the
+  -- free egress tier in a few hundred page views, and .mov from an iPhone
+  -- plays inconsistently on the Android phones most of this audience uses.
+  -- The client refuses non-images too, but the bucket is the boundary that
+  -- actually holds.
+  array['image/jpeg','image/png','image/webp','image/gif']
 )
 on conflict (id) do update
   set public = true,

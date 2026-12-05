@@ -29,22 +29,11 @@ export function JugaadMedia({
    */
   fit?: "cover" | "contain";
 }) {
-  const category = categoryOf(jugaad.category);
-
-  if (jugaad.video_url) {
-    return (
-      <video
-        src={jugaad.video_url}
-        className={cn("h-full w-full", fit === "contain" ? "object-contain" : "object-cover", className)}
-        muted
-        loop
-        playsInline
-        autoPlay={!interactive}
-        controls={interactive}
-        preload="metadata"
-      />
-    );
-  }
+  // Video is not accepted any more. The column and the nine existing rows are
+  // left untouched — nothing is deleted — but nothing renders a <video>, so
+  // those clips stop being fetched. Autoplaying them in the feed was pulling
+  // 20 MB on every homepage visit, the whole month's free egress in about 250
+  // page views.
 
   if (jugaad.image_url) {
     // The bundled seed art is SVG. The optimiser rejects SVG unless the whole
@@ -64,6 +53,16 @@ export function JugaadMedia({
     );
   }
 
+  return <CategoryPanel jugaad={jugaad} className={className} />;
+}
+
+/**
+ * The woven block-print fallback, drawn from the category's own two colours
+ * and seeded off the jugaad id so a given card always looks the same. Used
+ * when there is no media at all, and as the stand-in for a video in the feed.
+ */
+function CategoryPanel({ jugaad, className }: { jugaad: Jugaad; className?: string }) {
+  const category = categoryOf(jugaad.category);
   const angle = [135, 45, 200, 315][hashIndex(jugaad.id, 4)];
 
   return (

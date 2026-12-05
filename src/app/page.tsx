@@ -9,8 +9,7 @@ import { JugaadOfTheDay } from "@/components/jugaad-of-the-day";
 import { Skeleton } from "@/components/ui/skeleton";
 import {
   getCategoryCounts,
-  getFeed,
-  getFeedCount,
+  getFeedPage,
   getJugaadOfTheDay,
   isDemoMode,
 } from "@/lib/supabase/queries";
@@ -26,12 +25,12 @@ export default async function HomePage({ searchParams }: { searchParams: SearchP
     ? (sort as SortKey)
     : "trending";
 
-  const [feed, matching, potd, counts] = await Promise.all([
-    getFeed({ q, cat, sort: sortKey }),
-    getFeedCount({ q, cat }),
+  const [page, potd, counts] = await Promise.all([
+    getFeedPage({ q, cat, sort: sortKey }),
     getJugaadOfTheDay(),
     getCategoryCounts(),
   ]);
+  const { jugaads: feed, total: matching } = page;
 
   const total = Object.values(counts).reduce((a, b) => a + b, 0);
   const filtered = Boolean(q || cat);

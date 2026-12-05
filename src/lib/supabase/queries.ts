@@ -65,6 +65,51 @@ export async function getFeed(opts: {
 }
 
 /**
+ * The feed's first render needs the rows *and* the total. Fetching them with
+ * two RPCs costs two round trips to Mumbai — about 350ms each from outside
+ * India, which at this corpus size is most of the page's latency. One call
+ * returns both, and the count comes from the same filtered set so the header
+ * can never disagree with the rows beneath it.
+ */
+export async function getFeedPage(opts: {
+  q?: string;
+  cat?: string;
+  sort?: SortKey;
+  limit?: number;
+  offset?: number;
+}): Promise<{ jugaads: Jugaad[]; total: number }> {
+  if (isDemoMode()) {
+    const rows = demoFeed(opts);
+    const all = DEMO_JUGAADS.filter((j) => !opts.cat || j.category === opts.cat);
+    return { jugaads: rows, total: searchDemo(all, opts.q ?? "").length };
+  }
+
+  const supabase = await supabaseServer();
+  const { data, error } = await supabase.rpc("search_jugaads_page", {
+    q: opts.q ?? "",
+    cat: opts.cat ?? null,
+    sort: opts.sort ?? "trending",
+    lim: opts.limit ?? PAGE_SIZE,
+    off: opts.offset ?? 0,
+  });
+
+  // The combined RPC is an optimisation, not a dependency. If the schema has
+  // not been applied yet the deploy must still serve a working homepage, so
+  // fall back to the two calls this replaced rather than 500.
+  if (error) {
+    const [jugaads, total] = await Promise.all([getFeed(opts), getFeedCount(opts)]);
+    return { jugaads, total };
+  }
+
+  const rows = (data ?? []) as { jugaad: Jugaad; total: number }[];
+  return {
+    jugaads: rows.map((r) => r.jugaad),
+    // No rows means no matches — the window function had nothing to count.
+    total: rows.length ? Number(rows[0].total) : 0,
+  };
+}
+
+/**
  * How many rows the current filter matches in total — not how many were
  * fetched. The feed header used to print the page size and call it a result
  * count, which was correct only while the whole database fitted on one page.

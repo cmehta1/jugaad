@@ -12,10 +12,9 @@ import { compressImage } from "@/lib/compress";
 import { ensureSession, isSupabaseConfigured, supabaseBrowser } from "@/lib/supabase/client";
 import { cn } from "@/lib/utils";
 
-const MAX_VIDEO_BYTES = 8 * 1024 * 1024;
 /**
- * Three photos, or one video — not both. Storage is 1 GB on the free tier, so
- * every extra slot divides how many jugaads fit before it runs out.
+ * Three photos. Storage is 1 GB on the free tier, so every extra slot divides
+ * how many jugaads fit before it runs out.
  */
 const MAX_PHOTOS = 3;
 const TITLE_MAX = 90;
@@ -56,7 +55,6 @@ export function SubmitForm() {
     return () => urls.forEach(URL.revokeObjectURL);
   }, [files]);
 
-  const isVideo = files[0]?.type.startsWith("video/") ?? false;
   const canContinue =
     title.trim().length >= 5 &&
     description.trim().length >= 10 &&
@@ -67,22 +65,10 @@ export function SubmitForm() {
     e.target.value = "";
     if (picked.length === 0) return;
 
-    const video = picked.find((f) => f.type.startsWith("video/"));
-    if (video) {
-      if (picked.length > 1 || files.length > 0) {
-        toast.error("One video on its own, or up to three photos — not both.");
-        return;
-      }
-      if (video.size > MAX_VIDEO_BYTES) {
-        toast.error("Video is over 8 MB. Trim it or add photos instead.");
-        return;
-      }
-      setFiles([video]);
-      return;
-    }
-
-    if (files.some((f) => f.type.startsWith("video/"))) {
-      toast.error("Remove the video first, then add photos.");
+    // Photos only. A clip needs transcoding to play reliably on Android, and
+    // a feed of autoplaying video is the fastest way to exhaust a free tier.
+    if (picked.some((f) => !f.type.startsWith("image/"))) {
+      toast.error("Photos only for now — pick a JPG or PNG.");
       return;
     }
 
@@ -143,15 +129,13 @@ export function SubmitForm() {
       const userId = session.user.id;
 
       let image_url: string | null = null;
-      let video_url: string | null = null;
 
       // Sequential rather than parallel: three uploads at once on Indian
       // mobile data is where they start timing out, and a partial failure
       // here would leave orphaned objects in the bucket.
       const uploaded: string[] = [];
       for (const f of files) {
-        const isClip = f.type.startsWith("video/");
-        const ext = f.name.split(".").pop()?.toLowerCase() || (isClip ? "mp4" : "jpg");
+        const ext = f.name.split(".").pop()?.toLowerCase() || "jpg";
         const path = `${userId}/${crypto.randomUUID()}.${ext}`;
         const { error: uploadError } = await supabase.storage
           .from("jugaad-media")
@@ -160,13 +144,9 @@ export function SubmitForm() {
         uploaded.push(supabase.storage.from("jugaad-media").getPublicUrl(path).data.publicUrl);
       }
 
-      if (isVideo) {
-        video_url = uploaded[0] ?? null;
-      } else {
-        // image_url stays the first photo: cards, the OG image and every row
-        // predating the gallery all read that column.
-        image_url = uploaded[0] ?? null;
-      }
+      // image_url stays the first photo: cards, the OG image and every row
+      // predating the gallery all read that column.
+      image_url = uploaded[0] ?? null;
 
       const submitterName = name.trim() || "Anonymous Jugaadu";
 
@@ -177,8 +157,7 @@ export function SubmitForm() {
         suggested_category: suggested.trim() || null,
         problem_tags: tags,
         image_url,
-        image_urls: isVideo ? [] : uploaded,
-        video_url,
+        image_urls: uploaded,
         user_id: userId,
         submitter_name: submitterName,
         status: "pending",
@@ -257,13 +236,9 @@ export function SubmitForm() {
             style={{ background: `linear-gradient(135deg, ${cat.from}, ${cat.to})` }}
           >
             {previewUrls[0] ? (
-              isVideo ? (
-                <video src={previewUrls[0]} className="h-full w-full object-cover" muted loop autoPlay playsInline />
-              ) : (
-                // Local blob preview — plain img on purpose, next/image cannot optimise it.
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={previewUrls[0]} alt="" className="h-full w-full object-cover" />
-              )
+              // Local blob preview — plain img on purpose, next/image cannot optimise it.
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={previewUrls[0]} alt="" className="h-full w-full object-cover" />
             ) : (
               <span className="text-6xl drop-shadow" aria-hidden>
                 {cat.emoji}
@@ -305,12 +280,12 @@ export function SubmitForm() {
     <div className="mx-auto max-w-md space-y-6">
       {/* Media */}
       <div>
-        <Label htmlFor="media">Photo or short video</Label>
+        <Label htmlFor="media">Photos</Label>
         <input
           ref={fileInput}
           id="media"
           type="file"
-          accept="image/*,video/mp4,video/quicktime,video/webm"
+          accept="image/*"
           // No `capture` attribute on purpose. Setting it forces the camera
           // straight open on a phone and removes the gallery option entirely —
           // but most jugaads are photographed before the person sits down to
@@ -326,21 +301,17 @@ export function SubmitForm() {
                 key={url}
                 className="surface-sunken relative size-24 overflow-hidden rounded-xl border border-line"
               >
-                {isVideo ? (
-                  <video src={url} className="h-full w-full object-cover" muted loop autoPlay playsInline />
-                ) : (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={url} alt="" className="h-full w-full object-cover" />
-                )}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={url} alt="" className="h-full w-full object-cover" />
                 <button
                   type="button"
-                  aria-label={`Remove ${isVideo ? "video" : `photo ${i + 1}`}`}
+                  aria-label={`Remove ${`photo ${i + 1}`}`}
                   onClick={() => setFiles((c) => c.filter((_, n) => n !== i))}
                   className="absolute top-1 right-1 grid size-6 place-items-center rounded-full bg-ink/75 text-white hover:bg-rani"
                 >
                   <X className="size-3.5" />
                 </button>
-                {!isVideo && i === 0 && (
+                {i === 0 && (
                   <span className="absolute bottom-1 left-1 rounded bg-ink/75 px-1.5 py-0.5 text-[10px] font-bold text-white">
                     Cover
                   </span>
@@ -350,8 +321,7 @@ export function SubmitForm() {
           </div>
         )}
 
-        {/* Hidden once a video is chosen: one clip on its own, or photos. */}
-        {(isVideo ? files.length === 0 : files.length < MAX_PHOTOS) && (
+        {files.length < MAX_PHOTOS && (
           <button
             type="button"
             onClick={() => fileInput.current?.click()}
@@ -365,14 +335,12 @@ export function SubmitForm() {
               <span className="text-sm font-semibold">
                 {files.length > 0
                   ? `Add another photo (${files.length}/${MAX_PHOTOS})`
-                  : "Tap to add photos or a video"}
+                  : "Tap to add photos"}
               </span>
               {files.length === 0 && (
                 <>
                   <span className="text-xs">Optional — we draw a card for you if you skip it</span>
-                  <span className="text-xs opacity-80">
-                    Up to {MAX_PHOTOS} photos, or one video under 8 MB
-                  </span>
+                  <span className="text-xs opacity-80">Up to {MAX_PHOTOS} photos</span>
                 </>
               )}
             </span>
