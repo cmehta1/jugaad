@@ -25,7 +25,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-26T04:00:00Z"
+    "created_at": "2026-01-17T10:00:00Z"
   },
   {
     "id": "76d22bc3-d513-01b5-b39e-0f83a7863c3d",
@@ -47,7 +47,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-26T10:00:00Z"
+    "created_at": "2026-01-17T16:00:00Z"
   },
   {
     "id": "c1866b05-ad50-c09f-6ad4-93101e1ddc5b",
@@ -69,7 +69,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-26T16:00:00Z"
+    "created_at": "2026-01-17T22:00:00Z"
   },
   {
     "id": "955ea1d1-80a7-7318-85be-fb05d79d3807",
@@ -91,7 +91,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-26T22:00:00Z"
+    "created_at": "2026-01-18T04:00:00Z"
   },
   {
     "id": "f80e5bd6-342d-a72a-b287-2d3710bd1a38",
@@ -113,7 +113,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-27T04:00:00Z"
+    "created_at": "2026-01-18T10:00:00Z"
   },
   {
     "id": "b73acbd7-0ba4-8a7b-620d-b17e7a3331f5",
@@ -135,7 +135,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-27T10:00:00Z"
+    "created_at": "2026-01-18T16:00:00Z"
   },
   {
     "id": "2eef9aee-bebb-3c82-efd4-7a71a7b726f3",
@@ -157,7 +157,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-27T16:00:00Z"
+    "created_at": "2026-01-18T22:00:00Z"
   },
   {
     "id": "eb484a1a-a87f-fb8f-d8dc-c79dbc29eb32",
@@ -179,7 +179,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-27T22:00:00Z"
+    "created_at": "2026-01-19T04:00:00Z"
   },
   {
     "id": "3050be21-74ff-49ce-1255-735321b2c36b",
@@ -201,7 +201,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-28T04:00:00Z"
+    "created_at": "2026-01-19T10:00:00Z"
   },
   {
     "id": "5096ba20-e72b-5a11-3e87-106e2f37afc5",
@@ -223,7 +223,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-28T10:00:00Z"
+    "created_at": "2026-01-19T16:00:00Z"
   },
   {
     "id": "8a48b62d-eb2d-7e55-6ec9-2b35bfd8afe7",
@@ -245,7 +245,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-28T16:00:00Z"
+    "created_at": "2026-01-19T22:00:00Z"
   },
   {
     "id": "8c2fff99-93fb-d49b-efa7-c529db07d53f",
@@ -267,7 +267,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-28T22:00:00Z"
+    "created_at": "2026-01-20T04:00:00Z"
   },
   {
     "id": "4b8b9121-4f4a-be73-a3c6-19212ee80310",
@@ -289,7 +289,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-01T04:00:00Z"
+    "created_at": "2026-01-20T10:00:00Z"
   },
   {
     "id": "154ee946-afdc-dfa8-ae61-d8fd29c91a91",
@@ -311,7 +311,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-01T10:00:00Z"
+    "created_at": "2026-01-20T16:00:00Z"
   },
   {
     "id": "481309d0-c2c4-713f-d15e-39b615971bc7",
@@ -333,7 +333,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-01T16:00:00Z"
+    "created_at": "2026-01-20T22:00:00Z"
   },
   {
     "id": "15f25bf9-d1ab-1dcb-1d76-7c2564ec6dde",
@@ -355,7 +355,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-01T22:00:00Z"
+    "created_at": "2026-01-21T04:00:00Z"
   },
   {
     "id": "7f7f4100-99b2-7f34-777b-0e981fa26f3d",
@@ -377,7 +377,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-02T04:00:00Z"
+    "created_at": "2026-01-21T10:00:00Z"
   },
   {
     "id": "dd07c376-18e3-a329-5dcd-f9ce06e5771f",
@@ -399,7 +399,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-02T10:00:00Z"
+    "created_at": "2026-01-21T16:00:00Z"
   },
   {
     "id": "a44a6874-9321-1eb0-ea45-a2fa0104e1ef",
@@ -421,7 +421,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-02T16:00:00Z"
+    "created_at": "2026-01-21T22:00:00Z"
   },
   {
     "id": "e0572cff-e4f5-6209-1aa3-857d9aa94005",
@@ -443,7 +443,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-02T22:00:00Z"
+    "created_at": "2026-01-22T04:00:00Z"
   },
   {
     "id": "7b74cadb-b47b-7390-ca0a-8259155471a9",
@@ -465,7 +465,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-03T04:00:00Z"
+    "created_at": "2026-01-22T10:00:00Z"
   },
   {
     "id": "8ea31588-142d-f63b-09ae-36c2b6f07f43",
@@ -487,7 +487,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-03T10:00:00Z"
+    "created_at": "2026-01-22T16:00:00Z"
   },
   {
     "id": "af7efd89-4329-5811-891f-deca884c29e1",
@@ -509,7 +509,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-03T16:00:00Z"
+    "created_at": "2026-01-22T22:00:00Z"
   },
   {
     "id": "ad9936eb-d00b-2abf-4157-1102239eca11",
@@ -531,7 +531,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-03T22:00:00Z"
+    "created_at": "2026-01-23T04:00:00Z"
   },
   {
     "id": "598d40f2-5542-e1e9-24e2-d6fd453e7fa4",
@@ -553,7 +553,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-04T04:00:00Z"
+    "created_at": "2026-01-23T10:00:00Z"
   },
   {
     "id": "a72fe063-1fc2-831c-34bc-8d1b8d5bfee1",
@@ -575,7 +575,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-04T10:00:00Z"
+    "created_at": "2026-01-23T16:00:00Z"
   },
   {
     "id": "bc31bfd0-3d02-66dd-bab3-09ec6c7bcc7d",
@@ -597,7 +597,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-04T16:00:00Z"
+    "created_at": "2026-01-23T22:00:00Z"
   },
   {
     "id": "fb89e529-7acd-b347-72dd-ed3bc18290ba",
@@ -619,7 +619,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-04T22:00:00Z"
+    "created_at": "2026-01-24T04:00:00Z"
   },
   {
     "id": "12a513a5-9b07-0810-cbde-c1d1e6105bfd",
@@ -641,7 +641,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-05T04:00:00Z"
+    "created_at": "2026-01-24T10:00:00Z"
   },
   {
     "id": "89ea7997-f2f2-ede7-cf93-c280140cb41c",
@@ -663,7 +663,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-05T10:00:00Z"
+    "created_at": "2026-01-24T16:00:00Z"
   },
   {
     "id": "26aeebed-d00f-f799-6e4e-105fab55c6a8",
@@ -685,7 +685,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-05T16:00:00Z"
+    "created_at": "2026-01-24T22:00:00Z"
   },
   {
     "id": "44657e7a-e31b-8ffb-fa79-ac8636967a8b",
@@ -707,7 +707,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-05T22:00:00Z"
+    "created_at": "2026-01-25T04:00:00Z"
   },
   {
     "id": "8f99a274-7259-7d78-2f43-c27263781436",
@@ -729,7 +729,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-06T04:00:00Z"
+    "created_at": "2026-01-25T10:00:00Z"
   },
   {
     "id": "7bc68b35-72ed-3487-108c-1e9c75abf04c",
@@ -751,7 +751,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-06T10:00:00Z"
+    "created_at": "2026-01-25T16:00:00Z"
   },
   {
     "id": "8eabbc7d-a2f0-fc47-7806-273eadb3ccfd",
@@ -773,7 +773,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-06T16:00:00Z"
+    "created_at": "2026-01-25T22:00:00Z"
   },
   {
     "id": "b8a13005-99ae-ae2b-f8fa-0a11b4eeca3e",
@@ -795,7 +795,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-06T22:00:00Z"
+    "created_at": "2026-01-26T04:00:00Z"
   },
   {
     "id": "f46ec585-5a14-2fd4-97b6-46a7c8c39499",
@@ -817,7 +817,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-07T04:00:00Z"
+    "created_at": "2026-01-26T10:00:00Z"
   },
   {
     "id": "363e38be-1581-cdd1-f7a7-8e115a42b7dd",
@@ -838,7 +838,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-07T10:00:00Z"
+    "created_at": "2026-01-26T16:00:00Z"
   },
   {
     "id": "9d66e19e-44bd-7612-9bf8-e00f7c8f511a",
@@ -860,7 +860,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-07T16:00:00Z"
+    "created_at": "2026-01-26T22:00:00Z"
   },
   {
     "id": "a99dc354-6625-8847-87dd-3b889311dd77",
@@ -882,7 +882,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-07T22:00:00Z"
+    "created_at": "2026-01-27T04:00:00Z"
   },
   {
     "id": "0c0b729c-bff5-3d64-ce76-7847f9ad04ce",
@@ -904,7 +904,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-08T04:00:00Z"
+    "created_at": "2026-01-27T10:00:00Z"
   },
   {
     "id": "95cdf800-ce08-ead0-6bb3-59c670d06296",
@@ -926,7 +926,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-08T10:00:00Z"
+    "created_at": "2026-01-27T16:00:00Z"
   },
   {
     "id": "8209cf2d-0b8c-630f-7e56-3689ba6e63c2",
@@ -948,7 +948,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-08T16:00:00Z"
+    "created_at": "2026-01-27T22:00:00Z"
   },
   {
     "id": "2a57d6b8-7a40-dce0-41e8-12ee28dda44a",
@@ -970,7 +970,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-08T22:00:00Z"
+    "created_at": "2026-01-28T04:00:00Z"
   },
   {
     "id": "a53703e4-0527-3c5a-d0fb-53b61916fb30",
@@ -992,7 +992,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-09T04:00:00Z"
+    "created_at": "2026-01-28T10:00:00Z"
   },
   {
     "id": "fe341099-ce4c-9cf9-3c08-24be2ee05087",
@@ -1014,7 +1014,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-09T10:00:00Z"
+    "created_at": "2026-01-28T16:00:00Z"
   },
   {
     "id": "c209c82f-5a25-7b36-67d2-2b1fc1628819",
@@ -1036,7 +1036,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-09T16:00:00Z"
+    "created_at": "2026-01-28T22:00:00Z"
   },
   {
     "id": "3c793621-75d7-166d-7097-cad859884fa5",
@@ -1058,7 +1058,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-09T22:00:00Z"
+    "created_at": "2026-01-29T04:00:00Z"
   },
   {
     "id": "6c56ab9d-2890-021e-7cd5-06c8d210cb96",
@@ -1080,7 +1080,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-10T04:00:00Z"
+    "created_at": "2026-01-29T10:00:00Z"
   },
   {
     "id": "90038f16-9884-b0e7-47c9-531460fa18bb",
@@ -1102,7 +1102,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-10T10:00:00Z"
+    "created_at": "2026-01-29T16:00:00Z"
   },
   {
     "id": "f65b5815-262c-9f05-533d-0178b9c8ea99",
@@ -1124,7 +1124,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-10T16:00:00Z"
+    "created_at": "2026-01-29T22:00:00Z"
   },
   {
     "id": "ca5edc3d-c84b-8682-189c-6a92b983f51d",
@@ -1146,7 +1146,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-10T22:00:00Z"
+    "created_at": "2026-01-30T04:00:00Z"
   },
   {
     "id": "46a8db49-3767-2a0d-78b0-7435eb50ec0d",
@@ -1168,7 +1168,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-11T04:00:00Z"
+    "created_at": "2026-01-30T10:00:00Z"
   },
   {
     "id": "615008d4-a7b1-c27f-1c80-f51bafb4434e",
@@ -1190,7 +1190,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-11T10:00:00Z"
+    "created_at": "2026-01-30T16:00:00Z"
   },
   {
     "id": "c7576fbe-e4dd-eea5-49af-ad4877a9c48f",
@@ -1212,7 +1212,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-11T16:00:00Z"
+    "created_at": "2026-01-30T22:00:00Z"
   },
   {
     "id": "49af7e67-3998-f3fe-4b6e-e7822213fd4b",
@@ -1234,7 +1234,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-11T22:00:00Z"
+    "created_at": "2026-01-31T04:00:00Z"
   },
   {
     "id": "f7f0194b-daf8-9038-7053-2432fc9e12fa",
@@ -1256,7 +1256,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-12T04:00:00Z"
+    "created_at": "2026-01-31T10:00:00Z"
   },
   {
     "id": "8095a93d-25d5-2861-ae3f-71ae0501ea83",
@@ -1278,7 +1278,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-12T10:00:00Z"
+    "created_at": "2026-01-31T16:00:00Z"
   },
   {
     "id": "9c0c6c5c-d7ed-f7f6-7d7c-34be32e4e7b8",
@@ -1300,7 +1300,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-12T16:00:00Z"
+    "created_at": "2026-01-31T22:00:00Z"
   },
   {
     "id": "110acb81-c961-3b1a-7ec9-73e7ff80daab",
@@ -1322,7 +1322,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-12T22:00:00Z"
+    "created_at": "2026-02-01T04:00:00Z"
   },
   {
     "id": "a896beba-ecc2-81d2-a41b-d268ba2276c4",
@@ -1344,7 +1344,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-13T04:00:00Z"
+    "created_at": "2026-02-01T10:00:00Z"
   },
   {
     "id": "7c341479-0e12-e9a1-f80c-738f2e3c42a6",
@@ -1366,7 +1366,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-13T10:00:00Z"
+    "created_at": "2026-02-01T16:00:00Z"
   },
   {
     "id": "3d6aac3d-e4c1-c74c-a90c-db2a411285c5",
@@ -1388,7 +1388,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-13T16:00:00Z"
+    "created_at": "2026-02-01T22:00:00Z"
   },
   {
     "id": "0bb7cca1-5d1e-7559-b58e-245117eaa92f",
@@ -1410,7 +1410,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-13T22:00:00Z"
+    "created_at": "2026-02-02T04:00:00Z"
   },
   {
     "id": "70a0714e-5e4d-46b3-bdd0-e822585dd76f",
@@ -1432,7 +1432,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-14T04:00:00Z"
+    "created_at": "2026-02-02T10:00:00Z"
   },
   {
     "id": "24e8a525-a989-b108-42ae-398cc71778db",
@@ -1454,7 +1454,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-14T10:00:00Z"
+    "created_at": "2026-02-02T16:00:00Z"
   },
   {
     "id": "d050aa67-5f93-49e0-6a12-e72453c4aeea",
@@ -1476,7 +1476,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-14T16:00:00Z"
+    "created_at": "2026-02-02T22:00:00Z"
   },
   {
     "id": "3e7ef00d-bf9d-769d-9200-4ff5650bafd8",
@@ -1498,7 +1498,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-14T22:00:00Z"
+    "created_at": "2026-02-03T04:00:00Z"
   },
   {
     "id": "079c20cc-870d-f1f3-23fb-39d54e787bdb",
@@ -1520,7 +1520,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-15T04:00:00Z"
+    "created_at": "2026-02-03T10:00:00Z"
   },
   {
     "id": "b3c86695-8ecf-2503-6d82-0c2265ea008a",
@@ -1542,7 +1542,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-15T10:00:00Z"
+    "created_at": "2026-02-03T16:00:00Z"
   },
   {
     "id": "5eb127b0-746c-1adf-7cce-103aa3c9830f",
@@ -1564,7 +1564,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-15T16:00:00Z"
+    "created_at": "2026-02-03T22:00:00Z"
   },
   {
     "id": "907b3e0d-1397-de68-8a9f-629c766d4dd9",
@@ -1586,7 +1586,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-15T22:00:00Z"
+    "created_at": "2026-02-04T04:00:00Z"
   },
   {
     "id": "bf86aad9-7d49-6979-f486-ff0f13e76a4f",
@@ -1608,7 +1608,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-16T04:00:00Z"
+    "created_at": "2026-02-04T10:00:00Z"
   },
   {
     "id": "4a238918-44ac-eaa4-1798-cf08a20dd6c7",
@@ -1630,7 +1630,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-16T10:00:00Z"
+    "created_at": "2026-02-04T16:00:00Z"
   },
   {
     "id": "6c5d32d7-3b54-a0a8-fdba-b052a5934743",
@@ -1652,7 +1652,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-16T16:00:00Z"
+    "created_at": "2026-02-04T22:00:00Z"
   },
   {
     "id": "11b97f42-2efa-74f5-7d0e-3960766574cc",
@@ -1674,7 +1674,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-16T22:00:00Z"
+    "created_at": "2026-02-05T04:00:00Z"
   },
   {
     "id": "aae071f2-3814-6ac0-7db6-dd66958de93a",
@@ -1696,7 +1696,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-17T04:00:00Z"
+    "created_at": "2026-02-05T10:00:00Z"
   },
   {
     "id": "9a2ff042-ca0a-c118-6f7a-80ac8d872390",
@@ -1718,7 +1718,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-17T10:00:00Z"
+    "created_at": "2026-02-05T16:00:00Z"
   },
   {
     "id": "5156b94b-6de5-7be0-b62f-011cea1b03c7",
@@ -1740,7 +1740,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-17T16:00:00Z"
+    "created_at": "2026-02-05T22:00:00Z"
   },
   {
     "id": "3cf17d76-f42f-876e-f970-a2d720098584",
@@ -1762,7 +1762,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-17T22:00:00Z"
+    "created_at": "2026-02-06T04:00:00Z"
   },
   {
     "id": "c04c4d5d-9aab-2cf9-e129-594a2c0bed97",
@@ -1784,7 +1784,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-18T04:00:00Z"
+    "created_at": "2026-02-06T10:00:00Z"
   },
   {
     "id": "b901a760-07ed-002d-80ed-31afaba8619d",
@@ -1806,7 +1806,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-18T10:00:00Z"
+    "created_at": "2026-02-06T16:00:00Z"
   },
   {
     "id": "f6757057-6fb1-89d8-a402-af4308c0f64f",
@@ -1828,7 +1828,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-18T16:00:00Z"
+    "created_at": "2026-02-06T22:00:00Z"
   },
   {
     "id": "2b4eb511-b8b5-c16c-a979-2569e6ef1c0d",
@@ -1850,7 +1850,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-18T22:00:00Z"
+    "created_at": "2026-02-07T04:00:00Z"
   },
   {
     "id": "ef5641c2-c717-897a-8371-a08d21663da1",
@@ -1872,7 +1872,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-19T04:00:00Z"
+    "created_at": "2026-02-07T10:00:00Z"
   },
   {
     "id": "c4d345f8-8a49-7b57-fee8-174b710db960",
@@ -1894,7 +1894,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-19T10:00:00Z"
+    "created_at": "2026-02-07T16:00:00Z"
   },
   {
     "id": "e7f4f075-063d-7949-0550-a30d5a35bc77",
@@ -1916,7 +1916,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-19T16:00:00Z"
+    "created_at": "2026-02-07T22:00:00Z"
   },
   {
     "id": "f7a4da54-9821-6148-b5b6-b84cb225e482",
@@ -1938,7 +1938,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-19T22:00:00Z"
+    "created_at": "2026-02-08T04:00:00Z"
   },
   {
     "id": "766b3b4e-a95a-0ba5-9dd0-a7be81501fa6",
@@ -1960,7 +1960,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-20T04:00:00Z"
+    "created_at": "2026-02-08T10:00:00Z"
   },
   {
     "id": "f2080966-d446-2fd8-f9f9-ce8e77e18ade",
@@ -1982,7 +1982,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-20T10:00:00Z"
+    "created_at": "2026-02-08T16:00:00Z"
   },
   {
     "id": "fb453e85-cddc-1b52-82e3-3e1c03d09536",
@@ -2004,7 +2004,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-20T16:00:00Z"
+    "created_at": "2026-02-08T22:00:00Z"
   },
   {
     "id": "10dcfcea-8d12-f0df-6bb0-08e971493870",
@@ -2026,7 +2026,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-20T22:00:00Z"
+    "created_at": "2026-02-09T04:00:00Z"
   },
   {
     "id": "0d3aef29-1506-6706-b632-e33699af2ec6",
@@ -2048,7 +2048,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-21T04:00:00Z"
+    "created_at": "2026-02-09T10:00:00Z"
   },
   {
     "id": "f991bd75-b138-1c10-2c20-059af091002d",
@@ -2070,7 +2070,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-21T10:00:00Z"
+    "created_at": "2026-02-09T16:00:00Z"
   },
   {
     "id": "b2cb30dd-05dd-d5b1-afa0-aa172529b52a",
@@ -2092,7 +2092,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-21T16:00:00Z"
+    "created_at": "2026-02-09T22:00:00Z"
   },
   {
     "id": "ee61a9d0-4d66-e69b-ec0d-cb89d170146d",
@@ -2114,7 +2114,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-21T22:00:00Z"
+    "created_at": "2026-02-10T04:00:00Z"
   },
   {
     "id": "c556b27f-dd00-5a41-4048-d426d9cdc9e4",
@@ -2136,7 +2136,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-22T04:00:00Z"
+    "created_at": "2026-02-10T10:00:00Z"
   },
   {
     "id": "45ae582a-6651-96a3-1715-d8ab661d81d7",
@@ -2158,7 +2158,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-22T10:00:00Z"
+    "created_at": "2026-02-10T16:00:00Z"
   },
   {
     "id": "444752dc-d417-79c0-8028-005db1c20587",
@@ -2180,7 +2180,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-22T16:00:00Z"
+    "created_at": "2026-02-10T22:00:00Z"
   },
   {
     "id": "bb7919f7-a023-2f9c-f941-7941e13e4005",
@@ -2202,7 +2202,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-22T22:00:00Z"
+    "created_at": "2026-02-11T04:00:00Z"
   },
   {
     "id": "e732301d-7269-6463-e764-f7115ba5d05d",
@@ -2224,7 +2224,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-23T04:00:00Z"
+    "created_at": "2026-02-11T10:00:00Z"
   },
   {
     "id": "02ba0b0d-2f45-8b3b-179e-719c51090cda",
@@ -2246,7 +2246,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-23T10:00:00Z"
+    "created_at": "2026-02-11T16:00:00Z"
   },
   {
     "id": "4d6ea9cc-b0b9-6c35-b47f-64487d072e0c",
@@ -2268,7 +2268,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-23T16:00:00Z"
+    "created_at": "2026-02-11T22:00:00Z"
   },
   {
     "id": "1263d344-6653-4199-6c4a-3d801d7af21e",
@@ -2290,7 +2290,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-23T22:00:00Z"
+    "created_at": "2026-02-12T04:00:00Z"
   },
   {
     "id": "e395e46b-b5e0-c131-c112-3f4df6d94b30",
@@ -2312,7 +2312,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-24T04:00:00Z"
+    "created_at": "2026-02-12T10:00:00Z"
   },
   {
     "id": "751d7850-9a47-04dd-99bf-2a8dd99895c1",
@@ -2334,7 +2334,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-24T10:00:00Z"
+    "created_at": "2026-02-12T16:00:00Z"
   },
   {
     "id": "89aef57e-d271-92a7-a05b-5d87a21e3214",
@@ -2356,7 +2356,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-24T16:00:00Z"
+    "created_at": "2026-02-12T22:00:00Z"
   },
   {
     "id": "55185bea-1c2e-42cb-ceb2-f2f2c6238e1d",
@@ -2378,7 +2378,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-24T22:00:00Z"
+    "created_at": "2026-02-13T04:00:00Z"
   },
   {
     "id": "a3598b66-cc77-774b-e94e-d85e2f193d99",
@@ -2400,7 +2400,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-25T04:00:00Z"
+    "created_at": "2026-02-13T10:00:00Z"
   },
   {
     "id": "a8d3f7ad-12f8-7731-1537-7d00b1d0158b",
@@ -2422,7 +2422,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-25T10:00:00Z"
+    "created_at": "2026-02-13T16:00:00Z"
   },
   {
     "id": "e522c76c-4ea3-5793-058c-b4421673b8e9",
@@ -2444,7 +2444,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-25T16:00:00Z"
+    "created_at": "2026-02-13T22:00:00Z"
   },
   {
     "id": "d9b5359e-b43a-00ca-eaf7-319819aaa4e9",
@@ -2466,7 +2466,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-25T22:00:00Z"
+    "created_at": "2026-02-14T04:00:00Z"
   },
   {
     "id": "0af8cfb1-d81d-4e0d-28f3-995f26cc856b",
@@ -2488,7 +2488,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-26T04:00:00Z"
+    "created_at": "2026-02-14T10:00:00Z"
   },
   {
     "id": "70a2623c-97d8-8344-c9fb-345258e1230b",
@@ -2510,7 +2510,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-26T10:00:00Z"
+    "created_at": "2026-02-14T16:00:00Z"
   },
   {
     "id": "e2ef7016-0723-c7ed-d7ff-db3f1b471fda",
@@ -2532,7 +2532,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-26T16:00:00Z"
+    "created_at": "2026-02-14T22:00:00Z"
   },
   {
     "id": "6df32e27-ec85-1e2a-1f8c-de6c6cfcb85b",
@@ -2554,7 +2554,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-26T22:00:00Z"
+    "created_at": "2026-02-15T04:00:00Z"
   },
   {
     "id": "d4bda171-d58c-3b94-e6a2-7ff1466bbef6",
@@ -2576,7 +2576,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-27T04:00:00Z"
+    "created_at": "2026-02-15T10:00:00Z"
   },
   {
     "id": "e6c8227d-4bb0-4d4d-5c0e-46f711b911a9",
@@ -2598,7 +2598,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-27T10:00:00Z"
+    "created_at": "2026-02-15T16:00:00Z"
   },
   {
     "id": "eba40572-78d1-6a61-8a15-34605d135465",
@@ -2620,7 +2620,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-27T16:00:00Z"
+    "created_at": "2026-02-15T22:00:00Z"
   },
   {
     "id": "6507e033-acf7-d176-6561-5948389f3ae9",
@@ -2642,7 +2642,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-27T22:00:00Z"
+    "created_at": "2026-02-16T04:00:00Z"
   },
   {
     "id": "a8279e1b-d8a2-671b-66b5-ba235b24bd73",
@@ -2664,7 +2664,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-28T04:00:00Z"
+    "created_at": "2026-02-16T10:00:00Z"
   },
   {
     "id": "cd390f47-1642-4689-613d-7b3e87aaa08e",
@@ -2686,7 +2686,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-28T10:00:00Z"
+    "created_at": "2026-02-16T16:00:00Z"
   },
   {
     "id": "364d24cf-f6fe-de66-87e2-996281dbe85a",
@@ -2708,7 +2708,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-28T16:00:00Z"
+    "created_at": "2026-02-16T22:00:00Z"
   },
   {
     "id": "b33411cc-b6c7-2f10-2968-41407c070b7f",
@@ -2730,7 +2730,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-28T22:00:00Z"
+    "created_at": "2026-02-17T04:00:00Z"
   },
   {
     "id": "d24b8fc7-0852-bfb6-0c96-da1c88aea62b",
@@ -2752,7 +2752,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-29T04:00:00Z"
+    "created_at": "2026-02-17T10:00:00Z"
   },
   {
     "id": "0a2e8a3b-2c81-7637-c305-5496479ec1ff",
@@ -2774,7 +2774,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-29T10:00:00Z"
+    "created_at": "2026-02-17T16:00:00Z"
   },
   {
     "id": "d9e65e41-773e-b862-a106-4a3ace9c34e0",
@@ -2796,7 +2796,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-29T16:00:00Z"
+    "created_at": "2026-02-17T22:00:00Z"
   },
   {
     "id": "8bc44bcf-b41b-b6a9-404b-8e842c9ef85a",
@@ -2818,7 +2818,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-29T22:00:00Z"
+    "created_at": "2026-02-18T04:00:00Z"
   },
   {
     "id": "53892f24-7c4f-16ac-c508-ec4c0f7ae580",
@@ -2840,7 +2840,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-30T04:00:00Z"
+    "created_at": "2026-02-18T10:00:00Z"
   },
   {
     "id": "b5863956-0b10-4569-0835-e2dc480489c0",
@@ -2862,7 +2862,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-30T10:00:00Z"
+    "created_at": "2026-02-18T16:00:00Z"
   },
   {
     "id": "139f2d48-47f6-49d3-0a48-8993d92938f2",
@@ -2884,7 +2884,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-30T16:00:00Z"
+    "created_at": "2026-02-18T22:00:00Z"
   },
   {
     "id": "b906b871-dff5-b8e2-bfe8-a648eaa4679a",
@@ -2906,7 +2906,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-30T22:00:00Z"
+    "created_at": "2026-02-19T04:00:00Z"
   },
   {
     "id": "33d61e9d-8236-8b75-c420-55df50b4506b",
@@ -2928,7 +2928,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-31T04:00:00Z"
+    "created_at": "2026-02-19T10:00:00Z"
   },
   {
     "id": "ee12c909-ec5c-4e66-e06f-fd262fa5d644",
@@ -2950,7 +2950,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-31T10:00:00Z"
+    "created_at": "2026-02-19T16:00:00Z"
   },
   {
     "id": "cd9fe841-d2e3-a041-53a0-3f824430d629",
@@ -2972,7 +2972,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-31T16:00:00Z"
+    "created_at": "2026-02-19T22:00:00Z"
   },
   {
     "id": "a070867f-f52e-8465-ecda-38e75109421f",
@@ -2994,7 +2994,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-31T22:00:00Z"
+    "created_at": "2026-02-20T04:00:00Z"
   },
   {
     "id": "6c328c30-4eb7-e2a4-19bb-4d71c4eb05c6",
@@ -3016,7 +3016,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-01T04:00:00Z"
+    "created_at": "2026-02-20T10:00:00Z"
   },
   {
     "id": "8d2a9602-fc17-5530-78ec-60ea66b4a5ed",
@@ -3038,7 +3038,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-01T10:00:00Z"
+    "created_at": "2026-02-20T16:00:00Z"
   },
   {
     "id": "4c8ee2bc-f67e-9014-eaf7-8eb46b219cc0",
@@ -3060,7 +3060,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-01T16:00:00Z"
+    "created_at": "2026-02-20T22:00:00Z"
   },
   {
     "id": "a9f3b53f-e3ce-1c11-c331-8b370c5adfcc",
@@ -3082,7 +3082,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-01T22:00:00Z"
+    "created_at": "2026-02-21T04:00:00Z"
   },
   {
     "id": "6f202626-8af6-3dd6-4ef8-5808037dab68",
@@ -3104,7 +3104,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-02T04:00:00Z"
+    "created_at": "2026-02-21T10:00:00Z"
   },
   {
     "id": "7725452a-026d-fd4d-4186-217d7e975bea",
@@ -3126,7 +3126,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-02T10:00:00Z"
+    "created_at": "2026-02-21T16:00:00Z"
   },
   {
     "id": "3ed3fe3c-26a4-740a-5f6e-3ce70ac69836",
@@ -3148,7 +3148,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-02T16:00:00Z"
+    "created_at": "2026-02-21T22:00:00Z"
   },
   {
     "id": "a096694b-928c-84b7-0098-665f47d8fa80",
@@ -3170,7 +3170,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-02T22:00:00Z"
+    "created_at": "2026-02-22T04:00:00Z"
   },
   {
     "id": "388bee0f-1df7-cf9b-3af6-f15f1cabf1da",
@@ -3192,7 +3192,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-03T04:00:00Z"
+    "created_at": "2026-02-22T10:00:00Z"
   },
   {
     "id": "956a045e-e257-8802-b69a-b901f6de0607",
@@ -3214,7 +3214,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-03T10:00:00Z"
+    "created_at": "2026-02-22T16:00:00Z"
   },
   {
     "id": "79b8d781-5cd6-01e3-e40d-bd77c7fd8b36",
@@ -3236,7 +3236,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-03T16:00:00Z"
+    "created_at": "2026-02-22T22:00:00Z"
   },
   {
     "id": "1bf9ff47-540e-8753-3b06-be344348c5a5",
@@ -3258,7 +3258,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-03T22:00:00Z"
+    "created_at": "2026-02-23T04:00:00Z"
   },
   {
     "id": "e16aed8d-d27b-93b1-d68c-b3c4c4b743b1",
@@ -3280,7 +3280,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-04T04:00:00Z"
+    "created_at": "2026-02-23T10:00:00Z"
   },
   {
     "id": "01a88923-7c7b-e5fa-6c7b-4f5b42cb0463",
@@ -3302,7 +3302,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-04T10:00:00Z"
+    "created_at": "2026-02-23T16:00:00Z"
   },
   {
     "id": "1de6fb7c-ae50-a515-7bc6-5448fc9c32ea",
@@ -3324,7 +3324,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-04T16:00:00Z"
+    "created_at": "2026-02-23T22:00:00Z"
   },
   {
     "id": "e311d527-f381-f01a-87e8-53e831820c4d",
@@ -3346,7 +3346,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-04T22:00:00Z"
+    "created_at": "2026-02-24T04:00:00Z"
   },
   {
     "id": "ece3f42b-ec1b-78eb-3a85-d75adb8461d1",
@@ -3368,7 +3368,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-05T04:00:00Z"
+    "created_at": "2026-02-24T10:00:00Z"
   },
   {
     "id": "a03174c2-c44f-b924-fa18-af61347263bb",
@@ -3390,7 +3390,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-05T10:00:00Z"
+    "created_at": "2026-02-24T16:00:00Z"
   },
   {
     "id": "3be6243c-b818-2130-fa74-d291d3d3e3a9",
@@ -3412,7 +3412,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-05T16:00:00Z"
+    "created_at": "2026-02-24T22:00:00Z"
   },
   {
     "id": "27e27772-4612-5e68-11c8-6e4ec06597fb",
@@ -3434,7 +3434,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-05T22:00:00Z"
+    "created_at": "2026-02-25T04:00:00Z"
   },
   {
     "id": "ac0dfb56-f817-55d2-6370-3ea68163ffe0",
@@ -3456,7 +3456,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-06T04:00:00Z"
+    "created_at": "2026-02-25T10:00:00Z"
   },
   {
     "id": "1a2c5ebc-eb48-c6a9-f294-d1d271f9edca",
@@ -3478,7 +3478,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-06T10:00:00Z"
+    "created_at": "2026-02-25T16:00:00Z"
   },
   {
     "id": "7cad6d41-8b4b-d3bb-084f-4e1a4033074a",
@@ -3500,7 +3500,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-06T16:00:00Z"
+    "created_at": "2026-02-25T22:00:00Z"
   },
   {
     "id": "855ba5a1-f528-1f2c-b9e0-72cb78c3c3bf",
@@ -3522,7 +3522,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-06T22:00:00Z"
+    "created_at": "2026-02-26T04:00:00Z"
   },
   {
     "id": "9cb7958e-d7dc-961c-5080-43d9ae772c58",
@@ -3544,7 +3544,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-07T04:00:00Z"
+    "created_at": "2026-02-26T10:00:00Z"
   },
   {
     "id": "81dc7236-be6d-d6c7-394a-c6ef487e0a25",
@@ -3566,7 +3566,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-07T10:00:00Z"
+    "created_at": "2026-02-26T16:00:00Z"
   },
   {
     "id": "06e5f9bd-627d-2a32-7455-14a44a09e299",
@@ -3588,7 +3588,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-07T16:00:00Z"
+    "created_at": "2026-02-26T22:00:00Z"
   },
   {
     "id": "db74d1fc-3585-2371-b354-8307d5a898d7",
@@ -3610,7 +3610,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-07T22:00:00Z"
+    "created_at": "2026-02-27T04:00:00Z"
   },
   {
     "id": "54c16ae6-9532-d88c-f8ef-abe8671e0b86",
@@ -3632,7 +3632,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-08T04:00:00Z"
+    "created_at": "2026-02-27T10:00:00Z"
   },
   {
     "id": "2c1cb9ab-1d05-e0f8-9900-d467ec4b686a",
@@ -3654,7 +3654,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-08T10:00:00Z"
+    "created_at": "2026-02-27T16:00:00Z"
   },
   {
     "id": "a0b35647-139b-a12c-22c1-81b2f8e28c2d",
@@ -3676,7 +3676,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-08T16:00:00Z"
+    "created_at": "2026-02-27T22:00:00Z"
   },
   {
     "id": "11026d4d-5538-40d6-deb1-ed54aa49f6b7",
@@ -3698,7 +3698,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-08T22:00:00Z"
+    "created_at": "2026-02-28T04:00:00Z"
   },
   {
     "id": "b0da51bc-3a12-8802-2be3-25400ca118f4",
@@ -3720,7 +3720,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-09T04:00:00Z"
+    "created_at": "2026-02-28T10:00:00Z"
   },
   {
     "id": "55d0e574-7c0a-4d18-f373-00740cb1d961",
@@ -3742,7 +3742,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-09T10:00:00Z"
+    "created_at": "2026-02-28T16:00:00Z"
   },
   {
     "id": "c78c7cbf-b0dd-489c-dc8d-d83815709fb4",
@@ -3764,7 +3764,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-09T16:00:00Z"
+    "created_at": "2026-02-28T22:00:00Z"
   },
   {
     "id": "35484f17-6f60-ca92-56bc-90212c5329a3",
@@ -3786,7 +3786,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-09T22:00:00Z"
+    "created_at": "2026-03-01T04:00:00Z"
   },
   {
     "id": "65b846ae-0d27-fd48-3fcd-97c3c954f3ad",
@@ -3808,7 +3808,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-10T04:00:00Z"
+    "created_at": "2026-03-01T10:00:00Z"
   },
   {
     "id": "7e9d9c93-7741-5d2b-da74-0526b9f5c1cc",
@@ -3830,7 +3830,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-10T10:00:00Z"
+    "created_at": "2026-03-01T16:00:00Z"
   },
   {
     "id": "232f86c8-d45a-0e93-3cb9-5977983d1cbe",
@@ -3852,7 +3852,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-10T16:00:00Z"
+    "created_at": "2026-03-01T22:00:00Z"
   },
   {
     "id": "52547383-27cc-7ed8-f077-d59ecd78c8ca",
@@ -3874,7 +3874,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-10T22:00:00Z"
+    "created_at": "2026-03-02T04:00:00Z"
   },
   {
     "id": "712213e4-8a1f-f13b-6f36-dca848c61a69",
@@ -3896,7 +3896,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-11T04:00:00Z"
+    "created_at": "2026-03-02T10:00:00Z"
   },
   {
     "id": "8fff8a11-f71f-62c0-b93f-3215016c3920",
@@ -3918,7 +3918,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-11T10:00:00Z"
+    "created_at": "2026-03-02T16:00:00Z"
   },
   {
     "id": "687b8170-f60e-cde9-e5c9-85c50fa1a1db",
@@ -3940,7 +3940,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-11T16:00:00Z"
+    "created_at": "2026-03-02T22:00:00Z"
   },
   {
     "id": "4627d467-aa83-99cc-8840-ca1bb52798ad",
@@ -3962,7 +3962,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-11T22:00:00Z"
+    "created_at": "2026-03-03T04:00:00Z"
   },
   {
     "id": "18cb06cd-da3c-735d-f411-188be265b252",
@@ -3984,7 +3984,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-12T04:00:00Z"
+    "created_at": "2026-03-03T10:00:00Z"
   },
   {
     "id": "d27f7fb9-ecf1-bc02-d9df-2ba3dd3a85a9",
@@ -4006,7 +4006,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-12T10:00:00Z"
+    "created_at": "2026-03-03T16:00:00Z"
   },
   {
     "id": "77389b19-76b0-4653-19f1-1eff5c777fc7",
@@ -4028,7 +4028,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-12T16:00:00Z"
+    "created_at": "2026-03-03T22:00:00Z"
   },
   {
     "id": "d9694f2b-7117-4c4f-c7ca-314b817ff9cc",
@@ -4050,7 +4050,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-12T22:00:00Z"
+    "created_at": "2026-03-04T04:00:00Z"
   },
   {
     "id": "0f927002-bb05-6706-26f1-b592f40cc474",
@@ -4072,7 +4072,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-13T04:00:00Z"
+    "created_at": "2026-03-04T10:00:00Z"
   },
   {
     "id": "a5eba1dc-fe1a-dab2-04a7-4beabfbfb1e0",
@@ -4094,7 +4094,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-13T10:00:00Z"
+    "created_at": "2026-03-04T16:00:00Z"
   },
   {
     "id": "b2a91b08-8ad7-1361-15f1-6c5c9cb7a4a1",
@@ -4116,7 +4116,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-13T16:00:00Z"
+    "created_at": "2026-03-04T22:00:00Z"
   },
   {
     "id": "da6eab2f-57ab-6413-aea1-a21762aa81b5",
@@ -4138,7 +4138,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-13T22:00:00Z"
+    "created_at": "2026-03-05T04:00:00Z"
   },
   {
     "id": "3fbb947c-35d5-6509-66e6-afc990e0ae99",
@@ -4160,7 +4160,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-14T04:00:00Z"
+    "created_at": "2026-03-05T10:00:00Z"
   },
   {
     "id": "e1211995-54dd-2c68-a796-31da82931ffd",
@@ -4182,7 +4182,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-14T10:00:00Z"
+    "created_at": "2026-03-05T16:00:00Z"
   },
   {
     "id": "d71b6fbd-ff31-1df9-fe43-61b64fb0d8a0",
@@ -4204,7 +4204,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-14T16:00:00Z"
+    "created_at": "2026-03-05T22:00:00Z"
   },
   {
     "id": "2ca0f9f5-8459-4aea-8019-f7e06047f018",
@@ -4226,7 +4226,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-14T22:00:00Z"
+    "created_at": "2026-03-06T04:00:00Z"
   },
   {
     "id": "62e288be-0262-37a5-bee4-60c7af72e9ba",
@@ -4248,7 +4248,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-15T04:00:00Z"
+    "created_at": "2026-03-06T10:00:00Z"
   },
   {
     "id": "ae3af167-ad21-6b1c-057a-5dd5d226634d",
@@ -4270,7 +4270,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-15T10:00:00Z"
+    "created_at": "2026-03-06T16:00:00Z"
   },
   {
     "id": "1c4888cc-0731-ac87-62bc-c9b48252c881",
@@ -4292,7 +4292,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-15T16:00:00Z"
+    "created_at": "2026-03-06T22:00:00Z"
   },
   {
     "id": "c1b20266-2891-b1d1-5bb2-fc5b313be422",
@@ -4314,7 +4314,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-15T22:00:00Z"
+    "created_at": "2026-03-07T04:00:00Z"
   },
   {
     "id": "40e5f5ea-df60-8aa9-a860-bfae1ec3fb62",
@@ -4336,7 +4336,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-16T04:00:00Z"
+    "created_at": "2026-03-07T10:00:00Z"
   },
   {
     "id": "5617c242-38df-25e2-42dd-ad195aa8a95a",
@@ -4358,7 +4358,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-16T10:00:00Z"
+    "created_at": "2026-03-07T16:00:00Z"
   },
   {
     "id": "a66e663d-3c4b-bbb2-1c19-e138d1c3e04f",
@@ -4380,7 +4380,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-16T16:00:00Z"
+    "created_at": "2026-03-07T22:00:00Z"
   },
   {
     "id": "67df1c4f-a31f-54f1-aab9-73097ced9abf",
@@ -4402,7 +4402,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-16T22:00:00Z"
+    "created_at": "2026-03-08T04:00:00Z"
   },
   {
     "id": "3c485399-bc2e-cd46-0b11-0ee390efd562",
@@ -4424,7 +4424,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-17T04:00:00Z"
+    "created_at": "2026-03-08T10:00:00Z"
   },
   {
     "id": "ecb2b084-2cd8-a8a2-5462-5c10df915cda",
@@ -4446,7 +4446,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-17T10:00:00Z"
+    "created_at": "2026-03-08T16:00:00Z"
   },
   {
     "id": "b9d0c5c4-c711-a8ea-1c71-eff344077396",
@@ -4468,7 +4468,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-17T16:00:00Z"
+    "created_at": "2026-03-08T22:00:00Z"
   },
   {
     "id": "07275316-095a-58d9-34ba-ec70d15271a7",
@@ -4490,7 +4490,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-17T22:00:00Z"
+    "created_at": "2026-03-09T04:00:00Z"
   },
   {
     "id": "63ca8220-7534-3e9e-1a77-c126d3e23d15",
@@ -4512,7 +4512,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-18T04:00:00Z"
+    "created_at": "2026-03-09T10:00:00Z"
   },
   {
     "id": "f8b3c157-1fd9-8070-bdce-5923002565d3",
@@ -4534,7 +4534,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-18T10:00:00Z"
+    "created_at": "2026-03-09T16:00:00Z"
   },
   {
     "id": "a17e2016-5901-6d8e-8410-f651dff69de5",
@@ -4556,7 +4556,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-18T16:00:00Z"
+    "created_at": "2026-03-09T22:00:00Z"
   },
   {
     "id": "4e8d9782-4de3-8402-5fb9-a1f3988a876c",
@@ -4578,7 +4578,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-18T22:00:00Z"
+    "created_at": "2026-03-10T04:00:00Z"
   },
   {
     "id": "34f4de1d-07df-938e-fca3-982b8612899c",
@@ -4600,7 +4600,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-19T04:00:00Z"
+    "created_at": "2026-03-10T10:00:00Z"
   },
   {
     "id": "1c0f37e4-6a58-641d-afcd-f01180213f4b",
@@ -4622,7 +4622,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-19T10:00:00Z"
+    "created_at": "2026-03-10T16:00:00Z"
   },
   {
     "id": "b97ad226-5354-1a94-8352-65476b07bf85",
@@ -4644,7 +4644,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-19T16:00:00Z"
+    "created_at": "2026-03-10T22:00:00Z"
   },
   {
     "id": "1c08c2f3-24ce-1c2a-85c1-82a36624430d",
@@ -4666,7 +4666,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-19T22:00:00Z"
+    "created_at": "2026-03-11T04:00:00Z"
   },
   {
     "id": "12b97dc0-0e7a-ac99-c510-86b930cd5867",
@@ -4688,7 +4688,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-20T04:00:00Z"
+    "created_at": "2026-03-11T10:00:00Z"
   },
   {
     "id": "3f1f3f9a-6754-7362-3777-e8be6a297614",
@@ -4710,7 +4710,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-20T10:00:00Z"
+    "created_at": "2026-03-11T16:00:00Z"
   },
   {
     "id": "b245f8ef-d3bc-bfda-92e7-2562999e5da7",
@@ -4732,7 +4732,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-20T16:00:00Z"
+    "created_at": "2026-03-11T22:00:00Z"
   },
   {
     "id": "4957c8d9-1e33-c646-ea35-14f1d51748c8",
@@ -4754,7 +4754,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-20T22:00:00Z"
+    "created_at": "2026-03-12T04:00:00Z"
   },
   {
     "id": "26f6c741-5891-2611-2e74-cf5b875f5a40",
@@ -4776,7 +4776,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-21T04:00:00Z"
+    "created_at": "2026-03-12T10:00:00Z"
   },
   {
     "id": "4184c552-ad7d-0671-45ac-626012dbbb18",
@@ -4798,7 +4798,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-21T10:00:00Z"
+    "created_at": "2026-03-12T16:00:00Z"
   },
   {
     "id": "1e348663-6558-a8fb-fa91-2974ee0c29c5",
@@ -4820,7 +4820,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-21T16:00:00Z"
+    "created_at": "2026-03-12T22:00:00Z"
   },
   {
     "id": "e692d78f-6b51-8924-228b-13384064c10c",
@@ -4842,7 +4842,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-21T22:00:00Z"
+    "created_at": "2026-03-13T04:00:00Z"
   },
   {
     "id": "e10890c9-39c6-bd1b-feda-10e2048bcc8d",
@@ -4864,7 +4864,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-22T04:00:00Z"
+    "created_at": "2026-03-13T10:00:00Z"
   },
   {
     "id": "12e61e0c-bd7b-4ba0-9fa9-40b23ed5ec00",
@@ -4886,7 +4886,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-22T10:00:00Z"
+    "created_at": "2026-03-13T16:00:00Z"
   },
   {
     "id": "c80f487f-1d12-e0b0-3fce-383e2eb6edde",
@@ -4908,7 +4908,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-22T16:00:00Z"
+    "created_at": "2026-03-13T22:00:00Z"
   },
   {
     "id": "7a3cbeec-0318-dc94-f8fb-2a0478f41357",
@@ -4930,7 +4930,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-22T22:00:00Z"
+    "created_at": "2026-03-14T04:00:00Z"
   },
   {
     "id": "f00420c5-cf42-0142-b202-df4f4ac9a7b8",
@@ -4952,7 +4952,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-23T04:00:00Z"
+    "created_at": "2026-03-14T10:00:00Z"
   },
   {
     "id": "5b1f6c48-3030-da41-3387-79289e41d23b",
@@ -4974,7 +4974,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-23T10:00:00Z"
+    "created_at": "2026-03-14T16:00:00Z"
   },
   {
     "id": "9b2f3811-f26a-683e-5be9-78af4d0a1285",
@@ -4996,7 +4996,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-23T16:00:00Z"
+    "created_at": "2026-03-14T22:00:00Z"
   },
   {
     "id": "1a901ceb-6aab-8b44-bd41-f26c9b0071b1",
@@ -5018,7 +5018,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-23T22:00:00Z"
+    "created_at": "2026-03-15T04:00:00Z"
   },
   {
     "id": "46a8892f-fe4b-578f-fc8f-34db7c89fc88",
@@ -5040,7 +5040,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-24T04:00:00Z"
+    "created_at": "2026-03-15T10:00:00Z"
   },
   {
     "id": "8c744c16-8748-da70-8895-90a5f7a0716b",
@@ -5062,7 +5062,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-24T10:00:00Z"
+    "created_at": "2026-03-15T16:00:00Z"
   },
   {
     "id": "727b6344-3f49-7a75-9fa1-370d765bea94",
@@ -5084,7 +5084,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-24T16:00:00Z"
+    "created_at": "2026-03-15T22:00:00Z"
   },
   {
     "id": "3fa283b1-5523-9d8d-0a10-1a72a16cdb10",
@@ -5106,7 +5106,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-24T22:00:00Z"
+    "created_at": "2026-03-16T04:00:00Z"
   },
   {
     "id": "c29f8ef9-9e46-5bb9-eb43-8ba3a2171d44",
@@ -5128,7 +5128,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-25T04:00:00Z"
+    "created_at": "2026-03-16T10:00:00Z"
   },
   {
     "id": "3b972732-eb71-1127-d20b-cd15bdfdbaf6",
@@ -5150,7 +5150,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-25T10:00:00Z"
+    "created_at": "2026-03-16T16:00:00Z"
   },
   {
     "id": "1f460fa2-f098-b5ee-26f0-2325eed4dd3f",
@@ -5172,7 +5172,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-25T16:00:00Z"
+    "created_at": "2026-03-16T22:00:00Z"
   },
   {
     "id": "2ae19c4e-f81c-0eac-b77d-8cd01ee16337",
@@ -5194,7 +5194,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-25T22:00:00Z"
+    "created_at": "2026-03-17T04:00:00Z"
   },
   {
     "id": "bab068a4-52ff-f072-16f2-7d663b77b38d",
@@ -5216,7 +5216,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-26T04:00:00Z"
+    "created_at": "2026-03-17T10:00:00Z"
   },
   {
     "id": "b4ded5d8-d796-658f-ad91-b8fce255383a",
@@ -5238,7 +5238,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-26T10:00:00Z"
+    "created_at": "2026-03-17T16:00:00Z"
   },
   {
     "id": "76c780d1-701d-cddb-b425-793e4201e9fb",
@@ -5260,7 +5260,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-26T16:00:00Z"
+    "created_at": "2026-03-17T22:00:00Z"
   },
   {
     "id": "365494ec-f0cf-e36a-49f9-d32c6cd53a44",
@@ -5282,7 +5282,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-26T22:00:00Z"
+    "created_at": "2026-03-18T04:00:00Z"
   },
   {
     "id": "bf4ead88-d6ea-85e1-ff8d-3cbcd39e08e8",
@@ -5304,7 +5304,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-27T04:00:00Z"
+    "created_at": "2026-03-18T10:00:00Z"
   },
   {
     "id": "6656d10d-3a3f-630b-4205-0cf20a7dd037",
@@ -5326,7 +5326,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-27T10:00:00Z"
+    "created_at": "2026-03-18T16:00:00Z"
   },
   {
     "id": "ef57f42e-117b-bd41-cd7a-f4055b82d47e",
@@ -5348,7 +5348,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-27T16:00:00Z"
+    "created_at": "2026-03-18T22:00:00Z"
   },
   {
     "id": "e57cab2c-bcab-9319-f573-83e312372c32",
@@ -5370,7 +5370,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-27T22:00:00Z"
+    "created_at": "2026-03-19T04:00:00Z"
   },
   {
     "id": "b09e9f10-69c5-6df2-e0ac-b09f32e91402",
@@ -5392,7 +5392,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-28T04:00:00Z"
+    "created_at": "2026-03-19T10:00:00Z"
   },
   {
     "id": "74ffea22-0894-c33d-fd76-d510ba69bb14",
@@ -5414,7 +5414,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-28T10:00:00Z"
+    "created_at": "2026-03-19T16:00:00Z"
   },
   {
     "id": "fda1406a-720a-7390-d565-0319b61fc8f5",
@@ -5436,7 +5436,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-28T16:00:00Z"
+    "created_at": "2026-03-19T22:00:00Z"
   },
   {
     "id": "15f0b95c-4d14-6b65-51e5-2a23dd145f21",
@@ -5458,7 +5458,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-28T22:00:00Z"
+    "created_at": "2026-03-20T04:00:00Z"
   },
   {
     "id": "5b6b9b1a-bbcf-23ae-4399-401b658cc07f",
@@ -5480,7 +5480,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-29T04:00:00Z"
+    "created_at": "2026-03-20T10:00:00Z"
   },
   {
     "id": "293939f9-5562-e290-28e6-05fae92aa5a3",
@@ -5502,7 +5502,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-29T10:00:00Z"
+    "created_at": "2026-03-20T16:00:00Z"
   },
   {
     "id": "4649d8bc-b785-7c97-cfc9-5b088ed5be8b",
@@ -5524,7 +5524,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-29T16:00:00Z"
+    "created_at": "2026-03-20T22:00:00Z"
   },
   {
     "id": "54613454-d87e-0bff-ef25-b8650076d64a",
@@ -5546,7 +5546,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-29T22:00:00Z"
+    "created_at": "2026-03-21T04:00:00Z"
   },
   {
     "id": "8b6e06a0-b978-1da7-3f37-67ee9a07c74c",
@@ -5568,7 +5568,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-30T04:00:00Z"
+    "created_at": "2026-03-21T10:00:00Z"
   },
   {
     "id": "ef2b5848-acd3-8e76-6716-66b4de1f2f2f",
@@ -5590,7 +5590,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-30T10:00:00Z"
+    "created_at": "2026-03-21T16:00:00Z"
   },
   {
     "id": "ef66b4c0-feb2-a261-e7d7-ed697cbad4d3",
@@ -5612,7 +5612,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-30T16:00:00Z"
+    "created_at": "2026-03-21T22:00:00Z"
   },
   {
     "id": "60b08457-1867-0dbe-c0af-2f417a038609",
@@ -5634,7 +5634,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-30T22:00:00Z"
+    "created_at": "2026-03-22T04:00:00Z"
   },
   {
     "id": "3d8f8f8c-e40a-bad2-d684-453d0d95b23f",
@@ -5656,7 +5656,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-01T04:00:00Z"
+    "created_at": "2026-03-22T10:00:00Z"
   },
   {
     "id": "00742004-5ca9-86cd-fdcc-91c1f9ac221e",
@@ -5678,7 +5678,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-01T10:00:00Z"
+    "created_at": "2026-03-22T16:00:00Z"
   },
   {
     "id": "aebc9ce6-afba-d8db-ec9b-2325cb830b34",
@@ -5700,7 +5700,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-01T16:00:00Z"
+    "created_at": "2026-03-22T22:00:00Z"
   },
   {
     "id": "7cf95906-e347-009a-789b-4aa4c700ff7a",
@@ -5722,7 +5722,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-01T22:00:00Z"
+    "created_at": "2026-03-23T04:00:00Z"
   },
   {
     "id": "658d2fa2-d451-6b73-b4dc-2727a9acddf1",
@@ -5744,7 +5744,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-02T04:00:00Z"
+    "created_at": "2026-03-23T10:00:00Z"
   },
   {
     "id": "2fe106d9-529f-65bf-f27c-9c9e69ef8212",
@@ -5766,7 +5766,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-02T10:00:00Z"
+    "created_at": "2026-03-23T16:00:00Z"
   },
   {
     "id": "1a8ec264-51bd-693d-0fd7-23e45a62133c",
@@ -5788,7 +5788,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-02T16:00:00Z"
+    "created_at": "2026-03-23T22:00:00Z"
   },
   {
     "id": "a6c4ab72-a796-2b0c-dcd0-7368039e2426",
@@ -5810,7 +5810,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-02T22:00:00Z"
+    "created_at": "2026-03-24T04:00:00Z"
   },
   {
     "id": "45e28232-141a-ddf7-298e-986405bb4eb5",
@@ -5832,7 +5832,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-03T04:00:00Z"
+    "created_at": "2026-03-24T10:00:00Z"
   },
   {
     "id": "ff398434-a199-8edc-7d15-461e23b747aa",
@@ -5854,7 +5854,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-03T10:00:00Z"
+    "created_at": "2026-03-24T16:00:00Z"
   },
   {
     "id": "b455db7e-d635-4013-03cd-8becc449a8f3",
@@ -5876,7 +5876,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-03T16:00:00Z"
+    "created_at": "2026-03-24T22:00:00Z"
   },
   {
     "id": "d8d9c1f3-bee1-5585-5723-25919ecea2be",
@@ -5898,7 +5898,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-03T22:00:00Z"
+    "created_at": "2026-03-25T04:00:00Z"
   },
   {
     "id": "f6ce677a-82dd-d6df-ca2b-8843b0d2ca3e",
@@ -5920,7 +5920,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-04T04:00:00Z"
+    "created_at": "2026-03-25T10:00:00Z"
   },
   {
     "id": "1db1e356-5e68-2473-dc88-31b0defb261e",
@@ -5942,7 +5942,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-04T10:00:00Z"
+    "created_at": "2026-03-25T16:00:00Z"
   },
   {
     "id": "44d850c1-52bb-ea8a-3b56-5085eb07bff9",
@@ -5964,7 +5964,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-04T16:00:00Z"
+    "created_at": "2026-03-25T22:00:00Z"
   },
   {
     "id": "4fe4a305-6516-2a0d-662e-bd654457f8c5",
@@ -5986,7 +5986,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-04T22:00:00Z"
+    "created_at": "2026-03-26T04:00:00Z"
   },
   {
     "id": "2d6e71bf-faf7-44ef-56d9-2395ceb0e4bd",
@@ -6008,7 +6008,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-05T04:00:00Z"
+    "created_at": "2026-03-26T10:00:00Z"
   },
   {
     "id": "2ad082f6-9e65-efc2-ff18-3997dcada1e2",
@@ -6030,7 +6030,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-05T10:00:00Z"
+    "created_at": "2026-03-26T16:00:00Z"
   },
   {
     "id": "8491699c-8036-be33-1f92-117c474aff47",
@@ -6052,7 +6052,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-05T16:00:00Z"
+    "created_at": "2026-03-26T22:00:00Z"
   },
   {
     "id": "3545bdbf-57ac-8ada-dddb-ac617084ddba",
@@ -6074,7 +6074,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-05T22:00:00Z"
+    "created_at": "2026-03-27T04:00:00Z"
   },
   {
     "id": "748111ac-f3dc-793a-be72-9cc40ca8d504",
@@ -6096,7 +6096,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-06T04:00:00Z"
+    "created_at": "2026-03-27T10:00:00Z"
   },
   {
     "id": "32ef5fc2-0045-b932-60d6-103fbe8aaf27",
@@ -6118,7 +6118,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-06T10:00:00Z"
+    "created_at": "2026-03-27T16:00:00Z"
   },
   {
     "id": "ec5bf871-bb96-f37d-ad00-a66f604085e5",
@@ -6140,7 +6140,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-06T16:00:00Z"
+    "created_at": "2026-03-27T22:00:00Z"
   },
   {
     "id": "750f110e-f2fb-7d4b-3a84-f27cc1f99f40",
@@ -6162,7 +6162,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-06T22:00:00Z"
+    "created_at": "2026-03-28T04:00:00Z"
   },
   {
     "id": "5c7ce159-c1e7-7f50-d389-4172d08bbe8b",
@@ -6184,7 +6184,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-07T04:00:00Z"
+    "created_at": "2026-03-28T10:00:00Z"
   },
   {
     "id": "dacad82e-5f7a-d666-8e85-865ff1406a1a",
@@ -6206,7 +6206,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-07T10:00:00Z"
+    "created_at": "2026-03-28T16:00:00Z"
   },
   {
     "id": "e9548d0f-2f4a-c766-6b00-0099fac256c4",
@@ -6228,7 +6228,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-07T16:00:00Z"
+    "created_at": "2026-03-28T22:00:00Z"
   },
   {
     "id": "c51907fb-479c-da4b-88f8-5ac87ac5dc6c",
@@ -6250,7 +6250,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-07T22:00:00Z"
+    "created_at": "2026-03-29T04:00:00Z"
   },
   {
     "id": "d7eaebc5-6ddc-89fa-341a-21edd43e9c98",
@@ -6272,7 +6272,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-08T04:00:00Z"
+    "created_at": "2026-03-29T10:00:00Z"
   },
   {
     "id": "64847ef1-1833-b50e-1536-1cd8cd2abd3f",
@@ -6294,7 +6294,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-08T10:00:00Z"
+    "created_at": "2026-03-29T16:00:00Z"
   },
   {
     "id": "884aad7c-ec11-16f9-841d-cf813925e848",
@@ -6316,7 +6316,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-08T16:00:00Z"
+    "created_at": "2026-03-29T22:00:00Z"
   },
   {
     "id": "bbcb807c-8231-0c25-acc9-6cb92e89509e",
@@ -6338,7 +6338,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-08T22:00:00Z"
+    "created_at": "2026-03-30T04:00:00Z"
   },
   {
     "id": "70498ad4-8b1d-64b4-7858-44b7717072bb",
@@ -6360,7 +6360,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-09T04:00:00Z"
+    "created_at": "2026-03-30T10:00:00Z"
   },
   {
     "id": "f1584c67-c348-794d-f035-9511ec6ef38a",
@@ -6382,7 +6382,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-09T10:00:00Z"
+    "created_at": "2026-03-30T16:00:00Z"
   },
   {
     "id": "b46a46f5-8973-295a-ecf0-0969feff7d1a",
@@ -6404,7 +6404,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-09T16:00:00Z"
+    "created_at": "2026-03-30T22:00:00Z"
   },
   {
     "id": "f59462d2-d030-fabc-c940-380deeec3049",
@@ -6425,7 +6425,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-09T22:00:00Z"
+    "created_at": "2026-03-31T04:00:00Z"
   },
   {
     "id": "32b72be5-160c-631a-29f8-bbcac934f2f3",
@@ -6447,7 +6447,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-10T04:00:00Z"
+    "created_at": "2026-03-31T10:00:00Z"
   },
   {
     "id": "2090c771-afb8-d8be-f26c-32da4ea33e5a",
@@ -6469,7 +6469,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-10T10:00:00Z"
+    "created_at": "2026-03-31T16:00:00Z"
   },
   {
     "id": "55c97636-9025-c858-bcee-edaf052842aa",
@@ -6491,7 +6491,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-10T16:00:00Z"
+    "created_at": "2026-03-31T22:00:00Z"
   },
   {
     "id": "7c266c34-83e8-3c6d-85e6-49dbde68f68c",
@@ -6513,7 +6513,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-10T22:00:00Z"
+    "created_at": "2026-04-01T04:00:00Z"
   },
   {
     "id": "12048db1-218b-6ebd-533f-44d59d442bd0",
@@ -6535,7 +6535,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-11T04:00:00Z"
+    "created_at": "2026-04-01T10:00:00Z"
   },
   {
     "id": "7bcdfbc6-1f18-d991-05c9-16044cef9d5a",
@@ -6557,7 +6557,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-11T10:00:00Z"
+    "created_at": "2026-04-01T16:00:00Z"
   },
   {
     "id": "8d640d63-b083-9bba-d06e-5469cd061c37",
@@ -6579,7 +6579,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-11T16:00:00Z"
+    "created_at": "2026-04-01T22:00:00Z"
   },
   {
     "id": "d4078414-38e7-b481-5c6b-2462c59142ef",
@@ -6601,7 +6601,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-11T22:00:00Z"
+    "created_at": "2026-04-02T04:00:00Z"
   },
   {
     "id": "cc2b307c-aaf7-3aaa-9358-7a4b17a3cfca",
@@ -6623,7 +6623,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-12T04:00:00Z"
+    "created_at": "2026-04-02T10:00:00Z"
   },
   {
     "id": "c6e6d845-af27-210e-7308-d58d43dfc9be",
@@ -6645,7 +6645,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-12T10:00:00Z"
+    "created_at": "2026-04-02T16:00:00Z"
   },
   {
     "id": "d23a3939-9917-0fcf-0353-ae72668ddf65",
@@ -6667,7 +6667,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-12T16:00:00Z"
+    "created_at": "2026-04-02T22:00:00Z"
   },
   {
     "id": "47f4fbd1-6a8e-0138-4f80-ea30c135778a",
@@ -6689,7 +6689,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-12T22:00:00Z"
+    "created_at": "2026-04-03T04:00:00Z"
   },
   {
     "id": "845e19ce-d7c5-473c-11f3-9c6ee02e53b6",
@@ -6711,7 +6711,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-13T04:00:00Z"
+    "created_at": "2026-04-03T10:00:00Z"
   },
   {
     "id": "4d8eb7f6-5790-aca6-9cf3-6407b790eeba",
@@ -6733,7 +6733,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-13T10:00:00Z"
+    "created_at": "2026-04-03T16:00:00Z"
   },
   {
     "id": "e8570fa6-bbff-f7d6-6964-10486c830803",
@@ -6755,7 +6755,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-13T16:00:00Z"
+    "created_at": "2026-04-03T22:00:00Z"
   },
   {
     "id": "58aee71a-87e1-f045-8709-758c12035c51",
@@ -6777,7 +6777,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-13T22:00:00Z"
+    "created_at": "2026-04-04T04:00:00Z"
   },
   {
     "id": "80ec7edd-ae15-4c01-2c89-50237353512a",
@@ -6799,7 +6799,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-14T04:00:00Z"
+    "created_at": "2026-04-04T10:00:00Z"
   },
   {
     "id": "1c3e0b22-d70a-8d37-5fc0-08b4a2a028b6",
@@ -6821,7 +6821,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-14T10:00:00Z"
+    "created_at": "2026-04-04T16:00:00Z"
   },
   {
     "id": "06c8e16f-48a5-13fd-e3b5-b581926cb332",
@@ -6843,7 +6843,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-14T16:00:00Z"
+    "created_at": "2026-04-04T22:00:00Z"
   },
   {
     "id": "56d36177-6d44-2f87-3b44-e0cdded45830",
@@ -6865,7 +6865,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-14T22:00:00Z"
+    "created_at": "2026-04-05T04:00:00Z"
   },
   {
     "id": "9a46defb-c01c-116c-5843-90d7e4f6d87c",
@@ -6887,7 +6887,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-15T04:00:00Z"
+    "created_at": "2026-04-05T10:00:00Z"
   },
   {
     "id": "e61d303c-43bf-181e-0f27-239dfa70713b",
@@ -6909,7 +6909,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-15T10:00:00Z"
+    "created_at": "2026-04-05T16:00:00Z"
   },
   {
     "id": "c064c999-a6be-b6e5-cf14-e45bd79fdd0d",
@@ -6931,7 +6931,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-15T16:00:00Z"
+    "created_at": "2026-04-05T22:00:00Z"
   },
   {
     "id": "768406a0-87e6-4da9-3c63-359faca52759",
@@ -6953,7 +6953,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-15T22:00:00Z"
+    "created_at": "2026-04-06T04:00:00Z"
   },
   {
     "id": "69df3781-81a2-d98a-c2a7-976b1c823116",
@@ -6975,7 +6975,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-16T04:00:00Z"
+    "created_at": "2026-04-06T10:00:00Z"
   },
   {
     "id": "3622e4a2-d734-fc4a-8975-299fbf8d9399",
@@ -6997,7 +6997,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-16T10:00:00Z"
+    "created_at": "2026-04-06T16:00:00Z"
   },
   {
     "id": "987f2aad-f665-40a7-90bf-80d68bf0ffa3",
@@ -7019,7 +7019,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-16T16:00:00Z"
+    "created_at": "2026-04-06T22:00:00Z"
   },
   {
     "id": "dcc33dd5-a9ae-aa7c-ebca-b54cba8de0bb",
@@ -7041,7 +7041,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-16T22:00:00Z"
+    "created_at": "2026-04-07T04:00:00Z"
   },
   {
     "id": "a95710e3-4101-f631-89e1-0dfa065625c3",
@@ -7063,7 +7063,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-17T04:00:00Z"
+    "created_at": "2026-04-07T10:00:00Z"
   },
   {
     "id": "41b06ef2-a774-ba83-a319-d220d0cd4356",
@@ -7085,7 +7085,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-17T10:00:00Z"
+    "created_at": "2026-04-07T16:00:00Z"
   },
   {
     "id": "6ce6e4ae-6f68-acf8-75eb-7743c2a7d414",
@@ -7107,7 +7107,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-17T16:00:00Z"
+    "created_at": "2026-04-07T22:00:00Z"
   },
   {
     "id": "ae515cbb-0ab4-5365-a5b6-f747b460a7aa",
@@ -7129,7 +7129,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-17T22:00:00Z"
+    "created_at": "2026-04-08T04:00:00Z"
   },
   {
     "id": "d858bbb0-1dd7-dc40-06cb-d6a697975097",
@@ -7151,7 +7151,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-18T04:00:00Z"
+    "created_at": "2026-04-08T10:00:00Z"
   },
   {
     "id": "ad69061b-4ad7-0e7d-22ec-65368f779272",
@@ -7173,7 +7173,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-18T10:00:00Z"
+    "created_at": "2026-04-08T16:00:00Z"
   },
   {
     "id": "8d05263c-cf0e-58fd-1fbb-e03cd5c0644c",
@@ -7195,7 +7195,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-18T16:00:00Z"
+    "created_at": "2026-04-08T22:00:00Z"
   },
   {
     "id": "6c6e499e-049e-6081-a629-eeadf77637e8",
@@ -7217,7 +7217,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-18T22:00:00Z"
+    "created_at": "2026-04-09T04:00:00Z"
   },
   {
     "id": "60c732f5-8c71-4c36-0956-4d33ef2867c7",
@@ -7239,7 +7239,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-19T04:00:00Z"
+    "created_at": "2026-04-09T10:00:00Z"
   },
   {
     "id": "75044a79-0662-4105-6a4d-88b9af886a48",
@@ -7261,7 +7261,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-19T10:00:00Z"
+    "created_at": "2026-04-09T16:00:00Z"
   },
   {
     "id": "888bdce0-f6b6-fe58-b01e-3bff7e93b002",
@@ -7283,7 +7283,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-19T16:00:00Z"
+    "created_at": "2026-04-09T22:00:00Z"
   },
   {
     "id": "6a93a87b-f8e4-c992-6b5e-bf96538c8a85",
@@ -7305,7 +7305,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-19T22:00:00Z"
+    "created_at": "2026-04-10T04:00:00Z"
   },
   {
     "id": "60981243-3623-085a-514a-1d474d82113f",
@@ -7327,7 +7327,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-20T04:00:00Z"
+    "created_at": "2026-04-10T10:00:00Z"
   },
   {
     "id": "1d91096e-d8f2-2615-3089-ec3779a2449e",
@@ -7349,7 +7349,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-20T10:00:00Z"
+    "created_at": "2026-04-10T16:00:00Z"
   },
   {
     "id": "1893f962-6698-632a-7e22-9a04237cdd38",
@@ -7371,7 +7371,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-20T16:00:00Z"
+    "created_at": "2026-04-10T22:00:00Z"
   },
   {
     "id": "0ab14e32-cb2b-ca69-6834-1163b5b26f11",
@@ -7393,7 +7393,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-20T22:00:00Z"
+    "created_at": "2026-04-11T04:00:00Z"
   },
   {
     "id": "73104924-8d0c-71fc-b458-de07d64715c7",
@@ -7415,7 +7415,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-21T04:00:00Z"
+    "created_at": "2026-04-11T10:00:00Z"
   },
   {
     "id": "7a81381c-3ee7-1af3-6ac2-c7a3264612fd",
@@ -7437,7 +7437,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-21T10:00:00Z"
+    "created_at": "2026-04-11T16:00:00Z"
   },
   {
     "id": "053ccdf6-5b05-1e70-6378-c7a627e0ffe0",
@@ -7459,7 +7459,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-21T16:00:00Z"
+    "created_at": "2026-04-11T22:00:00Z"
   },
   {
     "id": "0560eff6-841c-762d-3b5a-18da8791c5fa",
@@ -7481,7 +7481,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-21T22:00:00Z"
+    "created_at": "2026-04-12T04:00:00Z"
   },
   {
     "id": "1dad836d-45e5-c2fe-8ffe-6e23dbed4cfc",
@@ -7503,7 +7503,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-22T04:00:00Z"
+    "created_at": "2026-04-12T10:00:00Z"
   },
   {
     "id": "237dab3f-5670-cd0d-9ee0-af9723bb09bb",
@@ -7525,7 +7525,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-22T10:00:00Z"
+    "created_at": "2026-04-12T16:00:00Z"
   },
   {
     "id": "86cc1b61-c10e-398b-bf0d-3adfd32b80fc",
@@ -7547,7 +7547,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-22T16:00:00Z"
+    "created_at": "2026-04-12T22:00:00Z"
   },
   {
     "id": "fd761ff6-5f72-fc6b-f5ed-1c6471f0c5bc",
@@ -7569,7 +7569,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-22T22:00:00Z"
+    "created_at": "2026-04-13T04:00:00Z"
   },
   {
     "id": "ccd004eb-e83e-3615-1788-1715ead849a1",
@@ -7591,7 +7591,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-23T04:00:00Z"
+    "created_at": "2026-04-13T10:00:00Z"
   },
   {
     "id": "a60ff9df-191e-bff0-93f1-99549bbbc70a",
@@ -7613,7 +7613,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-23T10:00:00Z"
+    "created_at": "2026-04-13T16:00:00Z"
   },
   {
     "id": "a5ea0ab6-66a2-3749-0bb8-6a5ad6ba1438",
@@ -7635,7 +7635,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-23T16:00:00Z"
+    "created_at": "2026-04-13T22:00:00Z"
   },
   {
     "id": "1401fc54-f0ba-c576-6896-8ec918c719bf",
@@ -7657,7 +7657,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-23T22:00:00Z"
+    "created_at": "2026-04-14T04:00:00Z"
   },
   {
     "id": "b639c214-de4e-7921-f3c9-d6dfc71c43ad",
@@ -7679,7 +7679,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-24T04:00:00Z"
+    "created_at": "2026-04-14T10:00:00Z"
   },
   {
     "id": "5e578fdb-036d-5d12-5993-9ef99557a2f2",
@@ -7701,7 +7701,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-24T10:00:00Z"
+    "created_at": "2026-04-14T16:00:00Z"
   },
   {
     "id": "d98d2d7b-92c7-6a12-3e0a-981cfd7c9efc",
@@ -7723,7 +7723,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-24T16:00:00Z"
+    "created_at": "2026-04-14T22:00:00Z"
   },
   {
     "id": "ca648a7e-d0b9-b4b4-9912-6ac4a278dbe3",
@@ -7745,7 +7745,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-24T22:00:00Z"
+    "created_at": "2026-04-15T04:00:00Z"
   },
   {
     "id": "04830f82-e484-e2d1-3a81-2f68d4a22618",
@@ -7767,7 +7767,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-25T04:00:00Z"
+    "created_at": "2026-04-15T10:00:00Z"
   },
   {
     "id": "60aff0f9-5a1c-3739-ec7b-e93f42a693c8",
@@ -7789,7 +7789,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-25T10:00:00Z"
+    "created_at": "2026-04-15T16:00:00Z"
   },
   {
     "id": "95c95ba2-ad1c-ef8d-01fa-8fd8d7fb7624",
@@ -7811,7 +7811,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-25T16:00:00Z"
+    "created_at": "2026-04-15T22:00:00Z"
   },
   {
     "id": "7a2bbece-6036-6408-68f4-7f27c9a2b86c",
@@ -7833,7 +7833,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-25T22:00:00Z"
+    "created_at": "2026-04-16T04:00:00Z"
   },
   {
     "id": "ea378ff4-1829-164d-d0c2-2957a566f82b",
@@ -7855,7 +7855,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-26T04:00:00Z"
+    "created_at": "2026-04-16T10:00:00Z"
   },
   {
     "id": "51d7c7d7-fe07-3048-b486-9cd8f323f16f",
@@ -7877,7 +7877,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-26T10:00:00Z"
+    "created_at": "2026-04-16T16:00:00Z"
   },
   {
     "id": "fcacd476-1970-03f5-36da-f6e4af80a377",
@@ -7899,7 +7899,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-26T16:00:00Z"
+    "created_at": "2026-04-16T22:00:00Z"
   },
   {
     "id": "e1627bd7-57d5-bec5-414e-797afd8a1eaa",
@@ -7921,7 +7921,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-26T22:00:00Z"
+    "created_at": "2026-04-17T04:00:00Z"
   },
   {
     "id": "4faea797-f3db-bfb5-c275-a945ae005772",
@@ -7943,7 +7943,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-27T04:00:00Z"
+    "created_at": "2026-04-17T10:00:00Z"
   },
   {
     "id": "c6457967-616d-5a7a-e047-4fd0de1eda72",
@@ -7965,7 +7965,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-27T10:00:00Z"
+    "created_at": "2026-04-17T16:00:00Z"
   },
   {
     "id": "022ac86b-3d78-7103-fd9b-84be78c0beda",
@@ -7987,7 +7987,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-27T16:00:00Z"
+    "created_at": "2026-04-17T22:00:00Z"
   },
   {
     "id": "12b9cb03-0d6d-7783-b960-a927749ace8b",
@@ -8009,7 +8009,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-27T22:00:00Z"
+    "created_at": "2026-04-18T04:00:00Z"
   },
   {
     "id": "c7886aa7-bc44-e796-561b-a10392e77756",
@@ -8031,7 +8031,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-28T04:00:00Z"
+    "created_at": "2026-04-18T10:00:00Z"
   },
   {
     "id": "ea3195f3-8c7a-a3f2-ec7d-068d50bb8935",
@@ -8053,7 +8053,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-28T10:00:00Z"
+    "created_at": "2026-04-18T16:00:00Z"
   },
   {
     "id": "4915993a-9878-0fed-52b1-1a42d8c4b43a",
@@ -8075,7 +8075,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-28T16:00:00Z"
+    "created_at": "2026-04-18T22:00:00Z"
   },
   {
     "id": "ea45e133-ff45-f7c1-4767-11534e833f91",
@@ -8097,7 +8097,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-28T22:00:00Z"
+    "created_at": "2026-04-19T04:00:00Z"
   },
   {
     "id": "c0174c92-5b53-1b01-f536-43d04bc25ea1",
@@ -8119,7 +8119,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-29T04:00:00Z"
+    "created_at": "2026-04-19T10:00:00Z"
   },
   {
     "id": "02ef06b8-ae7a-f782-d51b-d4d04a20b0a7",
@@ -8141,7 +8141,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-29T10:00:00Z"
+    "created_at": "2026-04-19T16:00:00Z"
   },
   {
     "id": "72936037-7be6-e1ae-c17c-62bb969dd265",
@@ -8163,7 +8163,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-29T16:00:00Z"
+    "created_at": "2026-04-19T22:00:00Z"
   },
   {
     "id": "e97aed4b-cff8-a2c9-ee9d-43ed7410f002",
@@ -8185,7 +8185,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-29T22:00:00Z"
+    "created_at": "2026-04-20T04:00:00Z"
   },
   {
     "id": "8c1ca9fe-ac60-bf4a-50c9-b2cec898549c",
@@ -8207,7 +8207,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-30T04:00:00Z"
+    "created_at": "2026-04-20T10:00:00Z"
   },
   {
     "id": "318ec126-2193-1de2-f3fa-f41281996d57",
@@ -8229,7 +8229,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-30T10:00:00Z"
+    "created_at": "2026-04-20T16:00:00Z"
   },
   {
     "id": "60974bac-ff50-9afd-252b-090ec0233e72",
@@ -8251,7 +8251,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-30T16:00:00Z"
+    "created_at": "2026-04-20T22:00:00Z"
   },
   {
     "id": "a58e03e8-4b3f-96c9-bf25-ef85184a2a29",
@@ -8273,7 +8273,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-30T22:00:00Z"
+    "created_at": "2026-04-21T04:00:00Z"
   },
   {
     "id": "e9755535-eb82-1654-b54a-ed645aedb919",
@@ -8295,7 +8295,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-31T04:00:00Z"
+    "created_at": "2026-04-21T10:00:00Z"
   },
   {
     "id": "c690349b-cad5-0016-0362-aa48087742b2",
@@ -8317,7 +8317,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-31T10:00:00Z"
+    "created_at": "2026-04-21T16:00:00Z"
   },
   {
     "id": "994ca807-43fb-ceea-cb24-2144896c9045",
@@ -8339,7 +8339,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-31T16:00:00Z"
+    "created_at": "2026-04-21T22:00:00Z"
   },
   {
     "id": "e43f3ca2-6842-a7ac-f340-6e4c63f70b11",
@@ -8361,7 +8361,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-31T22:00:00Z"
+    "created_at": "2026-04-22T04:00:00Z"
   },
   {
     "id": "54ef79cc-d35a-257d-2146-0b30f3150df1",
@@ -8383,7 +8383,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-01T04:00:00Z"
+    "created_at": "2026-04-22T10:00:00Z"
   },
   {
     "id": "3fe05e93-381a-c70f-54c5-03b30fc04748",
@@ -8405,7 +8405,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-01T10:00:00Z"
+    "created_at": "2026-04-22T16:00:00Z"
   },
   {
     "id": "e2fc1187-9d78-0d18-b82f-bb63873c5746",
@@ -8427,7 +8427,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-01T16:00:00Z"
+    "created_at": "2026-04-22T22:00:00Z"
   },
   {
     "id": "e88c6af0-f3b9-1349-3c2e-ec05d8c8f22f",
@@ -8449,7 +8449,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-01T22:00:00Z"
+    "created_at": "2026-04-23T04:00:00Z"
   },
   {
     "id": "0fd91548-7cf1-43ff-c70e-36cafe166400",
@@ -8471,7 +8471,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-02T04:00:00Z"
+    "created_at": "2026-04-23T10:00:00Z"
   },
   {
     "id": "cfdd53f8-5b9c-90da-5e0b-14483fb91820",
@@ -8493,7 +8493,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-02T10:00:00Z"
+    "created_at": "2026-04-23T16:00:00Z"
   },
   {
     "id": "c944405b-74ac-6c5d-99ab-f18099b5daae",
@@ -8515,7 +8515,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-02T16:00:00Z"
+    "created_at": "2026-04-23T22:00:00Z"
   },
   {
     "id": "de3aba92-c25f-90e2-71f7-287f3d97e062",
@@ -8537,7 +8537,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-02T22:00:00Z"
+    "created_at": "2026-04-24T04:00:00Z"
   },
   {
     "id": "685308bd-c399-51cc-f40c-b474b92d37de",
@@ -8559,7 +8559,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-03T04:00:00Z"
+    "created_at": "2026-04-24T10:00:00Z"
   },
   {
     "id": "bcaf5990-f6dc-f5ca-4ce3-c3ff805dee33",
@@ -8581,7 +8581,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-03T10:00:00Z"
+    "created_at": "2026-04-24T16:00:00Z"
   },
   {
     "id": "67050a9f-36e1-4f91-cd7f-17be3ebfb83a",
@@ -8603,7 +8603,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-03T16:00:00Z"
+    "created_at": "2026-04-24T22:00:00Z"
   },
   {
     "id": "60fbcd0a-d97b-58e9-24fb-a5a90e031c3f",
@@ -8625,7 +8625,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-03T22:00:00Z"
+    "created_at": "2026-04-25T04:00:00Z"
   },
   {
     "id": "e67fbcf9-f10b-798c-f32f-d23826565e42",
@@ -8647,7 +8647,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-04T04:00:00Z"
+    "created_at": "2026-04-25T10:00:00Z"
   },
   {
     "id": "e69f8c73-20f3-8b63-5942-349ae3c8cf66",
@@ -8669,7 +8669,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-04T10:00:00Z"
+    "created_at": "2026-04-25T16:00:00Z"
   },
   {
     "id": "58927b45-1e1e-39af-ef9f-84f5574a5a55",
@@ -8691,7 +8691,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-04T16:00:00Z"
+    "created_at": "2026-04-25T22:00:00Z"
   },
   {
     "id": "0fb17806-ce24-11bb-1b8e-9711122027dd",
@@ -8713,7 +8713,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-04T22:00:00Z"
+    "created_at": "2026-04-26T04:00:00Z"
   },
   {
     "id": "6e0f4e13-f6cf-7cee-bc2c-a3a47be0ca2d",
@@ -8735,7 +8735,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-05T04:00:00Z"
+    "created_at": "2026-04-26T10:00:00Z"
   },
   {
     "id": "69699ade-35e6-e7c4-30df-17c8dc92fc28",
@@ -8757,7 +8757,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-05T10:00:00Z"
+    "created_at": "2026-04-26T16:00:00Z"
   },
   {
     "id": "2b7645ec-65ab-6591-f0a9-18fe50a712a2",
@@ -8779,7 +8779,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-05T16:00:00Z"
+    "created_at": "2026-04-26T22:00:00Z"
   },
   {
     "id": "ced23fba-6c5a-b3c3-4571-9e2d69720703",
@@ -8801,7 +8801,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-05T22:00:00Z"
+    "created_at": "2026-04-27T04:00:00Z"
   },
   {
     "id": "b5fb4198-95fd-9e09-3383-1af0f2382f10",
@@ -8823,7 +8823,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-06T04:00:00Z"
+    "created_at": "2026-04-27T10:00:00Z"
   },
   {
     "id": "b7e82701-0e37-e343-0ad3-b047d528f723",
@@ -8845,7 +8845,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-06T10:00:00Z"
+    "created_at": "2026-04-27T16:00:00Z"
   },
   {
     "id": "3b10cc8a-647d-2816-38e3-b171afe687b5",
@@ -8867,7 +8867,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-06T16:00:00Z"
+    "created_at": "2026-04-27T22:00:00Z"
   },
   {
     "id": "a1c61c19-1a30-2206-d2ad-f838aa4619cb",
@@ -8889,7 +8889,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-06T22:00:00Z"
+    "created_at": "2026-04-28T04:00:00Z"
   },
   {
     "id": "9f5d4c33-4423-1b93-ee36-234f40427336",
@@ -8911,7 +8911,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-07T04:00:00Z"
+    "created_at": "2026-04-28T10:00:00Z"
   },
   {
     "id": "32cdcfd1-192a-1edd-a587-b100b9d043df",
@@ -8933,7 +8933,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-07T10:00:00Z"
+    "created_at": "2026-04-28T16:00:00Z"
   },
   {
     "id": "3f41abb2-e0e4-c1d4-d698-4de016af3ffd",
@@ -8955,7 +8955,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-07T16:00:00Z"
+    "created_at": "2026-04-28T22:00:00Z"
   },
   {
     "id": "c4548108-717d-5f72-15c2-4bd8055cfc9a",
@@ -8977,7 +8977,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-07T22:00:00Z"
+    "created_at": "2026-04-29T04:00:00Z"
   },
   {
     "id": "087f5a67-c70f-214f-84da-1e486512ead7",
@@ -8999,7 +8999,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-08T04:00:00Z"
+    "created_at": "2026-04-29T10:00:00Z"
   },
   {
     "id": "00a3c172-8dde-a680-3d10-67a15e030a36",
@@ -9021,7 +9021,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-08T10:00:00Z"
+    "created_at": "2026-04-29T16:00:00Z"
   },
   {
     "id": "7518cad4-0798-0950-1e0f-799faedf7917",
@@ -9043,7 +9043,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-08T16:00:00Z"
+    "created_at": "2026-04-29T22:00:00Z"
   },
   {
     "id": "760c5736-3244-6269-5645-a0ea1929961e",
@@ -9065,7 +9065,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-08T22:00:00Z"
+    "created_at": "2026-04-30T04:00:00Z"
   },
   {
     "id": "94c8142f-ed38-bc48-3520-056eab4ce40d",
@@ -9087,7 +9087,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-09T04:00:00Z"
+    "created_at": "2026-04-30T10:00:00Z"
   },
   {
     "id": "3df2500e-4b24-53b0-2e12-7341b24a49df",
@@ -9109,7 +9109,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-09T10:00:00Z"
+    "created_at": "2026-04-30T16:00:00Z"
   },
   {
     "id": "b88e76c9-5c21-e241-2683-78b3ed75e8c6",
@@ -9131,7 +9131,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-09T16:00:00Z"
+    "created_at": "2026-04-30T22:00:00Z"
   },
   {
     "id": "9e887324-fec6-317c-2fee-21bead0aa7f3",
@@ -9153,7 +9153,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-09T22:00:00Z"
+    "created_at": "2026-05-01T04:00:00Z"
   },
   {
     "id": "5279cda4-c296-bef2-3b85-2538230542a7",
@@ -9175,7 +9175,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-10T04:00:00Z"
+    "created_at": "2026-05-01T10:00:00Z"
   },
   {
     "id": "e239a300-12da-083d-4593-856247a94cd8",
@@ -9197,7 +9197,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-10T10:00:00Z"
+    "created_at": "2026-05-01T16:00:00Z"
   },
   {
     "id": "17550467-8bd4-faa2-8c4d-b775c6907f69",
@@ -9219,7 +9219,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-10T16:00:00Z"
+    "created_at": "2026-05-01T22:00:00Z"
   },
   {
     "id": "d4bc2096-c994-24fb-a265-7fb2f92b5eeb",
@@ -9241,7 +9241,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-10T22:00:00Z"
+    "created_at": "2026-05-02T04:00:00Z"
   },
   {
     "id": "6db1ce04-ab78-775c-8c29-053b01f335f2",
@@ -9263,7 +9263,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-11T04:00:00Z"
+    "created_at": "2026-05-02T10:00:00Z"
   },
   {
     "id": "9cb69f77-b6ad-4763-af49-fd20e3a046c4",
@@ -9285,7 +9285,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-11T10:00:00Z"
+    "created_at": "2026-05-02T16:00:00Z"
   },
   {
     "id": "db3a697b-f11b-680e-c245-14e8b53fdb13",
@@ -9307,7 +9307,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-11T16:00:00Z"
+    "created_at": "2026-05-02T22:00:00Z"
   },
   {
     "id": "a1d24a90-4f36-73f3-9fee-cc89fd180b97",
@@ -9329,7 +9329,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-11T22:00:00Z"
+    "created_at": "2026-05-03T04:00:00Z"
   },
   {
     "id": "6a2faa91-958e-e6f4-4456-a949e4548272",
@@ -9351,7 +9351,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-12T04:00:00Z"
+    "created_at": "2026-05-03T10:00:00Z"
   },
   {
     "id": "239e78a7-c352-d664-489e-24501bc8ae7e",
@@ -9373,7 +9373,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-12T10:00:00Z"
+    "created_at": "2026-05-03T16:00:00Z"
   },
   {
     "id": "de9f0517-d7f6-5152-63c5-2db6fd305719",
@@ -9395,7 +9395,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-12T16:00:00Z"
+    "created_at": "2026-05-03T22:00:00Z"
   },
   {
     "id": "7c392c9d-c2b1-dcf8-88d2-8bebc3dc2b7d",
@@ -9417,7 +9417,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-12T22:00:00Z"
+    "created_at": "2026-05-04T04:00:00Z"
   },
   {
     "id": "f827ede6-bde9-6a85-c4eb-73884e4705f8",
@@ -9439,7 +9439,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-13T04:00:00Z"
+    "created_at": "2026-05-04T10:00:00Z"
   },
   {
     "id": "d0fa911b-2e52-28c7-2610-b957b0590e8c",
@@ -9461,7 +9461,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-13T10:00:00Z"
+    "created_at": "2026-05-04T16:00:00Z"
   },
   {
     "id": "ba0e17d2-f5ff-732b-6d58-75b8f4d50b68",
@@ -9483,7 +9483,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-13T16:00:00Z"
+    "created_at": "2026-05-04T22:00:00Z"
   },
   {
     "id": "4df981b8-515c-1f7a-c1f0-0aa718ca0980",
@@ -9505,7 +9505,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-13T22:00:00Z"
+    "created_at": "2026-05-05T04:00:00Z"
   },
   {
     "id": "30a3ee97-ec69-ef57-4982-cad6ec96844b",
@@ -9527,7 +9527,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-14T04:00:00Z"
+    "created_at": "2026-05-05T10:00:00Z"
   },
   {
     "id": "4dca8248-6145-63ba-8d33-2f75c9d2c41b",
@@ -9549,7 +9549,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-14T10:00:00Z"
+    "created_at": "2026-05-05T16:00:00Z"
   },
   {
     "id": "bb55903b-d419-6f2b-b9a5-dd54fefc3897",
@@ -9571,7 +9571,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-14T16:00:00Z"
+    "created_at": "2026-05-05T22:00:00Z"
   },
   {
     "id": "f7bd6b1b-ef8e-bc52-a652-fa26571c46dc",
@@ -9593,7 +9593,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-14T22:00:00Z"
+    "created_at": "2026-05-06T04:00:00Z"
   },
   {
     "id": "6ff658de-5156-410b-6233-bac5c8fb125f",
@@ -9615,7 +9615,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-15T04:00:00Z"
+    "created_at": "2026-05-06T10:00:00Z"
   },
   {
     "id": "f23e129b-46a6-ce80-1889-fb767c2b0f57",
@@ -9637,7 +9637,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-15T10:00:00Z"
+    "created_at": "2026-05-06T16:00:00Z"
   },
   {
     "id": "6e01a39f-865a-13ef-71a5-c4051fccd7be",
@@ -9659,7 +9659,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-15T16:00:00Z"
+    "created_at": "2026-05-06T22:00:00Z"
   },
   {
     "id": "aa4a4e94-aba1-ae70-057d-070d443a22b1",
@@ -9681,7 +9681,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-15T22:00:00Z"
+    "created_at": "2026-05-07T04:00:00Z"
   },
   {
     "id": "505ac10f-4987-d1c8-f449-4a5fce974fa9",
@@ -9703,7 +9703,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-16T04:00:00Z"
+    "created_at": "2026-05-07T10:00:00Z"
   },
   {
     "id": "ac320dfb-460c-7190-df2f-4f17a9b12582",
@@ -9725,7 +9725,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-16T10:00:00Z"
+    "created_at": "2026-05-07T16:00:00Z"
   },
   {
     "id": "74ee2d3d-16cc-179c-cfe9-4c34b2d37d92",
@@ -9747,7 +9747,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-16T16:00:00Z"
+    "created_at": "2026-05-07T22:00:00Z"
   },
   {
     "id": "9339f509-1f9d-9bc4-e5dc-6a9a1d18d48d",
@@ -9769,7 +9769,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-16T22:00:00Z"
+    "created_at": "2026-05-08T04:00:00Z"
   },
   {
     "id": "01044965-543c-847f-58e4-b4169fb645f7",
@@ -9791,7 +9791,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-17T04:00:00Z"
+    "created_at": "2026-05-08T10:00:00Z"
   },
   {
     "id": "fedb812f-10f6-4b01-d8fb-b24251d6bd32",
@@ -9813,7 +9813,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-17T10:00:00Z"
+    "created_at": "2026-05-08T16:00:00Z"
   },
   {
     "id": "3a2b744f-bf18-c01f-9003-fb290a3d474e",
@@ -9835,7 +9835,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-17T16:00:00Z"
+    "created_at": "2026-05-08T22:00:00Z"
   },
   {
     "id": "f1c89070-ec92-fec9-d3cd-c784642a2813",
@@ -9857,7 +9857,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-17T22:00:00Z"
+    "created_at": "2026-05-09T04:00:00Z"
   },
   {
     "id": "93a4ecfc-28c1-c0bd-23e1-d040605b5afe",
@@ -9879,7 +9879,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-18T04:00:00Z"
+    "created_at": "2026-05-09T10:00:00Z"
   },
   {
     "id": "e242199a-bf34-0cf5-8df2-6b43f0197dcf",
@@ -9901,7 +9901,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-18T10:00:00Z"
+    "created_at": "2026-05-09T16:00:00Z"
   },
   {
     "id": "3397d41c-1aa4-0c20-2de2-585735b1444e",
@@ -9923,7 +9923,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-18T16:00:00Z"
+    "created_at": "2026-05-09T22:00:00Z"
   },
   {
     "id": "3b8e3c33-1dfe-dda4-cd76-68d353d3a25a",
@@ -9945,7 +9945,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-18T22:00:00Z"
+    "created_at": "2026-05-10T04:00:00Z"
   },
   {
     "id": "efeff57d-dec7-d279-b353-7c159a33d668",
@@ -9967,7 +9967,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-19T04:00:00Z"
+    "created_at": "2026-05-10T10:00:00Z"
   },
   {
     "id": "92bec6d7-138f-4350-1aab-a3bfc130ba74",
@@ -9989,7 +9989,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-19T10:00:00Z"
+    "created_at": "2026-05-10T16:00:00Z"
   },
   {
     "id": "cafb4dab-71fc-c489-bee5-89cb965ccd5d",
@@ -10011,7 +10011,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-19T16:00:00Z"
+    "created_at": "2026-05-10T22:00:00Z"
   },
   {
     "id": "bb493fa6-0bf9-7815-4dcd-8af575cefd1e",
@@ -10033,7 +10033,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-19T22:00:00Z"
+    "created_at": "2026-05-11T04:00:00Z"
   },
   {
     "id": "73e36916-ed5f-715a-81cd-2213b36c8bef",
@@ -10055,7 +10055,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-20T04:00:00Z"
+    "created_at": "2026-05-11T10:00:00Z"
   },
   {
     "id": "fda9f4cb-f578-24d8-360d-76d13358679b",
@@ -10077,7 +10077,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-20T10:00:00Z"
+    "created_at": "2026-05-11T16:00:00Z"
   },
   {
     "id": "23e02528-fc67-36c9-859f-cf4ddf5f923f",
@@ -10099,7 +10099,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-20T16:00:00Z"
+    "created_at": "2026-05-11T22:00:00Z"
   },
   {
     "id": "06c4b04f-2092-c423-c6ea-9745bfddce64",
@@ -10121,7 +10121,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-20T22:00:00Z"
+    "created_at": "2026-05-12T04:00:00Z"
   },
   {
     "id": "82eaca5d-2356-03ee-c988-66b73cf60c16",
@@ -10143,7 +10143,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-21T04:00:00Z"
+    "created_at": "2026-05-12T10:00:00Z"
   },
   {
     "id": "f286d943-0dc0-bc27-7ce1-527f0a33c301",
@@ -10165,7 +10165,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-21T10:00:00Z"
+    "created_at": "2026-05-12T16:00:00Z"
   },
   {
     "id": "54db9ec8-caee-8cfb-b40e-01fdc6744680",
@@ -10187,7 +10187,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-21T16:00:00Z"
+    "created_at": "2026-05-12T22:00:00Z"
   },
   {
     "id": "940d0349-a11f-6d0f-931b-0c9104fd170c",
@@ -10209,7 +10209,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-21T22:00:00Z"
+    "created_at": "2026-05-13T04:00:00Z"
   },
   {
     "id": "22ff054f-74fc-5edf-506a-6040354fc9f0",
@@ -10231,7 +10231,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-22T04:00:00Z"
+    "created_at": "2026-05-13T10:00:00Z"
   },
   {
     "id": "9e437dfd-40bf-9c0b-1eea-7f40ac8c03ef",
@@ -10253,7 +10253,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-22T10:00:00Z"
+    "created_at": "2026-05-13T16:00:00Z"
   },
   {
     "id": "21a647bf-baa6-7780-24a3-87ed44ca816e",
@@ -10275,7 +10275,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-22T16:00:00Z"
+    "created_at": "2026-05-13T22:00:00Z"
   },
   {
     "id": "7f13817a-2891-9883-165d-c3035a70f360",
@@ -10297,7 +10297,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-22T22:00:00Z"
+    "created_at": "2026-05-14T04:00:00Z"
   },
   {
     "id": "75847aa4-ac6d-f861-d689-45fb2448fbc6",
@@ -10319,7 +10319,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-23T04:00:00Z"
+    "created_at": "2026-05-14T10:00:00Z"
   },
   {
     "id": "5b944cde-6f6d-b9c0-a9a9-1330a142a101",
@@ -10341,7 +10341,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-23T10:00:00Z"
+    "created_at": "2026-05-14T16:00:00Z"
   },
   {
     "id": "614321cf-3c0e-1b66-cdc6-1c3d93fd7841",
@@ -10363,7 +10363,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-23T16:00:00Z"
+    "created_at": "2026-05-14T22:00:00Z"
   },
   {
     "id": "6d1cb4e3-3056-a470-9eca-243aeb4e3e58",
@@ -10385,7 +10385,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-23T22:00:00Z"
+    "created_at": "2026-05-15T04:00:00Z"
   },
   {
     "id": "579d475f-1852-8a45-7db2-160658c86495",
@@ -10407,7 +10407,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-24T04:00:00Z"
+    "created_at": "2026-05-15T10:00:00Z"
   },
   {
     "id": "1aae3367-c091-512c-d5f2-d7e7442610f3",
@@ -10429,7 +10429,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-24T10:00:00Z"
+    "created_at": "2026-05-15T16:00:00Z"
   },
   {
     "id": "9541fdcc-655c-bc6f-d495-38441e5c022a",
@@ -10451,7 +10451,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-24T16:00:00Z"
+    "created_at": "2026-05-15T22:00:00Z"
   },
   {
     "id": "8d16930f-c7e5-d148-40a7-2b9f1c097885",
@@ -10473,7 +10473,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-24T22:00:00Z"
+    "created_at": "2026-05-16T04:00:00Z"
   },
   {
     "id": "e382dffb-bbee-83f6-e0f2-81eaf0e974e1",
@@ -10495,7 +10495,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-25T04:00:00Z"
+    "created_at": "2026-05-16T10:00:00Z"
   },
   {
     "id": "462ef0cb-b606-3c94-055a-32a8dc488116",
@@ -10517,7 +10517,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-25T10:00:00Z"
+    "created_at": "2026-05-16T16:00:00Z"
   },
   {
     "id": "ef4c4ce6-0377-03c0-e438-2673d7773412",
@@ -10539,7 +10539,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-25T16:00:00Z"
+    "created_at": "2026-05-16T22:00:00Z"
   },
   {
     "id": "f2f12339-f639-ff0d-cc22-c3acf6181f94",
@@ -10561,7 +10561,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-25T22:00:00Z"
+    "created_at": "2026-05-17T04:00:00Z"
   },
   {
     "id": "c211884d-4f11-cedf-e2fd-b8a773cd84a3",
@@ -10583,7 +10583,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-26T04:00:00Z"
+    "created_at": "2026-05-17T10:00:00Z"
   },
   {
     "id": "97533d37-b90f-9991-cb7f-e042c8e86b5e",
@@ -10605,7 +10605,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-26T10:00:00Z"
+    "created_at": "2026-05-17T16:00:00Z"
   },
   {
     "id": "d8b07598-c661-7c52-ac9d-2dd62a11c0fe",
@@ -10627,7 +10627,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-26T16:00:00Z"
+    "created_at": "2026-05-17T22:00:00Z"
   },
   {
     "id": "452095f2-c2fc-4831-b975-e4686700fd0f",
@@ -10649,7 +10649,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-26T22:00:00Z"
+    "created_at": "2026-05-18T04:00:00Z"
   },
   {
     "id": "bffac5bb-65a1-8d9d-6dc9-7befc33e66db",
@@ -10671,7 +10671,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-27T04:00:00Z"
+    "created_at": "2026-05-18T10:00:00Z"
   },
   {
     "id": "a11ec280-5374-b235-4e71-de8f62ff64de",
@@ -10693,7 +10693,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-27T10:00:00Z"
+    "created_at": "2026-05-18T16:00:00Z"
   },
   {
     "id": "a0495c2b-ef69-bb8a-7771-353f0dfffef6",
@@ -10715,7 +10715,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-27T16:00:00Z"
+    "created_at": "2026-05-18T22:00:00Z"
   },
   {
     "id": "07f042f8-cb72-89ff-4be6-4bcd231112de",
@@ -10737,7 +10737,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-27T22:00:00Z"
+    "created_at": "2026-05-19T04:00:00Z"
   },
   {
     "id": "0f032c94-e200-2bad-cccf-3de2c4a14173",
@@ -10759,7 +10759,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-28T04:00:00Z"
+    "created_at": "2026-05-19T10:00:00Z"
   },
   {
     "id": "2f299e1f-d8fc-6800-502a-4a6ce9c56001",
@@ -10781,7 +10781,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-28T10:00:00Z"
+    "created_at": "2026-05-19T16:00:00Z"
   },
   {
     "id": "a1393948-adb5-697a-eb65-18f40ed47ea1",
@@ -10803,7 +10803,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-28T16:00:00Z"
+    "created_at": "2026-05-19T22:00:00Z"
   },
   {
     "id": "967fddff-34c7-9f06-ca30-db85845835f1",
@@ -10825,7 +10825,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-28T22:00:00Z"
+    "created_at": "2026-05-20T04:00:00Z"
   },
   {
     "id": "ea781743-55f6-6325-6704-5f53eb1befea",
@@ -10847,7 +10847,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-29T04:00:00Z"
+    "created_at": "2026-05-20T10:00:00Z"
   },
   {
     "id": "a13ddef5-4915-1bb7-2682-e99c73e84fd0",
@@ -10869,7 +10869,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-29T10:00:00Z"
+    "created_at": "2026-05-20T16:00:00Z"
   },
   {
     "id": "2c263d8d-40e6-8ae8-d5f4-92b923f58040",
@@ -10891,7 +10891,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-29T16:00:00Z"
+    "created_at": "2026-05-20T22:00:00Z"
   },
   {
     "id": "1c8dcc85-282b-8a38-b8c1-0a1c6ee1fa8d",
@@ -10913,7 +10913,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-29T22:00:00Z"
+    "created_at": "2026-05-21T04:00:00Z"
   },
   {
     "id": "d61f57ef-71de-9adc-e84d-b8f5c39ac88a",
@@ -10935,7 +10935,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-30T04:00:00Z"
+    "created_at": "2026-05-21T10:00:00Z"
   },
   {
     "id": "7f404173-940c-1cd0-60c3-c6f61b9fabde",
@@ -10957,7 +10957,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-30T10:00:00Z"
+    "created_at": "2026-05-21T16:00:00Z"
   },
   {
     "id": "2bc07246-c89b-0e74-b90e-b06fed3495a6",
@@ -10979,7 +10979,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-30T16:00:00Z"
+    "created_at": "2026-05-21T22:00:00Z"
   },
   {
     "id": "e790cfa0-839f-b633-7fc9-acbd9472a909",
@@ -11001,7 +11001,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-30T22:00:00Z"
+    "created_at": "2026-05-22T04:00:00Z"
   },
   {
     "id": "e79ccaf8-98ae-91d3-5681-3996fab6731f",
@@ -11023,7 +11023,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-01T04:00:00Z"
+    "created_at": "2026-05-22T10:00:00Z"
   },
   {
     "id": "af211409-2f6e-da61-8500-30f857ab1638",
@@ -11045,7 +11045,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-01T10:00:00Z"
+    "created_at": "2026-05-22T16:00:00Z"
   },
   {
     "id": "35094449-36b8-e419-e248-43babc90cff6",
@@ -11067,7 +11067,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-01T16:00:00Z"
+    "created_at": "2026-05-22T22:00:00Z"
   },
   {
     "id": "0ee4c3b4-70f8-30c9-c7c1-689a10e37766",
@@ -11089,7 +11089,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-01T22:00:00Z"
+    "created_at": "2026-05-23T04:00:00Z"
   },
   {
     "id": "ee701f8a-56bd-59b1-4a3a-020387b82fdf",
@@ -11111,7 +11111,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T04:00:00Z"
+    "created_at": "2026-05-23T10:00:00Z"
   },
   {
     "id": "a3899452-50c3-17ca-bfba-1ba485cf94b4",
@@ -11133,7 +11133,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T10:00:00Z"
+    "created_at": "2026-05-23T16:00:00Z"
   },
   {
     "id": "6f750981-9dd5-1859-ca11-7a9a2fd84daa",
@@ -11155,7 +11155,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T16:00:00Z"
+    "created_at": "2026-05-23T22:00:00Z"
   },
   {
     "id": "b20746d9-5085-322e-eef3-d59de94503c5",
@@ -11177,7 +11177,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T22:00:00Z"
+    "created_at": "2026-05-24T04:00:00Z"
   },
   {
     "id": "8f635d62-3309-936e-bdc5-6ea2e74666eb",
@@ -11199,7 +11199,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T04:00:00Z"
+    "created_at": "2026-05-24T10:00:00Z"
   },
   {
     "id": "e4425e65-0dd1-5339-6bfa-e42b896d9596",
@@ -11221,7 +11221,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T10:00:00Z"
+    "created_at": "2026-05-24T16:00:00Z"
   },
   {
     "id": "8c03d86e-b0d1-1f61-c6f9-a819353261ad",
@@ -11243,7 +11243,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T16:00:00Z"
+    "created_at": "2026-05-24T22:00:00Z"
   },
   {
     "id": "3d6a5026-f577-6f3e-e275-828a8d8ab8df",
@@ -11265,7 +11265,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T22:00:00Z"
+    "created_at": "2026-05-25T04:00:00Z"
   },
   {
     "id": "5887de64-a0ae-c454-8ba2-0a949a74bc35",
@@ -11287,7 +11287,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T04:00:00Z"
+    "created_at": "2026-05-25T10:00:00Z"
   },
   {
     "id": "ebd37002-e5ad-82dc-2b07-cb52009e8794",
@@ -11309,7 +11309,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T10:00:00Z"
+    "created_at": "2026-05-25T16:00:00Z"
   },
   {
     "id": "ffafcb56-8f70-29fb-fffc-f3e9455c8be4",
@@ -11331,7 +11331,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T16:00:00Z"
+    "created_at": "2026-05-25T22:00:00Z"
   },
   {
     "id": "eafd7acb-8635-82fe-1fe9-1fd4bc4739f8",
@@ -11353,7 +11353,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T22:00:00Z"
+    "created_at": "2026-05-26T04:00:00Z"
   },
   {
     "id": "c9e6dd71-6ebf-bd6d-dfe8-54681faa4445",
@@ -11375,7 +11375,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T04:00:00Z"
+    "created_at": "2026-05-26T10:00:00Z"
   },
   {
     "id": "e8fb540c-d107-5709-f5f9-8c4fedbb5376",
@@ -11397,7 +11397,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T10:00:00Z"
+    "created_at": "2026-05-26T16:00:00Z"
   },
   {
     "id": "6f55208e-022b-2e3c-ab8e-aa379208b051",
@@ -11419,7 +11419,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T16:00:00Z"
+    "created_at": "2026-05-26T22:00:00Z"
   },
   {
     "id": "e8c079f7-3585-3459-87e8-e11b5e338686",
@@ -11441,7 +11441,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T22:00:00Z"
+    "created_at": "2026-05-27T04:00:00Z"
   },
   {
     "id": "4f81c416-6731-910d-b7a5-7d994de364c2",
@@ -11463,7 +11463,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-06T04:00:00Z"
+    "created_at": "2026-05-27T10:00:00Z"
   },
   {
     "id": "06633332-2d59-76be-5b57-e0e88cf6f1ff",
@@ -11485,7 +11485,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-06T10:00:00Z"
+    "created_at": "2026-05-27T16:00:00Z"
   },
   {
     "id": "d4c2bea1-9473-43b1-d15e-63cc4ca179d0",
@@ -11507,7 +11507,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-06T16:00:00Z"
+    "created_at": "2026-05-27T22:00:00Z"
   },
   {
     "id": "0101a4e7-991d-3d77-9090-263446eaaee9",
@@ -11529,7 +11529,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-06T22:00:00Z"
+    "created_at": "2026-05-28T04:00:00Z"
   },
   {
     "id": "f5786cea-8945-58d7-5165-3682c2b5e007",
@@ -11551,7 +11551,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T04:00:00Z"
+    "created_at": "2026-05-28T10:00:00Z"
   },
   {
     "id": "70c602a9-68b2-8d05-6925-0e4d8ef96008",
@@ -11573,7 +11573,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T10:00:00Z"
+    "created_at": "2026-05-28T16:00:00Z"
   },
   {
     "id": "4542d525-22e7-437e-cbdf-a4d7ce88f6cd",
@@ -11595,7 +11595,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T16:00:00Z"
+    "created_at": "2026-05-28T22:00:00Z"
   },
   {
     "id": "7885b78e-5fb4-ea86-da9a-8c93a615f3c7",
@@ -11617,7 +11617,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T22:00:00Z"
+    "created_at": "2026-05-29T04:00:00Z"
   },
   {
     "id": "ce1d1c99-fdbe-b848-17c9-256b9ede615c",
@@ -11639,7 +11639,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T04:00:00Z"
+    "created_at": "2026-05-29T10:00:00Z"
   },
   {
     "id": "4ed9e480-1cd5-0c6a-38b7-08d4dcc3d500",
@@ -11661,7 +11661,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T10:00:00Z"
+    "created_at": "2026-05-29T16:00:00Z"
   },
   {
     "id": "b94961ed-c52a-b66b-2151-c66a0f5ab48a",
@@ -11683,7 +11683,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T16:00:00Z"
+    "created_at": "2026-05-29T22:00:00Z"
   },
   {
     "id": "0e2c9ec7-8dcd-e95f-5d78-b93d6ac85d06",
@@ -11705,7 +11705,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T22:00:00Z"
+    "created_at": "2026-05-30T04:00:00Z"
   },
   {
     "id": "ec4b41a4-1fa3-0d26-c5d7-fef24c062c6a",
@@ -11727,7 +11727,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T04:00:00Z"
+    "created_at": "2026-05-30T10:00:00Z"
   },
   {
     "id": "52b86130-6ff1-2b7f-3a45-7de494773b82",
@@ -11749,7 +11749,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T10:00:00Z"
+    "created_at": "2026-05-30T16:00:00Z"
   },
   {
     "id": "88646956-2015-984a-6cac-771d14abed94",
@@ -11771,7 +11771,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T16:00:00Z"
+    "created_at": "2026-05-30T22:00:00Z"
   },
   {
     "id": "086547f7-3630-7f21-40da-d14ded58c7e1",
@@ -11793,7 +11793,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T22:00:00Z"
+    "created_at": "2026-05-31T04:00:00Z"
   },
   {
     "id": "21d06581-dcc9-07d0-ebc4-8416da73ab12",
@@ -11815,7 +11815,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T04:00:00Z"
+    "created_at": "2026-05-31T10:00:00Z"
   },
   {
     "id": "63901a4b-2d49-6b70-4438-6d722e61d7d5",
@@ -11837,7 +11837,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T10:00:00Z"
+    "created_at": "2026-05-31T16:00:00Z"
   },
   {
     "id": "3b99f3d3-583a-2695-3c7e-999a408f2126",
@@ -11859,7 +11859,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T16:00:00Z"
+    "created_at": "2026-05-31T22:00:00Z"
   },
   {
     "id": "005560f2-a691-79e2-3e36-fb540dfc81e6",
@@ -11881,7 +11881,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T22:00:00Z"
+    "created_at": "2026-06-01T04:00:00Z"
   },
   {
     "id": "ec36dd6d-45e3-b782-a213-b4b2260fd6d7",
@@ -11903,7 +11903,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T04:00:00Z"
+    "created_at": "2026-06-01T10:00:00Z"
   },
   {
     "id": "7fc21deb-7fcb-12a1-5b33-cb93258c70a5",
@@ -11925,7 +11925,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T10:00:00Z"
+    "created_at": "2026-06-01T16:00:00Z"
   },
   {
     "id": "6201b7db-5f48-70d2-0445-2cc2632522f2",
@@ -11947,7 +11947,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T16:00:00Z"
+    "created_at": "2026-06-01T22:00:00Z"
   },
   {
     "id": "45b4ec90-492e-7963-208a-4588bb1b8fb0",
@@ -11969,7 +11969,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T22:00:00Z"
+    "created_at": "2026-06-02T04:00:00Z"
   },
   {
     "id": "6a7cd861-b756-afce-5713-883623e8822c",
@@ -11991,7 +11991,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T04:00:00Z"
+    "created_at": "2026-06-02T10:00:00Z"
   },
   {
     "id": "2b37dae6-a0c4-a1c4-f3aa-14ce109e6c7d",
@@ -12013,7 +12013,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T10:00:00Z"
+    "created_at": "2026-06-02T16:00:00Z"
   },
   {
     "id": "99ad0c16-9af5-18d7-980e-e9c5fb88b904",
@@ -12035,7 +12035,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T16:00:00Z"
+    "created_at": "2026-06-02T22:00:00Z"
   },
   {
     "id": "d50467de-ddcb-19c6-0cce-4b925b6fe467",
@@ -12057,7 +12057,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T22:00:00Z"
+    "created_at": "2026-06-03T04:00:00Z"
   },
   {
     "id": "2ed35b13-52c3-fe90-6e54-d721a5d4ca06",
@@ -12079,7 +12079,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T04:00:00Z"
+    "created_at": "2026-06-03T10:00:00Z"
   },
   {
     "id": "aaac165c-a43f-39ef-f296-532b95ff8895",
@@ -12101,7 +12101,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T10:00:00Z"
+    "created_at": "2026-06-03T16:00:00Z"
   },
   {
     "id": "6565b411-ddee-91a2-2b53-c14945c4c749",
@@ -12123,7 +12123,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T16:00:00Z"
+    "created_at": "2026-06-03T22:00:00Z"
   },
   {
     "id": "22ce0508-545e-742b-3b9e-d5fca0cf11d1",
@@ -12145,7 +12145,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T22:00:00Z"
+    "created_at": "2026-06-04T04:00:00Z"
   },
   {
     "id": "28e90641-371d-e2d3-2b93-b207bf1a7a8f",
@@ -12167,7 +12167,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T04:00:00Z"
+    "created_at": "2026-06-04T10:00:00Z"
   },
   {
     "id": "b8d83c35-b393-0b5c-0eaa-593df9c46da0",
@@ -12189,7 +12189,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T10:00:00Z"
+    "created_at": "2026-06-04T16:00:00Z"
   },
   {
     "id": "f9c34fd7-42f7-3a50-2289-4e32c03b5829",
@@ -12211,7 +12211,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T16:00:00Z"
+    "created_at": "2026-06-04T22:00:00Z"
   },
   {
     "id": "01d03e03-b365-b9f7-b7d9-b0f968ce36af",
@@ -12233,7 +12233,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T22:00:00Z"
+    "created_at": "2026-06-05T04:00:00Z"
   },
   {
     "id": "0f34d787-cb56-c15f-8883-83310c1a0e89",
@@ -12255,7 +12255,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T04:00:00Z"
+    "created_at": "2026-06-05T10:00:00Z"
   },
   {
     "id": "4b466feb-9a74-fc81-7326-c9fa618c7a3e",
@@ -12277,7 +12277,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T10:00:00Z"
+    "created_at": "2026-06-05T16:00:00Z"
   },
   {
     "id": "8b1ffee4-eb38-fc90-7df5-0e7968cb6980",
@@ -12299,7 +12299,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T16:00:00Z"
+    "created_at": "2026-06-05T22:00:00Z"
   },
   {
     "id": "02b43b50-16dc-6aef-1d16-e26688d04298",
@@ -12321,7 +12321,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T22:00:00Z"
+    "created_at": "2026-06-06T04:00:00Z"
   },
   {
     "id": "4bc5e35b-acdc-dbc9-1677-3c0cbe346603",
@@ -12343,7 +12343,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T04:00:00Z"
+    "created_at": "2026-06-06T10:00:00Z"
   },
   {
     "id": "9729cb31-c569-e9b2-2e9b-9a9f97be2ea3",
@@ -12365,7 +12365,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T10:00:00Z"
+    "created_at": "2026-06-06T16:00:00Z"
   },
   {
     "id": "873b0b19-8d35-170d-9cb5-5b29cb6fae4b",
@@ -12387,7 +12387,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T16:00:00Z"
+    "created_at": "2026-06-06T22:00:00Z"
   },
   {
     "id": "8d42f4e5-0891-7c7a-884d-1d188b8c79b7",
@@ -12409,7 +12409,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T22:00:00Z"
+    "created_at": "2026-06-07T04:00:00Z"
   },
   {
     "id": "0b959a98-558e-fd0d-0f5e-5170071250e8",
@@ -12431,7 +12431,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T04:00:00Z"
+    "created_at": "2026-06-07T10:00:00Z"
   },
   {
     "id": "282a0168-b87e-3c94-2c27-3d609feaaae2",
@@ -12453,7 +12453,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T10:00:00Z"
+    "created_at": "2026-06-07T16:00:00Z"
   },
   {
     "id": "23d0d09e-09ac-9a8e-d1f0-c70e76cbdb56",
@@ -12475,7 +12475,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T16:00:00Z"
+    "created_at": "2026-06-07T22:00:00Z"
   },
   {
     "id": "de01f349-46cd-e37a-921d-63cc7ff5e137",
@@ -12497,7 +12497,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T22:00:00Z"
+    "created_at": "2026-06-08T04:00:00Z"
   },
   {
     "id": "6da413d1-957b-0ff5-c8f2-498a38d7417a",
@@ -12519,7 +12519,1701 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T04:00:00Z"
+    "created_at": "2026-06-08T10:00:00Z"
+  },
+  {
+    "id": "e0ea6b4e-da89-620c-9e5f-3b02d84f81d4",
+    "title": "कील ठोकते वक्त कंघी से पकड़ो",
+    "description": "छोटी कील को कंघी के दाँतों के बीच फँसा कर पकड़ो, फिर ठोको। उँगली हथौड़े के नीचे नहीं आती।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "keel",
+      "hathoda",
+      "ungli",
+      "repair"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-08T16:00:00Z"
+  },
+  {
+    "id": "a48f69c6-a633-d88c-da71-28cf261fd17d",
+    "title": "Drill karne se pehle pencil se nishan",
+    "description": "Do nishan lagao aur unke beech ki doori naap ke likh lo. Pehla chhed ho jaane ke baad doosra napna hamesha tedha baithta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "drill",
+      "deewar",
+      "nishan",
+      "repair"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-08T22:00:00Z"
+  },
+  {
+    "id": "74f57127-0b5a-41b9-68b1-ea4ee819506b",
+    "title": "ड्रिल की धूल के लिए लिफ़ाफ़ा",
+    "description": "छेद के ठीक नीचे दीवार पर टेप से लिफ़ाफ़ा चिपका दो। सारी धूल उसी में गिरती है और फर्श साफ रहता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "drill",
+      "dhool",
+      "safai",
+      "deewar"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-09T04:00:00Z"
+  },
+  {
+    "id": "c335aeeb-5bf4-00a1-fc50-b03a5cc9ae67",
+    "title": "Pench kholna hai par screwdriver ghoom raha hai",
+    "description": "Pench ke sir par chaudi rubber band rakh ke screwdriver dabao aur dheere ghumao. Rubber chewed groove bhar deta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "pench",
+      "screw",
+      "rubber",
+      "repair"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-09T10:00:00Z"
+  },
+  {
+    "id": "2ecd1c28-94bd-6fc0-6fda-f0fb4f97ca02",
+    "title": "फर्नीचर खिसकाने के लिए नीचे कपड़ा",
+    "description": "भारी अलमारी के पैरों के नीचे मोटा कपड़ा या पुराना कालीन का टुकड़ा। अकेले भी खिसक जाती है और फर्श पर खरोंच नहीं आती।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "furniture",
+      "khiskana",
+      "farsh",
+      "repair"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-09T16:00:00Z"
+  },
+  {
+    "id": "f28b0066-7041-12fd-07a7-b0b6b8c7cce9",
+    "title": "Lakdi par paani ka gol nishan",
+    "description": "Garam glass ka gol nishan par sookha kapda rakh ke halki istri phero. Nami bhaap bankar nikal jaati hai aur nishan chala jaata hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "lakdi",
+      "nishan",
+      "furniture",
+      "repair"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-09T22:00:00Z"
+  },
+  {
+    "id": "55cc2c1e-67de-6c44-5c36-0a596b722e51",
+    "title": "दीवार पर टेप लगाने से पहले साफ करो",
+    "description": "धूल वाली दीवार पर कोई टेप नहीं टिकता। सूखे कपड़े से पोंछो, फिर लगाओ — आधी बार यही पूरी समस्या है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "tape",
+      "deewar",
+      "chipakna",
+      "repair"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-10T04:00:00Z"
+  },
+  {
+    "id": "d08f7bf2-d220-55cd-1890-93df2237dfd3",
+    "title": "Darwaze ka latch nahi lag raha",
+    "description": "Latch plate par lipstick ya chalk laga ke darwaza band karo — jahan nishan padega wahi adjust karna hai. Andaaze se peech kholna hi galti hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "darwaza",
+      "latch",
+      "repair",
+      "ghar"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-10T10:00:00Z"
+  },
+  {
+    "id": "86842638-7578-6aa4-13b3-862f87611b69",
+    "title": "पुरानी बाल्टी को गमला बना दो",
+    "description": "फूटी बाल्टी की तली में चार छेद करो और गमला बना लो। प्लास्टिक के गमले से मजबूत और मुफ्त।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "balti",
+      "gamla",
+      "reuse",
+      "bagicha"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-10T16:00:00Z"
+  },
+  {
+    "id": "1f1d2f1d-e950-0dfc-d8ce-d6366c1f1cfc",
+    "title": "Almirah ke peeche gatta aur jagah",
+    "description": "Deewar se sati almirah ke peeche seelan aati hai. Beech mein mota gatta aur thodi jagah chhod do — kapdon tak nami nahi pahunchti.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "almirah",
+      "seelan",
+      "deewar",
+      "damp"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-10T22:00:00Z"
+  },
+  {
+    "id": "df35f459-2dd8-8c13-2254-c1cad3319585",
+    "title": "पंखे का नट साल में एक बार कसो",
+    "description": "छत के पंखे का नट धीरे-धीरे ढीला होता है और आवाज़ आने लगती है। मेन बंद करके साल में एक बार कस दो, या इलेक्ट्रीशियन से।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "pankha",
+      "nut",
+      "awaaz",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-11T04:00:00Z"
+  },
+  {
+    "id": "d4ccc614-4a84-371d-706e-83f1b1a76697",
+    "title": "Taale mein pencil ki lead",
+    "description": "Sakht taale mein pencil ki lead ragad ke chaabi ghumao — graphite chikna karta hai. Tel kabhi nahi, woh dhool pakad ke taala jam kar deta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "taala",
+      "lock",
+      "chaabi",
+      "repair"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-11T10:00:00Z"
+  },
+  {
+    "id": "271efa8b-4502-6ac3-a16e-670c2c30388c",
+    "title": "खिड़की की पटरी पर मोम",
+    "description": "सरकने वाली खिड़की अटकती है तो पटरी साफ करके मोमबत्ती रगड़ दो। तेल से बेहतर, क्योंकि धूल नहीं चिपकती।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "khidki",
+      "sarkna",
+      "mom",
+      "repair"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-11T16:00:00Z"
+  },
+  {
+    "id": "8394d02d-2adc-18d4-bd42-a92adf629930",
+    "title": "Deewar par chhed bharne ke liye toothpaste",
+    "description": "Safed toothpaste bhar ke ungli se seedha karo. Safed deewar par bilkul nahi dikhta. Rangeen par pehle kone mein try karna.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "deewar",
+      "chhed",
+      "repair",
+      "paint"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-11T22:00:00Z"
+  },
+  {
+    "id": "7a8f3beb-32ad-6ced-3949-a0f24f843975",
+    "title": "सीढ़ी का आखिरी डंडा कभी नहीं",
+    "description": "सीढ़ी के सबसे ऊपर वाले डंडे पर कभी मत चढ़ो — संतुलन वहीं जाता है। एक बड़ी सीढ़ी लाओ या किसी से पकड़वाओ।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "seedhi",
+      "girna",
+      "safety",
+      "repair"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-12T04:00:00Z"
+  },
+  {
+    "id": "ba52f44d-c8f6-9025-3265-c797d053de4f",
+    "title": "Purane toothbrush ka dabba rakho",
+    "description": "Har retired toothbrush ek dabbe mein. Nal ka joint, tile ka joint, keyboard, joote — chaaron mein yahi sabse achha औzaar hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "toothbrush",
+      "safai",
+      "reuse",
+      "tool"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-12T10:00:00Z"
+  },
+  {
+    "id": "a757ea34-a840-27f0-fa4c-86131afbf0ae",
+    "title": "फर्श पर गोंद गिर गया तो बर्फ",
+    "description": "गिरे गोंद या च्युइंग गम पर बर्फ रखो — सख्त होने पर चाकू की पीठ से खुरच जाता है। गीला करने से और फैलता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "gond",
+      "daag",
+      "farsh",
+      "safai"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-12T16:00:00Z"
+  },
+  {
+    "id": "12c8fa46-98a2-b6e1-f291-e6d923aa8073",
+    "title": "Deewar ka paint milane ke liye bacha hua dabba",
+    "description": "Painting ke baad bacha paint chhote jar mein bhar ke rakho, aur dabbe par kamre ka naam likho. Do saal baad ka touch-up tabhi match karta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "paint",
+      "deewar",
+      "repair",
+      "rang"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-12T22:00:00Z"
+  },
+  {
+    "id": "645cb1d8-5098-fb15-cad3-0d3d94c24776",
+    "title": "मच्छरदानी की जाली में छेद — नेल पॉलिश",
+    "description": "जाली के छोटे छेद पर साफ नेल पॉलिश की बूँद। सूख कर सख्त हो जाती है और छेद बढ़ता नहीं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "jaali",
+      "chhed",
+      "repair",
+      "macchar"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-13T04:00:00Z"
+  },
+  {
+    "id": "0ecbefa5-a731-8ba2-fb8c-2d8d321a3178",
+    "title": "Ghar mein ek basic toolkit",
+    "description": "Ek screwdriver set, plier, hathoda, measuring tape aur tape. Yahi paanch cheezein ghar ke nabbe pratishat chhote kaam kar deti hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "tool",
+      "repair",
+      "ghar",
+      "zaroori"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-13T10:00:00Z"
+  },
+  {
+    "id": "1183e3bd-84cb-0bc7-dc3f-46e0be50da7b",
+    "title": "फोन की स्क्रीन कम रोशनी में",
+    "description": "स्क्रीन की चमक सबसे ज़्यादा बैटरी खाती है। ऑटो-ब्राइटनेस चालू करो — दिन भर में फर्क साफ दिखता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "phone",
+      "battery",
+      "screen",
+      "bachat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-13T16:00:00Z"
+  },
+  {
+    "id": "d9ed63ae-dcd5-06bd-9a19-55cdb9335788",
+    "title": "Hard disk aur pen drive ko seedha nikalo mat",
+    "description": "Safely remove karke hi nikalo. Beech mein likhte waqt nikalna hi file corrupt hone ki sabse aam wajah hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "pendrive",
+      "data",
+      "safety",
+      "laptop"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-13T22:00:00Z"
+  },
+  {
+    "id": "509d72e4-fbf1-f4d4-4e75-b3391e29a7c1",
+    "title": "पुराना लैपटॉप धीमा है तो स्टार्टअप देखो",
+    "description": "शुरू होते ही चलने वाले आधे प्रोग्राम कभी इस्तेमाल नहीं होते। उन्हें बंद कर दो — पुराना लैपटॉप नया जैसा चलने लगता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "laptop",
+      "dheema",
+      "startup",
+      "tip"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-14T04:00:00Z"
+  },
+  {
+    "id": "4a8ee709-d1a7-8f12-8192-2e49c83bd4ef",
+    "title": "Mobile ka cache mahine mein ek baar",
+    "description": "WhatsApp aur gallery ka cache sabse zyada jagah khaata hai. Mahine mein ek baar saaf karo — nayi photo ke liye jagah ban jaati hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "phone",
+      "storage",
+      "cache",
+      "tip"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-14T10:00:00Z"
+  },
+  {
+    "id": "c13c3c36-dbba-9dab-1e10-6bb2e5b58cea",
+    "title": "फोन का बैकअप अपने आप हो जाए",
+    "description": "गूगल फोटो या क्लाउड बैकअप सिर्फ वाई-फाई पर चालू कर दो। हाथ से करना याद नहीं रहता, अपने आप होने वाला चलता रहता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "backup",
+      "phone",
+      "photo",
+      "zaroori"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-14T16:00:00Z"
+  },
+  {
+    "id": "f3ef1795-7271-4cc6-7fc0-a56665174048",
+    "title": "Bijli ke taar par tape sirf asthayi",
+    "description": "Nanga taar tape se dhakna sirf us raat ka hal hai, agli subah ka nahi. Electrician se badalwao — chhipa hua taar bhoola hua taar ban jaata hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "taar",
+      "tape",
+      "safety",
+      "bijli"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-14T22:00:00Z"
+  },
+  {
+    "id": "9b5280a2-ec61-67e2-bb46-9769cb23e37a",
+    "title": "मिक्सी को लगातार दो मिनट से ज़्यादा नहीं",
+    "description": "लगातार चलाने से मोटर गरम होकर जल जाती है। दो मिनट चलाओ, एक मिनट रोको — मिक्सी सालों ज़्यादा चलती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "mixer",
+      "motor",
+      "jalna",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-15T04:00:00Z"
+  },
+  {
+    "id": "ac374ff6-e2cb-8289-b5b1-f589c6d14757",
+    "title": "Washing machine ka filter har mahine",
+    "description": "Neeche ka chhota filter khol ke saaf karo. Usmein jama roon hi paani nikalne ki raftaar ghatata hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "machine",
+      "filter",
+      "safai",
+      "kapde"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-15T10:00:00Z"
+  },
+  {
+    "id": "59189700-b537-fcc4-1a4f-4cc33d3b6eba",
+    "title": "यूपीएस की बैटरी तीन साल में बदलो",
+    "description": "यूपीएस चलता दिखता है पर बैटरी कमज़ोर हो चुकी होती है। तीन साल बाद जाँच करा लो — वरना जिस दिन ज़रूरत होगी उसी दिन धोखा देगी।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "ups",
+      "battery",
+      "computer",
+      "bijli"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-15T16:00:00Z"
+  },
+  {
+    "id": "03108b2b-8255-5ef1-2b2a-bd967d692c43",
+    "title": "Switch board garam lage to turant band",
+    "description": "Garam switch ya plug ka matlab hai dheela connection ya zyada load. Band karo aur dikhwao — jalne ki shuruaat yahin se hoti hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "switch",
+      "garam",
+      "safety",
+      "bijli"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-15T22:00:00Z"
+  },
+  {
+    "id": "8d99d29b-a09e-8a5c-3bfe-0c0e3415992b",
+    "title": "चार्जर को दीवार से निकाल कर रखो",
+    "description": "खाली चार्जर भी थोड़ी बिजली खींचता है और गरम होता रहता है। आदत डालो — निकाल कर रखने की।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "charger",
+      "bijli",
+      "bachat",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-16T04:00:00Z"
+  },
+  {
+    "id": "ab2cf236-d01e-ce7d-8e82-3e35ef188ecc",
+    "title": "Earphone ki taar ko aath ki shakal mein",
+    "description": "Haath par aath banake lapeto, kas ke mat baandho. Taar ke andar ke pतले taar wahi mudkar tootte hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "earphone",
+      "taar",
+      "tootna",
+      "tip"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-16T10:00:00Z"
+  },
+  {
+    "id": "ee0ffbfc-cabf-0047-3b3e-cfecfc813d9d",
+    "title": "टीवी की स्क्रीन सूखे माइक्रोफाइबर से",
+    "description": "सूखा माइक्रोफाइबर कपड़ा ही। पानी, स्प्रे या कोई क्लीनर स्क्रीन की ऊपरी परत खा जाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "tv",
+      "screen",
+      "safai",
+      "tip"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-16T16:00:00Z"
+  },
+  {
+    "id": "0c36e065-533e-7585-d716-a039a35b28a0",
+    "title": "Bijli ka bill dekhne ka sabse seedha tarika",
+    "description": "Har appliance ka watt dekho aur ghante se guna karo. Geyser, iron aur AC hi nabbe pratishat bill hain — baaki par mehnat bekaar hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "bill",
+      "bijli",
+      "bachat",
+      "meter"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-16T22:00:00Z"
+  },
+  {
+    "id": "39fdea1f-0883-dfb4-c20e-73fa1e3acf26",
+    "title": "पंखे का रेगुलेटर पुराना है तो बदलो",
+    "description": "पुराना रेगुलेटर धीमी स्पीड पर भी पूरी बिजली खाता है — बस गर्मी बना कर फेंकता है। इलेक्ट्रॉनिक रेगुलेटर सस्ता है और सचमुच बचत करता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "pankha",
+      "regulator",
+      "bijli",
+      "bachat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-17T04:00:00Z"
+  },
+  {
+    "id": "6e791b2f-f1f6-a7ad-1b22-385cf1d35c0b",
+    "title": "तिफ़िन की सब्ज़ी थोड़ी सूखी रखो",
+    "description": "ग्रेवी वाली सब्ज़ी डिब्बे में रिसती है और बैग खराब करती है। तिफ़िन के लिए थोड़ी सूखी बनाओ — स्वाद भी बेहतर लगता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "tiffin",
+      "sabzi",
+      "leak",
+      "office"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-17T10:00:00Z"
+  },
+  {
+    "id": "693d0b28-3a15-0fd7-530c-4ff9faabd1cf",
+    "title": "Tiffin mein roti par halka ghee",
+    "description": "Roti par halka ghee laga ke rakho — dopahar tak naram rehti hai. Sookhi roti chaar ghante mein patthar ho jaati hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "tiffin",
+      "roti",
+      "sakht",
+      "office"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-17T16:00:00Z"
+  },
+  {
+    "id": "09c524f6-91bd-927b-6f43-6b2ba941b1c7",
+    "title": "पराठे के बीच बटर पेपर",
+    "description": "डिब्बे में पराठे एक दूसरे से चिपक जाते हैं। बीच में बटर पेपर या अख़बार का टुकड़ा रख दो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "paratha",
+      "tiffin",
+      "chipakna",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-17T22:00:00Z"
+  },
+  {
+    "id": "c578122c-8034-4c22-4c0b-14c2e4a2bd18",
+    "title": "Dahi ko tiffin mein alag dabbe mein",
+    "description": "Garmi mein dahi char ghante mein khatta ho jaata hai. Alag chhote dabbe mein aur bag ke andar ki taraf — bahar ki taraf garmi lagti hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "dahi",
+      "tiffin",
+      "kharab",
+      "office"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-18T04:00:00Z"
+  },
+  {
+    "id": "68211ff8-dd43-5373-ab9b-3977ad00922d",
+    "title": "नाश्ते का आटा रात को गूंध लो",
+    "description": "रात को आटा गूंध कर फ्रिज में। सुबह सिर्फ बेलना है — पंद्रह मिनट बचते हैं और वही सबसे कीमती पंद्रह मिनट हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "nashta",
+      "atta",
+      "subah",
+      "samay"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-18T10:00:00Z"
+  },
+  {
+    "id": "892d5443-5754-ce89-8083-58ff441d12be",
+    "title": "Upma mein sabzi pehle, suji baad mein",
+    "description": "Sabzi pehle bhuno, phir paani, ubaal aane par suji dheere-dheere chalate hue. Ulta karoge to gaanthein ban jaayengi.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "upma",
+      "nashta",
+      "cooking",
+      "tarika"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-18T16:00:00Z"
+  },
+  {
+    "id": "c671dfd3-2712-5ceb-f33d-12847231bcac",
+    "title": "दही बड़े के लिए बड़े गुनगुने पानी में",
+    "description": "तले बड़े गुनगुने पानी में दस मिनट डालो, फिर हल्के हाथ से निचोड़ो। तभी वो दही सोखते हैं और नरम रहते हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "dahi bada",
+      "naram",
+      "cooking",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-18T22:00:00Z"
+  },
+  {
+    "id": "b2b77ffb-864c-5c16-da65-a53751746a4f",
+    "title": "Gulab jamun ka chashni garam, jamun thanda nahi",
+    "description": "Tale jamun ko garam chashni mein daalo. Dono thande ya dono garam honge to woh chashni nahi peeyenge.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "mithai",
+      "chashni",
+      "cooking",
+      "tarika"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-19T04:00:00Z"
+  },
+  {
+    "id": "b886316d-53f1-b46a-b666-f27cd1bcabb3",
+    "title": "लड्डू बाँधने से पहले मिश्रण थोड़ा ठंडा",
+    "description": "बहुत गरम मिश्रण हाथ जलाता है और बहुत ठंडा बँधता नहीं। हल्का गुनगुना — तभी लड्डू गोल बनता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "laddu",
+      "mithai",
+      "cooking",
+      "tarika"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-19T10:00:00Z"
+  },
+  {
+    "id": "26f2fb6f-b43e-9ddb-df69-b903a59d466d",
+    "title": "Kheer mein chawal bhun ke daalo",
+    "description": "Thode ghee mein chawal bhun ke doodh mein daalo. Daane alag rehte hain aur kheer lei nahi banti.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "kheer",
+      "chawal",
+      "mithai",
+      "cooking"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-19T16:00:00Z"
+  },
+  {
+    "id": "ab71f1eb-cf34-fdf8-559b-0d04e675852b",
+    "title": "कॉफी के लिए पहले चीनी और पाउडर फेंटो",
+    "description": "एक चम्मच कॉफी, एक चीनी, थोड़ा पानी — दो मिनट फेंटो जब तक झाग न बने, फिर दूध। बाहर जैसी कॉफी घर पर।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "coffee",
+      "jhaag",
+      "drink",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-19T22:00:00Z"
+  },
+  {
+    "id": "8971c385-661f-6190-df7b-b1296e4ab3d9",
+    "title": "Lassi ke liye dahi thanda hona chahiye",
+    "description": "Kamre ke taapman ka dahi lassi ko patla aur khatta bana deta hai. Thanda dahi, thoda paani, phir chini — isi kram mein.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "lassi",
+      "dahi",
+      "drink",
+      "garmi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-20T04:00:00Z"
+  },
+  {
+    "id": "c730cfe2-eacd-1737-bbf6-801f92b7c78a",
+    "title": "शरबत में चीनी पहले घोलो",
+    "description": "ठंडे पानी में चीनी नीचे बैठी रहती है। थोड़े गुनगुने पानी में पहले घोलो, फिर ठंडा पानी और बर्फ।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "sharbat",
+      "chini",
+      "drink",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-20T10:00:00Z"
+  },
+  {
+    "id": "fd4a15bd-ba4e-f0ec-8e8e-2a94261b564d",
+    "title": "Namkeen banate waqt tel ka taapman",
+    "description": "Tel kam garam ho to cheez tel pi jaati hai, zyada garam ho to bahar se jalti aur andar kachchi. Atte ki goli se test karo.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "talna",
+      "tel",
+      "kurkura",
+      "snack"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-20T16:00:00Z"
+  },
+  {
+    "id": "1811ff4f-2a35-7e6a-caf5-ece72313a8f0",
+    "title": "पापड़ तवे पर भी सेक सकते हो",
+    "description": "तेल में तलने की ज़रूरत नहीं — सूखे तवे पर दोनों तरफ चिमटे से घुमाते हुए सेक लो। कुरकुरा और बिना तेल।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "papad",
+      "sekna",
+      "tel",
+      "snack"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-20T22:00:00Z"
+  },
+  {
+    "id": "e311a480-d4e3-a646-8133-0d5666863662",
+    "title": "Chutney mein nimbu aakhir mein",
+    "description": "Nimbu peeste waqt daaloge to hari chutney ka rang ud jaata hai. Peesne ke baad milao — rang hara rehta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "chutney",
+      "rang",
+      "nimbu",
+      "cooking"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-21T04:00:00Z"
+  },
+  {
+    "id": "f489b12d-b0ae-e1c3-ec2d-0c5cd29ca4da",
+    "title": "रायता बनाने से आधा घंटा पहले खीरा निचोड़ो",
+    "description": "कद्दूकस खीरे में नमक लगा कर निचोड़ दो। वरना वो अपना पानी छोड़ कर रायता पतला कर देता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "raita",
+      "kheera",
+      "patla",
+      "cooking"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-21T10:00:00Z"
+  },
+  {
+    "id": "84731ef0-940c-824f-434f-2adb3c61120e",
+    "title": "Besan ke pakode mein thoda garam tel",
+    "description": "Ghol mein ek chammach garam tel milao. Pakode andar se halke aur bahar se kurkure bante hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "pakoda",
+      "besan",
+      "kurkura",
+      "snack"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-21T16:00:00Z"
+  },
+  {
+    "id": "7e25910d-d23d-fad0-844c-b9a2ee138128",
+    "title": "मसाला दूध के लिए केसर गरम दूध में",
+    "description": "केसर को थोड़े गरम दूध में दस मिनट भिगो कर फिर मिलाओ। सीधे डालोगे तो रंग और खुशबू दोनों नहीं खुलेंगे।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "kesar",
+      "doodh",
+      "drink",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-21T22:00:00Z"
+  },
+  {
+    "id": "81acc8ae-fc43-be23-da45-67646a9216aa",
+    "title": "Khoya ghar par — doodh aur dhairya",
+    "description": "Gaadhe doodh ko lagataar chalate hue dheemi aanch par gaadha karo. Bazaar ke khoye se sasta aur milawat ka sawal nahi.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "khoya",
+      "mithai",
+      "doodh",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-22T04:00:00Z"
+  },
+  {
+    "id": "0eb7fc4a-f8f9-cb18-b0ad-7cec42c3faf0",
+    "title": "नल बंद करने की आदत — ब्रश करते वक्त",
+    "description": "ब्रश करते वक्त नल खुला छोड़ना दिन में कई लीटर बहा देता है। मग में पानी ले लो — उतने से ही काम हो जाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "nal",
+      "bachat",
+      "brush",
+      "paani"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-22T10:00:00Z"
+  },
+  {
+    "id": "415586e3-f00c-abe8-da72-126c0c42ed7b",
+    "title": "Bartan dhote waqt nal band",
+    "description": "Sabun lagate waqt nal band. Ek tub mein sabun wala paani aur doosre mein saaf — dhulai bhi tez aur paani bhi aadha.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "bartan",
+      "nal",
+      "bachat",
+      "paani"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-22T16:00:00Z"
+  },
+  {
+    "id": "d2594dac-7f1a-ad29-7100-9e29c258b04c",
+    "title": "पानी की टंकी का ढक्कन हमेशा बंद",
+    "description": "खुली टंकी में पत्ते, कीड़े और पक्षी गिरते हैं। ढक्कन ढीला हो तो पत्थर रख दो — यह सबसे सस्ती सावधानी है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "tanki",
+      "dhakkan",
+      "safai",
+      "health"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-22T22:00:00Z"
+  },
+  {
+    "id": "f7a2f86e-a1f6-f97f-1fbf-d4e61120b8b3",
+    "title": "Motor ka switch timer par",
+    "description": "Sasta mechanical timer lagva do. Motor khud band ho jaati hai — na tanki chhalakti hai, na motor jalti hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "motor",
+      "timer",
+      "bachat",
+      "paani"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-23T04:00:00Z"
+  },
+  {
+    "id": "21e4f570-e4bc-8962-c1aa-a7e373f0eafd",
+    "title": "गर्मी में पानी सुबह भर लो",
+    "description": "गर्मी में सप्लाई का वक्त बदलता रहता है। सुबह ही बाल्टियाँ भर लो — दोपहर में नल सूखा मिलना आम है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "paani",
+      "garmi",
+      "supply",
+      "bachat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-23T10:00:00Z"
+  },
+  {
+    "id": "f01f401a-cba2-c495-3405-e99f29b086f7",
+    "title": "Paani ka filter badalne ki tareekh likho",
+    "description": "Filter badalne ki tareekh unit par marker se likh do. Purana filter saaf karne ke bajay gandagi jodta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "ro",
+      "filter",
+      "health",
+      "yaad"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-23T16:00:00Z"
+  },
+  {
+    "id": "511a91d0-c25e-4c02-954b-9e02345259b7",
+    "title": "बाथरूम का नल टपके तो रात में सुनो",
+    "description": "दिन में आवाज़ दब जाती है। रात को सन्नाटे में सुनो — टपकता नल महीने में सैकड़ों लीटर ले जाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "nal",
+      "leak",
+      "paani",
+      "bachat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-23T22:00:00Z"
+  },
+  {
+    "id": "155c1e6d-3488-0255-ec5d-cee0a2da0582",
+    "title": "Kapde dhone ka paani farsh dhone mein",
+    "description": "Machine ka nikasi paani balti mein le lo — bathroom aur balcony dhone ke liye kaafi hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "machine",
+      "paani",
+      "reuse",
+      "safai"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-24T04:00:00Z"
+  },
+  {
+    "id": "5bfee751-afaa-0542-68f1-aa4afd614091",
+    "title": "महीने में एक बार गाड़ी के नीचे देखो",
+    "description": "एक टॉर्च और दो मिनट। ढीला तार, रिसता तेल या लटकता पुर्जा — महँगी खराबी हमेशा सस्ते इशारे से शुरू होती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "gaadi",
+      "maintenance",
+      "leak",
+      "car"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-24T10:00:00Z"
+  },
+  {
+    "id": "538dbcef-ad89-3c50-e8c9-721419006196",
+    "title": "Bike ka mirror ghumane se pehle baitho",
+    "description": "Mirror khade hoke set karna bekaar hai. Baith ke, sidhe baith ke set karo — tabhi woh sahi jagah dikhayega.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "mirror",
+      "bike",
+      "safety",
+      "riding"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-24T16:00:00Z"
+  },
+  {
+    "id": "c8c696fc-775b-8fac-1c4c-c871a039e9d1",
+    "title": "टायर का घिसाव सिक्के से नापो",
+    "description": "टायर की खाँचे में सिक्का डालो — बहुत कम दिखे तो बदलने का वक्त है। गंजा टायर बरसात में सबसे बड़ा खतरा है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "tyre",
+      "ghisav",
+      "safety",
+      "gaadi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-24T22:00:00Z"
+  },
+  {
+    "id": "428dbdf5-0524-bc03-2da4-8313f574f52d",
+    "title": "Gaadi mein pani ki bottle hamesha",
+    "description": "Radiator garam ho ya kisi ko pyaas — ek bottle paani dono mein kaam aata hai. Garmi mein do rakho.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "gaadi",
+      "paani",
+      "emergency",
+      "garmi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-25T04:00:00Z"
+  },
+  {
+    "id": "47136f03-0327-581e-cba2-c47804aa3649",
+    "title": "लंबी पार्किंग से पहले हैंडब्रेक नहीं",
+    "description": "कई दिन के लिए खड़ी करनी हो तो हैंडब्रेक मत खींचो — वो जाम हो जाता है। गियर में छोड़ो और पहिये के आगे पत्थर रख दो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "car",
+      "handbrake",
+      "parking",
+      "jam"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-25T10:00:00Z"
+  },
+  {
+    "id": "bb76bdf3-6311-3e59-8eb3-a32c28abd2c3",
+    "title": "Bike dhone ke baad chalao",
+    "description": "Dhone ke turant baad brake geela hota hai aur pakadta nahi. Dheere chala ke halka brake lagao — sukhne tak.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "bike",
+      "dhulai",
+      "brake",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-25T16:00:00Z"
+  },
+  {
+    "id": "93abc781-abac-7748-bc0c-19671d4df19b",
+    "title": "हॉर्न कम, इंडिकेटर ज़्यादा",
+    "description": "हॉर्न किसी को नहीं बताता कि आप क्या करने वाले हो, इंडिकेटर बताता है। ज़्यादातर दुर्घटना इसी फर्क से होती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "horn",
+      "indicator",
+      "sadak",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-25T22:00:00Z"
+  },
+  {
+    "id": "c5b872f1-a401-b680-d8d8-939bbb8ea72f",
+    "title": "रात को अगले दिन के कपड़े निकाल लो",
+    "description": "सुबह का सबसे बड़ा वक्त कपड़े चुनने में जाता है। रात को निकाल कर रख दो — दस मिनट रोज़ बचते हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "subah",
+      "kapde",
+      "samay",
+      "routine"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-26T04:00:00Z"
+  },
+  {
+    "id": "5a1c4af4-6e08-e5ee-9153-4e90e3ddf6b6",
+    "title": "Ghar se nikalte waqt teen cheez",
+    "description": "Darwaze par rukо aur teen cheez chhuo — chaabi, phone, purse. Do second ki aadat, aur taala lagne ke baad wapas aana khatam.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "chaabi",
+      "phone",
+      "purse",
+      "aadat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-26T10:00:00Z"
+  },
+  {
+    "id": "c805c713-a84c-c0af-8c53-f84539d9c443",
+    "title": "हफ्ते की सब्ज़ी एक बार में",
+    "description": "रोज़ मंडी जाना दिन का सबसे बड़ा वक्त खाता है। हफ्ते में दो बार — जल्दी खराब होने वाली चीज़ अलग दिन।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "sabzi",
+      "samay",
+      "bazaar",
+      "routine"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-26T16:00:00Z"
+  },
+  {
+    "id": "9e1e1366-b0a6-225c-3274-9cff41ca273b",
+    "title": "Ek list, phone mein",
+    "description": "Jo khatam ho raha ho usi waqt list mein daalo, bazaar jaane se pehle nahi. Bhoolna tabhi rukta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "list",
+      "bazaar",
+      "yaad",
+      "aadat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-26T22:00:00Z"
+  },
+  {
+    "id": "8f4d9251-d575-f40e-1351-8c34a9909d81",
+    "title": "रविवार को पंद्रह मिनट — हफ्ते की तैयारी",
+    "description": "कपड़े, तिफ़िन, बिल और अगले हफ्ते की तारीखें — पंद्रह मिनट में। हफ्ता आधा शांत हो जाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "routine",
+      "samay",
+      "hafta",
+      "aadat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-27T04:00:00Z"
+  },
+  {
+    "id": "4121b33a-367d-aa30-cfea-48121814dae1",
+    "title": "Jo do minut mein ho jaye, abhi karo",
+    "description": "Bartan, mail, reply — do minut wala kaam list mein daalne se karne mein kam waqt lagta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "kaam",
+      "taalmatol",
+      "aadat",
+      "samay"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-27T10:00:00Z"
+  },
+  {
+    "id": "51bf4915-8d8d-2107-0b50-2441a8a87a46",
+    "title": "मेहमान जाने के बाद दस मिनट",
+    "description": "जाते ही दस मिनट में बर्तन और कुर्सियाँ। सुबह उठ कर वही काम तीन गुना बड़ा लगता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "safai",
+      "mehmaan",
+      "ghar",
+      "aadat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-27T16:00:00Z"
   },
   {
     "id": "4b94f388-d906-6161-5361-c257cf99e3e3",
@@ -12541,7 +14235,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T10:00:00Z"
+    "created_at": "2026-06-27T22:00:00Z"
   },
   {
     "id": "0dbd7508-d6af-c6a1-c6ad-f75645a26d5d",
@@ -12563,7 +14257,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T16:00:00Z"
+    "created_at": "2026-06-28T04:00:00Z"
   },
   {
     "id": "15996f2c-af07-9ca7-e248-0cee8f78aeeb",
@@ -12585,7 +14279,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T22:00:00Z"
+    "created_at": "2026-06-28T10:00:00Z"
   },
   {
     "id": "556c0f5d-dcef-c050-8127-de46b1694304",
@@ -12607,7 +14301,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T04:00:00Z"
+    "created_at": "2026-06-28T16:00:00Z"
   },
   {
     "id": "cbbc0964-3629-8130-f658-b61d34f1179c",
@@ -12629,7 +14323,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T10:00:00Z"
+    "created_at": "2026-06-28T22:00:00Z"
   },
   {
     "id": "3880313b-0796-57bc-f4d8-2bb6fa3c82b5",
@@ -12651,7 +14345,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T16:00:00Z"
+    "created_at": "2026-06-29T04:00:00Z"
   },
   {
     "id": "d52c4a75-3db9-3cb6-cb7a-45f22709ec2e",
@@ -12673,7 +14367,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T22:00:00Z"
+    "created_at": "2026-06-29T10:00:00Z"
   },
   {
     "id": "e468aea9-bb9c-62ca-2896-7e40275fa359",
@@ -12695,7 +14389,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T04:00:00Z"
+    "created_at": "2026-06-29T16:00:00Z"
   },
   {
     "id": "75913e47-f27a-133c-0383-bca373904a06",
@@ -12717,7 +14411,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T10:00:00Z"
+    "created_at": "2026-06-29T22:00:00Z"
   },
   {
     "id": "76ec492a-d648-c23c-6103-b38811ac2907",
@@ -12739,7 +14433,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T16:00:00Z"
+    "created_at": "2026-06-30T04:00:00Z"
   },
   {
     "id": "f132b491-860b-e06b-8d28-3ff2a14d0cdd",
@@ -12761,7 +14455,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T22:00:00Z"
+    "created_at": "2026-06-30T10:00:00Z"
   },
   {
     "id": "fcb5f32e-c990-e0e5-ee5c-5152df49dc34",
@@ -12783,7 +14477,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T04:00:00Z"
+    "created_at": "2026-06-30T16:00:00Z"
   },
   {
     "id": "c0f31b4f-b706-a779-193c-c9de5f60f325",
@@ -12805,7 +14499,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T10:00:00Z"
+    "created_at": "2026-06-30T22:00:00Z"
   },
   {
     "id": "8990773d-5fac-329a-2d69-2344d831390e",
@@ -12827,7 +14521,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T16:00:00Z"
+    "created_at": "2026-07-01T04:00:00Z"
   },
   {
     "id": "68122a1c-da13-55f6-c53d-2d46a47032b9",
@@ -12849,7 +14543,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T22:00:00Z"
+    "created_at": "2026-07-01T10:00:00Z"
   },
   {
     "id": "a16338d8-a7c6-6d41-ade3-1a9426cb3d39",
@@ -12871,7 +14565,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T04:00:00Z"
+    "created_at": "2026-07-01T16:00:00Z"
   },
   {
     "id": "3d5fcbaa-7e67-e659-8350-5863b5980af6",
@@ -12893,7 +14587,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T10:00:00Z"
+    "created_at": "2026-07-01T22:00:00Z"
   },
   {
     "id": "19ae1843-91de-877b-be54-4613ded2ab0d",
@@ -12915,7 +14609,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T16:00:00Z"
+    "created_at": "2026-07-02T04:00:00Z"
   },
   {
     "id": "112a8462-7898-2d70-98e9-f278bdddaf84",
@@ -12937,7 +14631,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T22:00:00Z"
+    "created_at": "2026-07-02T10:00:00Z"
   },
   {
     "id": "65158fb2-5761-4205-3790-82dedd993c86",
@@ -12959,7 +14653,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T04:00:00Z"
+    "created_at": "2026-07-02T16:00:00Z"
   },
   {
     "id": "51843958-6397-549e-0b02-e263d15d5bd7",
@@ -12981,7 +14675,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T10:00:00Z"
+    "created_at": "2026-07-02T22:00:00Z"
   },
   {
     "id": "ab31fd4e-d9fa-bd76-fcdf-44d742273d9b",
@@ -13003,7 +14697,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T16:00:00Z"
+    "created_at": "2026-07-03T04:00:00Z"
   },
   {
     "id": "a784abf8-775c-e6b2-df10-1715bac381ce",
@@ -13025,7 +14719,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T22:00:00Z"
+    "created_at": "2026-07-03T10:00:00Z"
   },
   {
     "id": "d77b6837-5a03-74c8-ee61-5663be961b83",
@@ -13047,7 +14741,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T04:00:00Z"
+    "created_at": "2026-07-03T16:00:00Z"
   },
   {
     "id": "637a64cf-b293-ff6c-7058-406bf5373ce1",
@@ -13069,7 +14763,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T10:00:00Z"
+    "created_at": "2026-07-03T22:00:00Z"
   },
   {
     "id": "a5872477-3a82-3c56-f7d8-2c0742b6f69f",
@@ -13091,7 +14785,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T16:00:00Z"
+    "created_at": "2026-07-04T04:00:00Z"
   },
   {
     "id": "4b561e9e-2235-af5a-a2db-ba90df577e4d",
@@ -13113,7 +14807,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T22:00:00Z"
+    "created_at": "2026-07-04T10:00:00Z"
   },
   {
     "id": "42db262e-0a3f-f993-91a4-51a039685ed1",
@@ -13135,7 +14829,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T04:00:00Z"
+    "created_at": "2026-07-04T16:00:00Z"
   },
   {
     "id": "a669ee61-2e10-61b0-a1ac-f378e9512ac4",
@@ -13157,7 +14851,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T10:00:00Z"
+    "created_at": "2026-07-04T22:00:00Z"
   },
   {
     "id": "eeaaa71a-2b4b-2d54-0569-e8dadcd31b42",
@@ -13179,7 +14873,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T16:00:00Z"
+    "created_at": "2026-07-05T04:00:00Z"
   },
   {
     "id": "868f285d-20f9-be17-ee1d-fbcf4726f9fe",
@@ -13201,7 +14895,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T22:00:00Z"
+    "created_at": "2026-07-05T10:00:00Z"
   },
   {
     "id": "0edf8ed0-d52f-6c9e-66fb-9fad4bfdc552",
@@ -13223,7 +14917,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T04:00:00Z"
+    "created_at": "2026-07-05T16:00:00Z"
   },
   {
     "id": "7b7b9f26-5794-9708-6825-05ac4918f9e1",
@@ -13245,7 +14939,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T10:00:00Z"
+    "created_at": "2026-07-05T22:00:00Z"
   },
   {
     "id": "39abe47c-fdde-d252-0c81-b0fbcd793209",
@@ -13267,7 +14961,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T16:00:00Z"
+    "created_at": "2026-07-06T04:00:00Z"
   },
   {
     "id": "42ca8067-c8b1-e7ee-99ab-3875c2115f8c",
@@ -13289,7 +14983,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T22:00:00Z"
+    "created_at": "2026-07-06T10:00:00Z"
   },
   {
     "id": "0422e82c-0ba3-9d39-2e6a-d0eef02a85d7",
@@ -13311,7 +15005,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T04:00:00Z"
+    "created_at": "2026-07-06T16:00:00Z"
   },
   {
     "id": "ca87a597-8b4e-514b-3222-402fbf3dfe3e",
@@ -13333,7 +15027,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T10:00:00Z"
+    "created_at": "2026-07-06T22:00:00Z"
   },
   {
     "id": "0d0b34cc-d49e-245f-78cd-c1586d3dae39",
@@ -13355,7 +15049,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T16:00:00Z"
+    "created_at": "2026-07-07T04:00:00Z"
   },
   {
     "id": "34310f7d-bf87-b9a1-d9c7-a8b828a0dac6",
@@ -13377,7 +15071,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T22:00:00Z"
+    "created_at": "2026-07-07T10:00:00Z"
   },
   {
     "id": "baacb3c1-e434-3a28-d400-a75710f161ac",
@@ -13399,7 +15093,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T04:00:00Z"
+    "created_at": "2026-07-07T16:00:00Z"
   },
   {
     "id": "5d7c3d02-c745-7b2e-ee8f-d15bd9f6ca79",
@@ -13421,7 +15115,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T10:00:00Z"
+    "created_at": "2026-07-07T22:00:00Z"
   },
   {
     "id": "58deac33-99c4-b0a3-0e49-319abf1b4959",
@@ -13443,7 +15137,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T16:00:00Z"
+    "created_at": "2026-07-08T04:00:00Z"
   },
   {
     "id": "2d9570a8-4321-27ae-5690-1f34be61cda6",
@@ -13465,7 +15159,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T22:00:00Z"
+    "created_at": "2026-07-08T10:00:00Z"
   },
   {
     "id": "3313622e-10cc-1a4a-05fa-f7d1cfe46bd8",
@@ -13487,7 +15181,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T04:00:00Z"
+    "created_at": "2026-07-08T16:00:00Z"
   },
   {
     "id": "684513b1-8104-59ff-fcec-a8a8d055dffd",
@@ -13509,7 +15203,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T10:00:00Z"
+    "created_at": "2026-07-08T22:00:00Z"
   },
   {
     "id": "c2d4e675-3a02-ef34-486c-5061c887d3b9",
@@ -13531,7 +15225,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T16:00:00Z"
+    "created_at": "2026-07-09T04:00:00Z"
   },
   {
     "id": "47e7f756-1c2d-6fc0-eac8-ef1ee7a88ff9",
@@ -13553,7 +15247,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T22:00:00Z"
+    "created_at": "2026-07-09T10:00:00Z"
   },
   {
     "id": "24a0141b-5cfb-f79c-047a-7f854a9c5e55",
@@ -13575,7 +15269,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T04:00:00Z"
+    "created_at": "2026-07-09T16:00:00Z"
   },
   {
     "id": "924a8426-e11f-d09b-a7bb-aecd45fd9138",
@@ -13597,7 +15291,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T10:00:00Z"
+    "created_at": "2026-07-09T22:00:00Z"
   },
   {
     "id": "df8a1fdd-39eb-edcc-d98e-e3fabf317b7f",
@@ -13619,7 +15313,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T16:00:00Z"
+    "created_at": "2026-07-10T04:00:00Z"
   },
   {
     "id": "9be28721-3463-1afd-c019-ea942dce60dc",
@@ -13641,7 +15335,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T22:00:00Z"
+    "created_at": "2026-07-10T10:00:00Z"
   },
   {
     "id": "f16c3153-51dd-1b32-fd05-9df4f8c8e892",
@@ -13663,7 +15357,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T04:00:00Z"
+    "created_at": "2026-07-10T16:00:00Z"
   },
   {
     "id": "cad963e6-369b-c180-e1aa-ac653ea788fc",
@@ -13685,7 +15379,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T10:00:00Z"
+    "created_at": "2026-07-10T22:00:00Z"
   },
   {
     "id": "b6dcd5d8-2758-824b-d9b0-d6da2c42b5fe",
@@ -13707,7 +15401,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T16:00:00Z"
+    "created_at": "2026-07-11T04:00:00Z"
   },
   {
     "id": "d01139ff-21ec-599b-f8b9-993f4cf6ac87",
@@ -13729,7 +15423,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T22:00:00Z"
+    "created_at": "2026-07-11T10:00:00Z"
   },
   {
     "id": "20577b90-70b5-4b53-0ea9-fe0a6154fe23",
@@ -13751,7 +15445,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T04:00:00Z"
+    "created_at": "2026-07-11T16:00:00Z"
   },
   {
     "id": "86787851-dfb5-b540-c15a-15ae269bb315",
@@ -13773,7 +15467,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T10:00:00Z"
+    "created_at": "2026-07-11T22:00:00Z"
   },
   {
     "id": "2fcaf3fb-85af-036c-486d-032eaaadef84",
@@ -13795,7 +15489,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T16:00:00Z"
+    "created_at": "2026-07-12T04:00:00Z"
   },
   {
     "id": "64ad7d08-5cbf-8ab7-2535-f80993b21a6e",
@@ -13817,7 +15511,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T22:00:00Z"
+    "created_at": "2026-07-12T10:00:00Z"
   },
   {
     "id": "ae3e2f95-efa4-f752-8ccb-5c4247c9dcb2",
@@ -13839,7 +15533,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-02T04:00:00Z"
+    "created_at": "2026-07-12T16:00:00Z"
   },
   {
     "id": "2d65bc62-68f5-4acd-1770-8c83fc67d6ef",
@@ -13861,7 +15555,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-02T10:00:00Z"
+    "created_at": "2026-07-12T22:00:00Z"
   },
   {
     "id": "a88f06d1-1ffb-2d12-6697-d7b3b2180795",
@@ -13883,7 +15577,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-02T16:00:00Z"
+    "created_at": "2026-07-13T04:00:00Z"
   },
   {
     "id": "11e6757d-c4e5-36ed-5497-f643ea723fac",
@@ -13905,7 +15599,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-02T22:00:00Z"
+    "created_at": "2026-07-13T10:00:00Z"
   },
   {
     "id": "b2053878-abef-c198-c4ee-ab2ac90c1d9d",
@@ -13927,7 +15621,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T04:00:00Z"
+    "created_at": "2026-07-13T16:00:00Z"
   },
   {
     "id": "cfe096de-8f09-c296-0e02-505edb7cd09e",
@@ -13949,7 +15643,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T10:00:00Z"
+    "created_at": "2026-07-13T22:00:00Z"
   },
   {
     "id": "5b47d08c-3319-13ea-9c4c-56e6b40d6e3d",
@@ -13971,7 +15665,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T16:00:00Z"
+    "created_at": "2026-07-14T04:00:00Z"
   },
   {
     "id": "ad101ac4-9d3e-82e0-6f6c-44e48e2baf0d",
@@ -13993,7 +15687,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T22:00:00Z"
+    "created_at": "2026-07-14T10:00:00Z"
   },
   {
     "id": "20358ce5-0663-e95a-6233-fbf33fc5bbb2",
@@ -14015,7 +15709,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T04:00:00Z"
+    "created_at": "2026-07-14T16:00:00Z"
   },
   {
     "id": "cfd96309-1a16-7155-71e9-ec443f6170a6",
@@ -14037,7 +15731,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T10:00:00Z"
+    "created_at": "2026-07-14T22:00:00Z"
   },
   {
     "id": "479efa54-39b3-2873-8c03-68bab7c8d2b7",
@@ -14059,7 +15753,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T16:00:00Z"
+    "created_at": "2026-07-15T04:00:00Z"
   },
   {
     "id": "879c6b55-4467-8d15-b0a5-d599d12e0ac5",
@@ -14081,7 +15775,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T22:00:00Z"
+    "created_at": "2026-07-15T10:00:00Z"
   },
   {
     "id": "87312ce8-6fe2-6a2a-e7c4-15b39b4d1085",
@@ -14103,7 +15797,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T04:00:00Z"
+    "created_at": "2026-07-15T16:00:00Z"
   },
   {
     "id": "002f6bf5-a698-07d7-48c5-e6968a15d36d",
@@ -14125,7 +15819,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T10:00:00Z"
+    "created_at": "2026-07-15T22:00:00Z"
   },
   {
     "id": "747bbda0-750a-ee71-1a64-5ebed0edfb87",
@@ -14147,7 +15841,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T16:00:00Z"
+    "created_at": "2026-07-16T04:00:00Z"
   },
   {
     "id": "8654e36c-ed34-5a65-7bc5-0443dbc5b949",
@@ -14169,7 +15863,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T22:00:00Z"
+    "created_at": "2026-07-16T10:00:00Z"
   },
   {
     "id": "cd60da8a-c1db-28e0-d4f3-4dc2d3facb28",
@@ -14191,7 +15885,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T04:00:00Z"
+    "created_at": "2026-07-16T16:00:00Z"
   },
   {
     "id": "96542c6c-47eb-4735-0f74-773d424dfbc5",
@@ -14213,7 +15907,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T10:00:00Z"
+    "created_at": "2026-07-16T22:00:00Z"
   },
   {
     "id": "dd08e121-de6a-cdd6-a7cd-8829ee9e1684",
@@ -14235,7 +15929,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T16:00:00Z"
+    "created_at": "2026-07-17T04:00:00Z"
   },
   {
     "id": "2dae34df-3be4-61ff-b7e1-eafa3b39269a",
@@ -14257,7 +15951,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T22:00:00Z"
+    "created_at": "2026-07-17T10:00:00Z"
   },
   {
     "id": "8463676f-0df2-664c-9c24-be4d2700a389",
@@ -14279,7 +15973,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T04:00:00Z"
+    "created_at": "2026-07-17T16:00:00Z"
   },
   {
     "id": "2c2ad97b-0e06-1a6d-f671-1af58a8a68b4",
@@ -14301,7 +15995,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T10:00:00Z"
+    "created_at": "2026-07-17T22:00:00Z"
   },
   {
     "id": "419f32db-cd28-af02-b766-b33e727001a5",
@@ -14323,7 +16017,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T16:00:00Z"
+    "created_at": "2026-07-18T04:00:00Z"
   },
   {
     "id": "58b0f08a-77d7-fb04-f687-adab3dae15f5",
@@ -14345,7 +16039,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T22:00:00Z"
+    "created_at": "2026-07-18T10:00:00Z"
   },
   {
     "id": "fe88df46-00bc-05cd-c28b-09f4bfe7b42d",
@@ -14367,7 +16061,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T04:00:00Z"
+    "created_at": "2026-07-18T16:00:00Z"
   },
   {
     "id": "6639600d-73d0-dd2a-14ef-e9afb164b206",
@@ -14389,7 +16083,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T10:00:00Z"
+    "created_at": "2026-07-18T22:00:00Z"
   },
   {
     "id": "6e0776c3-4179-0fdc-09e4-320cfbbc55f2",
@@ -14411,7 +16105,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T16:00:00Z"
+    "created_at": "2026-07-19T04:00:00Z"
   },
   {
     "id": "f588f6ed-ac2e-759e-a35d-3b87afb9e529",
@@ -14433,7 +16127,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T22:00:00Z"
+    "created_at": "2026-07-19T10:00:00Z"
   },
   {
     "id": "0a949332-9d5e-c702-efcf-babc74245b2b",
@@ -14455,7 +16149,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T04:00:00Z"
+    "created_at": "2026-07-19T16:00:00Z"
   },
   {
     "id": "b86f8e6a-f51b-368c-7711-5448cf3eae39",
@@ -14477,7 +16171,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T10:00:00Z"
+    "created_at": "2026-07-19T22:00:00Z"
   },
   {
     "id": "f2617396-b867-000e-859f-f12a7135c3de",
@@ -14499,7 +16193,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T16:00:00Z"
+    "created_at": "2026-07-20T04:00:00Z"
   },
   {
     "id": "e9cf07bc-47d8-4fb3-bff9-22e28735f10e",
@@ -14521,7 +16215,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T22:00:00Z"
+    "created_at": "2026-07-20T10:00:00Z"
   },
   {
     "id": "b3f55628-4aa5-35c3-a47a-3bc019586722",
@@ -14543,7 +16237,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T04:00:00Z"
+    "created_at": "2026-07-20T16:00:00Z"
   },
   {
     "id": "10661f60-b039-92ae-9131-0f5578c0e4d1",
@@ -14565,7 +16259,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T10:00:00Z"
+    "created_at": "2026-07-20T22:00:00Z"
   },
   {
     "id": "32695200-d866-b98b-5d8f-5b6443223c74",
@@ -14587,7 +16281,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T16:00:00Z"
+    "created_at": "2026-07-21T04:00:00Z"
   },
   {
     "id": "4ce07b8c-6c2e-1600-3e1e-b72e94197d46",
@@ -14609,7 +16303,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T22:00:00Z"
+    "created_at": "2026-07-21T10:00:00Z"
   },
   {
     "id": "eb5d177f-0b46-8c46-6c26-dded0ab199be",
@@ -14631,7 +16325,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T04:00:00Z"
+    "created_at": "2026-07-21T16:00:00Z"
   },
   {
     "id": "2bc13206-7418-a6f1-7a51-649cc4129659",
@@ -14653,7 +16347,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T10:00:00Z"
+    "created_at": "2026-07-21T22:00:00Z"
   },
   {
     "id": "03089b31-31cb-2eb2-8786-649bc485b0dd",
@@ -14675,7 +16369,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T16:00:00Z"
+    "created_at": "2026-07-22T04:00:00Z"
   },
   {
     "id": "67145826-0582-32f1-d626-35e215eb9a79",
@@ -14697,7 +16391,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T22:00:00Z"
+    "created_at": "2026-07-22T10:00:00Z"
   },
   {
     "id": "6a518da9-1479-0205-644d-7dbf2b9e53a3",
@@ -14719,7 +16413,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T04:00:00Z"
+    "created_at": "2026-07-22T16:00:00Z"
   },
   {
     "id": "fd970f9a-80cd-099d-9cd9-50c81d95eec3",
@@ -14741,7 +16435,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T10:00:00Z"
+    "created_at": "2026-07-22T22:00:00Z"
   },
   {
     "id": "f2c68a4e-0068-08eb-be49-38513f5bd552",
@@ -14763,7 +16457,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T16:00:00Z"
+    "created_at": "2026-07-23T04:00:00Z"
   },
   {
     "id": "3bb57072-aadc-11a4-f6d8-7c152d8d3471",
@@ -14785,7 +16479,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T22:00:00Z"
+    "created_at": "2026-07-23T10:00:00Z"
   },
   {
     "id": "beeb768d-371c-b4d9-4458-ddb566d79fc7",
@@ -14807,7 +16501,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T04:00:00Z"
+    "created_at": "2026-07-23T16:00:00Z"
   },
   {
     "id": "fd163d0d-aac1-8494-fbae-8c3752f7ce93",
@@ -14829,7 +16523,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T10:00:00Z"
+    "created_at": "2026-07-23T22:00:00Z"
   },
   {
     "id": "685df9d5-ad80-d5b2-bf9d-485936d4004d",
@@ -14851,7 +16545,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T16:00:00Z"
+    "created_at": "2026-07-24T04:00:00Z"
   },
   {
     "id": "8b549f14-78c8-e6ef-e0b5-dfdc8c0a110f",
@@ -14873,7 +16567,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T22:00:00Z"
+    "created_at": "2026-07-24T10:00:00Z"
   },
   {
     "id": "4c6e3815-d9fd-3d8e-26f5-190370050850",
@@ -14895,7 +16589,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T04:00:00Z"
+    "created_at": "2026-07-24T16:00:00Z"
   },
   {
     "id": "f58f0b8d-fc48-5dd7-72b8-aa031ef5e19a",
@@ -14917,7 +16611,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T10:00:00Z"
+    "created_at": "2026-07-24T22:00:00Z"
   },
   {
     "id": "b0eeee7c-2bed-f068-7400-3fd692fe09fc",
@@ -14939,7 +16633,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T16:00:00Z"
+    "created_at": "2026-07-25T04:00:00Z"
   },
   {
     "id": "2182aedb-328c-516b-214b-b52825b9f4fa",
@@ -14961,7 +16655,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T22:00:00Z"
+    "created_at": "2026-07-25T10:00:00Z"
   },
   {
     "id": "e820c811-0a57-8dd7-1984-04237df9e03e",
@@ -14983,7 +16677,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T04:00:00Z"
+    "created_at": "2026-07-25T16:00:00Z"
   },
   {
     "id": "cb4d3c80-f7aa-9fc1-76c7-875005beda56",
@@ -15005,7 +16699,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T10:00:00Z"
+    "created_at": "2026-07-25T22:00:00Z"
   },
   {
     "id": "ba1d2d3c-4ffd-af32-88b7-36623ceceb1f",
@@ -15027,7 +16721,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T16:00:00Z"
+    "created_at": "2026-07-26T04:00:00Z"
   },
   {
     "id": "3cab7cca-ba85-67d0-df5d-909c1151aadd",
@@ -15049,7 +16743,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T22:00:00Z"
+    "created_at": "2026-07-26T10:00:00Z"
   },
   {
     "id": "4bc24133-581f-c110-a4be-d06eeced2f8d",
@@ -15071,7 +16765,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T04:00:00Z"
+    "created_at": "2026-07-26T16:00:00Z"
   },
   {
     "id": "c915033a-8f1c-c548-0542-5a2c093f6d4c",
@@ -15093,7 +16787,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T10:00:00Z"
+    "created_at": "2026-07-26T22:00:00Z"
   },
   {
     "id": "d8a93a50-d5b3-552c-d096-08415c8ca673",
@@ -15115,7 +16809,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T16:00:00Z"
+    "created_at": "2026-07-27T04:00:00Z"
   },
   {
     "id": "078478f0-f684-640f-0e4a-00d748a20115",
@@ -15137,7 +16831,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T22:00:00Z"
+    "created_at": "2026-07-27T10:00:00Z"
   },
   {
     "id": "3008c7da-975b-2b44-000f-e88eaa9b2a1c",
@@ -15159,7 +16853,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T04:00:00Z"
+    "created_at": "2026-07-27T16:00:00Z"
   },
   {
     "id": "822decaa-0d3e-0c53-b0ca-14dc66c80123",
@@ -15181,7 +16875,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T10:00:00Z"
+    "created_at": "2026-07-27T22:00:00Z"
   },
   {
     "id": "daa71773-c618-0b32-730a-460e94732f78",
@@ -15203,7 +16897,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T16:00:00Z"
+    "created_at": "2026-07-28T04:00:00Z"
   },
   {
     "id": "55763bf7-4dd8-6cdd-1aeb-16b6567e05d2",
@@ -15225,7 +16919,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T22:00:00Z"
+    "created_at": "2026-07-28T10:00:00Z"
   },
   {
     "id": "4f574e56-edaf-3287-a4c5-962ecb44f692",
@@ -15247,7 +16941,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T04:00:00Z"
+    "created_at": "2026-07-28T16:00:00Z"
   },
   {
     "id": "152db626-2c81-d206-657e-d052382a46d6",
@@ -15269,7 +16963,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T10:00:00Z"
+    "created_at": "2026-07-28T22:00:00Z"
   },
   {
     "id": "e7496fe5-2dbb-dab2-37ec-1a3e4f95ba62",
@@ -15291,7 +16985,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T16:00:00Z"
+    "created_at": "2026-07-29T04:00:00Z"
   },
   {
     "id": "05741812-f89b-2e24-9d08-5bddc388dee8",
@@ -15313,7 +17007,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T22:00:00Z"
+    "created_at": "2026-07-29T10:00:00Z"
   },
   {
     "id": "9b273f1d-23fb-b297-05a1-11f6ea13eda5",
@@ -15335,7 +17029,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-19T04:00:00Z"
+    "created_at": "2026-07-29T16:00:00Z"
   },
   {
     "id": "1db5d40c-84a3-ccc8-d367-13c2459439fb",
@@ -15357,7 +17051,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-19T10:00:00Z"
+    "created_at": "2026-07-29T22:00:00Z"
   },
   {
     "id": "3ab03acf-6061-4040-44d7-acb53c64a79b",
@@ -15379,7 +17073,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-19T16:00:00Z"
+    "created_at": "2026-07-30T04:00:00Z"
   },
   {
     "id": "951f788c-892c-aeb3-1aa8-bf328a60d1d4",
@@ -15401,7 +17095,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-19T22:00:00Z"
+    "created_at": "2026-07-30T10:00:00Z"
   },
   {
     "id": "f4749860-a655-c2ca-7d2c-e73fa55188eb",
@@ -15423,7 +17117,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-20T04:00:00Z"
+    "created_at": "2026-07-30T16:00:00Z"
   },
   {
     "id": "442fea83-e26f-024b-aa96-cf528987dd74",
@@ -15439,6 +17133,1810 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "chaadar",
       "thanda",
       "summer"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-07-30T22:00:00Z"
+  },
+  {
+    "id": "0e62b046-7349-9f57-49b5-9c382cda2d13",
+    "title": "मटके का पानी खेत में भी ठंडा",
+    "description": "मटके को गीली बोरी में लपेट कर छाँव में रखो। खेत में दोपहर तक पानी ठंडा रहता है, बिना बर्फ के।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "matka",
+      "khet",
+      "paani",
+      "garmi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-07-31T04:00:00Z"
+  },
+  {
+    "id": "2c32c239-5474-e06c-95db-a2d2b0aef157",
+    "title": "Beej ko boone se pehle paani mein",
+    "description": "Beej ko paani mein daalo — jo doob jaye woh boone layak, jo tair jaye woh khokhla. Paanch minute mein aadhi mehnat bach jaati hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "beej",
+      "kheti",
+      "ugana",
+      "bagicha"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-07-31T10:00:00Z"
+  },
+  {
+    "id": "f25a6c37-dbb5-b120-00d2-7947fcf2faf0",
+    "title": "गोबर की खाद गमले में भी",
+    "description": "सूखी गोबर की खाद मिट्टी में मिला दो — शहर के गमले में भी उतनी ही काम करती है जितनी खेत में। ताज़ी मत डालो, जड़ जला देती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "khaad",
+      "gobar",
+      "paudhe",
+      "bagicha"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-07-31T16:00:00Z"
+  },
+  {
+    "id": "5d9e15cf-e554-daeb-d720-25c78cb40b9c",
+    "title": "Chhat par sukhane ke liye saaf chaadar",
+    "description": "Anaj ya papad chhat par sukhane se pehle saaf chaadar bichhao, seedha farsh par nahi. Dhool aur pakshi dono se bachta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "anaj",
+      "sukhana",
+      "chhat",
+      "storage"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-07-31T22:00:00Z"
+  },
+  {
+    "id": "8fe1c5db-31d8-8009-39fa-1b10b70b913a",
+    "title": "लालटेन की बत्ती ऊँची मत करो",
+    "description": "बत्ती ज़्यादा ऊँची करोगे तो काजल बनेगा और शीशा काला होगा। थोड़ी नीची रखो — रोशनी साफ और तेल कम लगता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "lalten",
+      "tel",
+      "roshni",
+      "bijli"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-01T04:00:00Z"
+  },
+  {
+    "id": "5257208c-c04c-a62e-eb0c-fc0c53206532",
+    "title": "Bailgadi ya thele par reflector",
+    "description": "Raat mein thele ya gaadi ke peeche sasta reflector tape laga do. Gaon ki sadak par sabse aam haadsa yahi roka ja sakta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "reflector",
+      "raat",
+      "safety",
+      "sadak"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-01T10:00:00Z"
+  },
+  {
+    "id": "91c7f545-94ed-f0ce-b2a9-83a0e04f7575",
+    "title": "कुएँ या बोरवेल का पानी उबाल कर",
+    "description": "बोरवेल का पानी साफ दिखता है पर बरसात के बाद उसमें मिलावट आ सकती है। मानसून में उबाल कर पीना सबसे सस्ती सावधानी है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "paani",
+      "kuan",
+      "health",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-01T16:00:00Z"
+  },
+  {
+    "id": "f709a750-65d3-71a4-232c-63d6baa3be70",
+    "title": "Neem ka ped ghar ke paas",
+    "description": "Neem ka ped aangan mein macchar aur makkhi dono kam karta hai, aur garmi mein chhaya deta hai. Ek baar lagao, saalon chalta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "neem",
+      "macchar",
+      "ped",
+      "ghar"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-01T22:00:00Z"
+  },
+  {
+    "id": "2def7d03-4aa1-0ee5-8fe4-247af9b0b3b4",
+    "title": "रोज़ का हिसाब रोज़",
+    "description": "दिन खत्म होते ही बिक्री और खर्च एक कॉपी में। हफ्ते बाद याद से लिखा हिसाब हमेशा गलत होता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "dukaan",
+      "hisaab",
+      "paisa",
+      "business"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-02T04:00:00Z"
+  },
+  {
+    "id": "59075d5f-5bc9-44cf-5427-559a2012c355",
+    "title": "Dukaan ka UPI QR do jagah",
+    "description": "Ek counter par, ek bahar. Grahak ko dhoondhna na pade — jitni der lagti hai utni hi bikri rukti hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "upi",
+      "dukaan",
+      "payment",
+      "business"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-02T10:00:00Z"
+  },
+  {
+    "id": "6a9e0a94-f3f4-b0ed-96f3-a1e06fbece39",
+    "title": "सबसे ज़्यादा बिकने वाला सामान आँख के स्तर पर",
+    "description": "आँख की ऊँचाई पर रखा सामान सबसे ज़्यादा बिकता है। नीचे और ऊपर वाला खाना धीमा चलने वाले सामान के लिए।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "dukaan",
+      "saman",
+      "bikri",
+      "business"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-02T16:00:00Z"
+  },
+  {
+    "id": "23318011-0b46-05cb-6ba9-71515a32c3e7",
+    "title": "Stock khatam hone se pehle order",
+    "description": "Jo cheez do din mein khatam hoti hai uska order teesre din nahi, pehle din. Khali shelf wahi grahak bhagati hai jo lautne wala tha.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "dukaan",
+      "stock",
+      "order",
+      "business"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-02T22:00:00Z"
+  },
+  {
+    "id": "5840aec4-6e8e-2cc6-ccd3-8b9a6c608a99",
+    "title": "पुराने ग्राहक का नंबर सेव करो",
+    "description": "नाम के साथ क्या खरीदा लिख दो। नया माल आने पर एक मैसेज — यही सबसे सस्ता विज्ञापन है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "dukaan",
+      "grahak",
+      "phone",
+      "business"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-03T04:00:00Z"
+  },
+  {
+    "id": "e641337c-0f24-ba02-adfd-e069ac239314",
+    "title": "Chutta hamesha subah taiyar",
+    "description": "Subah hi chhote note alag rakh lo. Din ke beech mein change dhoondhna har baar ek grahak ka waqt khaata hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "dukaan",
+      "chutta",
+      "cash",
+      "business"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-03T10:00:00Z"
+  },
+  {
+    "id": "52dcb9ef-7eee-5f3b-90c7-4803caf50301",
+    "title": "रज़ाई से पहले एक पतली चादर",
+    "description": "शरीर और रज़ाई के बीच एक पतली चादर गर्मी को रोक कर रखती है। एक भारी रज़ाई से दो हल्की परतें बेहतर काम करती हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "sardi",
+      "razai",
+      "garmi",
+      "winter"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-03T16:00:00Z"
+  },
+  {
+    "id": "82b314cb-d7eb-76ff-cc3f-97d18e0948c2",
+    "title": "Geyser ka paani poora garam mat karo",
+    "description": "Poora garam karke thanda milana do baar bijli jalana hai. Beech ke taapman par rakho — seedha nahane layak.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "geyser",
+      "sardi",
+      "bijli",
+      "bachat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-03T22:00:00Z"
+  },
+  {
+    "id": "2d8d7089-a804-f546-e96c-ea1606b72318",
+    "title": "सर्दी में त्वचा के लिए नहाने के बाद तेल",
+    "description": "गीली त्वचा पर ही नारियल या सरसों का तेल लगाओ, पोंछने के बाद नहीं। नमी अंदर बंद हो जाती है और रूखापन नहीं आता।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "sardi",
+      "twacha",
+      "tel",
+      "winter"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-04T04:00:00Z"
+  },
+  {
+    "id": "e0615a68-3734-2bd6-f473-7c27f11042a6",
+    "title": "Kamre mein paani ka bartan",
+    "description": "Heater hawa sukha deta hai, jisse gala aur aankh dono chubhte hain. Kamre mein paani se bhara khula bartan rakh do.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "sardi",
+      "heater",
+      "nami",
+      "winter"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-04T10:00:00Z"
+  },
+  {
+    "id": "da1287f7-1b75-359f-fb57-e554ce058458",
+    "title": "हीटर के साथ कमरा पूरा बंद मत करो",
+    "description": "कोयले या गैस वाला हीटर बंद कमरे में कभी नहीं — कार्बन मोनोऑक्साइड दिखता नहीं और जान लेता है। खिड़की थोड़ी खुली रखो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "heater",
+      "safety",
+      "sardi",
+      "winter"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-04T16:00:00Z"
+  },
+  {
+    "id": "ef64419d-5541-55be-c463-8c1f5b3459a1",
+    "title": "Paer thande to neend nahi",
+    "description": "Sardi mein moze pehan ke soyo. Sharir ki garmi sabse tez pairon se jaati hai — ek jodi moze do razai se zyada kaam karta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "sardi",
+      "neend",
+      "moze",
+      "winter"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-04T22:00:00Z"
+  },
+  {
+    "id": "a508663d-c949-e0b0-f35c-6dd4303187f7",
+    "title": "सर्दी में गाड़ी स्टार्ट करके एक मिनट रुको",
+    "description": "ठंडे इंजन को तेल पूरे में फैलने के लिए एक मिनट चाहिए। तुरंत चला देना इंजन घिसाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "gaadi",
+      "sardi",
+      "engine",
+      "winter"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-05T04:00:00Z"
+  },
+  {
+    "id": "61ce3329-68cd-fe91-34a8-61122755fe8d",
+    "title": "Honth phatne se pehle ghee",
+    "description": "Raat ko honth par thoda ghee ya malai. Phatne ke baad lagane se behtar hai phatne se pehle lagana.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "sardi",
+      "honth",
+      "winter",
+      "twacha"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-05T10:00:00Z"
+  },
+  {
+    "id": "2b71bb0a-8821-d08a-c337-91bf6dc9b242",
+    "title": "बची दाल से पराठे",
+    "description": "गाढ़ी बची दाल आटे में गूंध दो — पराठे नरम बनते हैं और दाल दोबारा खाने जैसा नहीं लगता।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "dal",
+      "bachi",
+      "paratha",
+      "waste"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-05T16:00:00Z"
+  },
+  {
+    "id": "2a54afe5-8f74-e0b8-5c8c-0b1371458408",
+    "title": "Bache chawal se pulao ya tikki",
+    "description": "Baasi chawal pulao ke liye taze se behtar hai — daane alag rehte hain. Ya ubla aloo aur besan milake tikki.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "chawal",
+      "bacha",
+      "waste",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-05T22:00:00Z"
+  },
+  {
+    "id": "151b9255-3b57-8ed6-1937-9fc447efcee8",
+    "title": "सब्ज़ी के छिलके से स्टॉक",
+    "description": "प्याज़, गाजर और धनिया के डंठल एक थैली में फ्रीज़र में जमा करो। भर जाए तो उबाल कर छान लो — मुफ्त सब्ज़ी स्टॉक।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "chhilka",
+      "stock",
+      "waste",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-06T04:00:00Z"
+  },
+  {
+    "id": "9978369f-ee43-2fd2-454c-34fd4f74dfa3",
+    "title": "Bachi roti ka churma ya papdi",
+    "description": "Sookhi roti tod ke ghee-gud se churma, ya tawe par sek ke namak-mirchi laga ke papdi. Dono mein roti phenkni nahi padti.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "roti",
+      "bachi",
+      "waste",
+      "nashta"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-06T10:00:00Z"
+  },
+  {
+    "id": "5b84ce64-4f72-9e27-4b97-1b34441e872a",
+    "title": "दूध ज़्यादा है तो खीर या पनीर",
+    "description": "दूध खराब होने वाला हो तो उसी दिन खीर बना लो या नींबू डाल कर पनीर। फ्रिज में रख कर उम्मीद करना काम नहीं आता।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "doodh",
+      "zyada",
+      "waste",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-06T16:00:00Z"
+  },
+  {
+    "id": "f520e8f0-952d-efcb-3773-ade40907654a",
+    "title": "Kele ke zyada pak jaane par shake",
+    "description": "Kaale pad rahe kele chheel ke freezer mein. Baad mein shake ya banana bread — pakka kela unke liye behtar hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "kela",
+      "paka",
+      "waste",
+      "drink"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-06T22:00:00Z"
+  },
+  {
+    "id": "47f6eabe-8bef-3ec7-1512-eff58572978d",
+    "title": "निचुड़े नींबू को फ्रिज में",
+    "description": "रस निकाला नींबू फ्रिज में रख दो — बदबू खींचता है। फिर सिंक रगड़ने के काम आता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "nimbu",
+      "chhilka",
+      "reuse",
+      "safai"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-07T04:00:00Z"
+  },
+  {
+    "id": "5dbe0589-1fb0-d58f-a520-5195126fb45e",
+    "title": "Purane akhbaar ki teen jagah",
+    "description": "Shisha pochhna, gile joote sukhana, aur daraaz mein bichhana. Bechne se pehle ye teen kaam nikal lo.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "akhbaar",
+      "reuse",
+      "safai",
+      "waste"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-07T10:00:00Z"
+  },
+  {
+    "id": "e9181731-05a0-785c-4e6b-193522e938bd",
+    "title": "कपड़े की तीन ज़िंदगी",
+    "description": "पहले पहनो, फिर घर के कपड़े, फिर पोंछा। एक कमीज़ तीन बार काम आती है और कुछ खरीदना नहीं पड़ता।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "kapde",
+      "reuse",
+      "pochha",
+      "waste"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-07T16:00:00Z"
+  },
+  {
+    "id": "6da70c8c-6930-944b-6e28-f6fe03da82a9",
+    "title": "Kanch ki barni ko dobara istemal",
+    "description": "Achar aur jam ki barni garam paani-soda se dho ke dhoop mein sukhao. Label hat jaata hai aur masala rakhne ke liye sabse achhi hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "barni",
+      "reuse",
+      "storage",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-07T22:00:00Z"
+  },
+  {
+    "id": "7aede1cd-32cf-e98a-9cf1-e47b1d62c6e3",
+    "title": "पढ़ने की जगह फोन से अलग",
+    "description": "फोन दूसरे कमरे में, दिखाई न दे। साइलेंट पर पास रखा फोन भी ध्यान खींचता है — सिर्फ उसका होना काफी है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "padhai",
+      "phone",
+      "dhyan",
+      "study"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-08T04:00:00Z"
+  },
+  {
+    "id": "d6fa82af-b8f1-5b01-94f7-faaed5c46fd6",
+    "title": "Likh ke yaad karo, padh ke nahi",
+    "description": "Baar-baar padhne se yaad hone ka bhram hota hai. Kitab band karke likho — jo nahi likh paye wahi nahi aata.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "padhai",
+      "yaad",
+      "study",
+      "tarika"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-08T10:00:00Z"
+  },
+  {
+    "id": "9f4ca607-6e3d-c0da-8de4-e41c5e3001b3",
+    "title": "पचास मिनट पढ़ो, दस उठो",
+    "description": "लगातार तीन घंटे से यह चक्र ज़्यादा याद रखवाता है। ब्रेक में फोन नहीं — उठ कर चलो, पानी पियो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "padhai",
+      "samay",
+      "dhyan",
+      "study"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-08T16:00:00Z"
+  },
+  {
+    "id": "b0b784b4-4790-ed0f-03fe-e6096197e741",
+    "title": "Mushkil subject sabse pehle",
+    "description": "Jo sabse mushkil hai use subah karo jab dimaag taza hai. Thake hue dimaag se aasan cheez karna hi taalmatol ka asli roop hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "padhai",
+      "samay",
+      "study",
+      "tarika"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-08T22:00:00Z"
+  },
+  {
+    "id": "024312a7-98ff-f96d-72ab-1a5fa0e397a5",
+    "title": "पुराने पेपर असली सिलेबस हैं",
+    "description": "पाँच साल के पुराने पेपर पढ़ लो — क्या पूछा जाता है वो किताब से ज़्यादा साफ बताते हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "exam",
+      "paper",
+      "padhai",
+      "tayyari"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-09T04:00:00Z"
+  },
+  {
+    "id": "6c911806-be38-22f2-ebfc-8024dcbbe611",
+    "title": "Exam se pehle wali raat nayi cheez nahi",
+    "description": "Aakhri raat sirf dohrao. Nayi cheez padhne se gabrahat badhti hai aur neend jaati hai — dono number ghatate hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "exam",
+      "neend",
+      "padhai",
+      "tayyari"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-09T10:00:00Z"
+  },
+  {
+    "id": "7e5a63aa-0b02-cd39-e33e-6e3d6a296ce8",
+    "title": "किसी को समझाओ, तभी समझ आया",
+    "description": "जो समझ आ गया उसे किसी और को समझा कर देखो। जहाँ अटको, वहीं असल में समझ नहीं आया था।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "padhai",
+      "samajh",
+      "study",
+      "tarika"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-09T16:00:00Z"
+  },
+  {
+    "id": "a7dcd9e5-6b42-3a29-128b-6bbb50151767",
+    "title": "रात में सफेद या चमकदार कपड़ा",
+    "description": "रात को पैदल या साइकिल पर गहरे रंग का कपड़ा पहने आदमी बीस मीटर पहले तक दिखता ही नहीं। कुछ चमकदार पहनो या बैग पर टेप लगाओ।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "raat",
+      "sadak",
+      "safety",
+      "paidal"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-09T22:00:00Z"
+  },
+  {
+    "id": "58bdd623-ff3d-107d-e9c5-b034efab6787",
+    "title": "Bheed mein phone jeb ke andar",
+    "description": "Peeche ki jeb aur khula bag — dono mein phone sabse aasan nishana hai. Andar wali jeb ya bag ka andar ka khana.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "chori",
+      "phone",
+      "bheed",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-10T04:00:00Z"
+  },
+  {
+    "id": "218742c8-c6ec-0071-d2c2-21e8263d4ca9",
+    "title": "हेलमेट का स्ट्रैप दो उँगली",
+    "description": "ढीला स्ट्रैप वाला हेलमेट गिरते ही निकल जाता है। ठोड़ी के नीचे दो उँगली की जगह — उससे ज़्यादा ढीला काम का नहीं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "helmet",
+      "safety",
+      "bike",
+      "strap"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-10T10:00:00Z"
+  },
+  {
+    "id": "a53e3913-46b5-7153-40eb-dee062b4800f",
+    "title": "Indicator band karna mat bhoolo",
+    "description": "Chalta indicator peeche wale ko galat ishara deta hai — yeh overtake karne wale ke liye khatarnak hai. Mod ke baad check karne ki aadat daalo.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "indicator",
+      "gaadi",
+      "safety",
+      "sadak"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-10T16:00:00Z"
+  },
+  {
+    "id": "a1b41afa-060c-fafd-afdd-c58642d7b942",
+    "title": "ट्रैफिक में बाइक गाड़ी के अंधे कोने में नहीं",
+    "description": "बड़ी गाड़ी के ठीक बगल और पीछे वाला हिस्सा उसके शीशे में नहीं दिखता। या आगे निकलो या पीछे रहो, बराबर मत चलो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "bike",
+      "safety",
+      "traffic",
+      "sadak"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-10T22:00:00Z"
+  },
+  {
+    "id": "6d8a9491-c55d-b403-a6fa-a13ba2f5fbfe",
+    "title": "Barish mein brake pehle se",
+    "description": "Geeli sadak par rukne ki doori dugni ho jaati hai. Doori badhao aur pehle se halka brake — achanak brake hi phisalne ki wajah hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "barish",
+      "brake",
+      "gaadi",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-11T04:00:00Z"
+  },
+  {
+    "id": "7d8f1e96-cdb2-f8a1-b85f-ae744b5ae45b",
+    "title": "कागज़ों का एक ही फोल्डर",
+    "description": "आधार, पैन, बीमा, बिजली — सब एक फोल्डर में, एक ही जगह। सरकारी दफ्तर जाने से एक रात पहले ढूँढना सबसे बुरा वक्त है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "kaagaz",
+      "organise",
+      "document",
+      "ghar"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-11T10:00:00Z"
+  },
+  {
+    "id": "385f5ced-a9bc-a1d8-f6ee-adffb695b69c",
+    "title": "DigiLocker ek baar set kar lo",
+    "description": "Aadhaar, licence aur RC usmein aa jaate hain aur asli jitne hi maanya hain. Ek baar ka kaam, baar-baar ka faayda.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "digilocker",
+      "document",
+      "phone",
+      "sarkar"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-11T16:00:00Z"
+  },
+  {
+    "id": "e017a906-5014-8985-ac6f-02d9035e08c9",
+    "title": "फोटोकॉपी हमेशा दो सेट",
+    "description": "सरकारी काम में हमेशा एक सेट ज़्यादा माँगा जाता है। दो सेट साथ ले जाओ — दोबारा लाइन में लगने से बच जाओगे।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "photocopy",
+      "sarkar",
+      "kaagaz",
+      "office"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-11T22:00:00Z"
+  },
+  {
+    "id": "2adfab1a-f5ce-4703-db3b-184792e1afee",
+    "title": "Bank ka SMS alert chalu rakho",
+    "description": "Har transaction ka SMS — galat kat-ti raqam turant dikh jaati hai. Shikayat jitni jaldi, utni aasan.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "bank",
+      "sms",
+      "paisa",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-12T04:00:00Z"
+  },
+  {
+    "id": "ca8d891d-146f-0ab6-7598-23df1cd8302d",
+    "title": "ओटीपी कभी किसी को नहीं",
+    "description": "बैंक, कंपनी या सरकार — कोई ओटीपी नहीं माँगता। जो माँगे वो ठग है, चाहे कितना भी असली लगे।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "otp",
+      "dhokha",
+      "bank",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-12T10:00:00Z"
+  },
+  {
+    "id": "2f7c00e9-db5b-0f06-c560-cb2849d4db37",
+    "title": "Purane bill saal bhar rakho",
+    "description": "Bijli, phone aur kharidari ke bill ek dabbe mein saal bhar. Address proof se lekar warranty tak, sab mein kaam aate hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "bill",
+      "warranty",
+      "kaagaz",
+      "paisa"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-12T16:00:00Z"
+  },
+  {
+    "id": "b40a4df7-9a8c-71fd-1efd-0adcdaaddcb6",
+    "title": "दीपक की बाती पहले से तेल में",
+    "description": "बाती को तेल में थोड़ी देर भिगो दो — एक बार में जलती है और देर तक जलती है। सूखी बाती बार-बार बुझती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "diya",
+      "baati",
+      "puja",
+      "tel"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-12T22:00:00Z"
+  },
+  {
+    "id": "5d1c6946-d1a6-b8d4-8faf-7f25e8c6f839",
+    "title": "Puja ke phool sukha ke khaad",
+    "description": "Basi phool nadi mein nahi — sukha ke gamle ki mitti mein milao. Khaad ban jaate hain aur kuch barbaad nahi hota.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "phool",
+      "puja",
+      "khaad",
+      "waste"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-13T04:00:00Z"
+  },
+  {
+    "id": "4aa885c3-d736-2887-6fa1-b1b5f0d34eba",
+    "title": "पीतल के बर्तन नींबू और नमक से",
+    "description": "नींबू पर नमक लगा कर पीतल के दीये और थाली रगड़ो। चमक लौट आती है और कोई रसायन नहीं लगता।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "peetal",
+      "puja",
+      "chamak",
+      "safai"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-13T10:00:00Z"
+  },
+  {
+    "id": "6061c6a1-191f-ed69-91c6-6b52e5cce2e7",
+    "title": "Agarbatti ke neeche thali",
+    "description": "Agarbatti stand ke neeche chhoti thali ya foil. Raakh roz pochhne ki zaroorat nahi padti.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "agarbatti",
+      "raakh",
+      "safai",
+      "puja"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-13T16:00:00Z"
+  },
+  {
+    "id": "2407e1bc-2ed4-57c5-1c69-570c4b785bf3",
+    "title": "मंदिर के पास मोमबत्ती और पर्दा नहीं",
+    "description": "जलता दीपक और लटकता पर्दा साथ नहीं होने चाहिए। दीपक को दीवार और कपड़े से दूर, सपाट जगह पर रखो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "puja",
+      "aag",
+      "safety",
+      "ghar"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-13T22:00:00Z"
+  },
+  {
+    "id": "e462e3fe-6800-ce11-9076-d79a764cb6c5",
+    "title": "Prasad ke liye alag bartan",
+    "description": "Prasad ka bartan alag rakho aur sookha rakho. Nami hi sabse pehle use kharab karti hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "prasad",
+      "puja",
+      "safai",
+      "rasoi"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-14T04:00:00Z"
+  },
+  {
+    "id": "0f0e12c0-f78e-c207-466e-3dcebba79da7",
+    "title": "बच्चे के कपड़े अलग धोओ",
+    "description": "छोटे बच्चे के कपड़े हल्के साबुन से और अलग। तेज़ डिटर्जेंट उनकी त्वचा पर चकत्ते कर देता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "bachcha",
+      "kapde",
+      "dhulai",
+      "twacha"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-14T10:00:00Z"
+  },
+  {
+    "id": "cbe91bbe-540f-27b8-4083-9e86b269ce83",
+    "title": "Bachche ki bottle ubalte paani se",
+    "description": "Bottle aur nipple roz ubalte paani mein paanch minut. Sirf dhona kaafi nahi hota.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "bachcha",
+      "bottle",
+      "safai",
+      "health"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-14T16:00:00Z"
+  },
+  {
+    "id": "cfd731ab-f071-cfde-58a4-b779d381923a",
+    "title": "पालने के पास तकिया और ढीला कपड़ा नहीं",
+    "description": "छोटे बच्चे के सोने की जगह सपाट और खाली। तकिया, भारी रज़ाई और ढीला कपड़ा — तीनों दम घुटने का खतरा हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "bachcha",
+      "neend",
+      "safety",
+      "palna"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-14T22:00:00Z"
+  },
+  {
+    "id": "794018d1-5d53-d1da-afab-cacf64b6705e",
+    "title": "Bachche ke khilone hafte mein ek baar dho",
+    "description": "Plastic ke khilone garam sabun wale paani mein. Woh munh mein jaate hain — yahi kaafi wajah hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "bachcha",
+      "khilone",
+      "safai",
+      "health"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-15T04:00:00Z"
+  },
+  {
+    "id": "20437a34-a3ad-07ef-080d-cae876c62bdc",
+    "title": "दाँत निकलते वक्त ठंडी चीज़ चबाने को",
+    "description": "साफ ठंडा कपड़ा या फ्रिज में रखा टीदर। ठंडक मसूड़ों को सुन्न करती है। जेल डॉक्टर से पूछे बिना नहीं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "bachcha",
+      "daant",
+      "rona",
+      "health"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-15T10:00:00Z"
+  },
+  {
+    "id": "5c821b32-5f37-f2f9-068d-5f85006f6923",
+    "title": "Diaper badalne ka saman ek jagah",
+    "description": "Ek chhoti tokri mein diaper, wipes aur cream. Raat ko aadhi neend mein dhoondhna nahi padta.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "bachcha",
+      "diaper",
+      "organise",
+      "ghar"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-15T16:00:00Z"
+  },
+  {
+    "id": "957e1087-4649-269f-8e76-2e3f5a684833",
+    "title": "लिफ्ट में सामान ले जाने से पहले पूछ लो",
+    "description": "भारी सामान शिफ्ट करने से पहले सोसाइटी ऑफिस को बता दो। बाद में माफी माँगने से पहले पूछ लेना सस्ता पड़ता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "society",
+      "lift",
+      "padosi",
+      "ghar"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-15T22:00:00Z"
+  },
+  {
+    "id": "ad1c6d93-68c3-26a7-2560-47997ab7092e",
+    "title": "Balcony se paani neeche nahi",
+    "description": "Gamle ya kapdon ka paani neeche wale ki balcony mein jaata hai. Tray lagao — aadhe society jhagde yahi se shuru hote hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "society",
+      "balcony",
+      "padosi",
+      "paani"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-16T04:00:00Z"
+  },
+  {
+    "id": "ef24badc-d7ed-1a6a-77c9-0c56d7ddc417",
+    "title": "कूड़ा गीला-सूखा अलग",
+    "description": "दो डिब्बे — गीला और सूखा। अलग किया कूड़ा उठाने वाले के लिए बहुत फर्क करता है और घर में बदबू भी कम होती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "kooda",
+      "society",
+      "safai",
+      "waste"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-16T10:00:00Z"
+  },
+  {
+    "id": "d68dabc9-a490-e708-d018-3856d5171eb9",
+    "title": "Padosi ka number save karo",
+    "description": "Do padosi ka number phone mein. Gas leak, chaabi andar reh jaana, ya tabiyat kharab — teenon mein woh sabse paas hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "padosi",
+      "emergency",
+      "society",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-16T16:00:00Z"
+  },
+  {
+    "id": "b3faa071-ec1c-4544-d135-8490a2dcc299",
+    "title": "रात को ड्रिल और हथौड़ा नहीं",
+    "description": "मरम्मत का काम सुबह दस से शाम छह के बीच। आपकी दीवार साझा है, और आवाज़ उनके घर में उतनी ही तेज़ है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "society",
+      "awaaz",
+      "padosi",
+      "ghar"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-16T22:00:00Z"
+  },
+  {
+    "id": "ec12d372-352a-f301-085f-8a274fbc2b41",
+    "title": "Parking ki jagah par likha hua number",
+    "description": "Apni jagah par number saaf dikhe. Zyadatar parking ka jhagda galatfehmi se hota hai, badniyati se nahi.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "parking",
+      "society",
+      "gaadi",
+      "jhagda"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-17T04:00:00Z"
+  },
+  {
+    "id": "74daf100-9bd4-e7ff-6dea-b118e91948ee",
+    "title": "सीढ़ी चढ़ो, लिफ्ट छोड़ो",
+    "description": "दिन में तीन-चार बार सीढ़ी — किसी जिम से ज़्यादा टिकाऊ आदत है क्योंकि इसके लिए अलग से वक्त नहीं निकालना पड़ता।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "vyayam",
+      "sehat",
+      "seedhi",
+      "aadat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-17T10:00:00Z"
+  },
+  {
+    "id": "1bb9d367-6f3f-abea-3db8-cb8e95d90c3e",
+    "title": "Khana khane ke baad das minut tahalo",
+    "description": "Khane ke baad das minut dheere chalna shakkar ke star ko sambhalta hai. Lambi walk se zyada ye aasan hai aur rozana hota hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "khana",
+      "sehat",
+      "chalna",
+      "aadat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-17T16:00:00Z"
+  },
+  {
+    "id": "5fa5b660-3246-b20c-73c3-bfecf4225103",
+    "title": "बैठने का हर घंटा तोड़ो",
+    "description": "हर घंटे दो मिनट खड़े हो जाओ। लगातार बैठना कमर और गर्दन दोनों के लिए सबसे बड़ी वजह है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "baithna",
+      "sehat",
+      "office",
+      "kamar"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-17T22:00:00Z"
+  },
+  {
+    "id": "3fba1203-bbc9-8182-e3c8-7ed078020b37",
+    "title": "Neend ka samay fix, uthne ka bhi",
+    "description": "Sone se zyada uthne ka samay fix karo — sharir khud us hisaab se sone lagta hai. Weekend par bhi wahi, warna somwar bhaari lagta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "neend",
+      "sehat",
+      "aadat",
+      "routine"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-18T04:00:00Z"
+  },
+  {
+    "id": "3dc24ab6-cbb3-4dc9-3e5f-b988718cf2a9",
+    "title": "पानी की बोतल सामने रखो",
+    "description": "दिखती बोतल पी ली जाती है, अलमारी में रखी नहीं। प्यास लगने का इंतज़ार मत करो — तब तक थोड़ी कमी हो चुकी होती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "paani",
+      "sehat",
+      "aadat",
+      "office"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-18T10:00:00Z"
+  },
+  {
+    "id": "6dd5a10e-ea10-0aad-fb0e-171bd190aa7d",
+    "title": "Subah ki dhoop das minut",
+    "description": "Subah ya shaam ki halki dhoop, hafte mein kai baar. Dopahar ki nahi — woh jalati hai, deti nahi.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "dhoop",
+      "sehat",
+      "subah",
+      "vitamin"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-18T16:00:00Z"
+  },
+  {
+    "id": "79111106-01aa-c8cb-4a41-5df1a23fcc27",
+    "title": "अनजान लिंक पर कभी नहीं",
+    "description": "कूरियर, बिजली बिल या इनाम का मैसेज — लिंक कभी मत खोलो। कंपनी की असली ऐप या वेबसाइट खुद खोल कर देखो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "dhokha",
+      "link",
+      "phone",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-18T22:00:00Z"
+  },
+  {
+    "id": "e57bab2a-8cdc-4d69-d15e-4d9593bee5a8",
+    "title": "App ko sirf zaroori permission",
+    "description": "Torch app ko contact ki zaroorat nahi hoti. Settings mein jaake har app ki permission ek baar dekh lo.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "phone",
+      "permission",
+      "privacy",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-19T04:00:00Z"
+  },
+  {
+    "id": "b6707b7d-a351-ab21-baf7-93d774802b7d",
+    "title": "फोन का लॉक स्क्रीन पर इमरजेंसी नंबर",
+    "description": "लॉक स्क्रीन पर एक इमरजेंसी संपर्क सेट कर दो। फोन मिलने वाला या मदद करने वाला तभी किसी तक पहुँच सकता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "phone",
+      "emergency",
+      "lock",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-19T10:00:00Z"
+  },
+  {
+    "id": "facbfd23-0689-babb-c121-0471c5954552",
+    "title": "Do-factor har zaroori account par",
+    "description": "Bank, email aur UPI par two-factor chalu karo. Password chori hone par yahi ek cheez beech mein khadi rehti hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "password",
+      "safety",
+      "account",
+      "phone"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-19T16:00:00Z"
+  },
+  {
+    "id": "17623937-1697-ed03-ff06-1a662f9e7c14",
+    "title": "फोटो का बैकअप सिर्फ वाई-फाई पर",
+    "description": "ऑटो बैकअप सिर्फ वाई-फाई पर रखो। मोबाइल डेटा पर चालू रहा तो महीने का आधा डेटा वही खा जाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "backup",
+      "data",
+      "phone",
+      "bachat"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-19T22:00:00Z"
+  },
+  {
+    "id": "5cec7ccd-7085-0080-c26f-99ae002b05ea",
+    "title": "Purane phone ko bechne se pehle factory reset",
+    "description": "Factory reset ke saath sab account se logout karo aur SD card nikalo. Sirf delete karna kaafi nahi hota.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "phone",
+      "purana",
+      "data",
+      "safety"
+    ],
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-20T04:00:00Z"
+  },
+  {
+    "id": "0730491e-8818-b8ff-48bb-2f0087700a61",
+    "title": "दो नंबर, एक फोन",
+    "description": "एक नंबर बैंक और ज़रूरी काम के लिए, दूसरा दुकानों और फॉर्म के लिए। स्पैम दूसरे पर रहता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "phone",
+      "number",
+      "privacy",
+      "rozmarra"
     ],
     "upvotes": 0,
     "tried_count": 0,

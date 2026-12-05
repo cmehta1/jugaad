@@ -30,15 +30,34 @@ import { MEHMAAN } from "./mehmaan.mjs";
 import { PALTU } from "./paltu.mjs";
 import { MONSOON } from "./monsoon.mjs";
 import { GARMI } from "./garmi.mjs";
+import { GHAR2 } from "./ghar2.mjs";
+import { BIJLI2 } from "./bijli2.mjs";
+import { GAON } from "./gaon.mjs";
+import { DUKAAN } from "./dukaan.mjs";
+import { SARDI } from "./sardi.mjs";
+import { BACHAT2 } from "./bachat2.mjs";
+import { PADHAI } from "./padhai.mjs";
+import { SADAK } from "./sadak.mjs";
+import { KAAGAZ } from "./kaagaz.mjs";
+import { RASOI3 } from "./rasoi3.mjs";
+import { PUJA } from "./puja.mjs";
+import { BACHCHA2 } from "./bachcha2.mjs";
+import { SOCIETY } from "./society.mjs";
+import { SEHAT2 } from "./sehat2.mjs";
+import { PHONE } from "./phone.mjs";
+import { PAANI2 } from "./paani2.mjs";
+import { GAADI2 } from "./gaadi2.mjs";
+import { ROZMARRA2 } from "./rozmarra2.mjs";
 
 const BY_CATEGORY = [
   ["rasoi", RASOI], ["ghar", GHAR], ["bijli", BIJLI], ["paani", PAANI],
   ["mausam", MAUSAM], ["gaadi", GAADI], ["safety", SAFETY],
-  ["paisa", PAISA], ["rozmarra", ROZMARRA], ["rasoi", RASOI2],
+  ["paisa", PAISA], ["rozmarra", ROZMARRA], ["rasoi", RASOI2], ["ghar", GHAR2], ["bijli", BIJLI2], ["rasoi", RASOI3], ["paani", PAANI2], ["gaadi", GAADI2], ["rozmarra", ROZMARRA2],
 ];
 
 const CROSS_CUTTING = [SAFAR, TYOHAR, BACHCHE, BAGICHA, DAFTAR,
-  SEHAT, HOSTEL, KAPDE, BAZAAR, BUDHAPE, MEHMAAN, PALTU, MONSOON, GARMI];
+  SEHAT, HOSTEL, KAPDE, BAZAAR, BUDHAPE, MEHMAAN, PALTU, MONSOON, GARMI,
+  GAON, DUKAAN, SARDI, BACHAT2, PADHAI, SADAK, KAAGAZ, PUJA, BACHCHA2, SOCIETY, SEHAT2, PHONE];
 
 export const BATCHED_JUGAADS = [
   ...BY_CATEGORY.flatMap(([category, rows]) =>

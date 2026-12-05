@@ -1,0 +1,23 @@
+/** Rasoi, third pass — breakfast, tiffin, sweets, drinks, technique. */
+export const RASOI3 = [
+  { t: "तिफ़िन की सब्ज़ी थोड़ी सूखी रखो", g: ["tiffin","sabzi","leak","office"], d: "ग्रेवी वाली सब्ज़ी डिब्बे में रिसती है और बैग खराब करती है। तिफ़िन के लिए थोड़ी सूखी बनाओ — स्वाद भी बेहतर लगता है।" },
+  { t: "Tiffin mein roti par halka ghee", g: ["tiffin","roti","sakht","office"], d: "Roti par halka ghee laga ke rakho — dopahar tak naram rehti hai. Sookhi roti chaar ghante mein patthar ho jaati hai." },
+  { t: "पराठे के बीच बटर पेपर", g: ["paratha","tiffin","chipakna","rasoi"], d: "डिब्बे में पराठे एक दूसरे से चिपक जाते हैं। बीच में बटर पेपर या अख़बार का टुकड़ा रख दो।" },
+  { t: "Dahi ko tiffin mein alag dabbe mein", g: ["dahi","tiffin","kharab","office"], d: "Garmi mein dahi char ghante mein khatta ho jaata hai. Alag chhote dabbe mein aur bag ke andar ki taraf — bahar ki taraf garmi lagti hai." },
+  { t: "नाश्ते का आटा रात को गूंध लो", g: ["nashta","atta","subah","samay"], d: "रात को आटा गूंध कर फ्रिज में। सुबह सिर्फ बेलना है — पंद्रह मिनट बचते हैं और वही सबसे कीमती पंद्रह मिनट हैं।" },
+  { t: "Upma mein sabzi pehle, suji baad mein", g: ["upma","nashta","cooking","tarika"], d: "Sabzi pehle bhuno, phir paani, ubaal aane par suji dheere-dheere chalate hue. Ulta karoge to gaanthein ban jaayengi." },
+  { t: "दही बड़े के लिए बड़े गुनगुने पानी में", g: ["dahi bada","naram","cooking","rasoi"], d: "तले बड़े गुनगुने पानी में दस मिनट डालो, फिर हल्के हाथ से निचोड़ो। तभी वो दही सोखते हैं और नरम रहते हैं।" },
+  { t: "Gulab jamun ka chashni garam, jamun thanda nahi", g: ["mithai","chashni","cooking","tarika"], d: "Tale jamun ko garam chashni mein daalo. Dono thande ya dono garam honge to woh chashni nahi peeyenge." },
+  { t: "लड्डू बाँधने से पहले मिश्रण थोड़ा ठंडा", g: ["laddu","mithai","cooking","tarika"], d: "बहुत गरम मिश्रण हाथ जलाता है और बहुत ठंडा बँधता नहीं। हल्का गुनगुना — तभी लड्डू गोल बनता है।" },
+  { t: "Kheer mein chawal bhun ke daalo", g: ["kheer","chawal","mithai","cooking"], d: "Thode ghee mein chawal bhun ke doodh mein daalo. Daane alag rehte hain aur kheer lei nahi banti." },
+  { t: "कॉफी के लिए पहले चीनी और पाउडर फेंटो", g: ["coffee","jhaag","drink","rasoi"], d: "एक चम्मच कॉफी, एक चीनी, थोड़ा पानी — दो मिनट फेंटो जब तक झाग न बने, फिर दूध। बाहर जैसी कॉफी घर पर।" },
+  { t: "Lassi ke liye dahi thanda hona chahiye", g: ["lassi","dahi","drink","garmi"], d: "Kamre ke taapman ka dahi lassi ko patla aur khatta bana deta hai. Thanda dahi, thoda paani, phir chini — isi kram mein." },
+  { t: "शरबत में चीनी पहले घोलो", g: ["sharbat","chini","drink","rasoi"], d: "ठंडे पानी में चीनी नीचे बैठी रहती है। थोड़े गुनगुने पानी में पहले घोलो, फिर ठंडा पानी और बर्फ।" },
+  { t: "Namkeen banate waqt tel ka taapman", g: ["talna","tel","kurkura","snack"], d: "Tel kam garam ho to cheez tel pi jaati hai, zyada garam ho to bahar se jalti aur andar kachchi. Atte ki goli se test karo." },
+  { t: "पापड़ तवे पर भी सेक सकते हो", g: ["papad","sekna","tel","snack"], d: "तेल में तलने की ज़रूरत नहीं — सूखे तवे पर दोनों तरफ चिमटे से घुमाते हुए सेक लो। कुरकुरा और बिना तेल।" },
+  { t: "Chutney mein nimbu aakhir mein", g: ["chutney","rang","nimbu","cooking"], d: "Nimbu peeste waqt daaloge to hari chutney ka rang ud jaata hai. Peesne ke baad milao — rang hara rehta hai." },
+  { t: "रायता बनाने से आधा घंटा पहले खीरा निचोड़ो", g: ["raita","kheera","patla","cooking"], d: "कद्दूकस खीरे में नमक लगा कर निचोड़ दो। वरना वो अपना पानी छोड़ कर रायता पतला कर देता है।" },
+  { t: "Besan ke pakode mein thoda garam tel", g: ["pakoda","besan","kurkura","snack"], d: "Ghol mein ek chammach garam tel milao. Pakode andar se halke aur bahar se kurkure bante hain." },
+  { t: "मसाला दूध के लिए केसर गरम दूध में", g: ["kesar","doodh","drink","rasoi"], d: "केसर को थोड़े गरम दूध में दस मिनट भिगो कर फिर मिलाओ। सीधे डालोगे तो रंग और खुशबू दोनों नहीं खुलेंगे।" },
+  { t: "Khoya ghar par — doodh aur dhairya", g: ["khoya","mithai","doodh","rasoi"], d: "Gaadhe doodh ko lagataar chalate hue dheemi aanch par gaadha karo. Bazaar ke khoye se sasta aur milawat ka sawal nahi." },
+];
