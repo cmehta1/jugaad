@@ -1,7 +1,7 @@
 /** Hostel, PG, bachelor cooking and living. */
 export const HOSTEL = [
   { t: "एक कुकर में पूरा खाना", g: ["hostel","cooker","khana","bachelor"], c: "rasoi", d: "नीचे चावल, ऊपर अलग कटोरी में दाल और सब्ज़ी। एक सीटी, तीन चीज़ें, एक बर्तन धोना।" },
-  { t: "Maggi ka paani soup bana lo", g: ["maggi","hostel","soup","bachelor"], c: "rasoi", d: "Thoda paani bacha ke usi mein masala ghol lo. Poora dinner do rupaye extra mein." },
+  
   { t: "हीटर रॉड के साथ कभी हाथ मत डालो", g: ["heater rod","safety","hostel","bijli"], c: "safety", d: "बाल्टी में रॉड हो तो प्लग निकालने से पहले पानी में हाथ कभी नहीं। हर साल यही सबसे आम हॉस्टल हादसा है।" },
   { t: "Bread aur anda — teen tarike", g: ["hostel","anda","bread","bachelor"], c: "rasoi", d: "Bread omelette, French toast ya bhurji. Ek tawa, paanch minute, aur mess ka khana skip karne ka bahana." },
   { t: "प्लास्टिक डिब्बे पर नाम और तारीख", g: ["hostel","dabba","naam","organise"], c: "rozmarra", d: "साझा फ्रिज में नाम लिखा डिब्बा ही बचता है। तारीख भी लिखो — हफ्ते भर पुराना खाना खुद दिख जाता है।" },

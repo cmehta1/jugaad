@@ -7,6 +7,7 @@ import { Hero } from "@/components/hero";
 import { FeedWithMore } from "@/components/feed-with-more";
 import { JugaadOfTheDay } from "@/components/jugaad-of-the-day";
 import { Skeleton } from "@/components/ui/skeleton";
+import { fill, getDict } from "@/lib/i18n";
 import {
   getCategoryCounts,
   getFeedPage,
@@ -25,10 +26,11 @@ export default async function HomePage({ searchParams }: { searchParams: SearchP
     ? (sort as SortKey)
     : "trending";
 
-  const [page, potd, counts] = await Promise.all([
+  const [page, potd, counts, t] = await Promise.all([
     getFeedPage({ q, cat, sort: sortKey }),
     getJugaadOfTheDay(),
     getCategoryCounts(),
+    getDict(),
   ]);
   const { jugaads: feed, total: matching } = page;
 
@@ -46,7 +48,7 @@ export default async function HomePage({ searchParams }: { searchParams: SearchP
       )}
 
       <Suspense fallback={<div className="h-80 surface-sunken" />}>
-        <Hero total={total} />
+        <Hero total={total} t={t} />
       </Suspense>
 
       {potd && !filtered && <JugaadOfTheDay jugaad={potd} />}
@@ -54,11 +56,11 @@ export default async function HomePage({ searchParams }: { searchParams: SearchP
       <section id="feed" className="mx-auto max-w-7xl scroll-mt-20 px-4 pt-12">
         <div className="mb-5 flex flex-wrap items-baseline gap-3">
           <h2 className="text-2xl sm:text-3xl">
-            {q ? `Jugaads for “${q}”` : cat ? "Filtered feed" : "All jugaads"}
+            {q ? fill(t.jugaadsFor, { q }) : cat ? t.filteredFeed : t.allJugaads}
           </h2>
           {/* The total the filter matches, not the size of the first page. */}
           <span className="text-sm font-semibold text-muted">
-            {matching} {matching === 1 ? "result" : "results"}
+            {matching} {matching === 1 ? t.result : t.results}
           </span>
         </div>
 
@@ -75,6 +77,7 @@ export default async function HomePage({ searchParams }: { searchParams: SearchP
               q={q}
               cat={cat}
               sort={sortKey}
+              t={t}
             />
           ) : (
             <EmptyState query={q} />

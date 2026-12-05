@@ -73,8 +73,7 @@ export const DESI_JUGAADS = [
     desc: "Safed toothpaste hole mein bharo, finger se seedha karo, sookhne do. Safed deewar par bilkul nahi dikhta. Rangeen deewar par pehle kone mein try karna." },
   { title: "चादर के नीचे अख़बार से मच्छर", category: "ghar", tags: ["gadda","bistar","mattress","dhool"],
     desc: "गद्दे को महीने में एक बार धूप में डालो। नमी और घुन दोनों निकल जाते हैं, और गद्दा सालों ज़्यादा चलता है।" },
-  { title: "Bathroom ki tiles par baking soda", category: "ghar", tags: ["bathroom","tiles","safai","cleaning"],
-    desc: "Baking soda aur sirke ka paste tiles ke joint par lagao, das minute chhodo, purane toothbrush se ragdo. Bazaar ke cleaner se sasta aur utna hi asardaar." },
+  
   { title: "चप्पल की पकड़ चली गई? सैंडपेपर", category: "ghar", tags: ["chappal","phisalna","grip","repair"],
     desc: "चिकनी हो चुकी चप्पल के तले को सैंडपेपर या खुरदरी दीवार पर रगड़ो। पकड़ वापस आ जाती है। गीले फर्श पर फिसलने से बचाता है।" },
   { title: "Purana mosquito net = sabzi ka jaali", category: "ghar", tags: ["net","reuse","sabzi","kitchen"],
@@ -171,8 +170,7 @@ export const DESI_JUGAADS = [
     desc: "कटे आलू या शैंपू की हल्की परत शीशे पर रगड़ो और पोंछ दो। बारिश की बूँदें फिसल जाती हैं और दिखाई देता रहता है। वाइपर की जगह नहीं लेता।" },
   { title: "Petrol khatam? Gaadi ko tedha karo", category: "gaadi", tags: ["petrol","scooter","reserve","bike"],
     desc: "Scooter ko ek taraf jhuka ke thoda ruko — tanki ke kone ka petrol pipe tak aa jaata hai. Ek-do kilometre nikal jaate hain, pump tak pahunchne ke liye kaafi." },
-  { title: "टायर में हवा सुबह चेक करो", category: "gaadi", tags: ["tyre","hawa","mileage","bike"],
-    desc: "चलने के बाद हवा गरम होकर ज़्यादा दिखती है। सुबह ठंडी गाड़ी पर नापो। सही हवा माइलेज बढ़ाने का सबसे सस्ता तरीका है।" },
+  
   { title: "Number plate saaf rakhna kanoon hai", category: "gaadi", tags: ["number plate","challan","kanoon","gaadi"],
     desc: "Dhool se dhaki ya tedhi number plate par challan katta hai. Ek geela kapda hafte mein ek baar — sabse aasan bacha hua paisa." },
   { title: "गाड़ी में एक पुराना तौलिया", category: "gaadi", tags: ["gaadi","tauliya","emergency","car"],

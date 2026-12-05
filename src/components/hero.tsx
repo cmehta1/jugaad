@@ -5,7 +5,9 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { useEffect, useState } from "react";
 import { Plus, Search } from "lucide-react";
+import { fill } from "@/lib/i18n/fill";
 import { PROBLEM_PROMPTS } from "@/lib/categories";
+import type { Dict } from "@/lib/i18n/types";
 
 /**
  * The wall behind the headline: things people actually say when a jugaad
@@ -42,7 +44,7 @@ const SAYINGS = [
   { t: "Tape laga do",            f: "font-body font-bold",          s: "xl:text-2xl",  pos: "hidden xl:block xl:top-[69%] sm:right-[5%]", rot: 6 },
 ];
 
-export function Hero({ total }: { total: number }) {
+export function Hero({ total, t }: { total: number; t: Dict }) {
   const router = useRouter();
   const params = useSearchParams();
   const [value, setValue] = useState(params.get("q") ?? "");
@@ -81,18 +83,15 @@ export function Hero({ total }: { total: number }) {
 
       <div className="relative mx-auto max-w-3xl px-4 pt-14 pb-10 text-center sm:pt-20">
         <p className="animate-rise font-deva text-sm font-bold tracking-widest text-saffron uppercase">
-          हर मुश्किल का देसी हल
+          {t.tagline}
         </p>
 
         <h1 className="animate-rise mt-3 text-4xl leading-[0.95] text-balance sm:text-6xl">
-          What problem are
-          <br />
-          you facing?
+          {t.heroTitle}
         </h1>
 
         <p className="animate-rise mx-auto mt-4 max-w-lg text-base text-muted">
-          {total.toLocaleString("en-IN")} jugaads from Indian homes. No shopping list, no
-          subscription — just what people already do with what they already have.
+          {fill(t.heroSubtitle, { count: total.toLocaleString("en-IN") })}
         </p>
 
         <form
@@ -106,15 +105,15 @@ export function Hero({ total }: { total: number }) {
           <input
             value={value}
             onChange={(e) => setValue(e.target.value)}
-            placeholder="power cut, leaking tap, mosquito…"
-            aria-label="Search jugaads by problem"
+            placeholder={t.searchPlaceholder}
+            aria-label={t.searchLabel}
             className="h-10 min-w-0 flex-1 bg-transparent text-base outline-none placeholder:text-muted"
           />
           <button
             type="submit"
             className="h-10 shrink-0 rounded-full bg-saffron px-5 text-sm font-bold text-white transition hover:brightness-110"
           >
-            Find hack
+            {t.findHack}
           </button>
         </form>
 
@@ -124,11 +123,11 @@ export function Hero({ total }: { total: number }) {
             contribute that anyone actually sees. */}
         <div className="animate-rise mt-5 flex flex-col items-center gap-2">
           <p className="text-sm text-muted">
-            Koi jugaad aata hai jo yahan nahi hai?
+            {t.haveOne}
           </p>
           <Link href="/submit">
             <Button size="lg" variant="ink" className="px-7">
-              <Plus /> Add your jugaad
+              <Plus /> {t.addYourJugaad}
             </Button>
           </Link>
         </div>

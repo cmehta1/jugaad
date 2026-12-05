@@ -71,9 +71,26 @@
   --line-strong: color-mix(in oklab, #ffffff 26%, transparent);
 }
 
+/* Each script gets a face that actually has its glyphs. data-locale is set on
+   <html> from the visitor's chosen language, so this swaps the whole page's
+   type rather than tagging every element. */
+:root[data-locale="bn"] { --script-font: var(--font-bengali); }
+:root[data-locale="ta"] { --script-font: var(--font-tamil); }
+:root[data-locale="te"] { --script-font: var(--font-telugu); }
+:root[data-locale="gu"] { --script-font: var(--font-gujarati); }
+:root[data-locale="hi"],
+:root[data-locale="mr"] { --script-font: var(--font-baloo); }
+
 @layer base {
   * {
     border-color: var(--line);
+  }
+  /* Only set where a script font exists; English keeps its own pairing. */
+  :root[data-locale]:not([data-locale="en"]) body,
+  :root[data-locale]:not([data-locale="en"]) h1,
+  :root[data-locale]:not([data-locale="en"]) h2,
+  :root[data-locale]:not([data-locale="en"]) h3 {
+    font-family: var(--script-font), var(--font-body);
   }
   html {
     /* A single too-wide element must not drag the whole page sideways.

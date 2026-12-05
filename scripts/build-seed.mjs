@@ -90,6 +90,25 @@ for (const j of all) {
   if (!j.problem_tags?.length) problems.push(`no tags: ${j.title}`);
   if (j.upvotes !== 0 || j.tried_count !== 0) problems.push(`seeded with fake counts: ${j.title}`);
 }
+// Two jugaads that say the same thing in different words are worse than one:
+// a reader searching gets the same answer twice, and neither card earns its
+// place. Exact titles never caught these, so compare the words themselves.
+{
+  const words = (t) =>
+    t.toLowerCase().replace(/[^\p{L}\p{N}\p{M}\s]/gu, " ").split(/\s+/).filter((w) => w.length > 2);
+  const sigs = all.map((j) => new Set([...words(j.title), ...words(j.description)]));
+  for (let i = 0; i < all.length; i++) {
+    for (let j = i + 1; j < all.length; j++) {
+      let shared = 0;
+      for (const w of sigs[i]) if (sigs[j].has(w)) shared++;
+      const score = shared / (sigs[i].size + sigs[j].size - shared);
+      if (score > 0.42) {
+        problems.push(`near-duplicate (${score.toFixed(2)}): "${all[i].title}" / "${all[j].title}"`);
+      }
+    }
+  }
+}
+
 if (problems.length) {
   console.error(`Refusing to write. ${problems.length} problem(s):`);
   problems.slice(0, 20).forEach((p) => console.error("  " + p));

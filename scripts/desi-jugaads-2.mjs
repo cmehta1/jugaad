@@ -83,8 +83,7 @@ export const DESI_JUGAADS_2 = [
     desc: "Baarish ke turant baad bahar ki hawa mein nami zyada hoti hai. Khidki band rakho aur pankha chalao — kamre ki umas jaldi kam hoti hai." },
   { title: "सर्दी में पैरों के मोज़े सबसे पहले", category: "mausam", tags: ["sardi","moze","thand","winter"],
     desc: "शरीर की गर्मी सबसे तेज़ पैरों से जाती है। रज़ाई पर रज़ाई डालने से पहले मोज़े पहन लो — फर्क तुरंत महसूस होता है।" },
-  { title: "Chhat par paani chhidko shaam ko", category: "mausam", tags: ["chhat","garmi","thanda","summer"],
-    desc: "Shaam ko chhat par paani chhidak do. Din bhar ki jama garmi bhaap banke nikal jaati hai aur upar wala kamra raat mein thanda rehta hai." },
+  
 
   // ---------------------------------------------------------------- gaadi
   { title: "गाड़ी की डिक्की में एक पुराना जूता", category: "gaadi", tags: ["gaadi","emergency","joota","car"],

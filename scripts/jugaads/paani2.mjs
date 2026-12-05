@@ -7,5 +7,5 @@ export const PAANI2 = [
   { t: "गर्मी में पानी सुबह भर लो", g: ["paani","garmi","supply","bachat"], d: "गर्मी में सप्लाई का वक्त बदलता रहता है। सुबह ही बाल्टियाँ भर लो — दोपहर में नल सूखा मिलना आम है।" },
   { t: "Paani ka filter badalne ki tareekh likho", g: ["ro","filter","health","yaad"], d: "Filter badalne ki tareekh unit par marker se likh do. Purana filter saaf karne ke bajay gandagi jodta hai." },
   { t: "बाथरूम का नल टपके तो रात में सुनो", g: ["nal","leak","paani","bachat"], d: "दिन में आवाज़ दब जाती है। रात को सन्नाटे में सुनो — टपकता नल महीने में सैकड़ों लीटर ले जाता है।" },
-  { t: "Kapde dhone ka paani farsh dhone mein", g: ["machine","paani","reuse","safai"], d: "Machine ka nikasi paani balti mein le lo — bathroom aur balcony dhone ke liye kaafi hai." },
+  
 ];

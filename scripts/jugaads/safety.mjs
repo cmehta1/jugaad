@@ -1,20 +1,20 @@
 /** Suraksha — first aid, home safety, pests. Nothing that replaces a doctor. */
 export const SAFETY = [
-  { t: "गैस की बू आए तो स्विच मत छुओ", g: ["gas","leak","safety","rasoi"], d: "रेगुलेटर बंद करो, खिड़कियाँ खोलो, बाहर निकलो। कोई भी स्विच मत दबाओ — न चालू, न बंद। चिंगारी वहीं से बनती है।" },
+  
   { t: "Tel mein aag lage to dhakkan, paani nahi", g: ["tel","aag","rasoi","safety"], d: "Garam tel mein aag lage to aanch band karo aur dhakkan ya geela kapda daal do. Paani daalne par aag phatt ke phailti hai — yeh sabse khatarnak galti hai." },
-  { t: "मिर्ची हाथ में लगे तो तेल, पानी नहीं", g: ["mirchi","jalan","first aid","rasoi"], d: "मिर्च का तीखापन तेल में घुलता है, पानी में नहीं। हाथ पर तेल या दूध मलो फिर साबुन से धोओ। आँख मत मलना।" },
+  
   { t: "जले पर ठंडा बहता पानी, बर्फ नहीं", g: ["jalna","burn","first aid","health"], d: "छोटे जले पर दस मिनट ठंडा बहता पानी। बर्फ, टूथपेस्ट और मक्खन सब नुकसान करते हैं। छाला बड़ा हो या फैला हो तो डॉक्टर।" },
-  { t: "कपूर और नीम का धुआँ, फिर हवा", g: ["macchar","neem","kapoor","mosquito"], d: "सूखे नीम के पत्ते और थोड़ा कपूर दस मिनट जला कर कमरा हवादार कर दो, फिर अंदर जाओ। जलते कमरे में सोना नहीं है, बच्चों से दूर रखना है।" },
+  
   { t: "Jaali par neem ka tel", g: ["macchar","neem","khidki","natural"], d: "Shaam ko khidki ki jaali par patla kiya neem ka tel pochh do. Macchar uski mehak se door rehte hain aur kamre mein vaporiser ka dhuan nahi bharta." },
   { t: "पानी जमा मत होने दो", g: ["macchar","dengue","paani","safety"], d: "गमले की तश्तरी, कूलर, टायर और छत की बाल्टी — मच्छर वहीं पैदा होते हैं। हफ्ते में एक बार खाली करो। स्प्रे से ज़्यादा यही काम करता है।" },
-  { t: "First aid box wahin jahan sab jaante hain", g: ["first aid","emergency","ghar","safety"], d: "Jo dabba sirf aapko milta hai woh first aid box nahi hai. Ek hi shelf, kabhi na badle, ghar ke sab jaante hon. Saal mein ek baar expiry dekho." },
+  
   { t: "ज़रूरी नंबर कागज़ पर", g: ["emergency","number","safety","ghar"], d: "दो-तीन नंबर कागज़ पर रसोई की अलमारी के दरवाज़े के अंदर। फोन मर जाए, खो जाए या घबराए बच्चे के हाथ में हो — लिखा नंबर तभी काम आता है।" },
   { t: "Raat ki torch aur chappal bistar ke neeche", g: ["power cut","raat","torch","safety"], d: "Ek torch aur ek joda chappal hamesha ek hi jagah. Raat ke power cut mein toota kaanch ya saanp — tabhi dono nahi milte." },
-  { t: "बुजुर्गों के रास्ते में नाइट लाइट", g: ["budhape","raat","light","safety"], d: "बिस्तर से बाथरूम के रास्ते में एक छोटी नाइट लाइट। गिरने से बचाने का इससे सस्ता उपाय कोई नहीं और बिजली न के बराबर लगती है।" },
+  
   { t: "Bathroom mein rubber mat", g: ["bathroom","phisalna","budhape","safety"], d: "Geeli tiles par rubber mat ya anti-skid sticker. Ghar mein sabse zyada chot yahin lagti hai, aur sabse aasan yahin rukti hai." },
   { t: "बच्चे की जेब में नाम और नंबर", g: ["bachcha","kho jana","mela","safety"], d: "भीड़ में जाते वक्त बच्चे की जेब में नाम और मोबाइल नंबर का पर्चा। बच्चे को सिखाओ कि खो जाए तो एक जगह रुक जाए, ढूँढने न निकले।" },
-  { t: "Bachche ko ghar ka pata ratao", g: ["bachcha","pata","safety","emergency"], d: "Ghar ka pata aur ek number gaane ki tarah yaad karao. Phone kho jaane par yahi kaam aata hai." },
-  { t: "दवा के पत्ते पर खोलने की तारीख", g: ["dawa","expiry","medicine","safety"], d: "जिस दिन पत्ता खोलो, मार्कर से तारीख लिख दो। छह महीने पुरानी खुली दवा फेंक देना बेहतर है — याद रखने के भरोसे मत रहो।" },
+  
+  
   { t: "Namak wale paani ka gargle", g: ["gala","gargle","sardi","home remedy"], d: "Aadha chammach namak garam paani mein, din mein teen baar. Gale ki kharash mein sach mein aaram deta hai. Do din se zyada bukhar ho to doctor." },
   { t: "सीढ़ी पर दो हाथ, एक काम", g: ["seedhi","girna","safety","ghar"], d: "सीढ़ी पर चढ़ कर सामान पकड़ने की कोशिश मत करो। कोई नीचे खड़ा हो, या सामान पहले ऊपर रख दो। घर की सबसे आम गंभीर चोट यही है।" },
   { t: "Documents ki photo DigiLocker mein", g: ["documents","backup","aadhaar","emergency"], d: "Aadhaar, PAN, licence, insurance aur ghar ke kaagaz ki photo cloud mein. Jis din ek khoya, woh din yeh shuru karne ka nahi hota." },

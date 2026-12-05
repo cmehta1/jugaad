@@ -5,8 +5,18 @@ import { CheckCircle2, Wrench } from "lucide-react";
 import { useVotes } from "@/components/votes-provider";
 import { cn, compactNumber } from "@/lib/utils";
 import type { Jugaad } from "@/lib/types";
+import type { Dict } from "@/lib/i18n/types";
 
-export function VoteButtons({ jugaad, size = "md" }: { jugaad: Jugaad; size?: "sm" | "md" }) {
+export function VoteButtons({
+  jugaad,
+  size = "md",
+  t,
+}: {
+  jugaad: Jugaad;
+  size?: "sm" | "md";
+  /** Optional: cards inside server components pass it; others fall back. */
+  t?: Pick<Dict, "upvote" | "tried" | "triedIt">;
+}) {
   const { has, toggle } = useVotes();
   const [upvotes, setUpvotes] = useState(jugaad.upvotes);
   const [tried, setTried] = useState(jugaad.tried_count);
@@ -23,14 +33,14 @@ export function VoteButtons({ jugaad, size = "md" }: { jugaad: Jugaad; size?: "s
   );
 
   // Cards are too narrow for the full sentence; the detail page is not.
-  const triedLabel = size === "sm" ? (triedIt ? "Tried" : "Tried?") : triedIt ? "Tried it" : "I tried this";
+  const triedLabel = triedIt ? (t?.triedIt ?? "Tried") : (t?.tried ?? "Tried?");
 
   return (
     <div className="flex items-center gap-2">
       <button
         type="button"
         aria-pressed={upvoted}
-        aria-label={upvoted ? "Remove your vote" : "Kaam karta hai — upvote"}
+        aria-label={upvoted ? "Remove your vote" : (t?.upvote ?? "Kaam karta hai")}
         onClick={async (e) => {
           e.preventDefault();
           e.stopPropagation();

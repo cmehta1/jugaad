@@ -1,10 +1,7 @@
-/** Guests, hosting, and the small panics around them. */
+/** Guests and hosting. */
 export const MEHMAAN = [
-  { t: "अचानक मेहमान — फ्रीज़र में पराठे", g: ["mehmaan","paratha","freezer","rasoi"], c: "rasoi", d: "फुरसत के दिन पराठे सेक कर, बीच में बटर पेपर लगा कर फ्रीज़र में। मेहमान आने पर दस मिनट में गरम खाना तैयार।" },
-  { t: "Chai ka masala pehle se bana ke rakho", g: ["chai","masala","mehmaan","rasoi"], c: "rasoi", d: "Saunth, elaichi, laung aur kali mirch peeso ke ek dabbe mein. Har baar shuru se shuru karna nahi padta." },
-  { t: "मेहमान के लिए एक अलग तौलिया", g: ["mehmaan","tauliya","ghar","tip"], c: "ghar", d: "एक साफ तौलिया और एक नया साबुन अलग रख दो। पूछना नहीं पड़ता और मेहमान को झिझक नहीं होती।" },
-  { t: "Bistar ki chaadar pehle se tay", g: ["mehmaan","bistar","ghar","tayyari"], c: "ghar", d: "Ek set chaadar aur takiya mehmaan ke liye alag rakha ho to aakhri waqt ki daud nahi hoti." },
-  { t: "ठंडा पानी हमेशा तैयार", g: ["mehmaan","paani","garmi","rasoi"], c: "rasoi", d: "गर्मी में दो बोतलें हमेशा फ्रिज में भरी रखो। मेहमान आते ही पहली चीज़ पानी ही माँगा जाता है।" },
-  { t: "Nashte ke liye ek maida-mukt option", g: ["mehmaan","nashta","khana","rasoi"], c: "rasoi", d: "Aaj kal kisi ko sugar, kisi ko gluten. Ek phal ki plate ya bhuna chana saath rakho — kisi ko mana nahi karna padta." },
-  { t: "जूते रखने की जगह दरवाज़े पर", g: ["mehmaan","joote","ghar","safai"], c: "ghar", d: "दरवाज़े के बाहर एक रैक या चटाई। मेहमान को पूछना नहीं पड़ता और घर का फर्श बचा रहता है।" },
+  { t: "अचानक मेहमान — फ्रीज़र में पराठे", g: ["mehmaan","paratha","freezer","rasoi"], c: "rasoi", d: "फुरसत के दिन पराठे आधे सेक कर, बीच में बटर पेपर लगा कर फ्रीज़र में। आधा सिका पराठा फिर से सेकने पर ताज़ा जैसा फूलता है, जबकि पूरा सिका दोबारा सेकने पर सूख जाता है। बटर पेपर ज़रूरी है — बिना उसके वो जम कर एक गुच्छा बन जाते हैं जिसे अलग करना नामुमकिन है।" },
+  { t: "Chai ka masala pehle se bana ke rakho", g: ["chai","masala","mehmaan","rasoi"], c: "rasoi", d: "Saunth, elaichi, laung aur kali mirch peeske ek band dabbe mein. Saabut masale apni khushbu tel mein rokte hain aur peesne par woh udne lagti hai — isliye chhota batch banao, bada nahi. Do hafte se purana masala phika padta hai, aur tab woh chai mein kuch nahi jodta." },
+  { t: "Bistar ki chaadar pehle se tay", g: ["mehmaan","bistar","ghar","tayyari"], c: "ghar", d: "Ek set chaadar aur takiya mehmaan ke liye alag, dhuli aur rakhi hui. Aakhri waqt ki daud isliye hoti hai kyunki roz wala set istemal mein hota hai. Alag set ka matlab hai ki mehmaan ke aane aur bistar lagne ke beech koi dhulai nahi." },
+  { t: "जूते रखने की जगह दरवाज़े पर", g: ["mehmaan","joote","ghar","safai"], c: "ghar", d: "दरवाज़े के बाहर एक रैक या चटाई। जूतों के तलवे से आने वाली बारीक धूल और रेत ही फर्श की सबसे बड़ी गंदगी है और वही टाइल पर खरोंच डालती है। जगह दिखने से मेहमान को पूछना नहीं पड़ता — बिना कहे वो खुद उतार देते हैं।" },
 ];

@@ -40,6 +40,34 @@ Any new query must handle demo mode explicitly. Returning `null`/`[]` is fine �
 - **Hinglish in user-facing copy is deliberate** ("abhi abhi", "2 din pehle", "Chal gaya"). Keep it. Devanagari uses the `font-deva` class.
 - **No new dependencies without a reason you can state.** The list in `package.json` is deliberately short.
 
+## What makes a jugaad good enough to publish
+
+Three things, and an entry missing the second or third should be cut rather
+than padded:
+
+1. **What to do**, in one or two sentences. No preamble.
+2. **Why it works** — the actual mechanism. Evaporation, surface tension,
+   starch, a combining mark, a loose contact. "It works" is not a reason, and
+   a reader who knows *why* can adapt it when their situation differs.
+3. **Where it stops working** — the failure mode, the risk, or the limit.
+   "Works in dry heat, useless in coastal humidity." "Never on a .mov." "Deep
+   or still bleeding after ten minutes needs a doctor, not a kitchen."
+
+A tip with no mechanism and no boundary ("keep a pen in your bag") is a
+platitude. It can stay only if the *behaviour* itself is the insight, and even
+then it must say why the obvious alternative fails.
+
+**Ethics.** No medical claim beyond comfort, and every remedy names the point
+at which a doctor replaces it. Nothing that invites a shock, a fire, a gas
+leak or food poisoning — and where a common household jugaad *is* dangerous,
+say so and talk the reader out of it. Honest about folk practices whose effect
+is arguable: say it is arguable.
+
+**No near-duplicates.** `node scripts/dedupe.mjs` reports them and
+`build-seed.mjs` fails the build above 0.42 word overlap. Two jugaads saying
+the same thing in different words means a reader gets one answer twice and
+neither card earns its place.
+
 ## Seed artwork
 
 The 28 seed jugaads use generated SVGs in `public/seed/`, not photographs — no licensing, no hotlinks, no bytes the repo didn't produce. `scripts/motifs.mjs` holds one hand-authored drawing per jugaad, keyed **by title**; `scripts/generate-seed-art.mjs` frames them and rewrites `image_url` in both `src/lib/demo-data.ts` and `supabase/seed.sql`.

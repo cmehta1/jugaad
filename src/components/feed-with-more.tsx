@@ -6,6 +6,8 @@ import { JugaadGrid } from "@/components/jugaad-grid";
 import { Button } from "@/components/ui/button";
 import { loadMoreJugaads } from "@/app/feed-actions";
 import type { Jugaad, SortKey } from "@/lib/types";
+import type { Dict } from "@/lib/i18n/types";
+import { fill } from "@/lib/i18n/fill";
 
 /**
  * The feed, plus a button that appends the next page.
@@ -19,12 +21,14 @@ export function FeedWithMore({
   q,
   cat,
   sort,
+  t,
 }: {
   initial: Jugaad[];
   total: number;
   q?: string;
   cat?: string;
   sort?: SortKey;
+  t: Dict;
 }) {
   const [rows, setRows] = useState(initial);
   const [pending, start] = useTransition();
@@ -47,7 +51,7 @@ export function FeedWithMore({
         if (next.length === 0) {
           // Nothing came back but the count said there should be — stop asking.
           setRows((r) => [...r]);
-          setError("No more jugaads to load.");
+          setError(t.noMore);
           return;
         }
         // Guard against a double-click racing in the same page twice.
@@ -56,7 +60,7 @@ export function FeedWithMore({
           return [...r, ...next.filter((j) => !seen.has(j.id))];
         });
       } catch {
-        setError("Could not load more. Check your connection and try again.");
+        setError(t.loadFailed);
       }
     });
   }
@@ -70,10 +74,10 @@ export function FeedWithMore({
           <Button size="lg" variant="outline" onClick={loadMore} disabled={pending}>
             {pending ? (
               <>
-                <Loader2 className="animate-spin" /> Loading…
+                <Loader2 className="animate-spin" /> {t.loading}
               </>
             ) : (
-              <>Load more jugaads</>
+              <>{t.loadMore}</>
             )}
           </Button>
         )}
@@ -82,11 +86,9 @@ export function FeedWithMore({
           {error ? (
             <span className="font-semibold text-rani">{error}</span>
           ) : remaining > 0 ? (
-            <>
-              Showing {rows.length} of {total}
-            </>
+            <>{fill(t.showingOf, { shown: rows.length, total })}</>
           ) : (
-            <>That is all {total} of them. <span className="font-deva">बस, इतना ही।</span></>
+            <>{fill(t.thatIsAll, { total })}</>
           )}
         </p>
       </div>

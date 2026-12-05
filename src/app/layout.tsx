@@ -1,11 +1,20 @@
 import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
-import { Baloo_2, Bricolage_Grotesque, Inter } from "next/font/google";
+import {
+  Baloo_2,
+  Bricolage_Grotesque,
+  Inter,
+  Noto_Sans_Bengali,
+  Noto_Sans_Gujarati,
+  Noto_Sans_Tamil,
+  Noto_Sans_Telugu,
+} from "next/font/google";
 import { Toaster } from "sonner";
 import { AuthBootstrap } from "@/components/auth-bootstrap";
 import { SiteHeader } from "@/components/site-header";
 import { ThemeProvider } from "@/components/theme-provider";
 import { VotesProvider } from "@/components/votes-provider";
+import { getDict, getLocale } from "@/lib/i18n";
 import { SITE_URL } from "@/lib/utils";
 import "./globals.css";
 
@@ -15,6 +24,20 @@ const bricolage = Bricolage_Grotesque({
   display: "swap",
 });
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+/**
+ * Baloo 2 covers Latin and Devanagari, which is Hindi and Marathi. Bengali,
+ * Tamil, Telugu and Gujarati are separate scripts with no glyphs in any face
+ * the site already loads, so without these they fall back to whatever the OS
+ * has — a different weight and colour mid-page.
+ *
+ * Declaring them costs nothing when unused: next/font self-hosts and the
+ * browser only downloads a face that rendered text actually needs.
+ */
+const notoBengali = Noto_Sans_Bengali({ subsets: ["bengali"], variable: "--font-bengali", display: "swap" });
+const notoTamil = Noto_Sans_Tamil({ subsets: ["tamil"], variable: "--font-tamil", display: "swap" });
+const notoTelugu = Noto_Sans_Telugu({ subsets: ["telugu"], variable: "--font-telugu", display: "swap" });
+const notoGujarati = Noto_Sans_Gujarati({ subsets: ["gujarati"], variable: "--font-gujarati", display: "swap" });
+
 const baloo = Baloo_2({
   subsets: ["latin", "devanagari"],
   weight: ["600", "700"],
@@ -48,13 +71,15 @@ export const viewport: Viewport = {
   ],
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  const locale = await getLocale();
   return (
     <html
-      lang="en"
+      lang={locale}
       suppressHydrationWarning
       data-scroll-behavior="smooth"
-      className={`${bricolage.variable} ${inter.variable} ${baloo.variable}`}
+      className={`${bricolage.variable} ${inter.variable} ${baloo.variable} ${notoBengali.variable} ${notoTamil.variable} ${notoTelugu.variable} ${notoGujarati.variable}`}
+      data-locale={locale}
     >
       <body>
         <ThemeProvider>
@@ -106,21 +131,22 @@ function XIcon() {
   );
 }
 
-function SiteFooter() {
+async function SiteFooter() {
+  const t = await getDict();
+
   return (
     <footer className="mt-20 border-t border-line surface-sunken">
       <div className="mx-auto max-w-7xl px-4 py-10 text-sm text-muted">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
           <p>
-            <span className="font-display font-extrabold">jugaad.fyi</span> — built by people who
-            have fixed things with a rubber band.
+            <span className="font-display font-extrabold">jugaad.fyi</span> — {t.footerLine}
           </p>
           <p className="font-deva sm:ml-auto">जो है, उसी में हो जाएगा</p>
         </div>
 
         <div className="mt-6 flex flex-col gap-3 border-t border-line pt-6 sm:flex-row sm:items-center">
           <p className="font-semibold">
-            Built by <span className="text-[var(--text)]">Chetas Mehta</span>
+            {t.builtBy} <span className="text-[var(--text)]">Chetas Mehta</span>
           </p>
           <ul className="flex flex-wrap items-center gap-2 sm:ml-auto">
             {SOCIALS.map(({ href, label, handle, icon: Icon }) => (

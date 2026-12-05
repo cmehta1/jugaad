@@ -2,12 +2,14 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { categoryOf } from "@/lib/categories";
 import type { Jugaad } from "@/lib/types";
+import { getDict } from "@/lib/i18n";
 import { JugaadMedia } from "./jugaad-media";
 import { VoteButtons } from "./vote-buttons";
 import { ShareButton } from "./share-button";
 
-export function JugaadOfTheDay({ jugaad }: { jugaad: Jugaad }) {
+export async function JugaadOfTheDay({ jugaad }: { jugaad: Jugaad }) {
   const category = categoryOf(jugaad.category);
+  const t = await getDict();
   const today = new Date().toLocaleDateString("en-IN", {
     day: "numeric",
     month: "long",
@@ -19,8 +21,7 @@ export function JugaadOfTheDay({ jugaad }: { jugaad: Jugaad }) {
       {/* Three items in one row wrap into a mess on a phone; below sm the
           Hindi and the date share a line under the heading instead. */}
       <div className="mb-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-        <h2 className="w-full text-2xl sm:w-auto sm:text-3xl">Jugaad of the day</h2>
-        <span className="font-deva text-sm text-muted">आज का जुगाड़</span>
+        <h2 className="w-full text-2xl sm:w-auto sm:text-3xl">{t.jugaadOfTheDay}</h2>
         <span className="ml-auto text-sm font-semibold text-muted">{today}</span>
       </div>
 
