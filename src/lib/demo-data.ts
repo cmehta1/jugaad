@@ -9694,7 +9694,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "3b10cc8a-647d-2816-38e3-b171afe687b5",
     "title": "इन्वर्टर की बैटरी में हर दो महीने पानी",
-    "description": "डिस्टिल्ड वॉटर जाँच कर निशान तक भरो। बैटरी चार्ज होते वक्त पानी को तोड़ कर गैस बनाती है, इसलिए स्तर गिरता जाता है — और प्लेटें जब हवा के संपर्क में आती हैं तो स्थायी रूप से खराब होती हैं। यही एक आदत उम्र दोगुनी कर देती है। नल का पानी कभी नहीं: उसके खनिज प्लेटों पर जम कर करंट रोक देते हैं।",
+    "description": "डिस्टिल्ड वॉटर निशान तक भरो — यही एक आदत बैटरी की उम्र दोगुनी कर देती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -9706,12 +9706,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paani",
       "power cut"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
-    "saavdhani": null,
+    "kahan": "हर उस घर में जहाँ पानी वाली (लेड-एसिड) इन्वर्टर बैटरी लगी है। सील्ड बैटरी में नहीं।",
+    "saman": [
+      "डिस्टिल्ड वॉटर",
+      "टॉर्च",
+      "दस्ताने",
+      "फनल"
+    ],
+    "kaise": [
+      "इन्वर्टर बंद करो और बैटरी का प्लग निकालो।",
+      "ऊपर के ढक्कन खोलो और टॉर्च से अंदर देखो — हर खाने में ऊपर और नीचे का निशान बना होता है।",
+      "जहाँ पानी नीचे वाले निशान से कम है वहाँ डिस्टिल्ड वॉटर ऊपर वाले निशान तक भरो, उससे ऊपर नहीं।",
+      "ढक्कन बंद करो और हाथ धो लो।",
+      "हर दो महीने दोहराओ, गर्मी में हर महीने।"
+    ],
+    "kyun": "चार्ज होते वक्त बैटरी पानी को तोड़ कर गैस बनाती है, इसलिए उसका स्तर अपने आप गिरता जाता है। जैसे ही प्लेटों का ऊपरी हिस्सा हवा के संपर्क में आता है, वो स्थायी रूप से खराब होने लगता है — और उस नुकसान को पानी भर कर वापस नहीं लाया जा सकता, इसीलिए यह काम समय पर करना ही पूरा फायदा है।",
+    "kab_nahi": "नल का, RO का या मिनरल वॉटर कभी नहीं — उनके खनिज प्लेटों पर जम कर करंट का रास्ता रोक देते हैं और बैटरी जल्दी मर जाती है। और निशान से ऊपर भरना भी नुकसान है: एसिड ऊपर से बाहर आकर टर्मिनल खा जाता है। सील्ड या ट्यूबलर-सील्ड बैटरी खोली ही नहीं जाती।",
+    "saavdhani": "बैटरी में सल्फ्यूरिक एसिड है। दस्ताने पहनो, आँख पास मत ले जाओ, और छलका पानी तुरंत पोंछो। बैटरी चार्ज होते वक्त जो गैस बनती है वो आग पकड़ती है — इसलिए पास में माचिस, लाइटर या जलती चीज़ कभी नहीं, और ढक्कन खोलते वक्त इन्वर्टर बंद ही रहे। एसिड त्वचा या आँख पर पड़े तो बहुत देर बहते पानी से धो कर तुरंत डॉक्टर के पास जाओ।",
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -9722,7 +9733,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "a1c61c19-1a30-2206-d2ad-f838aa4619cb",
     "title": "Inverter ke terminal par jama safedi",
-    "description": "Terminal par safed-neeli parat sulphate hai, jo acid ki bhaap aur dhaatu milke banate hain — woh bijli ki raah mein rukawat hai, isliye battery bhari hoke bhi kam deti hai. Inverter band karke garam paani aur soda se saaf karao. Thoda sa bhi shak ho to electrician se: yeh acid hai, aur aankh mein chhinta jaana asli khatra hai.",
+    "description": "Terminal par safed-neeli parat battery ko bhari hote hue bhi kamzor bana deti hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -9734,12 +9745,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "terminal",
       "maintenance"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
-    "saavdhani": null,
+    "kahan": "Paani wali inverter battery par, jahan taar jude hote hain.",
+    "saman": [
+      "Garam paani aur khane wala soda",
+      "Purana brush",
+      "Dastane",
+      "Petroleum jelly"
+    ],
+    "kaise": [
+      "Inverter band karo aur main plug nikaal do.",
+      "Battery ke taar kholo — pehle kaala (negative), phir laal.",
+      "Garam paani mein soda ghol ke brush se terminal aur taar ke sire saaf karo, jhaag baithne tak.",
+      "Saaf sookhe kapde se poora pochh lo.",
+      "Terminal par patli petroleum jelly laga do, phir taar wapas jodo — pehle laal, phir kaala."
+    ],
+    "kyun": "Woh safed-neeli parat sulphate hai, jo battery se nikalti acid ki bhaap aur terminal ki dhaatu mil ke banate hain. Woh bijli ki raah mein rukawat hai, isliye battery poori bhari hote hue bhi kam current de pati hai aur backup chhota lagta hai — log aksar is haalat mein nayi battery kharid lete hain. Soda acid ko udaasin kar deta hai, aur jelly aage ki bhaap ko dhaatu tak pahunchne nahi deti.",
+    "kab_nahi": "Yeh rukawat hatata hai, battery ki ghisi hui plate wapas nahi laata — agar backup saaf terminal ke baad bhi kam hai to battery apni umar poori kar chuki hai. Aur terminal par grease ya koi bhi aam tel mat lagao, sirf petroleum jelly ya battery ke liye bani jelly.",
+    "saavdhani": "Yeh acid hai aur aankh mein chheenta jaana asli khatra hai — dastane aur chashma pehno. Taar kholne aur jodne ka kram ulta mat karo: dono sire ek saath chhoo jaane par chingari banti hai, aur charge hoti battery ke upar banne wali gas us chingari se aag pakad sakti hai. Thoda sa bhi shak ho to khud mat karo, electrician se karao.",
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -9750,7 +9772,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "9f5d4c33-4423-1b93-ee36-234f40427336",
     "title": "फोन धीरे चार्ज हो रहा है? पोर्ट साफ करो",
-    "description": "जेब का रूई-धागा पोर्ट की तली में दब कर एक गद्दी बना देता है, और केबल पूरी तरह नहीं बैठती — संपर्क अधूरा रहता है इसलिए करंट कम जाता है। फोन बंद करके लकड़ी के टूथपिक से हल्के से निकालो। धातु कभी मत डालना: अंदर के पिन पास-पास हैं और एक खरोंच उन्हें जोड़ देती है।",
+    "description": "जेब का रूई-धागा पोर्ट की तली में गद्दी बना देता है और केबल पूरी नहीं बैठती।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -9762,12 +9784,22 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "port",
       "dheere"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
-    "saavdhani": null,
+    "kahan": "जब फोन अचानक धीरे चार्ज होने लगे, या केबल ढीली लगने लगे और हिलाने पर चलती हो।",
+    "saman": [
+      "लकड़ी का टूथपिक",
+      "टॉर्च",
+      "थोड़ा धैर्य"
+    ],
+    "kaise": [
+      "फोन पूरी तरह बंद करो।",
+      "टॉर्च से पोर्ट के अंदर देखो — तली में दबी हुई गहरी गद्दी दिखेगी।",
+      "लकड़ी के टूथपिक से किनारे से हल्के-हल्के खुरच कर वो गद्दी बाहर लाओ।",
+      "फोन उल्टा करके हल्के से थपथपाओ ताकि ढीला हुआ रूई गिर जाए।",
+      "केबल लगा कर देखो — अब वो पूरी अंदर जाकर 'क्लिक' की तरह बैठेगी।"
+    ],
+    "kyun": "जेब का रूई और धागा हर बार केबल के साथ थोड़ा-थोड़ा अंदर धकेला जाता है और तली में दब कर एक सख्त गद्दी बन जाता है। उसके बाद केबल पूरी गहराई तक नहीं पहुँचती, इसलिए संपर्क अधूरा रहता है और उतना करंट नहीं जा पाता — फोन खराब नहीं है, वो बस पूरी तरह जुड़ ही नहीं रहा।",
+    "kab_nahi": "अगर केबल ठीक बैठने के बाद भी चार्जिंग धीमी है तो वजह कहीं और है: घिसी केबल, कमज़ोर अडैप्टर, या पुरानी बैटरी। और पोर्ट अगर ढीला हो गया है, यानी केबल हिलाने पर कनेक्शन टूटता है, तो वो सफाई का नहीं, मरम्मत का मामला है।",
+    "saavdhani": "धातु की कोई चीज़ अंदर मत डालो — पिन, सेफ्टी पिन, चाबी, स्टेपल। पोर्ट के अंदर के संपर्क बिंदु बाल जितनी दूरी पर हैं, और धातु की एक खरोंच उन्हें आपस में जोड़ देती है, जिसके बाद चार्जिंग हमेशा के लिए जा सकती है। फोन चालू हालत में यह और खतरनाक है, इसीलिए उसे पहले बंद करना है।",
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -9778,7 +9810,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "3f41abb2-e0e4-c1d4-d698-4de016af3ffd",
     "title": "चार्ज करते वक्त कवर उतार दो",
-    "description": "चार्जिंग में बैटरी गर्मी छोड़ती है और वो केस से होकर बाहर निकलती है। मोटा कवर उसे अंदर रोक लेता है, और लिथियम बैटरी की उम्र सीधे तापमान से तय होती है — गर्मी ही उसे खाती है, चार्ज की संख्या नहीं। तकिए के नीचे रख कर चार्ज करना इसका सबसे बुरा रूप है।",
+    "description": "लिथियम बैटरी की उम्र गर्मी से तय होती है, चार्ज की गिनती से नहीं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -9790,11 +9822,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "charging",
       "battery"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "मोटा या रबर का कवर लगे फोन पर, और गर्मी के महीनों में खास कर।",
+    "saman": [
+      "कुछ नहीं"
+    ],
+    "kaise": [
+      "चार्ज पर लगाने से पहले मोटा कवर उतार दो।",
+      "फोन को खुली, सख्त सतह पर रखो — मेज़ पर, तकिए या बिस्तर पर नहीं।",
+      "धूप में या कार के डैशबोर्ड पर चार्ज मत करो।",
+      "चार्ज करते वक्त भारी गेम मत खेलो — गर्मी दोनों तरफ से बनती है।"
+    ],
+    "kyun": "चार्जिंग के दौरान बैटरी और अडैप्टर दोनों गर्मी छोड़ते हैं, और वो गर्मी फोन की पीठ से होकर बाहर निकलती है। मोटा कवर उस रास्ते पर एक कंबल की तरह बैठा होता है। यह मायने इसलिए रखता है कि लिथियम सेल के अंदर की रासायनिक टूट-फूट तापमान के साथ तेज़ होती है — यानी बैटरी को गिनती नहीं, गर्मी खाती है, और यही वजह है कि गर्मी में रखा फोन साल भर में ही कमज़ोर पड़ जाता है।",
+    "kab_nahi": "यह बैटरी की उम्र का मामला है, उसी वक्त का नहीं — कवर लगा कर चार्ज करने से फोन उस दिन खराब नहीं होगा, फर्क महीनों में दिखता है। और जो फोन चार्ज होते वक्त छूने लायक गरम न रहे, वो कवर का मामला नहीं: वहाँ बैटरी या चार्जर खराब है और उसे दिखाना चाहिए।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -9806,7 +9845,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "c4548108-717d-5f72-15c2-4bd8055cfc9a",
     "title": "Battery 20 par lagao, 80 par hatao",
-    "description": "Lithium cell dono siron par sabse zyada daba mein hoti hai — poori bhari aur poori khali, dono uske andar ki parat ko ghisate hain. Beech ka hissa sabse aaram ka hai, isliye 20 se 80 ke beech rakhna saalon ka farak daalta hai. Safar se pehle poora charge karna theek hai; woh roz ki aadat nahi honi chahiye.",
+    "description": "Lithium cell dono siron par sabse zyada dabaav mein hoti hai — beech ka hissa aaram ka hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -9818,11 +9857,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "charging",
       "umar"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Roz ki charging ki aadat mein. Safar se pehle ki poori charging par yeh laagu nahi.",
+    "saman": [
+      "Kuch nahi. Nayi phone mein setting bhi hoti hai — 80 par rok dene wali."
+    ],
+    "kaise": [
+      "Phone ko bees pratishat ke aas-paas charge par lagao, bilkul khatm hone ka intezar mat karo.",
+      "Assi ke aas-paas hata lo.",
+      "Settings mein 'charging limit' ya 'optimised charging' ho to use chalu kar do — phir yaad rakhna nahi padta.",
+      "Raat bhar lagaye rakhna ho to wahi setting sabse zaroori hai."
+    ],
+    "kyun": "Lithium cell ke andar ki parat dono siron par sabse zyada dabaav jhelti hai — poori bhari aur poori khali, dono haalat usme sthayi badlav chhodti hain. Beech ka hissa uske liye sabse aaram ka hai, isliye wahan rakhne se cell ki umar saalon mein naapne layak badh jaati hai. Yeh ek dheema asar hai, ek din mein kuch nahi dikhta.",
+    "kab_nahi": "Is aadat ko jaroorat ke upar mat rakho: safar, aspataal ya lambe din se pehle poora charge karna bilkul theek hai, bas woh roz ka tarika na ho. Aur agar is chakkar mein aap din mein kai baar phone charge par lagate ho aur dhyan ussi par rehta hai, to aapne ek chhoti si bachat ke liye bada waqt kharch kar diya — setting chalu karo aur bhool jao.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -9834,7 +9880,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "00a3c172-8dde-a680-3d10-67a15e030a36",
     "title": "Router ko zameen par mat rakho",
-    "description": "Router har disha mein barabar signal bhejta hai, isliye zameen par rakha woh aadha hissa neeche slab mein daal deta hai jahan koi nahi hai. Chaati ki uchai par aur almirah ke bahar rakhna plan badalne se zyada farak deta hai. Deewar jitni moti, signal utna kam — concrete sabse zyada khaata hai.",
+    "description": "Chaati ki unchai par aur almirah ke bahar — yeh plan badalne se zyada farak deta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -9846,11 +9892,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "signal",
       "internet"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Un gharon mein jahan ek kamre mein wifi theek hai aur doosre mein nahi.",
+    "saman": [
+      "Ek shelf ya deewar ka hook",
+      "Thoda lamba lan cable, agar zarurat ho"
+    ],
+    "kaise": [
+      "Ghar ka lagbhag beech wala hissa chuno, kona nahi.",
+      "Router ko chaati ki unchai par khule mein rakho — shelf par ya deewar par.",
+      "Use almirah, TV cabinet ya kisi dhaatu ke dabbe ke andar mat rakho.",
+      "Uske antenna seedhe upar rakho, ek ko thoda tirchha kar sakte ho.",
+      "Microwave aur cordless phone se door rakho."
+    ],
+    "kyun": "Router apna signal har dishaa mein lagbhag barabar bhejta hai, isliye zameen par rakha router aadha signal neeche slab mein daal deta hai jahan koi nahi hai — unchai par rakhne se wahi aadha hissa ghar ke andar aa jaata hai. Deewar jitni moti, signal utna kam: concrete aur paani sabse zyada khaate hain, aur almirah ka darwaza apne aap ek deewar hai.",
+    "kab_nahi": "Jagah badalne ki ek seema hai — do-teen moti deewaron ke paar signal kisi bhi unchai se poora nahi pahunchega, aur wahan extender ya mesh hi raasta hai. Aur agar internet ki raftaar hi kam hai to router ki jagah se kuch nahi badlega: woh connection ka sawal hai, signal ka nahi.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -9862,7 +9917,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "760c5736-3244-6269-5645-a0ea1929961e",
     "title": "Remote ki battery ghuma ke dekho",
-    "description": "Battery nikaal ke ungliyon ke beech ghumao aur wapas daalo. Khatam hoti cell mein andar ka paste asamaan ho jaata hai aur sirf kuch hisse se current nikalta hai; ghumane se woh phir mil jaata hai aur sampark ke bindu bhi saaf ho jaate hain. Yeh kuch din deta hai, nayi battery nahi — aadhi baar kaam karta hai aur das second lagte hain.",
+    "description": "Das second ka jugaad jo aadhi baar chal jaata hai — kuch din aur nikal aate hain.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -9874,11 +9929,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tv",
       "jugaad"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Jab remote achanak kaam karna band kar de aur nayi battery abhi na ho.",
+    "saman": [
+      "Kuch nahi, bas ungliyan"
+    ],
+    "kaise": [
+      "Remote ka dhakkan kholo aur dono cell nikaal lo.",
+      "Har cell ko ungliyon ke beech kuch baar ghumao, apni jagah par hi.",
+      "Dono siron ko sookhe kapde se pochh lo.",
+      "Wapas daalo, dhakkan band karo aur chala ke dekho."
+    ],
+    "kyun": "Khatm hoti cell ke andar ka rasayan ek jaisa nahi rehta — kuch hisse pehle khatm ho jaate hain aur current sirf bache hue hisson se nikalta hai. Ghumane se woh rasayan thoda phir se mil jaata hai, aur saath hi cell ke sire aur remote ke spring ke beech ka sampark bindu bhi ragad ke saaf ho jaata hai, jo aksar asli dikkat hoti hai.",
+    "kab_nahi": "Yeh kuch din deta hai, nayi battery nahi — aur aadhi baar hi chalta hai. Agar iske baad bhi kuch na ho to cell khatm hai. Battery leak kar rahi ho, yaani uske sire par safed powder ya ris aa rahi ho, to use ghumao mat: use nikaal ke phenk do aur remote ka andar ka hissa saaf karo, warna woh poora remote kha jaati hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -9888,9 +9950,9 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-20T10:00:00Z"
   },
   {
-    "id": "3df2500e-4b24-53b0-2e12-7341b24a49df",
-    "title": "Tubelight jhilmila rahi hai? Starter",
-    "description": "Purani tubelight ka jhilmilana aksar starter ka kaam hai, tube ka nahi. Starter ek chhota switch hai jo tube ko shuru karne ka jhatka deta hai; ghisne par woh baar-baar koshish karta rehta hai, aur wahi jhilmilahat hai. Woh bahut sasta aata hai — switch band karke badal do aur tube bach jaati hai.",
+    "id": "a4c9b1c0-c474-16d4-a985-dde483e4bf38",
+    "title": "Tubelight jhilmila rahi hai? Starter badlo",
+    "description": "Purani tubelight ka jhilmilana aksar starter ka kaam hai, tube ka nahi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -9902,11 +9964,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "bijli"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Purani choke wali tubelight mein, jo on karne par baar-baar jhilmilati hai.",
+    "saman": [
+      "Naya starter (bahut sasta)",
+      "Stool",
+      "Koi neeche khada"
+    ],
+    "kaise": [
+      "Switch band karo. Sirf switch nahi — ho sake to us line ka MCB bhi.",
+      "Tube ke ek sire ke paas laga chhota belanakar starter dhoondho.",
+      "Use thoda daba ke ghumao — woh chabhi ki tarah nikal aata hai.",
+      "Naya starter usi tarah daba ke ghuma ke baitha do.",
+      "Switch chalu karo. Ab bhi jhilmilaye to tube ya choke ka mamla hai, electrician bulao."
+    ],
+    "kyun": "Starter ek chhota apne aap band hone wala switch hai, jiska poora kaam tube ko shuru karne ka ek jhatka dena hai. Ghisne par woh us jhatke ko theek se de nahi pata, isliye woh baar-baar koshish karta rehta hai — aur har koshish ek jhilmilahat hai. Isi liye nayi tube daal dene par bhi jhilmilahat waisi hi rehti hai, aur log do baar paisa kharch kar lete hain.",
+    "kab_nahi": "Aaj ki LED tube aur electronic choke wali tubelight mein starter hota hi nahi — wahan yeh jugaad lagu nahi hota. Aur agar tube ke sire kaale pad chuke hain to woh tube apni umar poori kar chuki hai, starter badalne se kuch nahi hoga.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -9918,7 +9990,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "b88e76c9-5c21-e241-2683-78b3ed75e8c6",
     "title": "फ्रिज दीवार से चार इंच दूर",
-    "description": "फ्रिज ठंडा नहीं बनाता, वो अंदर की गर्मी बाहर फेंकता है — पीछे की जाली वही गर्मी हवा में छोड़ती है। दीवार से चिपका दोगे तो वो गर्मी वहीं जमा होगी और कंप्रेसर उसे फिर से हटाने के लिए ज़्यादा चलेगा। चार इंच जगह और पीछे की जाली की साल में दो बार सफाई, दोनों सीधे बिल घटाते हैं।",
+    "description": "फ्रिज ठंडा बनाता नहीं, अंदर की गर्मी बाहर फेंकता है — उस गर्मी को जगह चाहिए।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -9930,11 +10002,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "cooling"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर उस रसोई में जहाँ फ्रिज दीवार या अलमारी से सटा कर रखा है।",
+    "saman": [
+      "ब्रश या वैक्यूम",
+      "थोड़ी जगह"
+    ],
+    "kaise": [
+      "फ्रिज को दीवार से कम से कम चार इंच आगे खींचो, और ऊपर भी जगह छोड़ो।",
+      "प्लग निकाल कर पीछे की काली जाली को ब्रश या वैक्यूम से साफ करो।",
+      "पीछे की तली में रखी ट्रे भी देखो — उसमें जमा पानी बदबू और मच्छर दोनों देता है।",
+      "साल में दो बार दोहराओ।",
+      "फ्रिज को गैस चूल्हे या सीधी धूप के पास मत रखो।"
+    ],
+    "kyun": "फ्रिज ठंडक पैदा नहीं करता — वो अंदर की गर्मी खींच कर पीछे की जाली से हवा में छोड़ता है, और इसीलिए वो जाली हमेशा गरम रहती है। दीवार से चिपका देने पर वो गर्मी वहीं जमा होती रहती है, जिससे कंप्रेसर को वही काम करने के लिए ज़्यादा देर चलना पड़ता है; जाली पर जमी धूल ठीक वही करती है, बस अंदर से।",
+    "kab_nahi": "यह बिल घटाता है पर फ्रिज की ठंडक की समस्या नहीं सुलझाता — अगर फ्रिज ठंडा ही नहीं कर रहा या कंप्रेसर लगातार चल रहा है तो वो गैस या थर्मोस्टेट का मामला है और मिस्त्री का काम है। और फ्रिज को खींचते वक्त अकेले मत करो, वो भारी है और फर्श पर निशान छोड़ता है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -9946,7 +10027,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "5279cda4-c296-bef2-3b85-2538230542a7",
     "title": "गीज़र का तापमान बीच में रखो",
-    "description": "सबसे ऊँचे तापमान पर पानी गरम करके फिर ठंडा मिलाना दो बार बिजली जलाना है — आप उस गर्मी के लिए भुगतान करते हो जिसे तुरंत ठंडा कर देते हो। बीच में रखो, सीधे नहाने लायक। टंकी जितनी गरम, आसपास से गर्मी उतनी तेज़ी से निकलती भी है, इसलिए खड़े-खड़े नुकसान भी बढ़ता है।",
+    "description": "पूरा गरम करके ठंडा मिलाना दो बार बिजली जलाना है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -9958,11 +10039,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "paani"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "टंकी वाले बिजली के गीज़र में, जहाँ तापमान का नॉब या थर्मोस्टैट है।",
+    "saman": [
+      "गीज़र का नॉब, या इलेक्ट्रीशियन अगर थर्मोस्टैट अंदर है"
+    ],
+    "kaise": [
+      "गीज़र का नॉब सबसे ऊँचे से हटा कर बीच के आसपास रखो।",
+      "एक बार नहा कर देखो कि पानी सीधे नहाने लायक आ रहा है।",
+      "ठीक लगे तो उसी पर छोड़ दो — अब ठंडा मिलाने की ज़रूरत नहीं रहेगी।",
+      "नहाने से बीस मिनट पहले चालू करो, घंटों पहले नहीं।"
+    ],
+    "kyun": "सबसे ऊँचे तापमान पर पानी गरम करके फिर ठंडा मिलाना दो तरह का नुकसान है: पहले आप उस गर्मी के लिए बिजली जलाते हो जिसे तुरंत ठंडा कर देते हो, और दूसरे, टंकी जितनी ज़्यादा गरम होगी उतनी तेज़ी से वो अपनी गर्मी दीवारों से बाहर भी खोती रहेगी — यानी खड़े-खड़े भी नुकसान बढ़ता है। बीच का तापमान दोनों रोक देता है।",
+    "kab_nahi": "बहुत नीचे भी मत रखो: टंकी में बैठे गुनगुने पानी में कुछ ऐसे बैक्टीरिया पनपते हैं जिन्हें गर्मी ही मारती है, इसलिए उसे ठीक-ठाक गरम रहना चाहिए। और बच्चों के नहाने से पहले पानी खुद हाथ से देख लो — जलने लायक गरम पानी बच्चों पर सबसे आम घरेलू जलन है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -9974,7 +10062,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "6db1ce04-ab78-775c-8c29-053b01f335f2",
     "title": "एमसीबी पर नाम लिख दो",
-    "description": "एक बार बीस मिनट लगा कर हर एमसीबी बंद करो, नोट करो क्या बंद हुआ, और मार्कर से लिख दो। रात को कुछ ट्रिप हो तो आप एक ही स्विच पर जाओगे, बाकी घर अंधेरे में डाले बिना — और इलेक्ट्रीशियन को भी ठीक वही हिस्सा बंद करने को मिलेगा जिस पर काम है। बीस मिनट, सालों का फायदा।",
+    "description": "बीस मिनट का काम, जो हर अगले पावर कट और हर मरम्मत में काम आता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -9986,11 +10074,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bijli",
       "safety"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर घर के मेन बोर्ड पर, जहाँ कई एमसीबी एक साथ लगी हैं।",
+    "saman": [
+      "मार्कर या लेबल स्टिकर",
+      "एक मददगार",
+      "बीस मिनट"
+    ],
+    "kaise": [
+      "घर के सारे पंखे और लाइटें चालू कर दो, ताकि बंद होना दिखे।",
+      "एक-एक करके हर एमसीबी बंद करो और किसी को बोलो कि वो बताए क्या बंद हुआ।",
+      "हर एमसीबी के नीचे साफ अक्षरों में लिख दो: रसोई, बाथरूम गीज़र, ऊपर का कमरा।",
+      "सब वापस चालू करके जाँच लो।",
+      "फ्रिज और इन्वर्टर वाली लाइनें खास कर निशान लगाओ — वो गलती से बंद नहीं रहनी चाहिए।"
+    ],
+    "kyun": "मेन बोर्ड पर सब एमसीबी एक जैसी दिखती हैं, इसलिए कुछ ट्रिप होने पर लोग एक-एक करके सब चालू-बंद करते हैं और पूरा घर बार-बार अंधेरे में जाता है। लिखा हुआ नाम उस अंदाज़े को खत्म कर देता है: आप सीधे उसी स्विच पर जाते हो। इलेक्ट्रीशियन के लिए भी यह उतना ही काम का है — वो ठीक वही हिस्सा बंद कर पाता है जिस पर काम है।",
+    "kab_nahi": "यह बोर्ड को छूने की इजाज़त नहीं है: एमसीबी के बाहर के स्विच चालू-बंद करना सुरक्षित है, पर बोर्ड का ढक्कन खोलना, तार छूना या खुद कुछ जोड़ना इलेक्ट्रीशियन का काम है। और अगर कोई एमसीबी बार-बार अपने आप ट्रिप हो रही है तो उसे लेबल की नहीं, जाँच की ज़रूरत है — वो एक चेतावनी है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10002,7 +10100,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "9cb69f77-b6ad-4763-af49-fd20e3a046c4",
     "title": "Extension board par ek hi heavy appliance",
-    "description": "Geyser, iron aur heater — har ek akela hi poora board bhar deta hai. Zyada current taar ko garam karta hai, aur garmi plastic ki parat ko dheere-dheere kamzor karti hai; aag ek jhatke mein nahi, mahino ghiste insulation se lagti hai. Plug garam lage to woh pehli aur aakhri chetavani hai — turant band karo.",
+    "description": "Geyser, iron aur heater — har ek akela hi poora board bhar deta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10014,12 +10112,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "load",
       "bijli"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
-    "saavdhani": null,
+    "kahan": "Har us jagah jahan extension board se bade appliance chalte hain.",
+    "saman": [
+      "Achhe quality ka board",
+      "Deewar ka seedha socket, bade appliance ke liye"
+    ],
+    "kaise": [
+      "Heater, geyser, iron aur microwave ko deewar ke socket se seedha chalao.",
+      "Agar board se hi chalana hai to us waqt usme doosra kuch mat lagao.",
+      "Ek board mein doosra board mat lagao.",
+      "Board ko kaleen ya bistar ke neeche mat chhipao — use hawa chahiye.",
+      "Taar ko lapet ke mat chalao, poora khol do."
+    ],
+    "kyun": "Har board aur taar ek had tak hi current jhel sakta hai. Us had se upar jaane par taar khud garam hone lagta hai, aur wahi garmi plastic ki parat ko dheere-dheere kamzor karti jaati hai — parat kamzor hone par rukawat aur badhti hai, aur rukawat aur garmi ek doosre ko badhate rehte hain. Heater jaise appliance akele hi lagbhag poori had le lete hain.",
+    "kab_nahi": "Sasta board is hisaab mein aur bhi jaldi haar jaata hai, chahe usme chhe socket hon — socket ki ginti se uski himmat ka koi rishta nahi. Aur yeh phone charger aur lamp jaise chhote saman par laagu nahi hota, woh kai saath chal sakte hain.",
+    "saavdhani": "Plug ya board garam lage to woh pehli aur aakhri chetavani hai — turant band karo aur use istemal karna chhod do. Jalne ki boo, pighla hua plastic, ya socket ke paas kaala nishan dikhe to woh board waapas mat lagao. Ghar mein aag ek jhatke mein nahi lagti: woh mahino ghiste insulation se lagti hai, aur garam plug hi uska ek matra sanket hota hai.",
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -10030,7 +10137,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "a1d24a90-4f36-73f3-9fee-cc89fd180b97",
     "title": "Laptop ke peeche do kitaabein",
-    "description": "Laptop neeche se thandi hawa kheenchta hai. Mez par sidha rakha woh usi hawa ko rok leta hai, aur bistar par rakha to rajai chhed hi band kar deti hai — isliye fan tez chalta hai aur machine phir bhi dheemi padti hai. Peeche do kitaabein rakh ke uthao: hawa chalti hai aur gardan bhi seedhi rehti hai.",
+    "description": "Laptop neeche se hawa kheenchta hai, aur chapti mez woh raasta band kar deti hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10042,11 +10149,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cooling",
       "jugaad"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Us laptop par jo garam hota hai, fan tez chalata hai, aur phir bhi dheema pad jaata hai.",
+    "saman": [
+      "Do kitaabein, ya koi bhi do barabar cheezein"
+    ],
+    "kaise": [
+      "Laptop band karke use ulta karo aur neeche ke chhed dekho — wahi hawa ka raasta hain.",
+      "Do kitaabein peeche ki taraf, dono kinaron par rakho.",
+      "Laptop unpar aise rakho ki pichhla hissa utha rahe aur chhed khule rahen.",
+      "Mahine mein ek baar un chhedon ko sookhe brush se saaf karo."
+    ],
+    "kyun": "Laptop apni garmi nikalne ke liye neeche ke chhedon se thandi hawa kheenchta hai aur use peeche se bahar phenkta hai. Chapti mez par rakha laptop us raaste ko lagbhag band kar deta hai, aur bistar par rakha to kapda chhed hi band kar deta hai — garam hone par processor khud apni raftaar ghata leta hai, isliye machine garam bhi hoti hai aur dheemi bhi.",
+    "kab_nahi": "Yeh hawa ka raasta kholta hai, andar jami dhool nahi hataata — kai saal purane laptop mein asli rukawat fan par jami parat hoti hai, aur use kholna service ka kaam hai. Aur peeche se uthane par keyboard ka kon badal jaata hai: lambe kaam ke liye alag keyboard behtar hai, warna kalaai mud ke dukhti hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10058,7 +10172,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "6a2faa91-958e-e6f4-4456-a949e4548272",
     "title": "मीटर की फोटो हर महीने",
-    "description": "हर महीने एक ही तारीख को मीटर की फोटो। गलत बिल आने पर बहस की जगह आपके पास तारीख वाला सबूत होता है — और दो महीने की तस्वीरों का अंतर आपकी असली खपत बता देता है, जो बिल के अनुमान से अलग हो सकती है। जिस महीने खपत अचानक बढ़े, वहीं कोई चीज़ खराब हो रही होती है।",
+    "description": "गलत बिल पर बहस की जगह तारीख वाला सबूत, और अपनी असली खपत का हिसाब।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10070,11 +10184,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bijli",
       "record"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर घर में, खास कर जहाँ बिल अंदाज़े से बनता है या रीडिंग लेने वाला नहीं आता।",
+    "saman": [
+      "फोन का कैमरा",
+      "महीने की एक तय तारीख"
+    ],
+    "kaise": [
+      "महीने की एक तारीख तय कर लो — मिसाल के लिए हर पहली।",
+      "उस दिन मीटर की साफ फोटो लो, जिसमें पूरे अंक पढ़े जा सकें।",
+      "फोन में एक अलग एल्बम बना कर सारी फोटो वहीं रखो।",
+      "दो महीने की रीडिंग घटा कर देखो कि असल में कितनी यूनिट लगीं।",
+      "बिल की यूनिट उससे बहुत अलग हो तो दफ्तर में वही फोटो दिखाओ।"
+    ],
+    "kyun": "बिल में गड़बड़ी की बहस हमेशा इस बात पर अटकती है कि उस तारीख को रीडिंग क्या थी, और याद या ज़बान वहाँ कोई सबूत नहीं है — फोटो में तारीख अपने आप दर्ज होती है। दूसरा फायदा इससे भी बड़ा है: दो महीनों का अंतर आपकी असली खपत बताता है, और जिस महीने वो अचानक बढ़े उसी महीने घर में कोई चीज़ खराब हो रही होती है — पुराना फ्रिज, रिसता गीज़र, या बाहर से जुड़ा कोई कनेक्शन।",
+    "kab_nahi": "यह तभी काम करता है जब तारीख तय हो — बेतरतीब फोटो से खपत का हिसाब नहीं निकलता। और यह मीटर की खराबी नहीं पकड़ता: अगर खपत बिना किसी बदलाव के लगातार बढ़ रही है तो मीटर की जाँच बिजली दफ्तर से करानी पड़ती है, और उसे खुद खोलना गैरकानूनी है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10086,7 +10209,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "de9f0517-d7f6-5152-63c5-2db6fd305719",
     "title": "पुराना फोन रसोई की घड़ी बना दो",
-    "description": "पुराने फोन को चार्जर पर रसोई में रखो — घड़ी, टाइमर, रेसिपी और गाने सब उसी पर, और असली फोन तेल से दूर रहता है। पुरानी बैटरी के लिए यह सबसे अच्छा इस्तेमाल है: लगातार प्लग पर रहने से उसकी घटती क्षमता मायने ही नहीं रखती। सूजी हुई बैटरी दिखे तो यह मत करना, उसे निकलवाओ।",
+    "description": "पुरानी बैटरी के लिए यह सबसे अच्छा इस्तेमाल है — वो हमेशा प्लग पर रहता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10098,11 +10221,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "purana",
       "rasoi"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "रसोई में, या बच्चों के पढ़ने की मेज़ पर टाइमर के तौर पर।",
+    "saman": [
+      "पुराना फोन",
+      "एक चार्जर",
+      "छोटा स्टैंड या हुक"
+    ],
+    "kaise": [
+      "पुराने फोन से अपना निजी डेटा और खाते हटा दो।",
+      "उसे रसोई में चार्जर पर, छींटों और आँच से दूर, आँख की ऊँचाई पर टाँग दो।",
+      "घड़ी, टाइमर, रेसिपी और गाने उसी पर रखो।",
+      "वाई-फाई चालू रखो और उसकी स्क्रीन की चमक कम कर दो।",
+      "बैटरी फूली हुई दिखे तो यह मत करो।"
+    ],
+    "kyun": "पुराने फोन की सबसे बड़ी कमी उसकी घटी हुई बैटरी होती है, और यहाँ वो कमी मायने ही नहीं रखती क्योंकि वो लगातार प्लग पर रहता है। बदले में असली फायदा यह है कि आपका असली फोन तेल, आटे और गीले हाथों से दूर रहता है — रसोई में फोन खराब होने की यही सबसे आम वजह है।",
+    "kab_nahi": "अगर बैटरी फूल कर पीठ उठा रही है तो उस फोन को लगातार चार्ज पर रखना खतरनाक है — उसे दुकान से निकलवाओ। और बहुत पुराने फोन को इंटरनेट से जोड़ कर बैंकिंग या निजी काम मत करो: उन्हें सुरक्षा अपडेट मिलना बंद हो चुका होता है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10114,7 +10247,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "03108b2b-8255-5ef1-2b2a-bd967d692c43",
     "title": "Switch board garam lage to turant band",
-    "description": "Garam switch ya plug ka matlab hai ki wahan bijli ko rukawat mil rahi hai — dheela connection ya zarurat se zyada load. Rukawat garmi banati hai, aur garmi aur rukawat ek doosre ko badhate hain. Band karo aur dikhwao. Yeh woh ek nishani hai jise nazarandaaz karna ghar mein aag ki sabse aam shuruaat hai.",
+    "description": "Garam switch ka matlab hai wahan bijli ko rukawat mil rahi hai — yeh chetavani hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10126,12 +10259,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "bijli"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
-    "saavdhani": null,
+    "kahan": "Har us switch, plug ya board par jo chhoone par gungunaa ya garam lage.",
+    "saman": [
+      "Kuch nahi — sirf us line ka MCB"
+    ],
+    "kaise": [
+      "Us switch se chalne wala appliance band karo aur plug nikaal lo.",
+      "Us line ka MCB band kar do.",
+      "Us socket ko tab tak istemal mat karo jab tak electrician dekh na le.",
+      "Jalne ki boo ya kaala nishan ho to ise kal par mat chhodo."
+    ],
+    "kyun": "Bijli jahan bhi rukawat se guzarti hai wahan garmi banti hai. Switch ya plug ka garam hona iska seedha matlab hai ki wahan ya to connection dheela ho chuka hai, ya us line par uski himmat se zyada load hai. Dono haalat mein garmi aur rukawat ek doosre ko badhate rehte hain — parat kamzor hoti hai, rukawat badhti hai, aur garmi aur zyada hoti hai, jab tak kuch pighal na jaye.",
+    "kab_nahi": "Thoda gungunaa hona har appliance ke saath aam hai — yeh baat us garmi ke liye hai jo chhoone par saaf mehsoos ho. Aur yeh khud theek karne wali cheez nahi hai: dheela connection deewar ke andar bhi ho sakta hai, aur use dhoondhna electrician ka kaam hai.",
+    "saavdhani": "Yeh woh ek nishani hai jise nazarandaaz karna ghar mein aag ki sabse aam shuruaat hai. Garam board ko khud kholne ki koshish mat karo, aur geele haath se switch mat chhuo. Agar switch ke paas se dhuan ya chingari dikhe to use chhoo ke band karne ke bajay seedha MCB band karo.",
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -11012,7 +11152,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "1aae3367-c091-512c-d5f2-d7e7442610f3",
     "title": "हवा सुबह ठंडे टायर पर नापो",
-    "description": "चलने के बाद टायर की हवा घर्षण से गरम होती है और गरम गैस फैलती है, इसलिए गेज ज़्यादा दिखाता है — उस पढ़त पर हवा निकालोगे तो ठंडा होने पर टायर कम हवा वाला रह जाएगा। सुबह ठंडी गाड़ी पर नापो। कम हवा वाला टायर ज़्यादा मुड़ता है, ज़्यादा घिसता है और माइलेज सीधे गिराता है।",
+    "description": "चली हुई गाड़ी का गेज ज़्यादा दिखाता है — उस पढ़त पर हवा निकालना गलती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11024,11 +11164,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "mileage",
       "bike"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर गाड़ी में, महीने में कम से कम एक बार, और लंबे सफर से पहले।",
+    "saman": [
+      "हवा का गेज या पंप वाले का गेज",
+      "गाड़ी की किताब या दरवाज़े पर लगा स्टिकर"
+    ],
+    "kaise": [
+      "सुबह, गाड़ी चलने से पहले या दो-तीन किलोमीटर से कम चली हो तब नापो।",
+      "दरवाज़े के किनारे या किताब में लिखा सही दबाव देख लो — आगे और पीछे अलग होता है।",
+      "हर टायर नापो, और स्टेपनी भी।",
+      "कम हो तो भरवाओ। ज़्यादा दिखे तो ठंडी हालत में ही निकालो।",
+      "भरवाते वक्त ढक्कन वापस लगाना मत भूलो।"
+    ],
+    "kyun": "चलने के बाद टायर की हवा घर्षण से गरम होती है, और गरम गैस फैलती है — इसीलिए गेज ज़्यादा दिखाता है, जबकि हवा उतनी ही है। उस पढ़त पर हवा निकाल दोगे तो ठंडा होने पर टायर असल में कम हवा वाला रह जाएगा। कम हवा वाला टायर ज़्यादा मुड़ता है, किनारों से ज़्यादा घिसता है, और माइलेज सीधे गिराता है।",
+    "kab_nahi": "यह सामान्य रिसाव के लिए है। अगर किसी एक टायर की हवा बार-बार कम हो रही है तो वो नापने का नहीं, पंक्चर या वॉल्व का मामला है। और नाइट्रोजन भरवाने से यह नियम नहीं बदलता — वो भी गरम होकर फैलती है, बस थोड़ा कम।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11040,7 +11189,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "9541fdcc-655c-bc6f-d495-38441e5c022a",
     "title": "Chain ko dhone ke baad hamesha lube",
-    "description": "Paani chain ke jodon ke beech ka tel dho deta hai aur khud wahin baith jaata hai — nangi dhaatu monsoon mein dinon mein zang pakad leti hai. Lube lagao aur bahar ka bacha hua pochh do: bachi parat dhool aur reth kheenchti hai, aur woh mishran ragad ke chain ko ghisata hai. Sookhi chain gear bhi khaati hai.",
+    "description": "Paani chain ka tel dho deta hai aur khud wahin baith jaata hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11052,11 +11201,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "jang",
       "maintenance"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Har bike aur cycle mein — gaadi dhone ke turant baad, aur barish mein chalne ke baad.",
+    "saman": [
+      "Chain lube ya engine oil",
+      "Sookha kapda",
+      "Purana brush"
+    ],
+    "kaise": [
+      "Dhone ke baad chain ko sookhe kapde se poora pochh lo.",
+      "Bike ko stand par khada karke pichhla pahiya haath se ghumao.",
+      "Ghumate hue chain ke andar wale hisse par lube ki patli dhaar daalo — poori chain par.",
+      "Das minute ruko taaki woh jodon ke andar baith jaye.",
+      "Bahar ka bacha hua lube sookhe kapde se poora pochh do."
+    ],
+    "kyun": "Chain ke chhote jodon ke beech ka tel hi use chalata hai, aur paani us tel ko dhoke nikaal deta hai aur khud wahin baith jaata hai — nangi dhaatu monsoon mein dinon mein zang pakad leti hai. Bahar ka bacha lube pochhna isliye zaroori hai ki woh dhool aur reth kheenchta hai, aur wahi mishran ragad ke chain aur gear dono ko ghisata hai.",
+    "kab_nahi": "Sookhi chain par seedha lube daalna kaafi nahi agar usme pehle se dhool aur purana jama tel hai — us haalat mein use pehle saaf karna padta hai. Aur lube brake ki disc ya rim par bilkul nahi jaana chahiye: wahan tel ka matlab hai brake ka kaam karna band kar dena.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11068,7 +11227,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "44d850c1-52bb-ea8a-3b56-5085eb07bff9",
     "title": "पेट्रोल पंप पर मीटर ज़ीरो देखो",
-    "description": "भरने से पहले मीटर ज़ीरो होते देखो, और गोल आंकड़े की जगह अजीब रकम बोलो — 300 नहीं, 287। दोनों तरीके इसलिए काम करते हैं क्योंकि दोनों आम चालों पर टिके हैं: पिछली रकम का बचा रह जाना, और आम रकमों के लिए पहले से सेट किए बटन। तीन सेकंड लगते हैं।",
+    "description": "तीन सेकंड का काम — मीटर ज़ीरो देखो और गोल आंकड़े की जगह अजीब रकम बोलो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11080,11 +11239,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "meter",
       "dhokha"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर पेट्रोल पंप पर, खास कर अनजान शहर और हाईवे पर।",
+    "saman": [
+      "बस ध्यान"
+    ],
+    "kaise": [
+      "भरना शुरू होने से पहले मीटर को ज़ीरो होते हुए खुद देखो।",
+      "300 या 500 की जगह अजीब रकम बोलो — 287, 465।",
+      "भरते वक्त फोन मत देखो, मीटर देखो।",
+      "भरने के बाद अंतिम आंकड़ा भी देख लो।",
+      "शक हो तो नापने के लिए पाँच लीटर का जार माँगने का हक आपका है।"
+    ],
+    "kyun": "दोनों बातें आम चालों पर टिकी हैं। मीटर ज़ीरो न होना यानी पिछली बारी का आंकड़ा बचा रह जाना, जिसमें आप पहले से भरे हुए का दाम चुका देते हो; और गोल रकम के लिए मशीन पर पहले से सेट बटन होते हैं, जिन पर कम मात्रा डालना आसान होता है। अजीब रकम उन बटनों को बेकार कर देती है, क्योंकि उसे हाथ से डालना पड़ता है।",
+    "kab_nahi": "यह आम चौकसी है, हर पंप पर बेईमानी का आरोप नहीं — ज़्यादातर पंप ठीक होते हैं। और यह मिलावट नहीं पकड़ता: पतला किया पेट्रोल मीटर में ठीक ही दिखता है, उसका शक हो तो फिल्टर पेपर का टेस्ट माँगो या पंप बदल लो।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11096,7 +11263,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "8d16930f-c7e5-d148-40a7-2b9f1c097885",
     "title": "Scooter tedha karke reserve nikalo",
-    "description": "Petrol khatam lagne par scooter ko ek taraf jhuka ke thoda ruko. Tanki ke pendhe mein hamesha thoda petrol bachta hai jo pipe ke mooh tak nahi pahunchta; jhukane se woh ek kone mein jama hoke pipe tak aa jaata hai. Ek-do kilometre nikal jaate hain — pump tak pahunchne ke liye, aage chalte rehne ke liye nahi.",
+    "description": "Tanki ke pendhe mein bacha petrol ek kone mein jama hoke pipe tak aa jaata hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11108,11 +11275,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "reserve",
       "bike"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Jab scooter ya bike raste mein band ho jaye aur pump abhi door ho.",
+    "saman": [
+      "Kuch nahi",
+      "Ho sake to ek madadgaar"
+    ],
+    "kaise": [
+      "Gaadi ko kinare, surakshit jagah par le jao.",
+      "Reserve ka switch pehle hi laga lo, agar gaadi mein hai.",
+      "Scooter ko ek taraf halka jhuka ke tees second ruko, phir seedha karo.",
+      "Start karke dheere chalao — zor se accelerate mat karo.",
+      "Sabse paas wale pump par hi ruk jao, aage nahi badho."
+    ],
+    "kyun": "Tanki ke pendhe mein hamesha thoda petrol bacha reh jaata hai jo pipe ke mooh tak nahi pahunch pata, kyunki pipe pendhe se thoda upar khulta hai. Gaadi jhukane se woh bacha petrol ek kone mein jama ho jaata hai aur uska star pipe ke mooh se upar aa jaata hai — isliye woh khinchne lagta hai.",
+    "kab_nahi": "Yeh ek-do kilometre deta hai, pump tak pahunchne ke liye — aage chalte rehne ke liye nahi. Aur bilkul khali tanki par baar-baar chalana petrol pump ko nuksan pahunchata hai, kyunki usey thanda rakhne ka kaam wahi petrol karta hai. Car mein yeh karne ki koshish mat karo.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11124,7 +11300,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "e382dffb-bbee-83f6-e0f2-81eaf0e974e1",
     "title": "शीशे मोड़ कर मत चलाओ",
-    "description": "शीशे ऐसे सेट करो कि कंधे के पीछे की लेन दिखे, अपनी बाँह नहीं। मुड़े शीशे वाली बाइक हर लेन बदलाव को अंदाज़े पर कर रही होती है, और सबसे आम दुर्घटना यही है — मुड़ने वाले ने देखा नहीं। यह पहले से लगी हुई सबसे सस्ती सुरक्षा है और इसे ठीक करने में दस सेकंड लगते हैं।",
+    "description": "मुड़े शीशे वाली बाइक हर लेन बदलाव को अंदाज़े पर कर रही होती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11136,11 +11312,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bike",
       "riding"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर बाइक और स्कूटर पर, शहर और हाईवे दोनों में।",
+    "saman": [
+      "गाड़ी पर पहले से लगे शीशे"
+    ],
+    "kaise": [
+      "गाड़ी पर सीधे बैठो, जैसे चलाते वक्त बैठते हो।",
+      "शीशे ऐसे घुमाओ कि उनमें कंधे के पीछे की लेन दिखे, अपनी बाँह नहीं।",
+      "दोनों शीशे अलग-अलग सेट करो।",
+      "लेन बदलने से पहले शीशा देखो, और फिर कंधे के ऊपर से एक बार सीधे भी देखो।"
+    ],
+    "kyun": "शीशे का पूरा काम वो हिस्सा दिखाना है जो सिर घुमाए बिना नहीं दिखता, और वो हिस्सा कंधे के पीछे की लेन है — अपनी बाँह दिखाने वाला शीशा उस काम का कुछ नहीं करता। सड़क पर सबसे आम दुर्घटना यही है: मुड़ने वाले ने देखा नहीं। यह पहले से लगी हुई सबसे सस्ती सुरक्षा है और इसे ठीक करने में दस सेकंड लगते हैं।",
+    "kab_nahi": "शीशा भी सब कुछ नहीं दिखाता — हर शीशे के पास एक ऐसा हिस्सा रहता है जो उसमें आता ही नहीं, इसीलिए कंधे के ऊपर से एक नज़र शीशे की जगह नहीं, उसके साथ है। और भीड़ में शीशे मोड़ने की आदत अक्सर इसलिए पड़ती है कि वो गलियों में टकराते हैं; वहाँ छोटे शीशे लगवाओ, मोड़ो मत।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11152,7 +11335,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "462ef0cb-b606-3c94-055a-32a8dc488116",
     "title": "Helmet ki padding nikaal ke dho lo",
-    "description": "Andar ki padding nikal ke dho lo aur helmet ulta karke dhoop mein rakho. Boo pasine se nahi, pasine mein panapte bacteria se aati hai — woh nam, andhere foam mein sabse tez badhte hain. Dhoop unhe maarti hai aur foam sukhati hai. Bahar ka shell kabhi dhoop mein lamba mat chhodna, plastic kamzor hota hai.",
+    "description": "Boo pasine se nahi, pasine mein panapte bacteria se aati hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11164,11 +11347,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "bike"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Har us helmet mein jo roz pehna jaata hai — mahine mein ek baar.",
+    "saman": [
+      "Halka shampoo ya saabun",
+      "Paani",
+      "Dhoop ya pankha"
+    ],
+    "kaise": [
+      "Andar ki padding nikalo — zyadatar helmet mein woh button ya velcro se nikal aati hai.",
+      "Use halke shampoo wale paani mein dho ke achhi tarah khangal lo.",
+      "Nichod ke chhaanv ya halki dhoop mein poora sukhao.",
+      "Helmet ka khol andar se geele kapde se pochh lo.",
+      "Padding poori sookhne par hi wapas lagao."
+    ],
+    "kyun": "Boo pasine ki nahi hoti — pasina khud lagbhag bina gandh ka hai; boo un bacteria se aati hai jo us pasine par panapte hain, aur woh nam, andhere, hawa-band foam mein sabse tezi se badhte hain, jo theek helmet ke andar ki haalat hai. Dhona unhe hata deta hai aur sukhana unhe wapas aane se rokta hai.",
+    "kab_nahi": "Bahar ka khol kabhi lambi tez dhoop mein mat chhodo — uska plastic dheere-dheere kamzor hota hai, aur kamzor khol ka matlab hai ki jis ek din woh kaam aana tha us din woh nahi aayega. Petrol ya thinner se helmet kabhi mat saaf karo, wahi nuksan karta hai. Aur jo helmet ek baar gir ke takra chuka hai use dhona nahi, badalna hota hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11180,7 +11373,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "ef4c4ce6-0377-03c0-e438-2673d7773412",
     "title": "बाइक पर पुरानी चादर",
-    "description": "धूप सीट को बारिश से ज़्यादा जल्दी बर्बाद करती है: पराबैंगनी किरणें रेक्सीन के अणुओं को तोड़ती हैं, वो भुरभुरा होकर फटता है। कोई भी पुरानी चादर उन किरणों को रोक देती है। दूसरा फायदा तुरंत है — 4 बजे लौट कर बैठने लायक सीट मिलती है, क्योंकि गहरा रंग धूप में सबसे ज़्यादा गरम होता है।",
+    "description": "धूप सीट को बारिश से ज़्यादा जल्दी बर्बाद करती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11192,11 +11385,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "seat",
       "parking"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "जहाँ बाइक या स्कूटर दिन भर खुली धूप में खड़ा रहता है — दफ्तर, स्टेशन, बाज़ार।",
+    "saman": [
+      "कोई पुरानी चादर या कपड़ा",
+      "या सीट का कवर"
+    ],
+    "kaise": [
+      "कोई भी हल्के रंग की पुरानी चादर गाड़ी में रखो।",
+      "खड़ी करते वक्त उसे सीट पर डाल दो।",
+      "हवा में उड़ने से बचाने के लिए किनारे सीट के नीचे दबा दो।",
+      "छाँव मिल जाए तो वहाँ खड़ी करो — यह उससे बेहतर कुछ नहीं।"
+    ],
+    "kyun": "धूप की पराबैंगनी किरणें रेक्सीन के अणुओं को तोड़ती हैं, इसलिए वो भुरभुरा होकर पहले फीका पड़ता है और फिर फटता है — यह बारिश से होने वाले नुकसान से कहीं तेज़ है। कोई भी चादर उन किरणों को रोक देती है। दूसरा फायदा तुरंत का है: चार बजे लौट कर बैठने लायक सीट मिलती है, क्योंकि काली सीट धूप में सबसे ज़्यादा गरम होती है।",
+    "kab_nahi": "गीली चादर उल्टा काम करती है — वो सीट पर नमी रोक कर सिलाई के पास से रेक्सीन खराब करती है, इसलिए बारिश के बाद उसे हटा दो। और फटी सीट को चादर नहीं बचाती: एक बार अंदर पानी चला गया तो फोम सड़ने लगता है और उसे सिलवाना ही पड़ता है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11208,7 +11409,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "f2f12339-f639-ff0d-cc22-c3acf6181f94",
     "title": "Gaadi ke neeche raat bhar cardboard",
-    "description": "Flattened carton engine ke neeche raat bhar rakho. Rang se hi pata chal jaata hai: bhoora ya kaala engine oil, laal transmission, hara ya neela coolant, aur saaf paani sirf AC ka hai aur chinta ki baat nahi. Jagah bhi batati hai ki ris kahan se hai. Dheemi leak ko mahino pehle pakadna hi use sasta rakhta hai.",
+    "description": "Rang se hi pata chal jaata hai ki kya ris raha hai, aur jagah batati hai kahan se.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11220,11 +11421,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tel",
       "diagnosis"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Jab gaadi ke neeche kuch tapakta dikhe, ya garage le jaane se pehle.",
+    "saman": [
+      "Ek bada chapta carton",
+      "Torch"
+    ],
+    "kaise": [
+      "Raat ko gaadi khadi karke uske neeche poora carton bichha do.",
+      "Subah use nikaal ke dekho — nishan ka rang aur jagah dono dhyan se dekho.",
+      "Carton par pen se nishan laga do ki gaadi ka agla hissa kaunsi taraf tha.",
+      "Usi carton ko garage le jao. Mistri ko dikhana bolne se behtar hai."
+    ],
+    "kyun": "Rang se hi pata chal jaata hai: bhoora ya kaala engine oil, laal transmission, hara ya neela coolant, aur poora saaf paani sirf AC ka hai aur chinta ki baat nahi. Jagah batati hai ki ris kahan se hai. Yeh isliye kaam ka hai ki dheemi leak gaadi chalte waqt garam engine par gir ke ud jaati hai aur dikhti hi nahi — woh sirf raat bhar khadi gaadi ke neeche jama hoti hai.",
+    "kab_nahi": "Yeh bataata hai ki kuch ris raha hai, theek nahi karta. Brake ka tel — jo halka peela aur chipchipa hota hai — dikhe to gaadi chalao hi mat, use uthwa ke le jao: brake ki leak mein brake raste mein kaam karna band karta hai. Aur ek-do boond paani garmi mein AC se girna bilkul aam hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11236,7 +11445,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "c211884d-4f11-cedf-e2fd-b8a773cd84a3",
     "title": "कार का एसी चलाने से पहले खिड़कियाँ",
-    "description": "एसी चालू करने से पहले तीस सेकंड सारी खिड़कियाँ खोल कर चलो। धूप में खड़ी कार के अंदर की हवा बाहर से कहीं ज़्यादा गरम हो जाती है — एसी को पहले उसी हवा को ठंडा करना पड़ता है। उसे बाहर निकाल दो तो वो बहुत छोटी समस्या पर काम करता है और ठंडक जल्दी मिलती है।",
+    "description": "तीस सेकंड खिड़कियाँ खोल कर चलो — एसी को फिर बहुत छोटा काम बचता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11248,11 +11457,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "garmi",
       "cooling"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "धूप में खड़ी कार में बैठते ही, गर्मी के महीनों में।",
+    "saman": [
+      "कुछ नहीं"
+    ],
+    "kaise": [
+      "बैठते ही सारी खिड़कियाँ खोल दो।",
+      "पंखा तेज़ कर दो पर एसी अभी बंद रखो।",
+      "तीस सेकंड से एक मिनट तक ऐसे ही चलो।",
+      "फिर खिड़कियाँ बंद करो और एसी चालू करो।",
+      "शुरू में हवा को बाहर से लेने वाली सेटिंग रखो, फिर अंदर घुमाने वाली पर कर दो।"
+    ],
+    "kyun": "धूप में खड़ी कार के अंदर की हवा बाहर की हवा से कहीं ज़्यादा गरम हो जाती है, क्योंकि शीशे धूप अंदर आने देते हैं पर गर्मी बाहर नहीं जाने देते। एसी को पहले उसी बहुत गरम हवा को ठंडा करना पड़ता है — उसे पहले बाहर निकाल देने से एसी बाहर की हवा से शुरू करता है, जो बहुत छोटा काम है, और ठंडक जल्दी मिलती है।",
+    "kab_nahi": "यह अंदर की गरम हवा निकालता है — सीट, स्टीयरिंग और डैशबोर्ड तब भी तपे रहते हैं और वो देर से ठंडे होते हैं। और बंद कार में बच्चे या पालतू को एक मिनट के लिए भी मत छोड़ो, चाहे खिड़की थोड़ी खुली हो: अंदर का तापमान मिनटों में जानलेवा हो जाता है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11264,7 +11481,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "d8b07598-c661-7c52-ac9d-2dd62a11c0fe",
     "title": "नंबर प्लेट साफ रखना कानून है",
-    "description": "धूल से ढकी, टूटी या मनमाने फॉन्ट वाली नंबर प्लेट पर चालान कटता है, और कैमरे वाले चालान में बहस की गुंजाइश भी नहीं होती। हफ्ते में एक बार गीला कपड़ा — यह सबसे आसान बचा हुआ पैसा है। टोल और पार्किंग के कैमरे भी उसी प्लेट से आपको पहचानते हैं।",
+    "description": "कैमरे वाले चालान में बहस की कोई गुंजाइश नहीं होती।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11276,11 +11493,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kanoon",
       "gaadi"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर गाड़ी पर — खास कर बारिश और धूल वाले महीनों में।",
+    "saman": [
+      "गीला कपड़ा"
+    ],
+    "kaise": [
+      "हफ्ते में एक बार आगे और पीछे दोनों प्लेट गीले कपड़े से पोंछो।",
+      "देख लो कि कोई अंक धुँधला या छिपा तो नहीं है।",
+      "टूटी या मुड़ी प्लेट बदलवाओ।",
+      "मनमाने फॉन्ट, स्टिकर या किसी नाम वाली प्लेट मत लगवाओ।"
+    ],
+    "kyun": "धूल से ढकी, टूटी या मनमाने फॉन्ट वाली नंबर प्लेट पर सीधा चालान कटता है, और यह बचत का सबसे आसान हिस्सा इसलिए है कि इसमें कोई मेहनत ही नहीं है। कैमरे वाले चालान में बहस की गुंजाइश भी नहीं होती। इसके अलावा टोल और पार्किंग के कैमरे भी उसी प्लेट से आपको पहचानते हैं — पढ़ी न जाने वाली प्लेट वहाँ भी दिक्कत देती है।",
+    "kab_nahi": "यह सफाई का मामला है, छिपाने का नहीं — प्लेट को जान कर धुँधला करना, मोड़ना या ढकना अलग और भारी जुर्म है। और अगर प्लेट HSRP नहीं है तो पोंछने से काम नहीं चलेगा, वो अब कानूनन ज़रूरी है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11292,7 +11516,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "bffac5bb-65a1-8d9d-6dc9-7befc33e66db",
     "title": "डिक्की में एक पुराना तौलिया",
-    "description": "एक तौलिया चार काम करता है: भीतर से धुँधलाया शीशा पोंछना, भीगी सीट सुखाना, गिरा पानी साफ करना और धूप में तपे स्टीयरिंग को ढकना। शीशा पोंछना सबसे ज़रूरी है — बारिश में अंदर की नमी शीशे पर जमती है और वाइपर उसका कुछ नहीं कर सकते, क्योंकि वो बाहर हैं।",
+    "description": "भीतर से धुँधलाया शीशा वाइपर से नहीं जाता — वो बाहर हैं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11304,11 +11528,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "emergency",
       "car"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर गाड़ी में, और खास कर बारिश और सर्दी के महीनों में।",
+    "saman": [
+      "एक पुराना सूती तौलिया"
+    ],
+    "kaise": [
+      "एक पुराना सूती तौलिया डिक्की या दरवाज़े की जेब में रख दो।",
+      "शीशा अंदर से धुँधलाए तो उसी से पोंछो, और साथ में एसी या डिफॉगर चालू करो।",
+      "धूप में तपे स्टीयरिंग को ढकने के लिए भी वही काम आता है।",
+      "भीगने पर उसे सुखाओ, वरना गाड़ी में बास बैठती है।"
+    ],
+    "kyun": "बारिश और सर्दी में गाड़ी के अंदर की नम हवा ठंडे शीशे पर पहुँच कर पानी की बारीक बूँदों में बदल जाती है — वही धुँधलापन है, और वो अंदर की तरफ होता है, इसलिए वाइपर उसका कुछ नहीं कर सकते क्योंकि वो बाहर चलते हैं। यही वो एक काम है जो सबसे ज़रूरी वक्त पर चाहिए होता है, और वही अक्सर पास नहीं होता।",
+    "kab_nahi": "पोंछना तुरंत का हल है, स्थायी नहीं — कुछ मिनट में वो फिर जम जाता है। असली हल एसी या डिफॉगर चलाना है, जो हवा से नमी निकाल देता है। और चलती गाड़ी में पोंछने की कोशिश मत करो: उसके लिए किनारे रुको।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11320,7 +11551,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "c8c696fc-775b-8fac-1c4c-c871a039e9d1",
     "title": "टायर का घिसाव सिक्के से नापो",
-    "description": "टायर की खाँचे में सिक्का डालो; बहुत कम दिखे तो बदलने का वक्त है। वो खाँचे सजावट नहीं हैं — गीली सड़क पर उनका एक ही काम है, टायर और सड़क के बीच से पानी बाहर निकालना। घिस जाने पर टायर पानी की परत पर तैरने लगता है और ब्रेक का कोई मतलब नहीं रहता। सूखी सड़क पर गंजा टायर ठीक पकड़ता है, और यही भ्रम बनाता है।",
+    "description": "गंजा टायर सूखी सड़क पर ठीक पकड़ता है — और यही भ्रम बनाता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11332,11 +11563,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "gaadi"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर गाड़ी में, महीने में एक बार और बारिश शुरू होने से पहले ज़रूर।",
+    "saman": [
+      "एक सिक्का",
+      "टॉर्च"
+    ],
+    "kaise": [
+      "सिक्के को टायर की खाँचे में सीधा डालो।",
+      "सिक्के का बहुत कम हिस्सा अंदर जाए तो खाँचा घिस चुका है।",
+      "यह तीन जगह करो — बीच में और दोनों किनारों पर।",
+      "टायर पर बने घिसाव के निशान (TWI) भी देखो; खाँचा उनके बराबर आ जाए तो टायर खत्म।",
+      "एक किनारा दूसरे से ज़्यादा घिसा हो तो वो अलाइनमेंट का इशारा है।"
+    ],
+    "kyun": "वो खाँचे सजावट नहीं हैं — गीली सड़क पर उनका एक ही काम है, टायर और सड़क के बीच से पानी बाहर निकालना, ताकि रबर सड़क को छू सके। घिस जाने पर वो पानी निकल नहीं पाता और टायर पानी की पतली परत पर तैरने लगता है; उस हालत में ब्रेक और स्टीयरिंग दोनों का कोई मतलब नहीं रहता।",
+    "kab_nahi": "सूखी सड़क पर गंजा टायर ठीक पकड़ता है, और यही सबसे खतरनाक भ्रम है: लोग इसी भरोसे उसे बारिश तक खींच लेते हैं। और घिसाव अकेला पैमाना नहीं — किनारों पर दरारें, उभार या छह-सात साल पुराना टायर भी बदलने लायक है, चाहे खाँचे बचे हों।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11796,7 +12036,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "e692d78f-6b51-8924-228b-13384064c10c",
     "title": "तीन दिन का नियम",
-    "description": "अचानक खरीदने का मन करे तो कार्ट में डाल कर तीन दिन छोड़ दो। खरीदने की इच्छा एक लहर है जो उठती और गिरती है, और दुकानें तथा ऐप उसी उठान पर पकड़ने के लिए बने हैं — टाइमर, 'सिर्फ दो बचे', एक-क्लिक। देरी उस लहर को गिरने देती है। जो चीज़ तीन दिन बाद भी चाहिए वो सचमुच चाहिए, और वो तब भी मिल जाएगी।",
+    "description": "अचानक खरीदने का मन करे तो कार्ट में डाल कर तीन दिन छोड़ दो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11808,11 +12048,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "shopping",
       "aadat"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर उस खरीद पर जो योजना में नहीं थी — ऐप पर, दुकान में, या सेल देख कर।",
+    "saman": [
+      "कुछ नहीं — बस तीन दिन"
+    ],
+    "kaise": [
+      "चीज़ को कार्ट या विशलिस्ट में डाल दो, खरीदो मत।",
+      "फोन में तीन दिन बाद का एक रिमाइंडर लगा दो।",
+      "ऐप की नोटिफिकेशन बंद कर दो, वरना वो आपको वापस खींचती रहेगी।",
+      "तीन दिन बाद देखो। तब भी चाहिए तो खरीद लो।"
+    ],
+    "kyun": "खरीदने की इच्छा एक लहर है जो उठती है और अपने आप गिरती है, और दुकानें तथा ऐप ठीक उसी उठान पर पकड़ने के लिए बने हैं — टाइमर, 'सिर्फ दो बचे', एक-क्लिक, सब उस पल को लंबा नहीं होने देने के लिए हैं। देरी उस लहर को गिरने का मौका देती है। जो चीज़ तीन दिन बाद भी चाहिए वो सचमुच चाहिए, और वो तब भी मिल जाएगी।",
+    "kab_nahi": "ज़रूरत की चीज़ पर यह मत लगाओ — दवा, बच्चे की किताब, टूटा चश्मा। और सचमुच सीमित चीज़ों पर, जैसे त्योहार की टिकट, यह नियम नुकसान कर सकता है; वहाँ फैसला पहले से तय करके रखो, टालो मत।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11824,7 +12071,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "e4425e65-0dd1-5339-6bfa-e42b896d9596",
     "title": "Prati kilo ka daam dekho, kul daam nahi",
-    "description": "Packet par per kg ya per litre ka daam dekho. Bade pack hamesha saste nahi hote — kai baar chhota pack offer mein kam padta hai, aur 'family pack' ka bharosa hi woh cheez hai jiska daam liya jaata hai. Kanoon se yeh daam likha hona zaroori hai, aksar sabse chhote akshar mein. Dus second ka kaam hai.",
+    "description": "Bade pack hamesha saste nahi hote — woh bharosa hi daam leta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11836,11 +12083,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kharidari",
       "packet"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Har packet band saman par — atta, tel, detergent, biscuit, shampoo.",
+    "saman": [
+      "Aankhein, aur das second"
+    ],
+    "kaise": [
+      "Packet par chhote akshar mein likha per kg ya per litre ka daam dhoondho.",
+      "Do naap ke packet ka wahi number aapas mein milao, kul daam nahi.",
+      "Offer wale chhote pack ko bhi isi tarah jaancho.",
+      "Jo sasta pade woh lo — bashart ki woh poora istemal ho jaye."
+    ],
+    "kyun": "Bada pack sasta hoga, yeh ek aam bharosa hai, aur dukaanein usi bharose ka daam leti hain — kai baar chhota pack offer mein per kg saste padta hai, aur gaahak use dekhta hi nahi kyunki woh kul daam par faisla kar leta hai. Kanoon se per kg ka daam likha hona zaroori hai, aksar sabse chhote akshar mein.",
+    "kab_nahi": "Sasta tabhi sasta hai jab woh khatm ho jaye: bada pack masala, tel ya atta kharab hoke aadha phenkna poore hisaab ko ulta kar deta hai. Chhote parivaar aur kam istemal wali cheez mein chhota pack hi theek hai, chahe per kg mehnga ho.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11852,7 +12106,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "8c03d86e-b0d1-1f61-c6f9-a819353261ad",
     "title": "रिफिल लो, नई बोतल नहीं",
-    "description": "हैंडवॉश, फिनाइल, तेल और डिटर्जेंट सब रिफिल पाउच में काफी सस्ते मिलते हैं। आप असल में साबुन का दाम नहीं चुका रहे होते — पंप, मोटी बोतल और उसकी ढुलाई उसमें बड़ा हिस्सा है, और वो हर बार दोबारा चुकाना बेवकूफी है। एक बोतल सालों चलती है। पाउच काटते वक्त ऊपर से, वरना आधा बाहर जाता है।",
+    "description": "आप साबुन का दाम नहीं चुका रहे — पंप और मोटी बोतल का चुका रहे हो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11864,11 +12118,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "plastic",
       "grocery"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हैंडवॉश, फिनाइल, डिटर्जेंट, शैंपू और तेल — हर उस चीज़ में जिसका पाउच मिलता है।",
+    "saman": [
+      "पुरानी बोतल",
+      "रिफिल पाउच",
+      "कैंची"
+    ],
+    "kaise": [
+      "पुरानी बोतल खाली होने पर उसे धो कर सुखा लो।",
+      "पाउच को ऊपर के कोने से काटो, बीच से नहीं — वरना आधा बाहर जाता है।",
+      "धीरे-धीरे बोतल में डालो, एक बार में पूरा मत पलटो।",
+      "पाउच में बचा हुआ निकालने के लिए उसमें थोड़ा पानी डाल कर हिलाओ।"
+    ],
+    "kyun": "बोतल का दाम सिर्फ उसके अंदर की चीज़ का नहीं होता — पंप, मोटा प्लास्टिक, छपाई और उस भारी बोतल की ढुलाई सब उसमें जुड़े हैं, और हर बार नई बोतल खरीदने का मतलब है वो सब दोबारा चुकाना, जबकि वो आपके पास पहले से है। पाउच में वही चीज़ है, बिना उस खर्च के।",
+    "kab_nahi": "बोतल को बीच-बीच में धोना ज़रूरी है: पानी वाली चीज़ों में पुरानी तली पर बचा हिस्सा नई भरत को जल्दी खराब कर देता है। और जो पंप खुद खराब हो चुका है उसे रिफिल करने का कोई मतलब नहीं। खाने के तेल के पाउच को खुला रखने पर वो हवा से जल्दी बिगड़ता है — उसे बोतल में ही डालो।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11880,7 +12143,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "3d6a5026-f577-6f3e-e275-828a8d8ab8df",
     "title": "Autopay ki list saal mein ek baar",
-    "description": "Bank SMS mein 'autopay' aur 'recurring' search karo. Subscription isliye chalti rehti hai kyunki use rokne ke liye kuch karna padta hai aur chalne ke liye kuch nahi — har ghar mein kam se kam ek aisi cheez hai jo koi khol ke nahi dekhta. Saal mein ek baar bees minute, aur woh har mahine wapas deta hai.",
+    "description": "Har ghar mein kam se kam ek aisi subscription hai jise koi khol ke nahi dekhta.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11892,11 +12155,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "paisa"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Un sab par jo apne aap kat te hain — app, OTT, cloud storage, gym, magazine.",
+    "saman": [
+      "Bank ka SMS ya statement",
+      "Bees minute, saal mein ek baar"
+    ],
+    "kaise": [
+      "Bank ke message mein 'autopay', 'mandate' ya 'recurring' search karo.",
+      "Card ka statement bhi dekho — kai subscription wahan se kat te hain, UPI se nahi.",
+      "Har ek ke saamne likho: pichhle teen mahine mein kitni baar istemal kiya.",
+      "Jo istemal nahi hui use usi app ya bank se band karo, dhyan se, poora.",
+      "Saal ka ek din tay kar lo — jaise apna janamdin."
+    ],
+    "kyun": "Subscription isliye chalti rehti hai ki use rokne ke liye kuch karna padta hai aur chalne ke liye kuch nahi — yaani default hamesha paise kat te rehne ka hai, aur bhoolna uske haq mein kaam karta hai. Chhoti raqam dhyan bhi nahi kheenchti; saal bhar mein wahi badi ban jaati hai.",
+    "kab_nahi": "App se 'cancel' karne ke baad bank mein mandate alag se chalta reh sakta hai — band karne ke baad agle mahine ka statement dekh ke tasdeek karo. Aur insurance ya loan ki EMI ko is list mein mat milao: woh band karna bachat nahi, nuksan hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11908,7 +12180,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "5887de64-a0ae-c454-8ba2-0a949a74bc35",
     "title": "सब्ज़ी शाम को सस्ती",
-    "description": "बंद होने से पहले दाम गिरते हैं क्योंकि बचा माल वापस ले जाना ढुलाई का खर्च है और कल तक वो और खराब होगा — विक्रेता के लिए आधा दाम शून्य से बेहतर है। उसी रात पकाने के लिए यह बढ़िया है। हफ्ते भर रखने के लिए नहीं, और यही वजह है कि वो सस्ता था।",
+    "description": "बंद होने से पहले दाम गिरते हैं — पर वो उसी रात पकाने के लिए है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11920,11 +12192,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sasta",
       "bachat"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "मंडी या सब्ज़ी बाज़ार में, बंद होने से एक घंटे पहले।",
+    "saman": [
+      "थैला",
+      "थोड़ा लचीलापन — जो मिले वो बनाना"
+    ],
+    "kaise": [
+      "बंद होने से लगभग एक घंटा पहले जाओ।",
+      "जो बचा है उसी में से चुनो — मेन्यू पहले से तय करके मत जाओ।",
+      "हर चीज़ उठा कर देखो: इस वक्त ढेर में खराब भी मिलते हैं।",
+      "जो लिया है उसे उसी रात या अगली सुबह तक पका लो।"
+    ],
+    "kyun": "शाम को दाम इसलिए गिरते हैं कि बचा माल वापस ले जाना विक्रेता के लिए ढुलाई का खर्च है, और कल तक वो और खराब हो चुका होगा — उसके लिए आधा दाम शून्य से बेहतर है। यह मोलभाव नहीं, उसका अपना हिसाब है, इसीलिए वो सचमुच कम दाम पर देता है।",
+    "kab_nahi": "यह हफ्ते भर का स्टॉक भरने के लिए नहीं है — वो सब्ज़ी सस्ती इसीलिए है कि उसकी उम्र बची नहीं है, और फ्रिज में रख कर उसे बचाने की कोशिश अक्सर फेंकने पर खत्म होती है। धनिया, पालक और कटी हुई चीज़ें इस वक्त सबसे जल्दी बिगड़ती हैं।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11936,7 +12216,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "ebd37002-e5ad-82dc-2b07-cb52009e8794",
     "title": "Mochi ko tala ukhadte hi dikhao",
-    "description": "Tala ukhadna kinare se shuru hota hai aur har kadam us darar ko thoda aur kholta hai — ek hafte ki der poora tala alag kar deti hai. Shuru mein mochi use silke jod deta hai, bahut kam paise mein. Poora khulne ke baad silai ke liye kuch bachta hi nahi aur poori jodi jaati hai.",
+    "description": "Kinare se ukhadta tala ek hafte mein poora alag ho jaata hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11948,11 +12228,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "bachat"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Chappal, joote aur bag ki silai par — jaise hi kinare se khulna shuru ho.",
+    "saman": [
+      "Jo jodi kharab ho rahi hai",
+      "Mochi"
+    ],
+    "kaise": [
+      "Hafte mein ek baar apne roz pehne jaane wale joote ka tala dekho.",
+      "Kinare se zara sa bhi khulta dikhe to usi hafte mochi ko dikhao.",
+      "Use silwane ko kaho, sirf chipkane ko nahi.",
+      "Andar se ghise joote mein alag se sole bhi lagwaya ja sakta hai."
+    ],
+    "kyun": "Tala kinare se khulna shuru karta hai, aur phir har kadam us darar ko thoda aur kholta hai — chalna khud use badhata rehta hai, isliye yeh apne aap kabhi ruk nahi sakta. Shuru mein mochi use silke jod deta hai aur kharcha bahut kam hota hai; poora khul jaane ke baad silai ke liye kinara bachta hi nahi aur poori jodi jaati hai.",
+    "kab_nahi": "Jahan sole beech se phat chuka ho ya andar ka gadda baith chuka ho, wahan silai se kuch nahi hota — woh jodi apna kaam kar chuki hai. Aur bahut saste joote mein silai ka kharcha nayi jodi ke paas pahunch jaata hai; yeh hisaab har baar lagana padta hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11964,7 +12252,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "7a3cbeec-0318-dc94-f8fb-2a0478f41357",
     "title": "काम शुरू होने से पहले दाम पूछो",
-    "description": "बिजली वाले, प्लंबर और मैकेनिक से काम से पहले रेट पूछ लो। काम हो जाने के बाद आपकी मोलभाव की ताकत शून्य होती है — गाड़ी खुली पड़ी है, नल निकल चुका है, और दोनों पक्ष यह जानते हैं। पहले पूछना बदतमीज़ी नहीं, आम बात है और सब इसकी उम्मीद करते हैं। पुर्जे का दाम अलग से पूछो, वो अक्सर अलग होता है।",
+    "description": "काम हो जाने के बाद आपकी मोलभाव की ताकत शून्य होती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11976,11 +12264,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "bachat"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "बिजली वाले, प्लंबर, मैकेनिक, कारपेंटर और पेंटर — हर मरम्मत के काम में।",
+    "saman": [
+      "एक सवाल, काम शुरू होने से पहले"
+    ],
+    "kaise": [
+      "आने पर पहले उसे पूरी खराबी दिखाओ, फिर पूछो कि कितना लगेगा।",
+      "मज़दूरी और पुर्जे का दाम अलग-अलग पूछो — वो अक्सर अलग होते हैं।",
+      "पूछो कि अंदर से कुछ और निकला तो क्या होगा, और तब बताएगा या नहीं।",
+      "बड़े काम में दो जगह से पूछ लो।",
+      "पुराना निकाला हुआ पुर्जा वापस माँग लो।"
+    ],
+    "kyun": "काम हो जाने के बाद मोलभाव की कोई गुंजाइश नहीं बचती — गाड़ी खुली पड़ी है, नल निकल चुका है, और दोनों पक्ष यह जानते हैं। पहले पूछना इसलिए असरदार है कि उस वक्त आप ना कह सकते हो, और यही अकेली चीज़ है जो दाम तय करती है। पुराना पुर्जा माँगना इसलिए कि तब बदला गया पुर्जा सचमुच बदला जाता है।",
+    "kab_nahi": "पहले बताया दाम तभी टिकता है जब खराबी साफ दिख रही हो — इंजन या दीवार के अंदर का काम खोलने के बाद बदल सकता है, और यह बेईमानी नहीं है। इसलिए 'कुछ और निकला तो पहले बताना' वाली शर्त दाम पूछने जितनी ही ज़रूरी है। और आपात में, जैसे रात को पानी भर रहा हो, मोलभाव पहली प्राथमिकता नहीं है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11992,7 +12288,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "c9e6dd71-6ebf-bd6d-dfe8-54681faa4445",
     "title": "AC ka filter garmi se pehle",
-    "description": "Ganda filter hawa ka rasta rok deta hai, isliye machine utni hi der chalti hai par kamre se kam garmi nikaal pati hai — bijli poori lagti hai aur thandak aadhi milti hai. March mein saaf karao, season shuru hone se pehle. Kharcha aksar ek mahine ke bill mein nikal aata hai, aur filter ghar par bhi dhoya ja sakta hai.",
+    "description": "Ganda filter bijli poori leta hai aur thandak aadhi deta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12004,11 +12300,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bijli",
       "bachat"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Har split ya window AC mein, season shuru hone se pehle — March mein.",
+    "saman": [
+      "Paani",
+      "Naram brush",
+      "Thoda detergent"
+    ],
+    "kaise": [
+      "AC band karo aur uska MCB bhi band kar do.",
+      "Saamne ka dhakkan kholo — andar ki jaali wala filter haath se nikal aata hai.",
+      "Use ulta karke behte paani ke neeche dho lo, dhool wali taraf se peeche ki taraf.",
+      "Chhaanv mein poora sukhao. Geela filter wapas mat lagao.",
+      "Har do hafte dohrao jab AC roz chal raha ho."
+    ],
+    "kyun": "Filter par jami dhool hawa ka raasta sankra kar deti hai, isliye machine utni hi der chalti hai par kamre se kam garmi nikaal pati hai — bijli poori lagti hai aur thandak aadhi milti hai, aur AC der tak chalta hai jo bill aur badhata hai. March mein karne ka matlab yeh hai ki season ki pehli garmi par hi woh poori taakat se chale.",
+    "kab_nahi": "Filter dhona ghar ka kaam hai, par andar ki coil aur gas service wale ka — agar filter saaf hone ke baad bhi thandak kam hai to woh gas ya coil ka mamla hai. Geela filter lagane se andar fungus aur boo baithti hai, aur wahi hawa poore kamre mein phailti hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -12020,7 +12326,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "06633332-2d59-76be-5b57-e0e88cf6f1ff",
     "title": "गाड़ी कहाँ खड़ी की — खंभे की फोटो",
-    "description": "निकलते वक्त खंभे के नंबर की एक फोटो। याद रखना इसलिए नाकाम होता है क्योंकि बेसमेंट का हर हिस्सा एक जैसा दिखता है — दिमाग को जगह याद रखने के लिए कोई अलग निशानी नहीं मिलती, और दो घंटे बाद वो निशानी बनाई ही नहीं गई थी। फोटो में तारीख भी होती है, इसलिए पिछली बार वाली तस्वीर से धोखा नहीं होता।",
+    "description": "निकलते वक्त खंभे के नंबर की एक फोटो — दो घंटे बाद ढूँढना खत्म।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12032,11 +12338,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "mall",
       "phone"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "मॉल, अस्पताल, स्टेशन और हवाई अड्डे की बड़ी पार्किंग में।",
+    "saman": [
+      "फोन का कैमरा"
+    ],
+    "kaise": [
+      "गाड़ी खड़ी करके निकलते वक्त पास के खंभे या दीवार पर लिखा नंबर देखो।",
+      "उसकी एक फोटो ले लो।",
+      "कई मंज़िल वाली पार्किंग में मंज़िल का नंबर भी उसी फोटो में आ जाए।",
+      "लौटते वक्त गैलरी में सबसे आखिरी फोटो खोल लो।"
+    ],
+    "kyun": "याद रखना यहाँ इसलिए नाकाम होता है कि बेसमेंट का हर हिस्सा एक जैसा दिखता है — दिमाग को जगह याद रखने के लिए कोई अलग निशानी चाहिए होती है, और यहाँ वो निशानी है ही नहीं। फोटो उस निशानी की जगह ले लेती है, और उसमें तारीख-समय अपने आप दर्ज होते हैं, इसलिए पिछली बार की तस्वीर से धोखा भी नहीं होता।",
+    "kab_nahi": "खुली या बिना निशान वाली पार्किंग में नंबर होता ही नहीं — वहाँ आसपास की किसी पक्की चीज़ की फोटो लो, दूसरी गाड़ियों की नहीं, क्योंकि वो चली जाती हैं। और फोन की बैटरी खत्म होने पर यह पूरा तरीका खत्म है, इसलिए लंबी पार्किंग में नंबर एक बार पढ़ भी लो।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -12048,7 +12361,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "d4c2bea1-9473-43b1-d15e-63cc4ca179d0",
     "title": "एक जेब, एक चीज़",
-    "description": "फोन बाएँ, चाबी दाएँ, पर्स पीछे — हमेशा। रोज़ का ढूँढना इसलिए होता है क्योंकि चीज़ हर बार नई जगह रखी जाती है और याद रखने का बोझ दिमाग पर आता है। एक तय जगह उस बोझ को हटा देती है: हाथ सोचने से पहले वहीं जाता है। मामूली लगता है और यही सबसे ज़्यादा वक्त बचाता है।",
+    "description": "फोन बाएँ, चाबी दाएँ, पर्स पीछे — हमेशा वही जगह।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12060,11 +12373,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kho jana",
       "aadat"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "रोज़ साथ चलने वाली चीज़ों में, और घर में भी — चाबी के लिए एक तय हुक।",
+    "saman": [
+      "कुछ नहीं — सिर्फ एक बार तय करना"
+    ],
+    "kaise": [
+      "हर रोज़ाना चीज़ के लिए एक जेब तय कर लो और लिख लो, ताकि बदले नहीं।",
+      "घर में दरवाज़े के पास चाबी के लिए एक हुक या कटोरी रखो।",
+      "आते ही चाबी वहीं डालो, मेज़ पर नहीं।",
+      "कुछ दिन जान कर करो — उसके बाद हाथ अपने आप जाने लगता है।"
+    ],
+    "kyun": "रोज़ का ढूँढना इसलिए होता है कि चीज़ हर बार एक नई जगह रखी जाती है, और वो जगह याद रखने का बोझ दिमाग पर आता है — जबकि रखते वक्त आपका ध्यान कहीं और होता है, इसलिए वो याद बनती ही नहीं। एक तय जगह उस बोझ को पूरी तरह हटा देती है: हाथ सोचने से पहले वहीं चला जाता है।",
+    "kab_nahi": "यह तभी चलता है जब जगह कभी न बदले — एक बार 'अभी यहाँ रख देता हूँ' पूरी आदत तोड़ देता है। और यह उन चीज़ों के लिए है जो रोज़ चाहिए; छाता, दवा और कागज़ात के लिए यह सूची नहीं, उनकी अपनी तय जगह चाहिए।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -12076,7 +12396,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "0101a4e7-991d-3d77-9090-263446eaaee9",
     "title": "Doosra alarm kamre ke us paar",
-    "description": "Doosra alarm kamre ke doosre sire par. Snooze isliye jeet ta hai kyunki uthne ka faisla aadhi neend mein, bistar ki garmi mein liya jaata hai — us haalat mein dimaag hamesha paanch minute chunega. Band karne ke liye khada hona padna us faisle ko hata deta hai, aur khade hone ke baad wapas letna mushkil hai.",
+    "description": "Uthne ka faisla aadhi neend mein, bistar ki garmi mein nahi lena chahiye.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12088,11 +12408,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "neend",
       "aadat"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Un logon ke liye jo roz snooze dabate hain aur phir der se uthte hain.",
+    "saman": [
+      "Doosra alarm — purana phone, ghadi ya koi sasta alarm"
+    ],
+    "kaise": [
+      "Pehla alarm hamesha ki tarah paas rakho.",
+      "Doosra alarm kamre ke doosre sire par rakho, paanch minute baad ka.",
+      "Use itna door rakho ki band karne ke liye khada hona hi pade.",
+      "Khade hone ke baad seedha paani piyo aur parda kholo — wapas letne ka mauka mat do."
+    ],
+    "kyun": "Snooze isliye jeet ta hai ki uthne ka faisla aadhi neend mein, bistar ki garmi mein liya jaata hai — us haalat mein dimaag hamesha paanch minute hi chunega, kyunki wahi us pal mein sabse achha lagta hai. Band karne ke liye khada hona us faisle ko us haalat se bahar le aata hai, aur khade hone ke baad wapas sona bahut mushkil ho jaata hai.",
+    "kab_nahi": "Roz bhari neend ke saath uthna sirf alarm ka mamla nahi — agar aapko saat-aath ghante sone ke baad bhi utha nahi jaata to woh neend ki kami nahi, uski kism ka sawal hai, aur woh jaanch ka mamla hai. Aur saath sone wale ke liye doosra alarm saza ban jaata hai; us haalat mein vibrating alarm behtar hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -12104,7 +12431,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "f5786cea-8945-58d7-5165-3682c2b5e007",
     "title": "दवा के दो डिब्बे — सुबह और रात",
-    "description": "दो अलग डिब्बे, एक सुबह का और एक रात का। 'दवा ली या नहीं' याद करना नाकाम होता है क्योंकि रोज़ दोहराई जाने वाली चीज़ की यादें आपस में मिल जाती हैं — कल की याद आज जैसी लगती है। खाली डिब्बा एक बाहरी सबूत है जो याद पर निर्भर नहीं। बुज़ुर्गों के लिए यह सबसे काम का बदलाव है।",
+    "description": "खाली डिब्बा एक बाहरी सबूत है, जो याद पर निर्भर नहीं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12116,11 +12443,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "medicine",
       "routine"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर उस घर में जहाँ कोई रोज़ दवा लेता है — खास कर बुज़ुर्गों के लिए।",
+    "saman": [
+      "दो अलग डिब्बे, या हफ्ते वाला सात खानों का डिब्बा"
+    ],
+    "kaise": [
+      "हफ्ते में एक दिन, एक ही बार में, सारी दवा खानों में भर दो।",
+      "सुबह का डिब्बा चाय की जगह के पास रखो, रात का बिस्तर के पास।",
+      "दवा लेने के बाद खाना बंद करना मत भूलो — खुला खाना ही निशानी है।",
+      "अगले हफ्ते भरते वक्त देख लो कि कोई खाना बचा तो नहीं रहा।"
+    ],
+    "kyun": "'दवा ली या नहीं' याद करना इसलिए नाकाम होता है कि रोज़ दोहराई जाने वाली चीज़ की यादें आपस में मिल जाती हैं — कल की याद बिल्कुल आज जैसी लगती है, और इसी वजह से लोग या तो दवा छोड़ देते हैं या दो बार ले लेते हैं। खाली खाना एक बाहरी सबूत है जो याद पर टिका ही नहीं।",
+    "kab_nahi": "डिब्बे में भरने से पहले दवा के पत्ते पर लिखी तारीख और नाम जाँच लो — खुली दवा में बाद में यह पता नहीं चलता कि वो कौन सी है, और अलग-अलग दवाएँ एक खाने में मिला देना खतरनाक है। जो दवा नमी से खराब होती है या जिसे फ्रिज में रखना है, उसे पत्ते में ही रखो।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -12132,7 +12466,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "4542d525-22e7-437e-cbdf-a4d7ce88f6cd",
     "title": "पैकेट खोलने की तारीख लिख दो",
-    "description": "आटा, तेल, मसाला — जिस दिन खोलो, मार्कर से तारीख। पैकेट पर छपी एक्सपायरी बंद पैकेट की है; खुलने के दिन से हवा, नमी और रोशनी एक नई घड़ी शुरू कर देते हैं, और वही असल में मायने रखती है। 'तीन हफ्ते या सात महीने' का अंदाज़ा हमेशा गलत दिशा में होता है।",
+    "description": "पैकेट पर छपी एक्सपायरी बंद पैकेट की है — खुलने से नई घड़ी शुरू होती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12144,11 +12478,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "rasoi",
       "freshness"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "आटा, तेल, मसाला, सूखा मेवा, और हर वो चीज़ जो खुलने के बाद महीनों चलती है।",
+    "saman": [
+      "मार्कर",
+      "या चिपकाने वाला टेप"
+    ],
+    "kaise": [
+      "जिस दिन पैकेट खोलो, उसी दिन उस पर खोलने की तारीख लिख दो।",
+      "अगर चीज़ डिब्बे में पलटी जा रही है तो तारीख डिब्बे पर लिखो।",
+      "डिब्बे में पुराने के ऊपर नया मत डालो — पहले पुराना खत्म करो।",
+      "महीने में एक बार अलमारी देख लो।"
+    ],
+    "kyun": "पैकेट पर छपी तारीख बंद पैकेट के लिए है। खुलने के दिन से हवा, नमी और रोशनी एक नई और कहीं तेज़ घड़ी शुरू कर देते हैं — तेल हवा से बिगड़ता है, मसाला खुशबू खोता है, और आटे में घुन लगता है। 'तीन हफ्ते या सात महीने' का अंदाज़ा हमेशा गलत दिशा में होता है, क्योंकि चीज़ देखने में वैसी ही रहती है।",
+    "kab_nahi": "लिखी तारीख यह नहीं बताती कि चीज़ खराब हो चुकी है — वो सिर्फ बताती है कि कितना वक्त बीता। बू, रंग और स्वाद अब भी जाँचने पड़ते हैं, खास कर तेल और मेवे में। और यह उस चीज़ को नहीं बचाता जो खुले डिब्बे में, धूप या गैस की भाप के पास रखी है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -12160,7 +12502,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "8c744c16-8748-da70-8895-90a5f7a0716b",
     "title": "Bill ki photo kheench lo",
-    "description": "Thermal paper par chhapai nahi hoti — garmi se kaagaz ka rasayan kaala padta hai, aur wahi rasayan garmi, dhoop aur waqt se dheere-dheere phir se safed ho jaata hai. Isliye bill saal bhar mein khali kaagaz ban jaata hai, aksar theek us waqt jab warranty claim karni ho. Kharidte hi photo, do second ka kaam.",
+    "description": "Thermal bill saal bhar mein khali kaagaz ban jaata hai — aksar theek warranty ke waqt.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12172,11 +12514,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "receipt",
       "kharidari"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Har us kharid par jiski warranty hai, ya jo wapas ki ja sakti hai.",
+    "saman": [
+      "Phone ka camera"
+    ],
+    "kaise": [
+      "Dukaan se nikalte hi bill ki ek saaf photo le lo — poora bill, tareekh dikhti hui.",
+      "Bade saman mein dabbe par laga serial number bhi alag se kheench lo.",
+      "Gallery mein ek album bana ke sab wahin rakho.",
+      "Asli bill ko bhi ek file mein rakho, dhoop se door."
+    ],
+    "kyun": "Thermal paper par chhapai hoti hi nahi — garmi se kaagaz ka rasayan kaala padta hai, aur wahi rasayan garmi, dhoop aur waqt ke saath phir se safed ho jaata hai. Isi liye bill dheere-dheere halka hoke poora khali kaagaz ban jaata hai, aur yeh aksar theek us waqt pura hota hai jab warranty claim karni ho, yaani ek-do saal baad.",
+    "kab_nahi": "Kai jagah claim ke liye asli bill maanga jaata hai, isliye photo uski jagah nahi leti — woh uska backup hai, aur aksar dukaandaar usi se bill dobara nikaal deta hai. Aur photo tabhi kaam ki hai jab woh padhi jaa sake: jaldi mein li gayi dhundhli photo bekaar hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -12188,7 +12537,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "727b6344-3f49-7a75-9fa1-370d765bea94",
     "title": "थैला दरवाज़े पर टाँगो",
-    "description": "कपड़े का थैला अलमारी में रखा कभी साथ नहीं जाता, दरवाज़े के हैंडल पर टँगा हमेशा जाता है। फर्क इरादे का नहीं, रास्ते का है — निकलते वक्त वो आपके हाथ के रास्ते में है, और जो रास्ते में है वो उठ जाता है। थैला रखने और इस्तेमाल करने में यही पूरा अंतर है।",
+    "description": "अलमारी में रखा थैला कभी साथ नहीं जाता; दरवाज़े पर टँगा हमेशा जाता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12200,11 +12549,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bazaar",
       "aadat"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर घर में, और एक थैला गाड़ी या स्कूटर की डिक्की में भी।",
+    "saman": [
+      "दो-तीन कपड़े के थैले",
+      "दरवाज़े के पास एक हुक"
+    ],
+    "kaise": [
+      "दरवाज़े के हैंडल पर या उसके पास एक हुक लगा दो।",
+      "धुले थैले वहीं टाँगो, अलमारी में नहीं।",
+      "एक थैला हमेशा गाड़ी में रखो।",
+      "बाज़ार से लौट कर थैला खाली करते ही वापस उसी हुक पर टाँग दो।"
+    ],
+    "kyun": "फर्क इरादे का नहीं, रास्ते का है। अलमारी में रखा थैला याद करने पर ही उठता है, और निकलते वक्त दिमाग कहीं और होता है — जबकि दरवाज़े पर टँगा थैला आपके हाथ के रास्ते में है, और जो रास्ते में है वो उठ जाता है। थैला रखने और थैला इस्तेमाल करने में पूरा अंतर यही है।",
+    "kab_nahi": "यह तभी चलता है जब लौट कर थैला तुरंत वापस टाँगा जाए — एक बार रसोई में पड़ा रह गया तो चक्र टूट जाता है, और इसी वजह से दो-तीन थैले रखना एक से बेहतर है। कपड़े के थैले को महीने में एक बार धो लो: सब्ज़ी और कच्चे माँस का रस उसी में रहता है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -12216,7 +12573,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "dacad82e-5f7a-d666-8e85-865ff1406a1a",
     "title": "Naya number save karte hi kaam likho",
-    "description": "Naam ke saath 'plumber', 'Rohit ka bhai' ya 'gaadi wala' likh do. Chhe mahine baad naam akela kuch nahi batata — aur aap use dhoondh bhi nahi paoge kyunki search ke liye aapko wahi shabd chahiye jo aapko yaad nahi. Kaam likha ho to search usi se mil jaata hai. Likhne mein paanch second lagte hain.",
+    "description": "Chhe mahine baad naam akela kuch nahi batata — aur search bhi nahi milta.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12228,11 +12585,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "organise",
       "yaad"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Har naye number par — mistri, dukaan, school, daftar, kisi ka rishtedaar.",
+    "saman": [
+      "Phone, paanch second"
+    ],
+    "kaise": [
+      "Number save karte waqt naam ke saath kaam bhi likho: 'Rohit plumber', 'Sheela madam school'.",
+      "Jagah bhi jod do agar woh mayne rakhti hai — 'Anwar electrician Kalyan'.",
+      "Jo ek hi baar ke liye hai use waisa hi likho: 'Cab airport 12 Jan'.",
+      "Saal mein ek baar aise ek-baar wale number hata do."
+    ],
+    "kyun": "Chhe mahine baad naam akela kuch nahi batata, aur usse badi dikkat yeh hai ki aap use dhoondh bhi nahi paoge: search ke liye aapko wahi shabd chahiye jo aapko yaad nahi hai. Kaam likha ho to aap 'plumber' likh ke dhoondh lete ho, chahe naam bhool chuke ho — isi liye kaam likhna naam likhne se zyada kaam ka hai.",
+    "kab_nahi": "Yeh purane numbers ko theek nahi karta — unhe ek baar baith ke saaf karna padta hai, aur yeh kaam aadhe ghante se zyada ka hai. Aur kisi ke number ke saath niji baat mat likho: contact list backup aur doosri app dono ke saath share hoti hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
