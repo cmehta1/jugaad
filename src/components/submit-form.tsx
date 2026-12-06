@@ -18,6 +18,11 @@ import { cn } from "@/lib/utils";
  */
 const MAX_PHOTOS = 3;
 const TITLE_MAX = 90;
+
+/** The line under a field that says what good input looks like. */
+function Hint({ children }: { children: React.ReactNode }) {
+  return <p className="mt-1.5 text-sm leading-relaxed text-muted">{children}</p>;
+}
 const DESC_MAX = 1500;
 
 type Step = "details" | "preview" | "done";
@@ -29,6 +34,11 @@ export function SubmitForm() {
   const [step, setStep] = useState<Step>("details");
   const [title, setTitle] = useState(params.get("title") ?? "");
   const [description, setDescription] = useState("");
+  const [kahan, setKahan] = useState("");
+  const [saman, setSaman] = useState("");
+  const [kaise, setKaise] = useState("");
+  const [kyun, setKyun] = useState("");
+  const [kabNahi, setKabNahi] = useState("");
   const [category, setCategory] = useState<string>("");
   // "Something else" keeps the row on a real category so it still renders,
   // while carrying the submitter's proposed name to the moderation queue.
@@ -55,9 +65,20 @@ export function SubmitForm() {
     return () => urls.forEach(URL.revokeObjectURL);
   }, [files]);
 
+  /** Textareas collect lists one per line; blank lines are not items. */
+  const lines = (s: string) =>
+    s.split("\n").map((l) => l.replace(/^[-*\d.)\s]+/, "").trim()).filter(Boolean);
+
+  // Why and where-it-fails are required, not encouraged. A jugaad without a
+  // mechanism is a platitude and one without a limit is a trap, and both get
+  // rejected in moderation anyway — asking here is cheaper than rejecting.
   const canContinue =
     title.trim().length >= 5 &&
     description.trim().length >= 10 &&
+    kahan.trim().length >= 5 &&
+    lines(kaise).length >= 1 &&
+    kyun.trim().length >= 15 &&
+    kabNahi.trim().length >= 15 &&
     (category !== "" || suggested.trim().length >= 2);
 
   async function pickFile(e: React.ChangeEvent<HTMLInputElement>) {
@@ -153,6 +174,11 @@ export function SubmitForm() {
       const { error } = await supabase.from("jugaads").insert({
         title: title.trim(),
         description: description.trim(),
+        kahan: kahan.trim() || null,
+        saman: lines(saman),
+        kaise: lines(kaise),
+        kyun: kyun.trim() || null,
+        kab_nahi: kabNahi.trim() || null,
         category: category || "rozmarra",
         suggested_category: suggested.trim() || null,
         problem_tags: tags,
@@ -363,17 +389,89 @@ export function SubmitForm() {
         </p>
       </div>
 
-      {/* Description */}
+      {/* The one-line summary that goes on the card. */}
       <div>
-        <Label htmlFor="description">How exactly do you do it?</Label>
+        <Label htmlFor="description">In one line, what is the jugaad?</Label>
         <Textarea
           id="description"
-          rows={5}
+          rows={2}
           maxLength={DESC_MAX}
           value={description}
           onChange={(e) => setDescription(e.target.value)}
-          placeholder="What you need, the steps, and the one thing people get wrong."
+          placeholder="Matke ko geele kapde se ghero — bina bijli ke paani thanda rehta hai."
         />
+        <Hint>This is what people see on the card. The details go below.</Hint>
+      </div>
+
+      <div>
+        <Label htmlFor="kahan">Where does it help?</Label>
+        <Textarea
+          id="kahan"
+          rows={2}
+          maxLength={400}
+          value={kahan}
+          onChange={(e) => setKahan(e.target.value)}
+          placeholder="Sookhi garmi mein, jahan fridge nahi hai ya bijli jaati rehti hai."
+        />
+        <Hint>When and where this applies, so a reader knows if it is for them.</Hint>
+      </div>
+
+      <div>
+        <Label htmlFor="saman">What do you need?</Label>
+        <Textarea
+          id="saman"
+          rows={3}
+          maxLength={600}
+          value={saman}
+          onChange={(e) => setSaman(e.target.value)}
+          placeholder={"Matka\nDo sooti kapde\nPaani"}
+        />
+        <Hint>One thing per line. Leave it blank if nothing is needed.</Hint>
+      </div>
+
+      <div>
+        <Label htmlFor="kaise">How do you do it?</Label>
+        <Textarea
+          id="kaise"
+          rows={5}
+          maxLength={DESC_MAX}
+          value={kaise}
+          onChange={(e) => setKaise(e.target.value)}
+          placeholder={"Kapda bhigo ke nichod lo.\nMatke ke chaaron taraf lapet do.\nChhaanv mein, hawa wali jagah rakho."}
+        />
+        <Hint>One step per line, in order.</Hint>
+      </div>
+
+      <div>
+        <Label htmlFor="kyun">Why does it work?</Label>
+        <Textarea
+          id="kyun"
+          rows={3}
+          maxLength={DESC_MAX}
+          value={kyun}
+          onChange={(e) => setKyun(e.target.value)}
+          placeholder="Geele kapde se paani bhaap banta hai, aur bhaap bante waqt woh garmi paani se hi leta hai."
+        />
+        <Hint>
+          The actual reason — evaporation, a loose contact, surface tension. “It just works” is
+          not a reason, and a reader who knows why can adapt it when their situation differs.
+        </Hint>
+      </div>
+
+      <div>
+        <Label htmlFor="kabNahi">When will it not work?</Label>
+        <Textarea
+          id="kabNahi"
+          rows={3}
+          maxLength={DESC_MAX}
+          value={kabNahi}
+          onChange={(e) => setKabNahi(e.target.value)}
+          placeholder="Umas wale shehron mein bhaap banti hi nahi, isliye matka thanda nahi karta."
+        />
+        <Hint>
+          The limit, the failure, or the risk. Every jugaad has one, and this is the part that
+          saves somebody a wasted afternoon — or worse.
+        </Hint>
       </div>
 
       {/* Category */}
@@ -501,7 +599,8 @@ export function SubmitForm() {
       </Button>
       {!canContinue && (
         <p className="text-center text-xs text-muted">
-          Add a title, a description and a category to continue.
+          Add a title, the one-line summary, where it helps, the steps, why it works, when it
+          does not, and a category to continue.
         </p>
       )}
     </div>

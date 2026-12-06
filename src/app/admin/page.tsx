@@ -82,6 +82,32 @@ export default async function AdminPage({
                   </div>
                   <h2 className="mt-1 text-lg leading-snug">{jugaad.title}</h2>
                   <p className="mt-1 text-sm leading-relaxed text-muted">{jugaad.description}</p>
+
+                  {/* Approving is a judgement about the mechanism and the
+                      limit, so a moderator has to see them here rather than
+                      open the row in another tab. */}
+                  {jugaad.kaise?.length > 0 && (
+                    <dl className="mt-3 flex flex-col gap-2 border-l-2 border-line pl-3 text-sm">
+                      {jugaad.kahan && <Field label="Where">{jugaad.kahan}</Field>}
+                      {jugaad.saman?.length > 0 && (
+                        <Field label="Needs">{jugaad.saman.join(" · ")}</Field>
+                      )}
+                      <Field label="Steps">
+                        <ol className="list-decimal pl-4">
+                          {jugaad.kaise.map((step) => (
+                            <li key={step}>{step}</li>
+                          ))}
+                        </ol>
+                      </Field>
+                      {jugaad.kyun && <Field label="Why">{jugaad.kyun}</Field>}
+                      {jugaad.kab_nahi && <Field label="Fails when">{jugaad.kab_nahi}</Field>}
+                      {jugaad.saavdhani && (
+                        <Field label="⚠ Warning">
+                          <span className="font-semibold text-mirchi">{jugaad.saavdhani}</span>
+                        </Field>
+                      )}
+                    </dl>
+                  )}
                   {jugaad.suggested_category && (
                     <p className="mt-2 inline-flex items-center gap-1.5 rounded-md border border-dashed border-saffron px-2 py-1 text-xs font-bold text-saffron">
                       Proposed category: “{jugaad.suggested_category}”
@@ -170,6 +196,15 @@ export default async function AdminPage({
       </section>
 
       <AdminList admins={admins} me={me} />
+    </div>
+  );
+}
+
+function Field({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <div>
+      <dt className="text-xs font-bold tracking-wide text-muted uppercase">{label}</dt>
+      <dd className="leading-relaxed text-muted">{children}</dd>
     </div>
   );
 }
