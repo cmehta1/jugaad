@@ -10142,7 +10142,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "30a3ee97-ec69-ef57-4982-cad6ec96844b",
     "title": "टंकी के ओवरफ्लो पाइप पर सीटी",
-    "description": "ओवरफ्लो पाइप के मुँह पर सस्ती सीटी बाँध दो। टंकी भरते ही पानी उस पाइप से निकलता है और हवा को सीटी से धकेलता है — आवाज़ पूरे घर को सुनाई देती है। यह काम करता है क्योंकि संकेत खुद उसी घटना से बनता है जिसे आप पकड़ना चाहते हो, किसी के याद रखने पर नहीं टिकता। छत पर खड़े होकर देखने से कहीं भरोसेमंद।",
+    "description": "ओवरफ्लो पाइप के मुँह पर सीटी बाँध दो — टंकी भरते ही पूरा घर सुन लेता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10154,11 +10154,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "motor",
       "paani"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "जहाँ छत की टंकी मोटर से भरी जाती है और कोई ऊपर जाकर देखता रहता है कि भरी या नहीं।",
+    "saman": [
+      "सस्ती प्लास्टिक सीटी",
+      "तार या प्लास्टिक की डोरी"
+    ],
+    "kaise": [
+      "छत पर जाकर देखो कि ओवरफ्लो पाइप का खुला मुँह कहाँ है।",
+      "सीटी को उसी मुँह पर, तार से कस कर बाँध दो — उसका छेद पाइप के बहाव की सीध में रहे।",
+      "एक बार मोटर चला कर आवाज़ जाँच लो और सीटी की सीध ठीक कर लो।",
+      "आवाज़ सुनते ही मोटर बंद करो।"
+    ],
+    "kyun": "टंकी भरते ही पानी ओवरफ्लो पाइप से बाहर निकलता है और अपने आगे की हवा को ज़ोर से धकेलता है; वही हवा सीटी से गुज़र कर आवाज़ बनाती है। यह इसलिए भरोसेमंद है कि संकेत उसी घटना से पैदा होता है जिसे आप पकड़ना चाहते हो — उसे किसी के याद रखने, घड़ी देखने या छत पर चढ़ने की ज़रूरत नहीं पड़ती।",
+    "kab_nahi": "यह आपको तब बताता है जब पानी बहना शुरू हो चुका है, यानी थोड़ा पानी हर बार जाता ही है — बचाना पूरा है तो फ्लोट वाला स्विच लगवाओ। और अगर मोटर का स्विच नीचे है और टंकी छत पर, तो आवाज़ बंद कमरे तक नहीं पहुँचेगी।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10170,7 +10178,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "4dca8248-6145-63ba-8d33-2f75c9d2c41b",
     "title": "Tanki par tape ka nishan",
-    "description": "Paardarshi tanki par us level par tape laga do jahan motor chalani chahiye. Andaaze se chalana do tarah se mehnga hai: bhari tanki par chalao to paani chhalakta hai, aur khali par chalte rehne do to pump bina paani ke garam hoke jal jaata hai. Ek nishan dono rok deta hai.",
+    "description": "Paardarshi tanki par ek tape ka nishan — motor kab chalani hai, andaaza khatm.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10182,11 +10190,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "level",
       "paani"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Un gharon mein jahan plastic ki paardarshi tanki bahar dikhti hai aur motor haath se chalai jaati hai.",
+    "saman": [
+      "Chipakne wala tape ya marker",
+      "Paanch minute"
+    ],
+    "kaise": [
+      "Tanki ko ek baar poora bharne do aur dekho ki poora level kahan aata hai.",
+      "Us level se thoda neeche, lagbhag chauthai khali par, tape ka ek nishan laga do.",
+      "Pani us nishan se neeche jaaye tabhi motor chalao.",
+      "Nishan ko saal mein ek baar badal do — dhoop mein tape kamzor ho jaati hai."
+    ],
+    "kyun": "Andaaze se chalana dono taraf se mehnga hai: bhari tanki par chalao to paani ooper se chhalakta hai aur bill ke saath deewar bhi jaati hai, aur khali tanki par pump chalta rahe to use thanda rakhne wala paani hi nahi milta aur woh garam hoke jal jaata hai. Ek dikhta nishan us faisle ko andaaze se hata ke aankh par le aata hai.",
+    "kab_nahi": "Yeh sirf paardarshi tanki par chalta hai — cement ya kaali tanki mein kuch nahi dikhta, aur wahan float switch hi raasta hai. Aur nishan batata hai, band nahi karta: motor chalu karke bhool jaane wale ko isse koi bachav nahi milta.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10196,9 +10212,9 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-23T04:00:00Z"
   },
   {
-    "id": "bb55903b-d419-6f2b-b9a5-dd54fefc3897",
-    "title": "नल टपक रहा है? साइकिल ट्यूब",
-    "description": "पुरानी साइकिल ट्यूब से गोल टुकड़ा काट कर वॉशर की जगह लगाओ। नल बंद तब होता है जब रबर की यह चकती सीट पर दब कर रास्ता सील करती है; घिसी चकती पूरी तरह नहीं दबती और वही टपकन है। यह स्थायी हल नहीं — साइकिल रबर गरम पानी में जल्दी घिसता है — पर रात भर की टप-टप रुक जाती है।",
+    "id": "c960e4bd-0ebf-da79-e3e6-c9e7f9cfc312",
+    "title": "नल टपक रहा है? साइकिल ट्यूब से वॉशर",
+    "description": "पुरानी साइकिल ट्यूब से गोल चकती काट कर घिसे वॉशर की जगह लगा दो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10210,11 +10226,22 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "washer",
       "repair"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "रात भर टपकते नल पर, जब दुकान बंद है या प्लंबर कल से पहले नहीं आएगा।",
+    "saman": [
+      "पुरानी साइकिल ट्यूब",
+      "कैंची",
+      "पाना (रिंच)",
+      "पुराना वॉशर नाप के लिए"
+    ],
+    "kaise": [
+      "घर का या उस लाइन का मेन वॉल्व पहले बंद करो।",
+      "नल का ऊपरी हिस्सा पाने से खोलो और अंदर की घिसी रबर की चकती निकालो।",
+      "उसी चकती को ट्यूब पर रख कर उतने ही नाप का गोल टुकड़ा काटो — बड़ा नहीं, वरना बैठेगा नहीं।",
+      "नया टुकड़ा उसी जगह बिठा कर नल वापस कस दो।",
+      "वॉल्व खोल कर देखो। अब भी टपके तो चकती टेढ़ी बैठी है, दोबारा खोल कर सीधा करो।"
+    ],
+    "kyun": "नल बंद तब होता है जब रबर की यह चकती अपनी सीट पर दब कर पानी का रास्ता पूरी तरह सील कर देती है। सालों के दबाव और गरम पानी से वो रबर चपटा और सख्त हो जाता है, इसलिए वो पूरी सीट पर एक-सा नहीं दबती — और बची हुई बारीक दरार से ही बूँद-बूँद टपकन आती है। नई रबर फिर से दब कर वो दरार भर देती है।",
+    "kab_nahi": "यह स्थायी हल नहीं है: साइकिल की रबर गरम पानी और क्लोरीन में असली वॉशर से कहीं जल्दी घिसती है, इसलिए दुकान खुलते ही दस रुपये का सही वॉशर डाल दो। और जिस नल से हैंडल के नीचे से रिसाव हो, या जो पूरा बंद ही न हो, वहाँ वॉशर नहीं — सीट खुद घिसी है और वो प्लंबर का काम है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10224,9 +10251,9 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-23T10:00:00Z"
   },
   {
-    "id": "f7bd6b1b-ef8e-bc52-a652-fa26571c46dc",
-    "title": "Nal sputter kar raha hai to jaali",
-    "description": "Nal ke mooh par lagi jaali kholo, sirke mein ek ghanta bhigao, brush se saaf karo. Woh jaali paani mein hawa milati hai taaki dhaar seedhi rahe; kade paani ka calcium uske chhed par parat jama deta hai aur dhaar bikharne lagti hai. Aadhe 'kharab' nal sirf jammed aerator hote hain.",
+    "id": "1bbcc4bd-b578-f7ca-4ebd-8453afc9f310",
+    "title": "Nal sputter kar raha hai to jaali kholo",
+    "description": "Nal ke mooh par lagi jaali kholo aur sirke mein bhigao — aadhe kharab nal yahi hain.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10238,11 +10265,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "hard water",
       "safai"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Jahan paani kada hai aur nal ki dhaar bikhar ke chaaron taraf chhitakne lagi hai.",
+    "saman": [
+      "Sirka ek katori",
+      "Purana toothbrush",
+      "Plier ya haath"
+    ],
+    "kaise": [
+      "Nal ke mooh par lagi jaali wali tontii ko haath se ghuma ke kholo — aksar haath se hi khul jaati hai.",
+      "Basin ka chhed band kar lo, warna chhoti rubber ring wahin chali jaati hai.",
+      "Jaali ko ek ghanta sirke mein bhigao.",
+      "Toothbrush se dono taraf se ragdo aur behte paani mein dho lo.",
+      "Usi kram mein wapas jodo jaise khola tha."
+    ],
+    "kyun": "Us jaali ka kaam paani mein hawa milana hai, taaki dhaar seedhi aur naram rahe aur paani kam lage. Kade paani ka calcium uske chhedon par safed parat jama deta hai, kuch chhed band ho jaate hain aur baaki se paani tez nikalta hai — isi se dhaar bikharti aur chhitakti hai. Sirka ka acid us calcium ko ghol deta hai.",
+    "kab_nahi": "Agar poore ghar mein dhaar kamzor hai to jaali wajah nahi — woh line ka dabaav ya tanki ka level hai. Aur jo jaali poori tarah jam chuki hai woh sirke se bhi nahi khulti; nayi jaali bees-tees rupaye ki aati hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10254,7 +10291,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "6ff658de-5156-410b-6233-bac5c8fb125f",
     "title": "फ्लश टंकी में एक भरी बोतल",
-    "description": "सिस्टर्न में पानी से भरी बोतल रख दो। फ्लश टंकी को खाली करके काम करता है, इसलिए उसमें जितना पानी होगा उतना हर बार जाएगा — बोतल उस जगह को घेर लेती है और उतना पानी बचता है। चलने वाले पुर्जों से दूर रखना, वरना फ्लोट अटकता है। आज के डुअल-फ्लश में यह ज़रूरी नहीं, वहाँ पहले से यही तय है।",
+    "description": "सिस्टर्न में पानी से भरी एक बोतल रख दो — हर फ्लश में उतना पानी बचता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10266,11 +10303,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "toilet"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "पुराने सिंगल-फ्लश सिस्टर्न में, जहाँ हर बार पूरी टंकी खाली होती है।",
+    "saman": [
+      "एक या दो लीटर की बोतल",
+      "पानी",
+      "थोड़े कंकड़ (बोतल को बैठाने के लिए)"
+    ],
+    "kaise": [
+      "सिस्टर्न का ढक्कन उठाओ और अंदर देखो कि चलने वाले पुर्जे — फ्लोट, डंडी, चेन — कहाँ हैं।",
+      "बोतल में पानी और थोड़े कंकड़ भर कर ढक्कन कस दो, ताकि वो तैरे नहीं।",
+      "उसे किसी ऐसे कोने में रखो जहाँ वो किसी पुर्जे को छू भी न रही हो।",
+      "दो-तीन बार फ्लश चला कर देखो कि सफाई ठीक हो रही है।"
+    ],
+    "kyun": "फ्लश अपनी टंकी को खाली करके काम करता है, इसलिए हर बार उतना ही पानी जाता है जितना उसमें भरा था — कितना ज़रूरी था, इससे उसे कोई मतलब नहीं। बोतल उस टंकी के अंदर जगह घेर लेती है, तो हर भराई में उतना पानी कम भरता है और हर फ्लश में उतना ही कम जाता है।",
+    "kab_nahi": "आज के डुअल-फ्लश सिस्टर्न में यह ज़रूरी नहीं — वहाँ छोटा बटन पहले से यही काम करता है, और बोतल डालने पर बड़ा फ्लश भी कमज़ोर पड़ जाता है। और बोतल बहुत बड़ी हुई तो सफाई पूरी नहीं होती और लोग दो बार फ्लश चलाते हैं, जिससे बचत उल्टी हो जाती है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10280,9 +10326,9 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-23T22:00:00Z"
   },
   {
-    "id": "f23e129b-46a6-ce80-1889-fb767c2b0f57",
-    "title": "Geyser ka thanda paani balti mein",
-    "description": "Garam paani aane ka intezar karte waqt jo paani behta hai woh pipe mein bhara thanda paani hai — geyser garam bana chuka hai, woh bas abhi tak pahuncha nahi. Woh poora saaf hai. Ek balti mein le lo, flush ya paudhon mein jaayega. Ek minute mein balti bhar jaati hai aur woh roz ka hai.",
+    "id": "8a8c0fa6-e81d-a625-b49b-58846f927afd",
+    "title": "Geyser ka pehla thanda paani balti mein",
+    "description": "Garam paani ka intezar karte waqt jo behta hai woh saaf thanda paani hai — use pakad lo.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10294,11 +10340,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "nahana"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Har us bathroom mein jahan geyser ya garam paani ka nal thodi door par laga hai.",
+    "saman": [
+      "Ek balti"
+    ],
+    "kaise": [
+      "Garam ka nal kholne se pehle neeche ek khali balti rakh do.",
+      "Nal kholo aur paani garam hone tak balti bharne do.",
+      "Garam aate hi balti hata lo.",
+      "Us paani ko flush, pochhe ya paudhon mein istemal karo."
+    ],
+    "kyun": "Jo paani shuru mein thanda aata hai woh geyser ka nakaam hona nahi hai — woh pipe mein pehle se bhara hua paani hai, jo pichhli baar ke baad wahin thanda ho gaya. Geyser garam paani bana chuka hai, woh bas abhi tak nal tak pahuncha nahi. Isliye woh paani kisi tarah se ganda nahi hai, bas thanda hai, aur use behne dena sirf aadat hai.",
+    "kab_nahi": "Yeh sirf paani bachata hai, bijli nahi — geyser utni hi bijli le chuka hai. Aur jahan geyser bathroom ke andar hi laga hai, wahan thande paani ki maatra itni kam hai ki balti rakhna zahmat se zyada kuch nahi deta.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10310,7 +10363,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "6e01a39f-865a-13ef-71a5-c4051fccd7be",
     "title": "बाल्टी से नहाओ, शावर से नहीं",
-    "description": "शावर लगातार बहता है — पानी की खपत वक्त से तय होती है, ज़रूरत से नहीं, और साबुन लगाते वक्त भी वो चलता रहता है। बाल्टी एक तय मात्रा है, इसलिए आप उसी में निपट लेते हो। औसतन तीन गुना फर्क पड़ता है। ठंड में शावर का मन करे तो करो; बाकी दिन आदत बाल्टी की रखो।",
+    "description": "शावर की खपत वक्त से तय होती है, ज़रूरत से नहीं — बाल्टी एक तय मात्रा है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10322,11 +10375,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "paani"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "उन घरों में जहाँ पानी की सप्लाई सीमित है या टैंकर मँगवाना पड़ता है।",
+    "saman": [
+      "एक बाल्टी",
+      "एक मग"
+    ],
+    "kaise": [
+      "बाल्टी भर लो और शावर का नल बंद ही रखो।",
+      "मग से भिगोओ, फिर नल बंद रहते साबुन लगाओ।",
+      "बचे पानी से धो लो — बाल्टी खत्म, नहाना खत्म।"
+    ],
+    "kyun": "शावर खुला रहते लगातार बहता है, इसलिए कितना पानी गया यह इस बात से तय होता है कि आप कितनी देर खड़े रहे, न कि इस बात से कि कितना चाहिए था — और साबुन लगाते वक्त भी वो बहता रहता है। बाल्टी एक तय मात्रा है जो सामने दिखती है, इसलिए आप उसी में निपट लेते हो। औसतन तीन गुना तक फर्क पड़ता है।",
+    "kab_nahi": "यह आदत का मामला है, नियम का नहीं — बहुत ठंड में शावर का मन करे तो ले लो, एक दिन से कुछ नहीं बिगड़ता। और जिन्हें झुकने या बाल्टी उठाने में दिक्कत है, उनके लिए शावर सुरक्षा का सवाल है और पानी का नहीं; वहाँ यह सलाह लागू नहीं होती।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10338,7 +10398,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "74ee2d3d-16cc-179c-cfe9-4c34b2d37d92",
     "title": "नाली पर पुरानी छलनी",
-    "description": "बाथरूम की नाली पर पतली जाली या पुरानी छलनी रख दो। नाली बालों से बंद होती है, मैल से नहीं — बाल जाल बना कर साबुन और धूल को फँसाते हैं और वही गुच्छा रास्ता रोकता है। ऊपर रुका गुच्छा दो सेकंड में उठाया जा सकता है; अंदर पहुँचा हुआ प्लंबर का काम है।",
+    "description": "बाथरूम की नाली पर जाली रख दो — बाल ऊपर रुकेंगे, अंदर नहीं जाएँगे।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10350,11 +10410,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "baal",
       "bathroom"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर बाथरूम और वॉश बेसिन में, खास कर जहाँ लंबे बाल वाले लोग हैं।",
+    "saman": [
+      "पुरानी छलनी या नाली की सस्ती जाली"
+    ],
+    "kaise": [
+      "नाली के मुँह का नाप देख कर उस पर बैठने लायक छलनी या जाली लो।",
+      "उसे नाली के ऊपर रख दो — चिपकाने की ज़रूरत नहीं।",
+      "नहाने के बाद हर बार उस पर रुका गुच्छा उठा कर कूड़े में डालो।",
+      "हफ्ते में एक बार जाली उठा कर नीचे का मुँह भी देख लो।"
+    ],
+    "kyun": "नाली बालों से बंद होती है, मैल से नहीं। बाल पाइप के अंदर एक जाल बना लेते हैं और वो जाल साबुन, तेल और धूल को पकड़ता जाता है — वही गुच्छा धीरे-धीरे रास्ता रोकता है, और एक दिन पानी ठहरने लगता है। जाली उसी जाल को पाइप के बाहर बनने देती है, जहाँ वो दिखता है और दो सेकंड में हटाया जा सकता है।",
+    "kab_nahi": "बाल उठाना छोड़ दिया तो जाली खुद रुकावट बन जाती है और पानी ऊपर ही ठहरेगा — यह जुगाड़ उस एक आदत के बिना काम नहीं करता। और जो नाली पहले से बंद है उसे यह नहीं खोलेगा: अंदर पहुँच चुका गुच्छा निकालना प्लंबर या नाली के तार का काम है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10366,7 +10433,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "9339f509-1f9d-9bc4-e5dc-6a9a1d18d48d",
     "title": "Nali mein hafte mein ek kettle garam paani",
-    "description": "Rasoi ki nali thande paani mein jami chiknai se bandh hoti hai — woh deewaron par parat banke dheere-dheere rasta sankra karti hai, aur ek din achanak band lagta hai. Garam paani use pighla ke baha deta hai. Yeh rokne ka upay hai, kholne ka nahi. PVC par ubalta paani mat daalna, jod dheele padte hain.",
+    "description": "Hafte mein ek baar rasoi ki nali mein garam paani — rukawat banne se pehle.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10378,11 +10445,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "chiknai",
       "safai"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Rasoi ke sink ki nali mein, jahan bartan ka tel aur ghee roz jaata hai.",
+    "saman": [
+      "Ek kettle ya patila garam paani",
+      "Thoda sa detergent (chaaho to)"
+    ],
+    "kaise": [
+      "Sink khali karo aur bacha jhoothan aur tel pehle kuda-daan mein daal do.",
+      "Nali mein thoda detergent daalo.",
+      "Garam paani — ubalta nahi, bas garam — dheere-dheere nali mein bahao.",
+      "Hafte ka ek din tay kar lo, warna yeh yaad nahi rehta."
+    ],
+    "kyun": "Rasoi ki nali chiknai se bandh hoti hai: bartan ka tel garam paani ke saath behta hai par pipe ke andar thanda hoke deewaron par jam jaata hai, aur woh parat har hafte thodi aur moti hoti jaati hai — isliye ek din achanak band hona asal mein mahinon ka kaam hota hai. Garam paani us jami parat ko dobara pighla ke aage baha deta hai.",
+    "kab_nahi": "Yeh rokne ka upay hai, kholne ka nahi — jo nali pehle se bandh hai usme garam paani sirf upar bhar jaata hai. PVC pipe par ubalta paani kabhi mat daalo: garmi se jod dheele pad jaate hain aur woh baad mein tapakte hain. Aur tel ko seedha nali mein daalna band kiye bina yeh sirf der karta hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10394,7 +10469,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "01044965-543c-847f-58e4-b4169fb645f7",
     "title": "छत की टंकी साल में दो बार",
-    "description": "टंकी की तली में गाद बैठती है और दीवारों पर काई जमती है — दोनों पानी के साथ नीचे नल तक आते हैं, और आप उन्हें तब तक नहीं देखते जब तक पानी से बू न आने लगे। गर्मी शुरू होने से पहले और बारिश के बाद — वही दो वक्त हैं जब वो सबसे तेज़ी से बढ़ती है। ढक्कन हमेशा बंद रहे, वरना सफाई हर बार से शुरू होगी।",
+    "description": "गर्मी शुरू होने से पहले और बारिश के बाद — वही दो वक्त हैं जब सफाई सबसे ज़रूरी है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10406,11 +10481,22 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paani",
       "health"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर उस घर में जहाँ छत पर पानी की टंकी है, चाहे पानी साफ ही दिखता हो।",
+    "saman": [
+      "ब्रश या झाड़ू",
+      "बाल्टी",
+      "दस्ताने",
+      "कोई भी साधारण सफाई का साबुन"
+    ],
+    "kaise": [
+      "मोटर बंद करो और टंकी का पानी नल खोल कर खत्म होने दो — उसे पोंछे या बगीचे में लगाओ।",
+      "तली में बची गाद बाल्टी से बाहर निकालो।",
+      "दीवारों और तली को ब्रश से अच्छी तरह रगड़ो, कोनों पर ज़्यादा ध्यान दो।",
+      "साफ पानी से दो बार धो कर वो पानी भी निकाल दो।",
+      "ढक्कन ठीक से बंद करो; ढीला हो तो ऊपर पत्थर रख दो।"
+    ],
+    "kyun": "टंकी की तली में बारीक गाद बैठती जाती है और दीवारों पर काई की परत जमती है — दोनों पानी के साथ नीचे नल तक आते हैं, और आप उन्हें तब तक नहीं देखते जब तक पानी से बू न आने लगे। ये दो वक्त इसलिए चुने जाते हैं कि गर्मी में काई सबसे तेज़ बढ़ती है, और बारिश में बाहर की गंदगी ढीले ढक्कन से अंदर पहुँचती है।",
+    "kab_nahi": "ढक्कन खुला रहा तो यह सफाई हर बार शून्य से शुरू होगी — सफाई का असर ढक्कन पर टिका है। और अगर टंकी में कोई मरा पक्षी या चूहा मिले तो यह सामान्य सफाई काफी नहीं: उस पानी को उबाल कर भी मत पियो, पूरी टंकी धो कर कुछ दिन सावधानी रखो।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10422,7 +10508,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "3a2b744f-bf18-c01f-9003-fb290a3d474e",
     "title": "RO का बचा पानी पोंछे में",
-    "description": "RO हर लीटर साफ पानी के लिए कई लीटर खारा पानी फेंकता है — उसमें वही खनिज हैं जो झिल्ली ने रोके, गंदगी नहीं। वो पोंछा लगाने, बर्तन का पहला धुलाव और फ्लश के काम आता है। पीने और पौधों के लिए नहीं: पौधे उस नमक को जमा करते हैं और धीरे-धीरे मर जाते हैं।",
+    "description": "RO जो पानी फेंकता है वो गंदा नहीं, खारा है — पोंछे और फ्लश के काम आता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10434,11 +10520,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paani",
       "reuse"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर उस घर में जहाँ RO लगा है और उसका बचा पानी सीधे नाली में जा रहा है।",
+    "saman": [
+      "एक बड़ी बाल्टी या कैन",
+      "थोड़ा लंबा पाइप"
+    ],
+    "kaise": [
+      "RO के पीछे से निकलने वाला पतला waste पाइप ढूँढो — वो नाली में जाता हुआ दिखेगा।",
+      "उसे नाली से हटा कर एक बाल्टी या कैन में डाल दो।",
+      "बाल्टी भरते ही उसे पोंछा लगाने, बर्तन के पहले धुलाव या फ्लश में इस्तेमाल करो।",
+      "बाल्टी को ढक कर रखो, वरना वो मच्छर का घर बनेगी।"
+    ],
+    "kyun": "RO एक झिल्ली से पानी दबाव के साथ गुज़ारता है; जो खनिज और नमक उस झिल्ली से नहीं निकल पाते वो बचे हुए पानी में इकट्ठा होकर बाहर फेंक दिए जाते हैं। यानी वो पानी गंदा नहीं है — उसमें वही चीज़ें हैं जो वहाँ पहले से थीं, बस ज़्यादा सांद्र। इसीलिए वो सफाई और फ्लश के लिए पूरी तरह ठीक है।",
+    "kab_nahi": "पीने के लिए नहीं, और पौधों के लिए भी नहीं — पौधे उस नमक को मिट्टी में जमा करते जाते हैं और कुछ महीनों में सूख कर मर जाते हैं, जो धीमा होने की वजह से पकड़ में नहीं आता। कपड़े धोने में भी नहीं: खारा पानी साबुन को झाग नहीं बनने देता।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10450,7 +10544,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "f1c89070-ec92-fec9-d3cd-c784642a2813",
     "title": "पानी गँदला आ रहा है तो पहली बाल्टी छोड़ दो",
-    "description": "बारिश के बाद पहली बाल्टी अक्सर गँदली होती है — दबाव गिरने पर पाइप में जमी गाद उखड़ती है और लाइन लौटते वक्त वही पहले आती है। वो बाल्टी पोंछे में लगाओ। यह साफ दिखने को ठीक करता है, सुरक्षित होने को नहीं: पीने का पानी तब भी उबाल कर या RO से ही।",
+    "description": "सप्लाई लौटने पर पहली बाल्टी अक्सर गँदली आती है — उसे पोंछे में लगाओ।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10462,11 +10556,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "monsoon",
       "health"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "बारिश के बाद, या जब भी लाइन का पानी कुछ घंटे बंद रह कर लौटा हो।",
+    "saman": [
+      "एक अलग बाल्टी"
+    ],
+    "kaise": [
+      "नल खोल कर पहली बाल्टी अलग भर लो।",
+      "उसे पोंछे, फ्लश या बाहर धुलाई में इस्तेमाल करो।",
+      "पानी साफ आने लगे तब पीने और खाना बनाने का पानी भरो।",
+      "वो पानी भी उबाल कर या फिल्टर करके ही पियो।"
+    ],
+    "kyun": "पाइप के अंदर की दीवारों पर गाद और जंग की परत धीरे-धीरे जमती रहती है। सप्लाई बंद होने पर दबाव गिरता है और लौटते वक्त पानी तेज़ी से आता है, जिससे वो जमी परत उखड़ कर बहाव में मिल जाती है — और वो सबसे पहले आती है। कुछ मिनट बाद लाइन साफ हो जाती है।",
+    "kab_nahi": "यह साफ दिखने को ठीक करता है, सुरक्षित होने को नहीं। बारिश के बाद की असली चिंता वो चीज़ें हैं जो दिखती ही नहीं — टूटी लाइन से अंदर आया नाली का पानी गँदला नहीं दिखता। इसलिए मानसून में पीने का पानी उबाल कर या RO से ही, चाहे बाल्टी कितनी भी साफ लगे।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10478,7 +10579,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "3b8e3c33-1dfe-dda4-cd76-68d353d3a25a",
     "title": "छत पर सफेद रंग, कमरा ठंडा",
-    "description": "छत पर सफेद चूना या रिफ्लेक्टिव पेंट। गहरी छत धूप सोख कर गरम होती है और वो गर्मी नीचे वाले कमरे में उतरती है; सफेद सतह उसी धूप का बड़ा हिस्सा वापस आसमान में भेज देती है। ऊपर वाला कमरा कई डिग्री ठंडा रहता है। हर दो साल में दोहराना पड़ता है — धूल जमते ही परावर्तन घटने लगता है।",
+    "description": "छत पर सफेद चूना या रिफ्लेक्टिव पेंट — ऊपर वाला कमरा कई डिग्री ठंडा रहता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10490,11 +10591,22 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thanda",
       "summer"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "सबसे ऊपर की मंज़िल पर, जहाँ छत के नीचे वाला कमरा दोपहर में भट्ठी बन जाता है।",
+    "saman": [
+      "सफेद चूना या रिफ्लेक्टिव छत वाला पेंट",
+      "ब्रश या रोलर",
+      "झाड़ू",
+      "पानी"
+    ],
+    "kaise": [
+      "गर्मी शुरू होने से पहले, मार्च में, छत को झाड़ू से साफ करो।",
+      "दरारें दिखें तो पहले उन्हें भरवा लो — रंग दरार नहीं भरता।",
+      "चूना या पेंट एक-सा, पतली परत में लगाओ और सूखने दो।",
+      "दूसरी परत चढ़ाओ, ताकि कहीं से नीचे का गहरा रंग न झलके।",
+      "हर दो साल में दोहराओ।"
+    ],
+    "kyun": "गहरे रंग की छत धूप का बड़ा हिस्सा सोख लेती है और खुद गरम हो जाती है, और वो गर्मी कंक्रीट से होकर नीचे वाले कमरे की छत से उतरती है — इसी वजह से सबसे ऊपर का कमरा शाम को भी गरम रहता है, जब धूप जा चुकी होती है। सफेद सतह उसी धूप का बड़ा हिस्सा वापस आसमान में लौटा देती है, इसलिए छत पहले गरम होती ही नहीं।",
+    "kab_nahi": "धूल जमते ही परावर्तन घटने लगता है, इसलिए बिना दोबारा किए यह दो-तीन साल में लगभग बेअसर हो जाता है। और यह छत से आने वाली गर्मी रोकता है — अगर कमरा खिड़की से आती धूप या बाहरी दीवार से गरम हो रहा है तो इससे फर्क कम पड़ेगा।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10506,7 +10618,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "efeff57d-dec7-d279-b353-7c159a33d668",
     "title": "Shaam ko chhat par paani chhidko",
-    "description": "Shaam ko paani chhidko. Paani bhaap banne ke liye garmi leta hai, aur woh garmi chhat se nikalti hai — isiliye chhat thandi hoti hai aur raat bhar kam garmi neeche deti hai. Dopahar mein mat chhidkna: tab woh turant bhaap bankar kamre ki umas badha deta hai, aur chhat waise bhi phir se garam ho jaati hai.",
+    "description": "Shaam ko chhat par paani — raat bhar kamra kam garam rehta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10518,11 +10630,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thanda",
       "summer"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Sabse upar ki manzil par, sookhi garmi wale dinon mein.",
+    "saman": [
+      "Ek balti ya paip",
+      "Mug"
+    ],
+    "kaise": [
+      "Suraj dhalne ke baad, lagbhag chhe baje, chhat par jao.",
+      "Poori chhat par barabar paani chhidko — bhar mat do, bas satah geeli ho.",
+      "Paani ko apne aap sookhne do.",
+      "Bahut garam dinon mein ek ghante baad dobara chhidak sakte ho."
+    ],
+    "kyun": "Paani ko bhaap banne ke liye bahut saari garmi chahiye, aur woh garmi woh seedha chhat se leta hai — isliye chhat ka taapman girta hai aur raat bhar woh neeche kamre mein kam garmi chhodti hai. Shaam ka waqt isliye hai ki tab chhat apni poori jama garmi chhodna shuru karti hai, aur usi waqt use hatana sabse kaam ka hai.",
+    "kab_nahi": "Dopahar mein mat chhidko: tab paani turant bhaap ban ke kamre ki umas badha deta hai aur chhat waise bhi phir se garam ho jaati hai, yaani mehnat bekaar. Umas wale shehron mein bhi yeh kam chalta hai. Aur chhat par paani bharne mat do — ruka paani seelan aur machchar dono deta hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10534,7 +10654,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "92bec6d7-138f-4350-1aab-a3bfc130ba74",
     "title": "खिड़की पर गीला खस का पर्दा",
-    "description": "खस या बाँस की चिक बाहर टाँग कर दोपहर में गीली कर दो। आती हवा गीले पर्दे से गुज़रते वक्त अपनी गर्मी पानी को भाप बनाने में दे देती है, इसलिए कमरे में ठंडी पहुँचती है। यही कूलर का भी सिद्धांत है। इसीलिए यह सूखी गर्मी में ही चलता है — उमस वाले शहरों में हवा पहले से भरी है और सिर्फ चिपचिपाहट बढ़ती है।",
+    "description": "खस या बाँस की चिक बाहर टाँग कर गीली कर दो — बिना बिजली का कूलर।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10546,11 +10666,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thanda",
       "summer"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "सूखी गर्मी वाले शहरों में, उस खिड़की पर जहाँ से हवा अंदर आती है।",
+    "saman": [
+      "खस की टट्टी या बाँस की चिक",
+      "पानी",
+      "मग या स्प्रे"
+    ],
+    "kaise": [
+      "पहले देखो कि दिन में हवा किस खिड़की से अंदर आती है।",
+      "चिक को उसी खिड़की के बाहर की तरफ टाँगो, अंदर नहीं।",
+      "दोपहर में उस पर पानी छिड़क कर गीली करो।",
+      "सूखने पर दोबारा गीली करो — दिन में दो-तीन बार।"
+    ],
+    "kyun": "अंदर आती हवा गीले पर्दे से गुज़रते वक्त अपनी गर्मी उस पानी को भाप बनाने में दे देती है, इसलिए वो कमरे में कई डिग्री ठंडी पहुँचती है। यही कूलर का भी पूरा सिद्धांत है, बस वहाँ पंखा और पंप लगे होते हैं। खस में एक और फायदा है — गीली होने पर उससे एक मिट्टी जैसी खुशबू भी आती है।",
+    "kab_nahi": "उमस वाले शहरों में हवा पहले से नमी से भरी है, पानी उड़ता नहीं और सिर्फ चिपचिपाहट बढ़ती है। बिना हवा वाले दिन भी कुछ नहीं होता, क्योंकि ठंडी हवा अंदर लाने वाली चीज़ हवा ही है। और चिक को अंदर की तरफ टाँगने पर कमरे में नमी बढ़ती है, ठंडक नहीं।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10562,7 +10691,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "cafb4dab-71fc-c489-bee5-89cb965ccd5d",
     "title": "Pankha khidki se bahar ki taraf",
-    "description": "Garm taraf ki khidki par pankha bahar ki taraf mooh karke rakho, aur chhaya wali khidki kholo. Kamre mein pankha ghumane se hawa chalti to hai par garmi wahin rehti hai — woh sirf pasina udata hai. Bahar ki taraf chalane se garam hawa nikalti hai aur uski jagah thandi taraf se aati hai, yaani aap garmi hata rahe ho, ghuma nahi rahe.",
+    "description": "Garam taraf ki khidki par pankha bahar ki taraf — garmi hatao, ghumao mat.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10574,11 +10703,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "hawa",
       "ventilation"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Raat ko, jab bahar ki hawa andar se thandi ho chuki ho. Table ya exhaust fan se.",
+    "saman": [
+      "Table fan ya exhaust fan",
+      "Do khidkiyan — ek garam taraf, ek thandi taraf"
+    ],
+    "kaise": [
+      "Dekho ki kaunsi deewar din bhar dhoop khaati hai — woh garam taraf hai.",
+      "Us taraf ki khidki par pankha rakho, uska mooh bahar ki taraf.",
+      "Doosri taraf ki, chhaya wali khidki poori khol do.",
+      "Pankha chala do. Beech ke darwaze khule rakho taaki hawa bah sake."
+    ],
+    "kyun": "Kamre ke beech mein ghoomta pankha hawa chalata hai par garmi wahin rehti hai — woh sirf aapke pasine ko udata hai, isliye aap ko thanda lagta hai jabki kamra utna hi garam hai. Bahar ki taraf chalane par woh garam hawa kamre se bahar phenkta hai, aur uski jagah doosri khidki se thandi hawa khinch ke aati hai: yaani aap garmi hata rahe ho, ghuma nahi rahe.",
+    "kab_nahi": "Yeh tabhi chalta hai jab bahar ki hawa andar se thandi ho — dopahar mein yeh ulta kaam karta hai aur bahar ki garmi andar kheench lata hai. Doosri khidki khuli honi zaroori hai: ek hi khidki par pankha lagane se hawa ko aane ka raasta nahi milta aur kuch nahi hota.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10590,7 +10727,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "bb493fa6-0bf9-7815-4dcd-8af575cefd1e",
     "title": "दोपहर में पर्दे बंद, शाम को खोलो",
-    "description": "ग्यारह से चार तक पर्दे बंद। शीशा धूप को अंदर आने देता है पर उससे बनी गर्मी को बाहर नहीं जाने देता — कमरा छोटा ग्रीनहाउस बन जाता है, और यही सबसे बड़ा स्रोत है। हल्के रंग के पर्दे ज़्यादा लौटाते हैं। सूरज ढलते ही खोल कर आमने-सामने की खिड़कियाँ चालू करो।",
+    "description": "शीशा धूप अंदर आने देता है पर गर्मी बाहर नहीं जाने देता — पर्दा उसे शुरू में ही रोकता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10602,11 +10739,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thanda",
       "summer"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर उस कमरे में जिसकी खिड़की पर दोपहर में सीधी धूप पड़ती है।",
+    "saman": [
+      "हल्के रंग के पर्दे, या कोई मोटी चादर"
+    ],
+    "kaise": [
+      "देखो कि किस खिड़की पर ग्यारह से चार के बीच सीधी धूप आती है।",
+      "उस खिड़की के पर्दे पूरे खींच दो — किनारों से रोशनी न आए।",
+      "पर्दे हल्के रंग के रखो, और हो सके तो बाहर की तरफ भी कुछ छाया।",
+      "सूरज ढलते ही पर्दे और आमने-सामने की खिड़कियाँ दोनों खोल दो।"
+    ],
+    "kyun": "धूप शीशे से छोटी तरंगों के रूप में अंदर आती है और फर्श तथा सामान को गरम करती है; वो गरम सतहें फिर लंबी तरंगों में गर्मी छोड़ती हैं, और शीशा उन लंबी तरंगों को बाहर नहीं जाने देता — इसलिए कमरा एक छोटा ग्रीनहाउस बन जाता है और गर्मी अंदर जमा होती जाती है। पर्दा उस धूप को पहले ही रोक देता है, जमा हुई गर्मी निकालने से यह कहीं आसान है।",
+    "kab_nahi": "अंदर लगा पर्दा गर्मी को शीशे के अंदर ही रोकता है, इसलिए वो बाहर लगी छाया या चिक से कम असरदार है। और पूरे दिन सब पर्दे बंद रखने पर कमरा अंधेरा और घुटा हुआ हो जाता है — सिर्फ धूप वाली खिड़की बंद करो, पूरा घर नहीं।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10618,7 +10762,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "73e36916-ed5f-715a-81cd-2213b36c8bef",
     "title": "Kalai aur gardan par thanda paani",
-    "description": "Kalai aur gardan ke peeche thanda paani tees second. Un do jagahon par badi khoon ki naliyan satah ke bahut paas hain, isliye wahan thanda hua khoon poore sharir mein jaata hai — yahi poore sharir ko jaldi thanda karta hai. Sir par geela tauliya achha lagta hai par utna kaam nahi karta.",
+    "description": "Kalai aur gardan ke peeche tees second thanda paani — poora sharir jaldi thanda hota hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10630,11 +10774,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thanda",
       "health"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Dhoop se laut ke, ya garmi mein kaam ke beech jaldi thanda hone ke liye.",
+    "saman": [
+      "Behta thanda paani ya geela kapda"
+    ],
+    "kaise": [
+      "Dono kalaiyon ko tees-tees second thande behte paani ke neeche rakho.",
+      "Phir geela haath ya kapda gardan ke peeche rakho.",
+      "Chaaho to kohni ke andar ki taraf bhi — wahan bhi wahi baat hai.",
+      "Saath mein paani piyo. Bahar se thanda karna andar ke paani ki jagah nahi leta."
+    ],
+    "kyun": "Un jagahon par badi khoon ki naliyan tvacha ki satah ke bahut paas se guzarti hain. Wahan thanda hua khoon dil ke zariye poore sharir mein pahunchta hai, isliye sirf us jagah nahi, poora sharir thanda hota hai — yahi wajah hai ki sir par geela tauliya achha lagta hai par utna kaam nahi karta, kyunki wahan gehri naliyan satah ke utne paas nahi hain.",
+    "kab_nahi": "Yeh aaram ke liye hai. Loo ke hamle mein — pasina band, garam sookhi tvacha, uljhan ya behoshi — yeh kaafi nahi: wahan poore sharir par thanda paani daalte hue turant aspataal le jaana hai. Aur barfeela paani seedha mat daalo, usse tvacha ki naliyan sikud jaati hain aur thandak andar pahunchti hi nahi.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10646,7 +10797,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "fda9f4cb-f578-24d8-360d-76d13358679b",
     "title": "सूती कपड़े ही गर्मी में",
-    "description": "सूती कपड़ा पसीना सोख कर उसे सतह तक लाता है जहाँ वो उड़ता है, और उड़ता पसीना ही शरीर को ठंडा करता है। पॉलिएस्टर पानी नहीं सोखता, इसलिए पसीना त्वचा पर बैठा रहता है और ठंडक मिलती ही नहीं। एक ही तापमान में सूती में ठंडा लगना इसी वजह से है, कपड़े के रंग या मोटाई से नहीं।",
+    "description": "सूती पसीना सोख कर उड़ने देता है; पॉलिएस्टर उसे त्वचा पर बैठा रहने देता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10658,11 +10809,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cotton",
       "summer"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "गर्मी में रोज़ पहनने के कपड़ों में, और खास कर धूप में काम करने वालों के लिए।",
+    "saman": [
+      "सूती कपड़े, ढीले और हल्के रंग के"
+    ],
+    "kaise": [
+      "गर्मी के लिए सूती या लिनन चुनो, पॉलिएस्टर और नायलॉन नहीं।",
+      "ढीले कपड़े लो — शरीर और कपड़े के बीच हवा की परत चाहिए।",
+      "हल्के रंग, ताकि धूप का कम हिस्सा सोखा जाए।",
+      "लेबल पढ़ कर लो: बहुत से 'सूती दिखने वाले' कपड़े असल में मिले-जुले होते हैं।"
+    ],
+    "kyun": "शरीर को ठंडा करने वाली चीज़ पसीना नहीं, पसीने का उड़ना है — उड़ते वक्त वो त्वचा से गर्मी लेकर जाता है। सूती रेशा पानी को अपने अंदर खींच कर कपड़े की बाहरी सतह तक फैला देता है, जहाँ से वो आसानी से उड़ता है। पॉलिएस्टर पानी सोखता ही नहीं, इसलिए पसीना त्वचा और कपड़े के बीच बैठा रहता है और ठंडक मिलती ही नहीं।",
+    "kab_nahi": "यह आराम की बात है, तापमान की नहीं — सूती कपड़ा गर्मी से बचाता नहीं, बस पसीने को काम करने देता है, और उमस में तो पसीना वैसे भी ठीक से नहीं उड़ता। खेल या भागदौड़ के लिए बने कुछ आधुनिक कपड़े जान कर पसीना बाहर धकेलने के लिए बुने जाते हैं और वहाँ यह नियम उल्टा पड़ सकता है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10672,9 +10830,9 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-27T10:00:00Z"
   },
   {
-    "id": "23e02528-fc67-36c9-859f-cf4ddf5f923f",
-    "title": "Cooler ki paddi geeli, hawa ka rasta khula",
-    "description": "Cooler hawa ko paani se thanda karta hai, yaani woh kamre mein nami bhi daalta hai. Agar kamra poora band ho to nami badhti jaati hai, aur bhari hawa mein paani udna band ho jaata hai — tab cooler sirf umas banata hai. Ek khidki thodi khuli rakho. Yahi AC se uska sabse bada farak hai: AC band kamre mein behtar chalta hai, cooler khule mein.",
+    "id": "f36278db-8e9e-f32b-54f4-ccc115b84b6c",
+    "title": "Cooler chalao to ek khidki khuli rakho",
+    "description": "Cooler band kamre mein umas banata hai — use hawa ka raasta chahiye.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10686,11 +10844,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "khus",
       "summer"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Har us kamre mein jahan desert cooler chalta hai. AC par yeh laagu nahi hota.",
+    "saman": [
+      "Cooler",
+      "Ek khidki ya roshandan"
+    ],
+    "kaise": [
+      "Cooler ko khidki ke paas rakho taaki use bahar ki hawa mile.",
+      "Kamre ki doosri taraf ki ek khidki ya roshandan thoda khula rakho.",
+      "Paddi poori geeli rehni chahiye — pump chalu aur tanki mein paani.",
+      "Season shuru hone se pehle paddi badal lo. Purani paddi par jami parat hawa rok deti hai."
+    ],
+    "kyun": "Cooler hawa ko paani uda ke thanda karta hai, yaani woh kamre mein thandak ke saath nami bhi daalta hai. Band kamre mein woh nami jama hoti jaati hai, aur nami se bhari hawa mein paani udna band ho jaata hai — us haalat mein cooler thanda karna band karke sirf umas banane lagta hai. Khuli khidki us nami ko bahar jaane ka raasta deti hai.",
+    "kab_nahi": "Yahi AC se uska sabse bada farak hai, aur dono ko ek jaisa chalana donon ko bigadta hai: AC band kamre mein behtar chalta hai, cooler khule mein. Umas wale shehron mein cooler waise bhi kam kaam karta hai. Aur cooler ki tanki ka paani hafte mein badlo — ruka paani machchar ka ghar ban jaata hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10700,9 +10866,9 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-27T16:00:00Z"
   },
   {
-    "id": "a66e663d-3c4b-bbb2-1c19-e138d1c3e04f",
-    "title": "Sardi mein kaanch par akhbaar",
-    "description": "Raat ko khidki ke kaanch par akhbaar ya gatta laga do. Kaanch deewar se kahin tez garmi bahar nikalta hai — kamre ki garmi usi se sabse zyada jaati hai. Kaagaz ke beech ki hawa rukawat ka kaam karti hai. Subah hata do: usi kaanch se din ki dhoop andar aati hai, jo muft ki garmi hai.",
+    "id": "996cacac-dd90-aca8-5a6c-2ee79a9516ca",
+    "title": "Sardi mein raat ko kaanch par akhbaar",
+    "description": "Raat ko khidki ke kaanch par akhbaar ya gatta — subah hata do.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10714,11 +10880,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thand",
       "winter"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Sardi mein, un kamron mein jahan heater nahi hai aur khidki bade kaanch ki hai.",
+    "saman": [
+      "Akhbaar ya gatta",
+      "Tape"
+    ],
+    "kaise": [
+      "Shaam dhalne ke baad kaanch ke naap ka akhbaar ya gatta kaat lo.",
+      "Use kaanch par tape se laga do — kinaron par bhi, taaki hawa na nikle.",
+      "Parde bhi upar se neeche tak kheench do.",
+      "Subah dhoop nikalte hi sab hata do."
+    ],
+    "kyun": "Kaanch deewar se kahin tezi se garmi bahar nikalta hai, isliye raat ko kamre ki garmi sabse zyada usi se jaati hai — aur bada kaanch wala kamra heater ke baad bhi jaldi thanda ho jaata hai. Kaagaz khud rokta nahi, uske aur kaanch ke beech ki rukee hui hawa rokti hai, kyunki thehri hawa garmi bahut dheere le jaati hai.",
+    "kab_nahi": "Subah hatana zaroori hai: usi kaanch se din ki dhoop andar aati hai, jo muft ki garmi hai, aur dhaka kaanch use bhi rok dega. Nam khidki par akhbaar chipak ke gal jaata hai aur phungi chhod sakta hai — wahan gatta behtar hai. Aur yeh darwaze ki daraar se aati hawa ka koi hal nahi.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10730,7 +10904,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "82eaca5d-2356-03ee-c988-66b73cf60c16",
     "title": "दरवाज़े के नीचे मुड़ा तौलिया",
-    "description": "दरवाज़े के नीचे की दरार से ठंडी हवा सीधे फर्श पर बहती है — ठंडी हवा भारी होती है इसलिए वो नीचे ही रहती है, वहीं जहाँ पैर हैं, और इसीलिए यह दरार बाकी किसी से ज़्यादा महसूस होती है। मुड़ा तौलिया उसे रोक देता है। गर्मी में यही धूल और गंध भी रोकता है।",
+    "description": "दरवाज़े के नीचे की दरार से ही सबसे ज़्यादा ठंड आती है — उसे तौलिये से भर दो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10742,11 +10916,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thand",
       "winter"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "सर्दी में बाहर खुलने वाले दरवाज़े पर, और बाथरूम के दरवाज़े पर भी।",
+    "saman": [
+      "पुराना तौलिया या मोटा कपड़ा"
+    ],
+    "kaise": [
+      "दरवाज़ा बंद करके नीचे की दरार देखो — दिन में बाहर की रोशनी वहाँ से दिखेगी।",
+      "तौलिये को लंबाई में मोड़ कर एक मोटा रोल बना लो।",
+      "उसे दरवाज़े के अंदर की तरफ, दरार से सटा कर रख दो।",
+      "सुबह हटा दो, वरना दरवाज़ा खोलते वक्त वो फँसता है।"
+    ],
+    "kyun": "ठंडी हवा गरम हवा से भारी होती है, इसलिए वो फर्श के पास ही बहती है — यानी दरवाज़े के नीचे की दरार से आती हवा सीधे वहाँ पहुँचती है जहाँ पैर हैं, और इसी वजह से वो दरार बाकी किसी दरार से कहीं ज़्यादा महसूस होती है। मुड़ा तौलिया उस बहाव को रोक देता है।",
+    "kab_nahi": "यह कमरा गरम नहीं करता, बस ठंडी हवा का एक रास्ता बंद करता है — खिड़की और दीवार से जाती गर्मी वैसी ही रहेगी। और जिस कमरे में गैस या कोयले का हीटर चल रहा हो वहाँ हर दरार बंद करना खतरनाक है: वहाँ हवा का आना-जाना ज़रूरी है।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10758,7 +10939,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "f286d943-0dc0-bc27-7ce1-527f0a33c301",
     "title": "Moze pehan ke soyo",
-    "description": "Sharir pairon aur haathon se sabse tez garmi chhodta hai — wahan khoon ki naliyan satah ke paas hain aur satah ka kshetrafal zyada hai. Thande paer dimaag ko sharir thanda hone ka sanket dete hain, isliye neend nahi aati. Ek jodi moze do razai se zyada farak deta hai, aur razai ke neeche pasina bhi nahi aata.",
+    "description": "Thande paer neend aane hi nahi dete — ek jodi moze do razai se zyada deti hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10770,11 +10951,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thand",
       "winter"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Sardi ki raaton mein, aur un logon ke liye jinke paer hamesha thande rehte hain.",
+    "saman": [
+      "Ek jodi dheele sooti ya oon ke moze"
+    ],
+    "kaise": [
+      "Sone se pehle paer dho ke poore sookhe kar lo — geele paer aur thande hote hain.",
+      "Dheele moze pehno, kase nahi.",
+      "Raat mein garmi lage to utaar dena theek hai; asli kaam neend aane tak ka hai.",
+      "Har raat saaf moze — wahi jode kai raat pehnne se tvacha kharab hoti hai."
+    ],
+    "kyun": "Sharir paer aur haath se sabse tezi se garmi chhodta hai, kyunki wahan khoon ki naliyan tvacha ke paas hain. Neend aane ka sanket theek usi waqt shuru hota hai jab sharir in kinaron se garmi chhodna shuru karta hai — par thand mein woh naliyan sikud jaati hain, garmi nikal nahi pati, aur woh poora sanket ruk jaata hai. Moze paer garam karke un naliyon ko khol dete hain.",
+    "kab_nahi": "Kase moze ulta kaam karte hain, woh khoon ka behaav hi rok dete hain. Aur shugar mein paer ka ehsaas kam hota hai: wahan garam paani ki bottle ya heater se jalne ka asli khatra hai, aur sirf moze hi theek hain. Jinhe razai mein pasina aata ho unke liye yeh nahi.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -10784,9 +10972,9 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-28T10:00:00Z"
   },
   {
-    "id": "22ff054f-74fc-5edf-506a-6040354fc9f0",
-    "title": "कपड़े अंदर सुखाओ तो हवा चलाओ",
-    "description": "बरसात में कपड़ों से आने वाली मस्टी बू धीरे सूखते गीले कपड़े पर पनपे बैक्टीरिया से आती है — वो नमी के घंटों में बढ़ते हैं, इसलिए जल्दी सूखना ही पूरा इलाज है। कपड़े फैला कर रखो और पंखा चालू करो: चलती हवा गर्मी से ज़्यादा काम करती है। आखिरी खंगाल में आधा कप सिरका बचे बैक्टीरिया को भी हटा देता है।",
+    "id": "e2857c34-6577-dc70-8152-33de9f256c8c",
+    "title": "कपड़े अंदर सुखाओ तो पंखा चलाओ",
+    "description": "बरसात की मस्टी बू देर से सूखने से आती है — जल्दी सूखना ही पूरा इलाज है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -10798,11 +10986,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sukhana",
       "smell"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "बारिश के दिनों में, जब कपड़े घर के अंदर ही सुखाने पड़ते हैं।",
+    "saman": [
+      "पंखा",
+      "सूखाने की रस्सी या स्टैंड",
+      "आधा कप सिरका"
+    ],
+    "kaise": [
+      "धोने के बाद कपड़ों को मशीन में या हाथ से अच्छी तरह निचोड़ो।",
+      "उन्हें फैला कर टाँगो — एक-दूसरे से सटा कर नहीं, बीच में जगह छोड़ कर।",
+      "पंखा चालू करके उसकी हवा सीधे कपड़ों पर पड़ने दो।",
+      "कमरे की एक खिड़की थोड़ी खुली रखो, ताकि नमी बाहर जाए।",
+      "बू की शिकायत रहती हो तो आखिरी खंगाल में आधा कप सिरका डालो।"
+    ],
+    "kyun": "वो मस्टी बू कपड़े की नहीं, उस पर पनपे बैक्टीरिया की है — वो गीले कपड़े पर उन घंटों में बढ़ते हैं जब वो नम रहता है, इसलिए जितनी देर सूखने में लगेगी उतनी बू पक्की होगी। चलती हवा कपड़े की सतह से उड़ी नमी को वहाँ से हटाती रहती है, इसलिए वो सिर्फ गर्मी से ज़्यादा काम करती है।",
+    "kab_nahi": "बंद कमरे में पंखा चलाने से नमी कमरे में ही रहती है और दीवार पर सीलन बैठती है — खिड़की खुली रखना इस जुगाड़ का हिस्सा है, अलग सलाह नहीं। और जो बू कपड़े में पहले ही बैठ चुकी है वो पंखे से नहीं जाएगी, उसे सिरके या गरम पानी में दोबारा धोना पड़ेगा।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11150,7 +11348,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "a1393948-adb5-697a-eb65-18f40ed47ea1",
     "title": "गैस की बू आए तो स्विच मत छुओ",
-    "description": "रेगुलेटर बंद करो, खिड़कियाँ खोलो, बाहर निकलो। कोई भी स्विच मत दबाओ — न चालू, न बंद। स्विच के अंदर संपर्क टूटते वक्त एक छोटी चिंगारी बनती है, और हवा में भरी गैस को बस वही चाहिए। एलपीजी हवा से भारी है इसलिए वो फर्श पर बैठती है: दरवाज़ा खोलना झाड़ू से हवा निकालने से ज़्यादा काम करता है।",
+    "description": "रेगुलेटर बंद करो, खिड़कियाँ और दरवाज़े खोलो, बाहर निकलो — कोई स्विच मत दबाओ।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11162,12 +11360,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "rasoi"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
-    "saavdhani": null,
+    "kahan": "रसोई या किसी भी कमरे में, जहाँ से एलपीजी सिलेंडर की बू आ रही हो।",
+    "saman": [
+      "कुछ नहीं — हाथ, और शांत दिमाग"
+    ],
+    "kaise": [
+      "सिलेंडर का रेगुलेटर बंद करो। जल रही आँच हो तो उसे भी बंद करो।",
+      "खिड़कियाँ और दरवाज़े खोल दो।",
+      "सब लोगों को बाहर निकालो।",
+      "बाहर आकर, घर से दूर जाकर गैस एजेंसी या आपात नंबर पर फोन करो।",
+      "बू पूरी तरह जाने तक अंदर मत जाओ।"
+    ],
+    "kyun": "एलपीजी हवा से भारी है, इसलिए वो ऊपर जाकर निकलने के बजाय फर्श पर बैठती जाती है और नीचे से भरती है — यही वजह है कि दरवाज़ा और नीची खिड़की खोलना ऊपर के रोशनदान से कहीं ज़्यादा काम करता है, और झाड़ू से हवा करने की कोशिश बेकार है। रेगुलेटर बंद करना सबसे पहले इसलिए है कि वो रिसाव के स्रोत को ही काट देता है।",
+    "kab_nahi": "अगर बू बहुत तेज़ है, या सिलेंडर खुद गरम लग रहा है, तो उसे छूने या उठाने की कोशिश मत करो — सीधे बाहर निकलो और दमकल को बुलाओ। और अगर बू रिसाव बंद करने के बाद भी बनी रहे तो पाइप या रेगुलेटर खराब है: उसे खुद बदलने की कोशिश मत करो, एजेंसी के आदमी से ही बदलवाओ।",
+    "saavdhani": "कोई भी बिजली का स्विच मत छुओ — न चालू करो, न बंद। लाइट, पंखा, एग्ज़ॉस्ट, फोन का चार्जर, दरवाज़े की घंटी, कुछ भी नहीं। स्विच के अंदर संपर्क टूटते या जुड़ते वक्त एक छोटी चिंगारी बनती है, जो दिखती भी नहीं, और हवा में भरी गैस को बस वही चाहिए। माचिस और लाइटर तो बिल्कुल नहीं। फोन भी बाहर जाकर ही करो।",
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -11178,7 +11384,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "967fddff-34c7-9f06-ca30-db85845835f1",
     "title": "Tel mein aag lage to dhakkan, paani nahi",
-    "description": "Aanch band karo aur dhakkan ya geela kapda daal do — aag ko oxygen chahiye aur dhakkan wahi kaat deta hai. Paani kabhi nahi: woh tel se bhaari hai isliye neeche jaata hai, wahan turant bhaap banta hai, aur phailta hua bhaap jalte tel ko poore rasoi mein uchhal deta hai. Yahi woh ek galti hai jo chhoti aag ko bada haadsa banati hai.",
+    "description": "Aanch band karo aur dhakkan ya geela kapda daal do — paani kabhi nahi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11190,12 +11396,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "rasoi",
       "safety"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
-    "saavdhani": null,
+    "kahan": "Rasoi mein, jab kadhai ya pan mein garam tel ne aag pakad li ho.",
+    "saman": [
+      "Kadhai ka dhakkan ya koi badi steel ki thali",
+      "Geela sooti kapda"
+    ],
+    "kaise": [
+      "Sabse pehle gas band karo. Regulator tak pahunch sake to wahi band karo.",
+      "Dhakkan ya badi thali ko kadhai par kinare se sarka ke rakho, upar se seedha mat daalo.",
+      "Dhakkan na mile to mota geela sooti kapda nichod ke upar daal do.",
+      "Dhakkan hataao mat. Kadhai ko poora thanda hone do — kam se kam aadha ghanta.",
+      "Aag kuch second mein na bujhe, ya phail rahi ho, to sabko bahar nikaal ke dumkal bulao."
+    ],
+    "kyun": "Aag ko jalte rehne ke liye hawa ki oxygen chahiye. Dhakkan us supply ko poori tarah kaat deta hai, isliye aag kuch second mein apne aap bujh jaati hai — isme kuch bujhaya nahi jaata, bas usse uska khana rok diya jaata hai. Dhakkan jaldi hatane par bachi garmi aur nayi hawa mil ke aag dobara pakad leti hai, isi liye use chhodna padta hai.",
+    "kab_nahi": "Yeh kadhai ya pan tak seemit chhoti aag ke liye hai. Agar aag deewar, parde ya chimney tak pahunch chuki hai to dhakkan ka sawal hi nahi — sabko bahar nikalo aur dumkal bulao. Aata, chini ya baking soda ke alawa koi powder mat daalo; aata to aag aur bhadka deta hai.",
+    "saavdhani": "Jalte tel par paani kabhi mat daalo. Paani tel se bhaari hai isliye woh neeche jaata hai, aur wahan ka taapman uske ubaal se kaheen upar hai — woh turant bhaap banta hai aur hazaar guna phailta hai, aur wahi phailta bhaap jalte tel ko poore rasoi mein uchhaal deta hai. Ek glass paani ek chhoti kadhai ki aag ko poore kamre ki aag bana deta hai, aur chehre aur haathon par gehri jalan deta hai. Jalti kadhai ko utha ke sink tak le jaane ki koshish bhi usi tarah khatarnaak hai.",
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -11206,7 +11421,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "ea781743-55f6-6325-6704-5f53eb1befea",
     "title": "मिर्ची हाथ में लगे तो तेल, पानी नहीं",
-    "description": "हाथ पर सरसों तेल या दूध मलो, फिर साबुन से धोओ। मिर्च का तीखापन कैप्सेसिन है, जो तेल में घुलता है और पानी में नहीं — इसीलिए नल के नीचे हाथ रखने से जलन फैलती है, जाती नहीं। दूध इसलिए काम करता है क्योंकि उसमें वसा है। आँख मत मलना, वहाँ धोने का कोई तरीका नहीं है, सिर्फ इंतज़ार है।",
+    "description": "हाथ पर तेल या दूध मलो, फिर साबुन से धोओ — पानी जलन फैलाता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11218,12 +11433,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "first aid",
       "rasoi"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
-    "saavdhani": null,
+    "kahan": "मिर्च काटने या मसाला पीसने के बाद, जब हाथ जलने लगे।",
+    "saman": [
+      "सरसों या कोई भी खाने का तेल",
+      "या थोड़ा दूध या दही",
+      "साबुन"
+    ],
+    "kaise": [
+      "हाथ पर एक चम्मच तेल या दूध लेकर अच्छी तरह मलो, आधा मिनट।",
+      "फिर साबुन से गुनगुने पानी में धो लो।",
+      "ज़रूरत हो तो दोहराओ।",
+      "अगली बार मिर्च काटने से पहले हाथ पर थोड़ा तेल लगा लो — तब यह होता ही नहीं।"
+    ],
+    "kyun": "मिर्च का तीखापन कैप्सेसिन नाम के यौगिक से है, और वो तेल में घुलता है, पानी में नहीं। इसीलिए नल के नीचे हाथ रखने से वो घुल कर जाता नहीं, बस हाथ पर और फैल जाता है — और जलन बढ़ी हुई लगती है। तेल उसे अपने में घोल लेता है, और फिर साबुन उस तेल को पानी के साथ बहा ले जाता है।",
+    "kab_nahi": "यह जलन हटाता है, नुकसान नहीं होने देता — पर बहुत तेज़ मिर्च लंबे समय तक लगी रहे तो त्वचा सचमुच लाल और छिल सकती है। उस हालत में ठंडी सिकाई करो और डॉक्टर को दिखाओ। और यह पहले ही हो चुकी जलन के लिए है; बचाव दस्ताने या तेल पहले लगाने में है।",
+    "saavdhani": "मिर्च वाले हाथ से आँख मत मलो, और बच्चों को मत छुओ। आँख में चला जाए तो उसे धोने का कोई अच्छा तरीका नहीं है — सादे ठंडे पानी से लगातार धोते रहो और इंतज़ार करो; जलन तेज़ हो, या आधे घंटे बाद भी धुँधला दिखे, तो डॉक्टर के पास जाओ। कॉन्टैक्ट लेंस पहने हों तो उन्हें पहले निकालो।",
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -11232,9 +11456,9 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-06-01T10:00:00Z"
   },
   {
-    "id": "a13ddef5-4915-1bb7-2682-e99c73e84fd0",
-    "title": "जले पर ठंडा बहता पानी, बर्फ नहीं",
-    "description": "दस मिनट ठंडा बहता पानी। जलने के बाद त्वचा में बची गर्मी अंदर की परतों को जलाती रहती है, और बहता पानी उसे लगातार बाहर ले जाता है — इसीलिए दस मिनट चाहिए, दस सेकंड नहीं। बर्फ खून की नलियाँ सिकोड़ कर नुकसान बढ़ाती है, और टूथपेस्ट या मक्खन गर्मी अंदर बंद कर देते हैं। छाला बड़ा हो या फैला हो तो डॉक्टर।",
+    "id": "2da4ed6e-d3e3-52c1-b305-c38f4f8dea20",
+    "title": "जले पर दस मिनट ठंडा बहता पानी, बर्फ नहीं",
+    "description": "दस मिनट ठंडा बहता पानी — बर्फ, टूथपेस्ट और मक्खन तीनों नुकसान करते हैं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11246,12 +11470,22 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "first aid",
       "health"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
-    "saavdhani": null,
+    "kahan": "रसोई, इस्तरी, गरम पानी या पटाखे से हुई छोटी जलन पर, तुरंत।",
+    "saman": [
+      "नल का बहता ठंडा पानी",
+      "साफ सूखा कपड़ा",
+      "घड़ी"
+    ],
+    "kaise": [
+      "जली जगह को तुरंत ठंडे बहते पानी के नीचे रखो।",
+      "पूरे दस मिनट रखो — घड़ी देखो, क्योंकि दर्द कम होते ही हाथ हटा लेने का मन करता है।",
+      "उस जगह की अंगूठी, घड़ी या चूड़ी पहले उतार लो, सूजन आने से पहले।",
+      "फिर साफ सूखे कपड़े से हल्का ढक दो। कसो मत।",
+      "कपड़ा त्वचा से चिपक गया हो तो उसे खींचो मत, वहीं छोड़ कर अस्पताल जाओ।"
+    ],
+    "kyun": "जलने के बाद त्वचा के अंदर बची गर्मी वहीं रुकी रहती है और नीचे की परतों को जलाती रहती है — यानी चोट उस पल रुकती नहीं, कुछ मिनट और बढ़ती है। बहता पानी उस गर्मी को लगातार बाहर ले जाता है, और इसीलिए दस मिनट चाहिए: भरे बर्तन का पानी खुद गरम हो जाता है और वही काम नहीं करता।",
+    "kab_nahi": "बहुत ठंडा या बर्फीला पानी नहीं, खास कर बच्चों और बुज़ुर्गों पर — बड़े हिस्से पर वो शरीर का तापमान गिरा देता है। और यह पहले दस मिनट का इलाज है: जलन के बाद अगर दर्द बढ़ता जाए, पीप आए, या बुखार हो तो वो संक्रमण है और डॉक्टर का मामला है।",
+    "saavdhani": "बर्फ, टूथपेस्ट, मक्खन, तेल, हल्दी या स्याही जले पर कभी नहीं। बर्फ खून की नलियाँ सिकोड़ कर उस जगह का खून रोक देती है और नुकसान बढ़ा देती है; टूथपेस्ट और मक्खन गर्मी को अंदर बंद कर देते हैं और घाव को संक्रमित करते हैं। छाले फोड़ो मत। हथेली से बड़ी जलन, चेहरे, हाथ, जोड़ या गुप्तांग की जलन, बिजली या रसायन से हुई जलन, और छोटे बच्चों की कोई भी जलन — ये सब सीधे अस्पताल जाते हैं, घरेलू इलाज नहीं।",
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -11262,7 +11496,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "1c08c2f3-24ce-1c2a-85c1-82a36624430d",
     "title": "Chhoti chot par haldi, gehri par doctor",
-    "description": "Saaf paani se dho ke chutki bhar haldi. Woh halka rogaanu-rodhi hai aur sadiyon se yahi ghar ka pehla jawab hai — chhoti, saaf chot ke liye theek hai. Dhone wala hissa dawa se zyada zaroori hai: zyadatar sankraman mitti se aata hai, hawa se nahi. Gehri, gandi, ya das minute baad bhi behti chot par yeh nahi — seedha doctor, aur tetanus ka sawal bhi unhi ka hai.",
+    "description": "Saaf paani se dhona dawa se zyada zaroori hai — haldi uske baad aati hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11274,11 +11508,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "first aid",
       "health"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Ghar mein lagi chhoti, upari chot par — chhilna, halka katna.",
+    "saman": [
+      "Saaf behta paani",
+      "Chutki haldi",
+      "Saaf kapda ya gauze"
+    ],
+    "kaise": [
+      "Chot ko saaf behte paani ke neeche achhi tarah dho lo — mitti aur kankar nikal jaane tak.",
+      "Saaf kapde se halke se thapthapa ke sukhao, ragdo mat.",
+      "Khoon beh raha ho to saaf kapde se seedha dabaav do, paanch minute.",
+      "Chutki haldi lagao aur saaf kapde se dhak do.",
+      "Agle do din dekhte raho — laal, garam, soojan ya peep sankraman ke sanket hain."
+    ],
+    "kyun": "Dhone wala hissa dawa se zyada zaroori hai: zyadatar sankraman mitti aur us cheez se aata hai jisse chot lagi, hawa se nahi — isliye jo kachra ghav mein reh gaya wahi baad mein dikkat deta hai, chahe upar kuch bhi laga lo. Haldi halka rogaanu-rodhi hai aur sadiyon se ghar ka pehla jawab raha hai; chhoti, saaf chot par woh theek hai, par woh dhone ki jagah nahi leti.",
+    "kab_nahi": "Gehri chot, jisme charbi ya maans dikhe; gandi ya zang lage lohe se lagi chot; jaanwar ka kaata; aankh ke paas ki chot; aur woh khoon jo das minute seedhe dabaav ke baad bhi na ruke — in sab par yeh nahi, seedha doctor. Tetanus ka tika kab laga tha, yeh sawal bhi unhi ka hai. Khule, gehre ghav mein haldi bhar dena use saaf karne ke bajay band kar deta hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11290,7 +11534,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "d61f57ef-71de-9adc-e84d-b8f5c39ac88a",
     "title": "पानी जमा मत होने दो",
-    "description": "गमले की तश्तरी, कूलर, टायर और छत की बाल्टी हफ्ते में एक बार खाली करो। डेंगू वाला मच्छर साफ ठहरे पानी में अंडे देता है और उसे उड़ने लायक बनने में लगभग एक हफ्ता लगता है — साप्ताहिक खाली करना उस चक्र को पूरा ही नहीं होने देता। स्प्रे उड़ते मच्छर मारता है; वो अगले हफ्ते फिर पैदा हो जाते हैं।",
+    "description": "हफ्ते में एक बार हर ठहरा पानी खाली करो — स्प्रे से ज़्यादा यही काम करता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11302,11 +11546,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paani",
       "safety"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "घर और छत में, बारिश के मौसम में और उसके बाद के दो महीनों में।",
+    "saman": [
+      "कुछ नहीं — बस हफ्ते का एक तय दिन"
+    ],
+    "kaise": [
+      "हफ्ते का एक दिन तय कर लो, मिसाल के लिए रविवार।",
+      "गमलों की तश्तरियाँ, कूलर की टंकी, छत पर पड़ी बाल्टी, पुराने टायर और फ्रिज के पीछे की ट्रे — सब खाली करो।",
+      "खाली करने के बाद बर्तन को सूखे कपड़े से पोंछो, सिर्फ उलटना काफी नहीं।",
+      "जो टंकी खाली नहीं हो सकती उसे कस कर ढक दो।",
+      "छत पर बेकार पड़ा सामान हटा दो — वही अगली बारिश में भरता है।"
+    ],
+    "kyun": "डेंगू फैलाने वाला मच्छर साफ, ठहरे पानी में ही अंडे देता है — नाली या गंदे पानी में नहीं, जो आम धारणा के उलट है। उसके अंडे से उड़ने लायक मच्छर बनने में लगभग एक हफ्ता लगता है, इसलिए हफ्ते में एक बार खाली करना उस चक्र को पूरा ही नहीं होने देता। पोंछना इसलिए ज़रूरी है कि अंडे बर्तन की दीवार से चिपके रहते हैं और सूखे में महीनों ज़िंदा रह सकते हैं।",
+    "kab_nahi": "स्प्रे और कॉइल उड़ते मच्छर मारते हैं, पर अगले हफ्ते नए निकल आते हैं — वो इस काम की जगह नहीं लेते, साथ चल सकते हैं। और यह सिर्फ आपके घर तक काम करता है: पड़ोस का खुला प्लॉट या सोसायटी की पानी की टंकी भी उतनी ही बड़ी जगह है, और वो अकेले नहीं सुलझती।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11318,7 +11570,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "3f1f3f9a-6754-7362-3777-e8be6a297614",
     "title": "First aid box wahin rakho jahan sab jaante hain",
-    "description": "Jo dabba sirf aapko milta hai woh first aid box nahi hai. Chot ke waqt dhoondhne wala aksar woh hota hai jo ghabraya hua hai, aur ghabrahat mein yaad sabse pehle jaati hai. Ek hi shelf, kabhi na badle, ghar ke sab jaante hon. Saal mein ek baar expiry dekho — purana antiseptic kaam nahi karta aur bharose ki jagah le leta hai.",
+    "description": "Jo dabba sirf aapko milta hai woh first aid box nahi hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11330,11 +11582,25 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "ghar",
       "safety"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Har ghar mein — ek tay shelf, jiski jagah kabhi na badle.",
+    "saman": [
+      "Ek dabba",
+      "Dettol ya koi antiseptic",
+      "Gauze aur bandage",
+      "Tape",
+      "Kainchi",
+      "Dard ki aam goli",
+      "ORS ke do packet"
+    ],
+    "kaise": [
+      "Ek aisi jagah chuno jo bachchon aur budhon dono ki pahunch mein ho — rasoi ya baithak, bathroom nahi.",
+      "Dabbe par bada likh do: FIRST AID.",
+      "Ghar ke har aadmi ko dikha do ki woh kahan hai. Ek baar kehna kaafi nahi, dikhana padta hai.",
+      "Saal mein ek baar kholo, expiry dekho aur khatm hui cheez bhar do.",
+      "Ambulance aur paas ke aspataal ka number dabbe ke andar chipka do."
+    ],
+    "kyun": "Chot ke waqt dabba dhoondhne wala aksar woh hota hai jo ghabraya hua hai, ya jisne use kabhi nahi khola — aur ghabrahat mein yaad sabse pehle jaati hai. Isi liye dabbe ki asli sharat uski jagah ka pakka hona hai, uske andar ka saman nahi. Bathroom isliye nahi ki wahan ki nami dawa aur gauze dono jaldi kharab karti hai.",
+    "kab_nahi": "Purana antiseptic kaam nahi karta aur usse bura yeh hai ki woh bharose ki jagah le leta hai — isliye saal mein ek baar dekhna is jugaad ka hissa hai, alag salah nahi. Aur yeh chhoti chot ke liye hai: gehri chot, jalan, behoshi ya saans ki takleef mein dabba kholne mein waqt mat gawao, ambulance bulao.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11346,7 +11612,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "2bc07246-c89b-0e74-b90e-b06fed3495a6",
     "title": "ज़रूरी नंबर कागज़ पर",
-    "description": "दो-तीन नंबर कागज़ पर, रसोई की अलमारी के दरवाज़े के अंदर। फोन मर सकता है, खो सकता है, लॉक हो सकता है, या घबराए बच्चे के हाथ में हो सकता है — और आजकल किसी को कोई नंबर याद नहीं रहता क्योंकि फोन याद रखता है। लिखा नंबर उन सब हालात में काम करता है।",
+    "description": "दो-तीन नंबर कागज़ पर, रसोई की अलमारी के दरवाज़े के अंदर।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11358,11 +11624,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "ghar"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर घर में, खास कर जहाँ बच्चे, बुज़ुर्ग या अकेले रहने वाले लोग हैं।",
+    "saman": [
+      "एक कागज़ और मोटा मार्कर",
+      "टेप"
+    ],
+    "kaise": [
+      "कागज़ पर बड़े अक्षरों में लिखो: एंबुलेंस (102 या 108), पुलिस (112), और घर के दो लोगों के नंबर।",
+      "पड़ोसी का एक नंबर भी लिखो — वो सबसे जल्दी पहुँचता है।",
+      "नीचे घर का पूरा पता भी लिखो, मकान नंबर और कोई पहचान की निशानी के साथ।",
+      "उसे रसोई की अलमारी के दरवाज़े के अंदर चिपका दो, और एक कॉपी फ्रिज पर।",
+      "घर के बच्चों को दिखा दो कि वो कहाँ है।"
+    ],
+    "kyun": "फोन मर सकता है, खो सकता है, लॉक हो सकता है, या घबराए हुए बच्चे के हाथ में हो सकता है — और आजकल किसी को कोई नंबर याद नहीं रहता, क्योंकि याद रखने का काम फोन ने ले लिया है। लिखा हुआ कागज़ उन सब हालात में काम करता है। पता इसलिए लिखा जाता है कि घबराहट में लोग अपना ही पता ठीक से नहीं बता पाते, और एंबुलेंस को वही चाहिए।",
+    "kab_nahi": "कागज़ पुराना हो जाए तो वो मदद नहीं, देरी है — साल में एक बार नंबर जाँच लो, खास कर बदले हुए मोबाइल नंबर। और यह फोन की जगह नहीं लेता: असली आपात में सबसे पहले फोन ही उठाना है, कागज़ तब काम आता है जब वो न चले।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11374,7 +11649,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "e790cfa0-839f-b633-7fc9-acbd9472a909",
     "title": "Raat ki torch aur chappal bistar ke neeche",
-    "description": "Ek torch aur ek joda chappal hamesha ek hi jagah, bistar ke neeche. Raat ke power cut mein uthna hi woh waqt hai jab farsh par toota kaanch, gira paani ya saanp ho sakta hai — aur wahi waqt hai jab aap dono dhoondh nahi paoge. Phone ki torch chalti hai, par phone aksar doosre kamre mein charge ho raha hota hai.",
+    "description": "Ek torch aur ek joda chappal hamesha ek hi jagah — bistar ke neeche.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11386,11 +11661,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "torch",
       "safety"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "Un gharon mein jahan raat ko bijli jaati hai, aur har ghar mein jahan budhe log hain.",
+    "saman": [
+      "Chhoti torch",
+      "Ek joda chappal"
+    ],
+    "kaise": [
+      "Ek torch lo jo mahino bina istemal ke chalti rahe.",
+      "Use aur ek joda chappal bistar ke us taraf rakho jis taraf se aap utarte ho.",
+      "Jagah tay rakho — har raat wahi, chahe woh raat kaise bhi guzre.",
+      "Mahine mein ek baar torch jala ke dekh lo."
+    ],
+    "kyun": "Raat ke power cut mein uthna hi woh ek waqt hai jab farsh par toota kaanch, gira paani, bichhu ya saanp ho sakta hai — aur theek wahi waqt hai jab aap neend mein, andhere mein, dono cheezein dhoondh nahi paoge. Jagah tay hone se dhoondhna khatm ho jaata hai: haath sochne se pehle wahin jaata hai. Phone ki torch chalti hai, par phone aksar doosre kamre mein charge ho raha hota hai.",
+    "kab_nahi": "Yeh tabhi chalta hai jab jagah kabhi na badle aur torch chalti ho — mahine mein ek baar jaanchna iska hissa hai. Aur jin budhon ko raat ko uthna hi padta hai unke liye torch kaafi nahi: wahan raste mein ek night light behtar hai, kyunki torch uthana bhi ek kaam hai.",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11400,9 +11683,9 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-06-02T22:00:00Z"
   },
   {
-    "id": "e79ccaf8-98ae-91d3-5681-3996fab6731f",
-    "title": "बुजुर्गों के रास्ते में नाइट लाइट",
-    "description": "बिस्तर से बाथरूम के रास्ते में एक छोटी नाइट लाइट। उम्र के साथ आँख को अंधेरे में ढलने में कई गुना ज़्यादा समय लगता है, और संतुलन भी आँख पर ज़्यादा निर्भर हो जाता है — इसलिए वो रास्ता जो दिन में आसान है, रात में सबसे खतरनाक हो जाता है। बिजली न के बराबर लगती है और कूल्हे की हड्डी टूटना बुढ़ापे की सबसे बड़ी मोड़ वाली चोट है।",
+    "id": "6f828a1a-0061-5e58-c824-8ddd01c335f1",
+    "title": "बुज़ुर्गों के रास्ते में नाइट लाइट",
+    "description": "बिस्तर से बाथरूम के रास्ते में एक छोटी नाइट लाइट — बिजली न के बराबर लगती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11414,11 +11697,19 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "light",
       "safety"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "हर उस घर में जहाँ कोई बुज़ुर्ग है, और उस रास्ते पर जो रात में बार-बार लिया जाता है।",
+    "saman": [
+      "एक या दो छोटी नाइट लाइट (सेंसर वाली और भी अच्छी)",
+      "रास्ते में खाली जगह"
+    ],
+    "kaise": [
+      "बिस्तर से बाथरूम तक का रास्ता रात में खुद चल कर देखो।",
+      "उस रास्ते के बीच में एक, और बाथरूम के दरवाज़े पर एक नाइट लाइट लगाओ।",
+      "रास्ते से दरी, तार, स्टूल और फिसलने वाली चीज़ें हटा दो।",
+      "बाथरूम में एक पकड़ने वाली रॉड लगवा सको तो वो इससे भी ज़्यादा काम की है।"
+    ],
+    "kyun": "उम्र के साथ आँख को अंधेरे में ढलने में कई गुना ज़्यादा समय लगता है, और संतुलन भी आँख पर ज़्यादा निर्भर हो जाता है — इसलिए वो रास्ता जो दिन में आसान है, रात में सबसे खतरनाक हो जाता है। हल्की लगातार रोशनी आँख को उस पूरे इंतज़ार से बचा लेती है, और तेज़ बल्ब के उलट वो चौंधियाती भी नहीं।",
+    "kab_nahi": "रोशनी तभी काम करती है जब रास्ता खाली हो — नाइट लाइट लगा कर रास्ते में दरी और तार छोड़ देना उसका मतलब खत्म कर देता है। और बार-बार रात को उठना, लड़खड़ाना या चक्कर आना सिर्फ रोशनी का मामला नहीं: वो दवा, रक्तचाप या प्रोस्टेट का सवाल हो सकता है, और डॉक्टर को बताना चाहिए।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11430,7 +11721,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "8491699c-8036-be33-1f92-117c474aff47",
     "title": "गरम तेल में पानी की बूँद नहीं",
-    "description": "सब्ज़ी पोंछ कर ही गरम तेल में डालो। पानी तेल से भारी है इसलिए वो तली में जाता है, और वहाँ का तापमान उसके उबाल से कहीं ऊपर होता है — वो तुरंत भाप बन कर हज़ार गुना फैलता है और तेल को ऊपर उछाल देता है। यही छींटे जलाते हैं। कड़ाही का ढक्कन पास रखो, और आग लगे तो ढक कर बुझाओ।",
+    "description": "सब्ज़ी पोंछ कर ही गरम तेल में डालो — पानी की बूँद तेल उछालती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11442,11 +11733,20 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "rasoi",
       "safety"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "तलते वक्त, खास कर धुली सब्ज़ी, भीगी दाल या जमी हुई चीज़ कड़ाही में डालते वक्त।",
+    "saman": [
+      "साफ सूखा कपड़ा या किचन पेपर",
+      "कड़ाही का ढक्कन पास में"
+    ],
+    "kaise": [
+      "धुली सब्ज़ी या पकौड़े की सामग्री को कपड़े से पोंछ कर सुखाओ।",
+      "फ्रीज़र से निकली चीज़ पहले पूरी तरह पिघलने दो, फिर पोंछो।",
+      "कड़ाही में डालते वक्त दूर से मत फेंको — किनारे से, अपने से दूर की तरफ सरकाओ।",
+      "कड़ाही को तीन-चौथाई से ज़्यादा मत भरो।",
+      "ढक्कन हमेशा पास रखो।"
+    ],
+    "kyun": "पानी तेल से भारी है, इसलिए बूँद तेल के ऊपर नहीं रहती, सीधे तली तक जाती है — और वहाँ का तापमान पानी के उबाल से कहीं ऊपर होता है, इसलिए वो एक ही पल में भाप बन कर लगभग हज़ार गुना फैलती है। वही फैलाव ऊपर का जलता तेल उछाल देता है, और वही छींटे हाथ और चेहरे पर पड़ते हैं।",
+    "kab_nahi": "पोंछना छींटे कम करता है, पूरी तरह खत्म नहीं — सब्ज़ी के अंदर का पानी तो रहता ही है, इसलिए दूरी और ढक्कन दोनों चाहिए। और अगर तेल ने आग पकड़ ली तो यह बात वहाँ लागू नहीं होती: वहाँ आँच बंद करके ढक्कन, और पानी बिल्कुल नहीं।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
@@ -11458,7 +11758,7 @@ export const DEMO_JUGAADS: Jugaad[] = [
   {
     "id": "6f750981-9dd5-1859-ca11-7a9a2fd84daa",
     "title": "सीढ़ी पर दो हाथ, एक काम",
-    "description": "सीढ़ी पर चढ़ कर सामान पकड़ने की कोशिश मत करो। दोनों हाथ भरे होने पर शरीर संतुलन सिर्फ पैरों से सँभालता है, और सीढ़ी पर पैर एक सीधी रेखा में होते हैं — वहाँ से झुकाव लौटाने का कोई रास्ता नहीं बचता। कोई नीचे खड़ा हो, या सामान पहले ऊपर रख दो।",
+    "description": "सीढ़ी पर चढ़ कर सामान पकड़ने की कोशिश मत करो — पहले रखो, फिर चढ़ो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11470,11 +11770,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "ghar"
     ],
-    "kahan": null,
-    "saman": [],
-    "kaise": [],
-    "kyun": null,
-    "kab_nahi": null,
+    "kahan": "घर में सीढ़ी या स्टूल पर चढ़ कर किए जाने वाले हर काम में — पंखा, अलमारी, परदे, छत।",
+    "saman": [
+      "मज़बूत सीढ़ी",
+      "एक आदमी नीचे",
+      "रस्सी या बाल्टी, सामान ऊपर भेजने के लिए"
+    ],
+    "kaise": [
+      "सीढ़ी को समतल, बिना फिसलन वाले फर्श पर खड़ा करो और नीचे के पाए जाँच लो।",
+      "सामान पहले ऊपर रख दो, या किसी से पकड़ा दो — हाथ में लेकर मत चढ़ो।",
+      "किसी को नीचे सीढ़ी पकड़ कर खड़ा रखो।",
+      "चढ़ते वक्त शरीर सीढ़ी के बीच में रहे — बगल में झुक कर पहुँचने की कोशिश मत करो।",
+      "सीढ़ी के सबसे ऊपर के दो डंडों पर मत चढ़ो।"
+    ],
+    "kyun": "दोनों हाथ भरे होने पर शरीर अपना संतुलन सिर्फ पैरों से सँभालता है, और सीढ़ी पर दोनों पैर लगभग एक ही सीधी रेखा में होते हैं — यानी बगल की तरफ संतुलन लौटाने का कोई रास्ता बचता ही नहीं। बगल में झुकने पर शरीर का भार सीढ़ी के पाए से बाहर चला जाता है, और वहीं से पूरी सीढ़ी पलटती है।",
+    "kab_nahi": "कुर्सी, स्टूल और पलंग सीढ़ी नहीं हैं, चाहे काम कितना भी छोटा लगे — गिरने की ज़्यादातर घरेलू चोटें इन्हीं पर खड़े होने से होती हैं। और बिजली का काम, छत का पंखा या बाहर की सफाई इस जुगाड़ से नहीं सुधरती: वो काम अकेले करने के नहीं हैं।",
     "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
