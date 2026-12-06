@@ -465,7 +465,11 @@ language sql stable security definer set search_path = public, extensions as $$
       websearch_to_tsquery('english', btrim(coalesce(q, ''))) as tsq
   ),
   matched as (
-    select j.*,
+    -- The whole row as ONE composite column, not j.* plus relevance.
+    -- j.* would make this CTE one column wider than public.jugaads, and
+    -- the cast that used to follow then fails with "cannot cast type
+    -- record to jugaads" the moment anyone adds a column to the table.
+    select j as rec,
            case when a.raw = '' then 0 else
                ts_rank_cd('{0.1,0.3,0.6,1.0}'::float4[], j.search_doc, a.tsq) * 10
              + (case when j.title ilike '%' || a.raw || '%' then 3 else 0 end)
@@ -482,18 +486,18 @@ language sql stable security definer set search_path = public, extensions as $$
         or word_similarity(a.raw, j.search_text) > 0.6
       )
   )
-  select m::public.jugaads, count(*) over () as total
+  select m.rec, count(*) over () as total
   from matched m
   order by
     m.relevance desc,
-    case when sort = 'new' then extract(epoch from m.created_at) end desc nulls last,
-    case when sort = 'top' then m.upvotes end desc nulls last,
+    case when sort = 'new' then extract(epoch from (m.rec).created_at) end desc nulls last,
+    case when sort = 'top' then (m.rec).upvotes end desc nulls last,
     case when sort = 'trending'
-      then (m.upvotes + m.tried_count * 2)::numeric
-           / power(greatest(extract(epoch from (now() - m.created_at)) / 3600, 0) + 2, 0.8)
+      then ((m.rec).upvotes + (m.rec).tried_count * 2)::numeric
+           / power(greatest(extract(epoch from (now() - (m.rec).created_at)) / 3600, 0) + 2, 0.8)
     end desc nulls last,
-    m.created_at desc,
-    m.id
+    (m.rec).created_at desc,
+    (m.rec).id
   limit least(lim, 120) offset greatest(off, 0);
 $$;
 
