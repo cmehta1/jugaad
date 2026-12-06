@@ -12,6 +12,23 @@ export type Jugaad = {
   /** A tenth category the submitter proposed; moderators decide what to do. */
   suggested_category: string | null;
   problem_tags: string[];
+  /**
+   * The structured recipe. All optional: rows written before the format
+   * existed have only `description`, and the page falls back to it rather
+   * than rendering a skeleton of empty headings.
+   */
+  /** Where and when this jugaad applies. */
+  kahan: string | null;
+  /** What you need before you start. */
+  saman: string[];
+  /** The steps, in order. */
+  kaise: string[];
+  /** The mechanism — why it actually works. */
+  kyun: string | null;
+  /** Where it stops working: the failure mode, the limit. */
+  kab_nahi: string | null;
+  /** Only where there is a real danger. Rendered as a warning block. */
+  saavdhani: string | null;
   upvotes: number;
   tried_count: number;
   status: JugaadStatus;

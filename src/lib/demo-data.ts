@@ -20,12 +20,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "summer",
       "power bill"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-12T22:00:00Z"
+    "created_at": "2026-02-21T10:00:00Z"
   },
   {
     "id": "76d22bc3-d513-01b5-b39e-0f83a7863c3d",
@@ -42,12 +48,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "summer",
       "curtain"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-13T04:00:00Z"
+    "created_at": "2026-02-21T16:00:00Z"
   },
   {
     "id": "c1866b05-ad50-c09f-6ad4-93101e1ddc5b",
@@ -64,12 +76,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "no fridge",
       "electricity"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-13T10:00:00Z"
+    "created_at": "2026-02-21T22:00:00Z"
   },
   {
     "id": "955ea1d1-80a7-7318-85be-fb05d79d3807",
@@ -86,12 +104,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "garmi",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-13T16:00:00Z"
+    "created_at": "2026-02-22T04:00:00Z"
   },
   {
     "id": "f80e5bd6-342d-a72a-b287-2d3710bd1a38",
@@ -108,12 +132,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "load shedding",
       "emergency"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-13T22:00:00Z"
+    "created_at": "2026-02-22T10:00:00Z"
   },
   {
     "id": "b73acbd7-0ba4-8a7b-620d-b17e7a3331f5",
@@ -130,12 +160,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tools",
       "stripped"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-14T04:00:00Z"
+    "created_at": "2026-02-22T16:00:00Z"
   },
   {
     "id": "2eef9aee-bebb-3c82-efd4-7a71a7b726f3",
@@ -152,12 +188,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "antenna",
       "cable"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-14T10:00:00Z"
+    "created_at": "2026-02-22T22:00:00Z"
   },
   {
     "id": "eb484a1a-a87f-fb8f-d8dc-c79dbc29eb32",
@@ -174,12 +216,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "slow",
       "router"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-14T16:00:00Z"
+    "created_at": "2026-02-23T04:00:00Z"
   },
   {
     "id": "3050be21-74ff-49ce-1255-735321b2c36b",
@@ -196,12 +244,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tv",
       "not working"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-14T22:00:00Z"
+    "created_at": "2026-02-23T10:00:00Z"
   },
   {
     "id": "5096ba20-e72b-5a11-3e87-106e2f37afc5",
@@ -218,12 +272,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kitchen",
       "cleaning"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-15T04:00:00Z"
+    "created_at": "2026-02-23T16:00:00Z"
   },
   {
     "id": "8a48b62d-eb2d-7e55-6ec9-2b35bfd8afe7",
@@ -240,12 +300,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "icing",
       "birthday"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-15T10:00:00Z"
+    "created_at": "2026-02-23T22:00:00Z"
   },
   {
     "id": "8c2fff99-93fb-d49b-efa7-c529db07d53f",
@@ -262,12 +328,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "lpg",
       "refill"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-15T16:00:00Z"
+    "created_at": "2026-02-24T04:00:00Z"
   },
   {
     "id": "4b8b9121-4f4a-be73-a3c6-19212ee80310",
@@ -284,12 +356,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "strainer",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-15T22:00:00Z"
+    "created_at": "2026-02-24T10:00:00Z"
   },
   {
     "id": "154ee946-afdc-dfa8-ae61-d8fd29c91a91",
@@ -306,12 +384,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "utensils",
       "scrub"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-16T04:00:00Z"
+    "created_at": "2026-02-24T16:00:00Z"
   },
   {
     "id": "481309d0-c2c4-713f-d15e-39b615971bc7",
@@ -328,12 +412,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "plumbing",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-16T10:00:00Z"
+    "created_at": "2026-02-24T22:00:00Z"
   },
   {
     "id": "15f25bf9-d1ab-1dcb-1d76-7c2564ec6dde",
@@ -350,12 +440,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "motor",
       "wastage"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-16T16:00:00Z"
+    "created_at": "2026-02-25T04:00:00Z"
   },
   {
     "id": "7f7f4100-99b2-7f34-777b-0e981fa26f3d",
@@ -372,12 +468,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "holiday",
       "garden"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-16T22:00:00Z"
+    "created_at": "2026-02-25T10:00:00Z"
   },
   {
     "id": "dd07c376-18e3-a329-5dcd-f9ce06e5771f",
@@ -394,12 +496,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bill",
       "geyser"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-17T04:00:00Z"
+    "created_at": "2026-02-25T16:00:00Z"
   },
   {
     "id": "a44a6874-9321-1eb0-ea45-a2fa0104e1ef",
@@ -416,12 +524,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "table",
       "fix"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-17T10:00:00Z"
+    "created_at": "2026-02-25T22:00:00Z"
   },
   {
     "id": "e0572cff-e4f5-6209-1aa3-857d9aa94005",
@@ -438,12 +552,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "wood",
       "sliding"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-17T16:00:00Z"
+    "created_at": "2026-02-26T04:00:00Z"
   },
   {
     "id": "7b74cadb-b47b-7390-ca0a-8259155471a9",
@@ -460,12 +580,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "rented house",
       "moving"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-17T22:00:00Z"
+    "created_at": "2026-02-26T10:00:00Z"
   },
   {
     "id": "8ea31588-142d-f63b-09ae-36c2b6f07f43",
@@ -482,12 +608,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "balcony",
       "lift"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-18T04:00:00Z"
+    "created_at": "2026-02-26T16:00:00Z"
   },
   {
     "id": "af7efd89-4329-5811-891f-deca884c29e1",
@@ -504,12 +636,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fuel",
       "stranded"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-18T10:00:00Z"
+    "created_at": "2026-02-26T22:00:00Z"
   },
   {
     "id": "ad9936eb-d00b-2abf-4157-1102239eca11",
@@ -526,12 +664,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "video",
       "hands free"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-18T16:00:00Z"
+    "created_at": "2026-02-27T04:00:00Z"
   },
   {
     "id": "598d40f2-5542-e1e9-24e2-d6fd453e7fa4",
@@ -548,12 +692,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "coil",
       "natural"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-18T22:00:00Z"
+    "created_at": "2026-02-27T10:00:00Z"
   },
   {
     "id": "a72fe063-1fc2-831c-34bc-8d1b8d5bfee1",
@@ -570,12 +720,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "rain",
       "smell"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-19T04:00:00Z"
+    "created_at": "2026-02-27T16:00:00Z"
   },
   {
     "id": "bc31bfd0-3d02-66dd-bab3-09ec6c7bcc7d",
@@ -592,12 +748,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "shoes",
       "quick fix"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-19T10:00:00Z"
+    "created_at": "2026-02-27T22:00:00Z"
   },
   {
     "id": "fb89e529-7acd-b347-72dd-ed3bc18290ba",
@@ -614,12 +776,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "broken",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-19T16:00:00Z"
+    "created_at": "2026-02-28T04:00:00Z"
   },
   {
     "id": "12a513a5-9b07-0810-cbde-c1d1e6105bfd",
@@ -636,12 +804,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cutter",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-19T22:00:00Z"
+    "created_at": "2026-02-28T10:00:00Z"
   },
   {
     "id": "89ea7997-f2f2-ede7-cf93-c280140cb41c",
@@ -658,12 +832,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "leftover",
       "waste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-20T04:00:00Z"
+    "created_at": "2026-02-28T16:00:00Z"
   },
   {
     "id": "26aeebed-d00f-f799-6e4e-105fab55c6a8",
@@ -680,12 +860,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "winter",
       "setting"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-20T10:00:00Z"
+    "created_at": "2026-02-28T22:00:00Z"
   },
   {
     "id": "44657e7a-e31b-8ffb-fa79-ac8636967a8b",
@@ -702,12 +888,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paste",
       "storage"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-20T16:00:00Z"
+    "created_at": "2026-03-01T04:00:00Z"
   },
   {
     "id": "8f99a274-7259-7d78-2f43-c27263781436",
@@ -724,12 +916,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cleaning",
       "utensil"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-20T22:00:00Z"
+    "created_at": "2026-03-01T10:00:00Z"
   },
   {
     "id": "7bc68b35-72ed-3487-108c-1e9c75abf04c",
@@ -746,12 +944,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kitchen",
       "peel"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-21T04:00:00Z"
+    "created_at": "2026-03-01T16:00:00Z"
   },
   {
     "id": "8eabbc7d-a2f0-fc47-7806-273eadb3ccfd",
@@ -768,12 +972,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "flour",
       "taste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-21T10:00:00Z"
+    "created_at": "2026-03-01T22:00:00Z"
   },
   {
     "id": "b8a13005-99ae-ae2b-f8fa-0a11b4eeca3e",
@@ -790,12 +1000,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cleaning",
       "platform"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-21T16:00:00Z"
+    "created_at": "2026-03-02T04:00:00Z"
   },
   {
     "id": "f46ec585-5a14-2fd4-97b6-46a7c8c39499",
@@ -812,12 +1028,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "polish",
       "cleaning"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-21T22:00:00Z"
+    "created_at": "2026-03-02T10:00:00Z"
   },
   {
     "id": "363e38be-1581-cdd1-f7a7-8e115a42b7dd",
@@ -833,12 +1055,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "juice",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-22T04:00:00Z"
+    "created_at": "2026-03-02T16:00:00Z"
   },
   {
     "id": "9d66e19e-44bd-7612-9bf8-e00f7c8f511a",
@@ -855,12 +1083,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cutting",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-22T10:00:00Z"
+    "created_at": "2026-03-02T22:00:00Z"
   },
   {
     "id": "a99dc354-6625-8847-87dd-3b889311dd77",
@@ -877,12 +1111,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "monsoon",
       "storage"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-22T16:00:00Z"
+    "created_at": "2026-03-03T04:00:00Z"
   },
   {
     "id": "0c0b729c-bff5-3d64-ce76-7847f9ad04ce",
@@ -899,12 +1139,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kitchen",
       "tool"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-22T22:00:00Z"
+    "created_at": "2026-03-03T10:00:00Z"
   },
   {
     "id": "95cdf800-ce08-ead0-6bb3-59c670d06296",
@@ -921,12 +1167,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fix",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-23T04:00:00Z"
+    "created_at": "2026-03-03T16:00:00Z"
   },
   {
     "id": "8209cf2d-0b8c-630f-7e56-3689ba6e63c2",
@@ -943,12 +1195,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "baking",
       "flour"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-23T10:00:00Z"
+    "created_at": "2026-03-03T22:00:00Z"
   },
   {
     "id": "2a57d6b8-7a40-dce0-41e8-12ee28dda44a",
@@ -965,12 +1223,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "fresh"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-23T16:00:00Z"
+    "created_at": "2026-03-04T04:00:00Z"
   },
   {
     "id": "a53703e4-0527-3c5a-d0fb-53b61916fb30",
@@ -987,12 +1251,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "digestion",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-23T22:00:00Z"
+    "created_at": "2026-03-04T10:00:00Z"
   },
   {
     "id": "fe341099-ce4c-9cf9-3c08-24be2ee05087",
@@ -1009,12 +1279,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tawa",
       "waste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-24T04:00:00Z"
+    "created_at": "2026-03-04T16:00:00Z"
   },
   {
     "id": "c209c82f-5a25-7b36-67d2-2b1fc1628819",
@@ -1031,12 +1307,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tender",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-24T10:00:00Z"
+    "created_at": "2026-03-04T22:00:00Z"
   },
   {
     "id": "3c793621-75d7-166d-7097-cad859884fa5",
@@ -1053,12 +1335,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tiffin",
       "spoil"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-24T16:00:00Z"
+    "created_at": "2026-03-05T04:00:00Z"
   },
   {
     "id": "6c56ab9d-2890-021e-7cd5-06c8d210cb96",
@@ -1075,12 +1363,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cleaning",
       "marks"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-24T22:00:00Z"
+    "created_at": "2026-03-05T10:00:00Z"
   },
   {
     "id": "90038f16-9884-b0e7-47c9-531460fa18bb",
@@ -1097,12 +1391,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "drip",
       "painting"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-25T04:00:00Z"
+    "created_at": "2026-03-05T16:00:00Z"
   },
   {
     "id": "f65b5815-262c-9f05-533d-0178b9c8ea99",
@@ -1119,12 +1419,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "net",
       "window"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-25T10:00:00Z"
+    "created_at": "2026-03-05T22:00:00Z"
   },
   {
     "id": "ca5edc3d-c84b-8682-189c-6a92b983f51d",
@@ -1141,12 +1447,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tiles",
       "brush"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-25T16:00:00Z"
+    "created_at": "2026-03-06T04:00:00Z"
   },
   {
     "id": "46a8db49-3767-2a0d-78b0-7435eb50ec0d",
@@ -1163,12 +1475,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "monsoon",
       "clothes"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-25T22:00:00Z"
+    "created_at": "2026-03-06T10:00:00Z"
   },
   {
     "id": "615008d4-a7b1-c27f-1c80-f51bafb4434e",
@@ -1185,12 +1503,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "furniture",
       "marks"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-26T04:00:00Z"
+    "created_at": "2026-03-06T16:00:00Z"
   },
   {
     "id": "c7576fbe-e4dd-eea5-49af-ad4877a9c48f",
@@ -1207,12 +1531,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "furniture"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-26T10:00:00Z"
+    "created_at": "2026-03-06T22:00:00Z"
   },
   {
     "id": "49af7e67-3998-f3fe-4b6e-e7822213fd4b",
@@ -1229,12 +1559,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "door",
       "oil"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-26T16:00:00Z"
+    "created_at": "2026-03-07T04:00:00Z"
   },
   {
     "id": "f7f0194b-daf8-9038-7053-2432fc9e12fa",
@@ -1251,12 +1587,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tidy",
       "clip"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-26T22:00:00Z"
+    "created_at": "2026-03-07T10:00:00Z"
   },
   {
     "id": "8095a93d-25d5-2861-ae3f-71ae0501ea83",
@@ -1273,12 +1615,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "wood",
       "noise"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-27T04:00:00Z"
+    "created_at": "2026-03-07T16:00:00Z"
   },
   {
     "id": "9c0c6c5c-d7ed-f7f6-7d7c-34be32e4e7b8",
@@ -1295,12 +1643,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "monsoon",
       "noise"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-27T10:00:00Z"
+    "created_at": "2026-03-07T22:00:00Z"
   },
   {
     "id": "110acb81-c961-3b1a-7ec9-73e7ff80daab",
@@ -1317,12 +1671,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bag",
       "clothes"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-27T16:00:00Z"
+    "created_at": "2026-03-08T04:00:00Z"
   },
   {
     "id": "a896beba-ecc2-81d2-a41b-d268ba2276c4",
@@ -1339,12 +1699,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "back",
       "maintenance"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-27T22:00:00Z"
+    "created_at": "2026-03-08T10:00:00Z"
   },
   {
     "id": "7c341479-0e12-e9a1-f80c-738f2e3c42a6",
@@ -1361,12 +1727,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tilt",
       "hanging"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-28T04:00:00Z"
+    "created_at": "2026-03-08T16:00:00Z"
   },
   {
     "id": "3d6aac3d-e4c1-c74c-a90c-db2a411285c5",
@@ -1383,12 +1755,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "scale",
       "bathroom"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-28T10:00:00Z"
+    "created_at": "2026-03-08T22:00:00Z"
   },
   {
     "id": "0bb7cca1-5d1e-7559-b58e-245117eaa92f",
@@ -1405,12 +1783,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kitchen",
       "cleaning"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-28T16:00:00Z"
+    "created_at": "2026-03-09T04:00:00Z"
   },
   {
     "id": "70a0714e-5e4d-46b3-bdd0-e822585dd76f",
@@ -1427,12 +1811,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dust",
       "floor"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-02-28T22:00:00Z"
+    "created_at": "2026-03-09T10:00:00Z"
   },
   {
     "id": "24e8a525-a989-b108-42ae-398cc71778db",
@@ -1449,12 +1839,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "tidy"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-01T04:00:00Z"
+    "created_at": "2026-03-09T16:00:00Z"
   },
   {
     "id": "d050aa67-5f93-49e0-6a12-e72453c4aeea",
@@ -1471,12 +1867,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cleaning",
       "ceiling"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-01T10:00:00Z"
+    "created_at": "2026-03-09T22:00:00Z"
   },
   {
     "id": "3e7ef00d-bf9d-769d-9200-4ff5650bafd8",
@@ -1493,12 +1895,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "maintenance",
       "power cut"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-01T16:00:00Z"
+    "created_at": "2026-03-10T04:00:00Z"
   },
   {
     "id": "079c20cc-870d-f1f3-23fb-39d54e787bdb",
@@ -1515,12 +1923,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "port",
       "slow"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-01T22:00:00Z"
+    "created_at": "2026-03-10T10:00:00Z"
   },
   {
     "id": "b3c86695-8ecf-2503-6d82-0c2265ea008a",
@@ -1537,12 +1951,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "broken",
       "fraying"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-02T04:00:00Z"
+    "created_at": "2026-03-10T16:00:00Z"
   },
   {
     "id": "5eb127b0-746c-1adf-7cce-103aa3c9830f",
@@ -1559,12 +1979,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "emergency",
       "bottle"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-02T10:00:00Z"
+    "created_at": "2026-03-10T22:00:00Z"
   },
   {
     "id": "907b3e0d-1397-de68-8a9f-629c766d4dd9",
@@ -1581,12 +2007,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "power"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-02T16:00:00Z"
+    "created_at": "2026-03-11T04:00:00Z"
   },
   {
     "id": "bf86aad9-7d49-6979-f486-ff0f13e76a4f",
@@ -1603,12 +2035,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "regulator",
       "cleaning"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-02T22:00:00Z"
+    "created_at": "2026-03-11T10:00:00Z"
   },
   {
     "id": "4a238918-44ac-eaa4-1798-cf08a20dd6c7",
@@ -1625,12 +2063,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "signal",
       "internet"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-03T04:00:00Z"
+    "created_at": "2026-03-11T16:00:00Z"
   },
   {
     "id": "6c5d32d7-3b54-a0a8-fdba-b052a5934743",
@@ -1647,12 +2091,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "battery",
       "fast"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-03T10:00:00Z"
+    "created_at": "2026-03-11T22:00:00Z"
   },
   {
     "id": "11b97f42-2efa-74f5-7d0e-3960766574cc",
@@ -1669,12 +2119,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "load",
       "electricity"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-03T16:00:00Z"
+    "created_at": "2026-03-12T04:00:00Z"
   },
   {
     "id": "aae071f2-3814-6ac0-7db6-dd66958de93a",
@@ -1691,12 +2147,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "electricity",
       "dispute"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-03T22:00:00Z"
+    "created_at": "2026-03-12T10:00:00Z"
   },
   {
     "id": "9a2ff042-ca0a-c118-6f7a-80ac8d872390",
@@ -1713,12 +2175,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "reuse",
       "security"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-04T04:00:00Z"
+    "created_at": "2026-03-12T16:00:00Z"
   },
   {
     "id": "5156b94b-6de5-7be0-b62f-011cea1b03c7",
@@ -1735,12 +2203,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tv",
       "saving"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-04T10:00:00Z"
+    "created_at": "2026-03-12T22:00:00Z"
   },
   {
     "id": "3cf17d76-f42f-876e-f970-a2d720098584",
@@ -1757,12 +2231,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "flush",
       "toilet"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-04T16:00:00Z"
+    "created_at": "2026-03-13T04:00:00Z"
   },
   {
     "id": "c04c4d5d-9aab-2cf9-e129-594a2c0bed97",
@@ -1779,12 +2259,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "shower",
       "reuse"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-04T22:00:00Z"
+    "created_at": "2026-03-13T10:00:00Z"
   },
   {
     "id": "b901a760-07ed-002d-80ed-31afaba8619d",
@@ -1801,12 +2287,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "reuse",
       "garden"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-05T04:00:00Z"
+    "created_at": "2026-03-13T16:00:00Z"
   },
   {
     "id": "f6757057-6fb1-89d8-a402-af4308c0f64f",
@@ -1823,12 +2315,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "water",
       "motor"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-05T10:00:00Z"
+    "created_at": "2026-03-13T22:00:00Z"
   },
   {
     "id": "2b4eb511-b8b5-c16c-a979-2569e6ef1c0d",
@@ -1845,12 +2343,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "hard water",
       "cleaning"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-05T16:00:00Z"
+    "created_at": "2026-03-14T04:00:00Z"
   },
   {
     "id": "ef5641c2-c717-897a-8371-a08d21663da1",
@@ -1867,12 +2371,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "monsoon",
       "filter"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-05T22:00:00Z"
+    "created_at": "2026-03-14T10:00:00Z"
   },
   {
     "id": "c4d345f8-8a49-7b57-fee8-174b710db960",
@@ -1889,12 +2399,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "motor",
       "level"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-06T04:00:00Z"
+    "created_at": "2026-03-14T16:00:00Z"
   },
   {
     "id": "e7f4f075-063d-7949-0550-a30d5a35bc77",
@@ -1911,12 +2427,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kitchen",
       "water"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-06T10:00:00Z"
+    "created_at": "2026-03-14T22:00:00Z"
   },
   {
     "id": "f7a4da54-9821-6148-b5b6-b84cb225e482",
@@ -1933,12 +2455,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "khus",
       "summer"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-06T16:00:00Z"
+    "created_at": "2026-03-15T04:00:00Z"
   },
   {
     "id": "766b3b4e-a95a-0ba5-9dd0-a7be81501fa6",
@@ -1955,12 +2483,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "ventilation",
       "summer"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-06T22:00:00Z"
+    "created_at": "2026-03-15T10:00:00Z"
   },
   {
     "id": "f2080966-d446-2fd8-f9f9-ce8e77e18ade",
@@ -1977,12 +2511,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "summer",
       "folk"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-07T04:00:00Z"
+    "created_at": "2026-03-15T16:00:00Z"
   },
   {
     "id": "fb453e85-cddc-1b52-82e3-3e1c03d09536",
@@ -1999,12 +2539,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cooling",
       "body"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-07T10:00:00Z"
+    "created_at": "2026-03-15T22:00:00Z"
   },
   {
     "id": "10dcfcea-8d12-f0df-6bb0-08e971493870",
@@ -2021,12 +2567,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sardi",
       "bed"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-07T16:00:00Z"
+    "created_at": "2026-03-16T04:00:00Z"
   },
   {
     "id": "0d3aef29-1506-6706-b632-e33699af2ec6",
@@ -2043,12 +2595,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "window",
       "cold"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-07T22:00:00Z"
+    "created_at": "2026-03-16T10:00:00Z"
   },
   {
     "id": "f991bd75-b138-1c10-2c20-059af091002d",
@@ -2065,12 +2623,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "drying",
       "smell"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-08T04:00:00Z"
+    "created_at": "2026-03-16T16:00:00Z"
   },
   {
     "id": "b2cb30dd-05dd-d5b1-afa0-aa172529b52a",
@@ -2087,12 +2651,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "umbrella",
       "habit"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-08T10:00:00Z"
+    "created_at": "2026-03-16T22:00:00Z"
   },
   {
     "id": "ee61a9d0-4d66-e69b-ec0d-cb89d170146d",
@@ -2109,12 +2679,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "damp",
       "smell"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-08T16:00:00Z"
+    "created_at": "2026-03-17T04:00:00Z"
   },
   {
     "id": "c556b27f-dd00-5a41-4048-d426d9cdc9e4",
@@ -2131,12 +2707,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "mileage",
       "bike"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-08T22:00:00Z"
+    "created_at": "2026-03-17T10:00:00Z"
   },
   {
     "id": "45ae582a-6651-96a3-1715-d8ab661d81d7",
@@ -2153,12 +2735,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sun",
       "parking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-09T04:00:00Z"
+    "created_at": "2026-03-17T16:00:00Z"
   },
   {
     "id": "444752dc-d417-79c0-8028-005db1c20587",
@@ -2175,12 +2763,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "maintenance",
       "rust"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-09T10:00:00Z"
+    "created_at": "2026-03-17T22:00:00Z"
   },
   {
     "id": "bb7919f7-a023-2f9c-f941-7941e13e4005",
@@ -2197,12 +2791,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "locked",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-09T16:00:00Z"
+    "created_at": "2026-03-18T04:00:00Z"
   },
   {
     "id": "e732301d-7269-6463-e764-f7115ba5d05d",
@@ -2219,12 +2819,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fuel",
       "cheating"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-09T22:00:00Z"
+    "created_at": "2026-03-18T10:00:00Z"
   },
   {
     "id": "02ba0b0d-2f45-8b3b-179e-719c51090cda",
@@ -2241,12 +2847,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bike",
       "riding"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-10T04:00:00Z"
+    "created_at": "2026-03-18T16:00:00Z"
   },
   {
     "id": "4d6ea9cc-b0b9-6c35-b47f-64487d072e0c",
@@ -2263,12 +2875,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "oil",
       "diagnosis"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-10T10:00:00Z"
+    "created_at": "2026-03-18T22:00:00Z"
   },
   {
     "id": "1263d344-6653-4199-6c4a-3d801d7af21e",
@@ -2285,12 +2903,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "garmi",
       "cooling"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-10T16:00:00Z"
+    "created_at": "2026-03-19T04:00:00Z"
   },
   {
     "id": "e395e46b-b5e0-c131-c112-3f4df6d94b30",
@@ -2307,12 +2931,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapoor",
       "repellent"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-10T22:00:00Z"
+    "created_at": "2026-03-19T10:00:00Z"
   },
   {
     "id": "751d7850-9a47-04dd-99bf-2a8dd99895c1",
@@ -2329,12 +2959,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "window",
       "natural"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-11T04:00:00Z"
+    "created_at": "2026-03-19T16:00:00Z"
   },
   {
     "id": "89aef57e-d271-92a7-a05b-5d87a21e3214",
@@ -2351,12 +2987,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "first aid",
       "wound"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-11T10:00:00Z"
+    "created_at": "2026-03-19T22:00:00Z"
   },
   {
     "id": "55185bea-1c2e-42cb-ceb2-f2f2c6238e1d",
@@ -2373,12 +3015,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "home",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-11T16:00:00Z"
+    "created_at": "2026-03-20T04:00:00Z"
   },
   {
     "id": "a3598b66-cc77-774b-e94e-d85e2f193d99",
@@ -2395,12 +3043,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "phone",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-11T22:00:00Z"
+    "created_at": "2026-03-20T10:00:00Z"
   },
   {
     "id": "a8d3f7ad-12f8-7731-1537-7d00b1d0158b",
@@ -2417,12 +3071,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cold",
       "home remedy"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-12T04:00:00Z"
+    "created_at": "2026-03-20T16:00:00Z"
   },
   {
     "id": "e522c76c-4ea3-5793-058c-b4421673b8e9",
@@ -2439,12 +3099,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "torch",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-12T10:00:00Z"
+    "created_at": "2026-03-20T22:00:00Z"
   },
   {
     "id": "d9b5359e-b43a-00ca-eaf7-319819aaa4e9",
@@ -2461,12 +3127,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "aadhaar",
       "emergency"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-12T16:00:00Z"
+    "created_at": "2026-03-21T04:00:00Z"
   },
   {
     "id": "0af8cfb1-d81d-4e0d-28f3-995f26cc856b",
@@ -2483,12 +3155,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "money",
       "habit"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-12T22:00:00Z"
+    "created_at": "2026-03-21T10:00:00Z"
   },
   {
     "id": "70a2623c-97d8-8344-c9fb-345258e1230b",
@@ -2505,12 +3183,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "grocery",
       "plastic"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-13T04:00:00Z"
+    "created_at": "2026-03-21T16:00:00Z"
   },
   {
     "id": "e2ef7016-0723-c7ed-d7ff-db3f1b471fda",
@@ -2527,12 +3211,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cheap",
       "bargain"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-13T10:00:00Z"
+    "created_at": "2026-03-21T22:00:00Z"
   },
   {
     "id": "6df32e27-ec85-1e2a-1f8c-de6c6cfcb85b",
@@ -2549,12 +3239,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "upi",
       "tracking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-13T16:00:00Z"
+    "created_at": "2026-03-22T04:00:00Z"
   },
   {
     "id": "d4bda171-d58c-3b94-e6a2-7ff1466bbef6",
@@ -2571,12 +3267,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "mochi",
       "saving"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-13T22:00:00Z"
+    "created_at": "2026-03-22T10:00:00Z"
   },
   {
     "id": "e6c8227d-4bb0-4d4d-5c0e-46f711b911a9",
@@ -2593,12 +3295,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "waste",
       "saving"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-14T04:00:00Z"
+    "created_at": "2026-03-22T16:00:00Z"
   },
   {
     "id": "eba40572-78d1-6a61-8a15-34605d135465",
@@ -2615,12 +3323,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bargain",
       "service"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-14T10:00:00Z"
+    "created_at": "2026-03-22T22:00:00Z"
   },
   {
     "id": "6507e033-acf7-d176-6561-5948389f3ae9",
@@ -2637,12 +3351,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "saving",
       "recurring"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-14T16:00:00Z"
+    "created_at": "2026-03-23T04:00:00Z"
   },
   {
     "id": "a8279e1b-d8a2-671b-66b5-ba235b24bd73",
@@ -2659,12 +3379,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "mall",
       "phone"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-14T22:00:00Z"
+    "created_at": "2026-03-23T10:00:00Z"
   },
   {
     "id": "cd390f47-1642-4689-613d-7b3e87aaa08e",
@@ -2681,12 +3407,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "memory",
       "phone"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-15T04:00:00Z"
+    "created_at": "2026-03-23T16:00:00Z"
   },
   {
     "id": "364d24cf-f6fe-de66-87e2-996281dbe85a",
@@ -2703,12 +3435,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bank",
       "office"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-15T10:00:00Z"
+    "created_at": "2026-03-23T22:00:00Z"
   },
   {
     "id": "b33411cc-b6c7-2f10-2968-41407c070b7f",
@@ -2725,12 +3463,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "charging",
       "life"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-15T16:00:00Z"
+    "created_at": "2026-03-24T04:00:00Z"
   },
   {
     "id": "d24b8fc7-0852-bfb6-0c96-da1c88aea62b",
@@ -2747,12 +3491,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sleep",
       "routine"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-15T22:00:00Z"
+    "created_at": "2026-03-24T10:00:00Z"
   },
   {
     "id": "0a2e8a3b-2c81-7637-c305-5496479ec1ff",
@@ -2769,12 +3519,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "lunch",
       "cloth"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-16T04:00:00Z"
+    "created_at": "2026-03-24T16:00:00Z"
   },
   {
     "id": "d9e65e41-773e-b862-a106-4a3ace9c34e0",
@@ -2791,12 +3547,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "parking",
       "toll"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-16T10:00:00Z"
+    "created_at": "2026-03-24T22:00:00Z"
   },
   {
     "id": "8bc44bcf-b41b-b6a9-404b-8e842c9ef85a",
@@ -2813,12 +3575,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "lost",
       "habit"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-16T16:00:00Z"
+    "created_at": "2026-03-25T04:00:00Z"
   },
   {
     "id": "53892f24-7c4f-16ac-c508-ec4c0f7ae580",
@@ -2835,12 +3603,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "shopping",
       "receipt"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-16T22:00:00Z"
+    "created_at": "2026-03-25T10:00:00Z"
   },
   {
     "id": "b5863956-0b10-4569-0835-e2dc480489c0",
@@ -2857,12 +3631,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "date",
       "freshness"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-17T04:00:00Z"
+    "created_at": "2026-03-25T16:00:00Z"
   },
   {
     "id": "139f2d48-47f6-49d3-0a48-8993d92938f2",
@@ -2879,12 +3659,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "backup",
       "eyes"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-17T10:00:00Z"
+    "created_at": "2026-03-25T22:00:00Z"
   },
   {
     "id": "b906b871-dff5-b8e2-bfe8-a648eaa4679a",
@@ -2901,12 +3687,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "plastic",
       "habit"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-17T16:00:00Z"
+    "created_at": "2026-03-26T04:00:00Z"
   },
   {
     "id": "33d61e9d-8236-8b75-c420-55df50b4506b",
@@ -2923,12 +3715,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "rona",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-17T22:00:00Z"
+    "created_at": "2026-03-26T10:00:00Z"
   },
   {
     "id": "ee12c909-ec5c-4e66-e06f-fd262fa5d644",
@@ -2945,12 +3743,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "overflow",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-18T04:00:00Z"
+    "created_at": "2026-03-26T16:00:00Z"
   },
   {
     "id": "cd9fe841-d2e3-a041-53a0-3f824430d629",
@@ -2967,12 +3771,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "waste",
       "nashta"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-18T10:00:00Z"
+    "created_at": "2026-03-26T22:00:00Z"
   },
   {
     "id": "a070867f-f52e-8465-ecda-38e75109421f",
@@ -2989,12 +3799,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-18T16:00:00Z"
+    "created_at": "2026-03-27T04:00:00Z"
   },
   {
     "id": "6c328c30-4eb7-e2a4-19bb-4d71c4eb05c6",
@@ -3011,12 +3827,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "smell",
       "cleaning"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-18T22:00:00Z"
+    "created_at": "2026-03-27T10:00:00Z"
   },
   {
     "id": "8d2a9602-fc17-5530-78ec-60ea66b4a5ed",
@@ -3033,12 +3855,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fix",
       "sabzi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-19T04:00:00Z"
+    "created_at": "2026-03-27T16:00:00Z"
   },
   {
     "id": "4c8ee2bc-f67e-9014-eaf7-8eb46b219cc0",
@@ -3055,12 +3883,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "fresh"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-19T10:00:00Z"
+    "created_at": "2026-03-27T22:00:00Z"
   },
   {
     "id": "a9f3b53f-e3ce-1c11-c331-8b370c5adfcc",
@@ -3077,12 +3911,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "utensil"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-19T16:00:00Z"
+    "created_at": "2026-03-28T04:00:00Z"
   },
   {
     "id": "6f202626-8af6-3dd6-4ef8-5808037dab68",
@@ -3099,12 +3939,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "winter",
       "jamana"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-19T22:00:00Z"
+    "created_at": "2026-03-28T10:00:00Z"
   },
   {
     "id": "7725452a-026d-fd4d-4186-217d7e975bea",
@@ -3121,12 +3967,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "breadcrumbs",
       "cutlet"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-20T04:00:00Z"
+    "created_at": "2026-03-28T16:00:00Z"
   },
   {
     "id": "3ed3fe3c-26a4-740a-5f6e-3ce70ac69836",
@@ -3143,12 +3995,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "starch",
       "reuse"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-20T10:00:00Z"
+    "created_at": "2026-03-28T22:00:00Z"
   },
   {
     "id": "a096694b-928c-84b7-0098-665f47d8fa80",
@@ -3165,12 +4023,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "measure",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-20T16:00:00Z"
+    "created_at": "2026-03-29T04:00:00Z"
   },
   {
     "id": "388bee0f-1df7-cf9b-3af6-f15f1cabf1da",
@@ -3187,12 +4051,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-20T22:00:00Z"
+    "created_at": "2026-03-29T10:00:00Z"
   },
   {
     "id": "956a045e-e257-8802-b69a-b901f6de0607",
@@ -3209,12 +4079,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "temperature",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-21T04:00:00Z"
+    "created_at": "2026-03-29T16:00:00Z"
   },
   {
     "id": "79b8d781-5cd6-01e3-e40d-bd77c7fd8b36",
@@ -3231,12 +4107,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fridge",
       "fresh"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-21T10:00:00Z"
+    "created_at": "2026-03-29T22:00:00Z"
   },
   {
     "id": "1bf9ff47-540e-8753-3b06-be344348c5a5",
@@ -3253,12 +4135,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-21T16:00:00Z"
+    "created_at": "2026-03-30T04:00:00Z"
   },
   {
     "id": "e16aed8d-d27b-93b1-d68c-b3c4c4b743b1",
@@ -3275,12 +4163,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cooking",
       "tip"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-21T22:00:00Z"
+    "created_at": "2026-03-30T10:00:00Z"
   },
   {
     "id": "01a88923-7c7b-e5fa-6c7b-4f5b42cb0463",
@@ -3297,12 +4191,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kadhi",
       "waste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-22T04:00:00Z"
+    "created_at": "2026-03-30T16:00:00Z"
   },
   {
     "id": "1de6fb7c-ae50-a515-7bc6-5448fc9c32ea",
@@ -3319,12 +4219,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sharp",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-22T10:00:00Z"
+    "created_at": "2026-03-30T22:00:00Z"
   },
   {
     "id": "e311d527-f381-f01a-87e8-53e831820c4d",
@@ -3341,12 +4247,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cutting",
       "cake"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-22T16:00:00Z"
+    "created_at": "2026-03-31T04:00:00Z"
   },
   {
     "id": "ece3f42b-ec1b-78eb-3a85-d75adb8461d1",
@@ -3363,12 +4275,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fridge",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-22T22:00:00Z"
+    "created_at": "2026-03-31T10:00:00Z"
   },
   {
     "id": "a03174c2-c44f-b924-fa18-af61347263bb",
@@ -3385,12 +4303,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "smell",
       "fix"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-23T04:00:00Z"
+    "created_at": "2026-03-31T16:00:00Z"
   },
   {
     "id": "3be6243c-b818-2130-fa74-d291d3d3e3a9",
@@ -3407,12 +4331,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "ankur"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-23T10:00:00Z"
+    "created_at": "2026-03-31T22:00:00Z"
   },
   {
     "id": "27e27772-4612-5e68-11c8-6e4ec06597fb",
@@ -3429,12 +4359,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "health",
       "bachat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-23T16:00:00Z"
+    "created_at": "2026-04-01T04:00:00Z"
   },
   {
     "id": "ac0dfb56-f817-55d2-6370-3ea68163ffe0",
@@ -3451,12 +4387,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tod",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-23T22:00:00Z"
+    "created_at": "2026-04-01T10:00:00Z"
   },
   {
     "id": "1a2c5ebc-eb48-c6a9-f294-d1d271f9edca",
@@ -3473,12 +4415,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "hinge",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-24T04:00:00Z"
+    "created_at": "2026-04-01T16:00:00Z"
   },
   {
     "id": "7cad6d41-8b4b-d3bb-084f-4e1a4033074a",
@@ -3495,12 +4443,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapde",
       "freshener"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-24T10:00:00Z"
+    "created_at": "2026-04-01T22:00:00Z"
   },
   {
     "id": "855ba5a1-f528-1f2c-b9e0-72cb78c3c3bf",
@@ -3517,12 +4471,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "fan"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-24T16:00:00Z"
+    "created_at": "2026-04-02T04:00:00Z"
   },
   {
     "id": "9cb7958e-d7dc-961c-5080-43d9ae772c58",
@@ -3539,12 +4499,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "wall"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-24T22:00:00Z"
+    "created_at": "2026-04-02T10:00:00Z"
   },
   {
     "id": "81dc7236-be6d-d6c7-394a-c6ef487e0a25",
@@ -3561,12 +4527,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "mattress",
       "dhool"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-25T04:00:00Z"
+    "created_at": "2026-04-02T16:00:00Z"
   },
   {
     "id": "db74d1fc-3585-2371-b354-8307d5a898d7",
@@ -3583,12 +4555,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "grip",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-25T10:00:00Z"
+    "created_at": "2026-04-02T22:00:00Z"
   },
   {
     "id": "54c16ae6-9532-d88c-f8ef-abe8671e0b86",
@@ -3605,12 +4583,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sabzi",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-25T16:00:00Z"
+    "created_at": "2026-04-03T04:00:00Z"
   },
   {
     "id": "2c1cb9ab-1d05-e0f8-9900-d467ec4b686a",
@@ -3627,12 +4611,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "cleaning"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-25T22:00:00Z"
+    "created_at": "2026-04-03T10:00:00Z"
   },
   {
     "id": "a0b35647-139b-a12c-22c1-81b2f8e28c2d",
@@ -3649,12 +4639,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "wobbly",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-26T04:00:00Z"
+    "created_at": "2026-04-03T16:00:00Z"
   },
   {
     "id": "11026d4d-5538-40d6-deb1-ed54aa49f6b7",
@@ -3671,12 +4667,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "deewar",
       "monsoon"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-26T10:00:00Z"
+    "created_at": "2026-04-03T22:00:00Z"
   },
   {
     "id": "b0da51bc-3a12-8802-2be3-25400ca118f4",
@@ -3693,12 +4695,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapde",
       "almirah"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-26T16:00:00Z"
+    "created_at": "2026-04-04T04:00:00Z"
   },
   {
     "id": "55d0e574-7c0a-4d18-f373-00740cb1d961",
@@ -3715,12 +4723,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "smell",
       "shoes"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-26T22:00:00Z"
+    "created_at": "2026-04-04T10:00:00Z"
   },
   {
     "id": "c78c7cbf-b0dd-489c-dc8d-d83815709fb4",
@@ -3737,12 +4751,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapda",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-27T04:00:00Z"
+    "created_at": "2026-04-04T16:00:00Z"
   },
   {
     "id": "35484f17-6f60-ca92-56bc-90212c5329a3",
@@ -3759,12 +4779,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "winter",
       "heating"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-27T10:00:00Z"
+    "created_at": "2026-04-04T22:00:00Z"
   },
   {
     "id": "65b846ae-0d27-fd48-3fcd-97c3c954f3ad",
@@ -3781,12 +4807,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "cleaning"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-27T16:00:00Z"
+    "created_at": "2026-04-05T04:00:00Z"
   },
   {
     "id": "7e9d9c93-7741-5d2b-da74-0526b9f5c1cc",
@@ -3803,12 +4835,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "drainage",
       "garden"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-27T22:00:00Z"
+    "created_at": "2026-04-05T10:00:00Z"
   },
   {
     "id": "232f86c8-d45a-0e93-3cb9-5977983d1cbe",
@@ -3825,12 +4863,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "pehchan",
       "organise"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-28T04:00:00Z"
+    "created_at": "2026-04-05T16:00:00Z"
   },
   {
     "id": "52547383-27cc-7ed8-f077-d59ecd78c8ca",
@@ -3847,12 +4891,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "plastic"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-28T10:00:00Z"
+    "created_at": "2026-04-05T22:00:00Z"
   },
   {
     "id": "712213e4-8a1f-f13b-6f36-dca848c61a69",
@@ -3869,12 +4919,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "keechad",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-28T16:00:00Z"
+    "created_at": "2026-04-06T04:00:00Z"
   },
   {
     "id": "8fff8a11-f71f-62c0-b93f-3215016c3920",
@@ -3891,12 +4947,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paani",
       "maintenance"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-28T22:00:00Z"
+    "created_at": "2026-04-06T10:00:00Z"
   },
   {
     "id": "687b8170-f60e-cde9-e5c9-85c50fa1a1db",
@@ -3913,12 +4975,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "charging",
       "battery"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-29T04:00:00Z"
+    "created_at": "2026-04-06T16:00:00Z"
   },
   {
     "id": "4627d467-aa83-99cc-8840-ca1bb52798ad",
@@ -3935,12 +5003,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bijli",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-29T10:00:00Z"
+    "created_at": "2026-04-06T22:00:00Z"
   },
   {
     "id": "18cb06cd-da3c-735d-f411-188be265b252",
@@ -3957,12 +5031,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "tv"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-29T16:00:00Z"
+    "created_at": "2026-04-07T04:00:00Z"
   },
   {
     "id": "d27f7fb9-ecf1-bc02-d9df-2ba3dd3a85a9",
@@ -3979,12 +5059,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bijli",
       "record"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-29T22:00:00Z"
+    "created_at": "2026-04-07T10:00:00Z"
   },
   {
     "id": "77389b19-76b0-4653-19f1-1eff5c777fc7",
@@ -4001,12 +5087,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "load",
       "bijli"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-30T04:00:00Z"
+    "created_at": "2026-04-07T16:00:00Z"
   },
   {
     "id": "d9694f2b-7117-4c4f-c7ca-314b817ff9cc",
@@ -4023,34 +5115,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "purana",
       "gadget"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-30T10:00:00Z"
-  },
-  {
-    "id": "0f927002-bb05-6706-26f1-b592f40cc474",
-    "title": "Tube light jhilmila rahi hai? Starter",
-    "description": "Purani tube light jhilmilane lage to aksar starter kharab hota hai, tube nahi. Starter bahut sasta aata hai — switch band karke badal do, tube bach jaati hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "tubelight",
-      "starter",
-      "repair",
-      "bijli"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-30T16:00:00Z"
+    "created_at": "2026-04-07T22:00:00Z"
   },
   {
     "id": "a5eba1dc-fe1a-dab2-04a7-4beabfbfb1e0",
@@ -4067,12 +5143,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "cooling"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-30T22:00:00Z"
+    "created_at": "2026-04-08T04:00:00Z"
   },
   {
     "id": "b2a91b08-8ad7-1361-15f1-6c5c9cb7a4a1",
@@ -4089,12 +5171,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "cable"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-31T04:00:00Z"
+    "created_at": "2026-04-08T10:00:00Z"
   },
   {
     "id": "da6eab2f-57ab-6413-aea1-a21762aa81b5",
@@ -4111,12 +5199,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paani",
       "motor"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-31T10:00:00Z"
+    "created_at": "2026-04-08T16:00:00Z"
   },
   {
     "id": "3fbb947c-35d5-6509-66e6-afc990e0ae99",
@@ -4133,12 +5227,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "washer",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-31T16:00:00Z"
+    "created_at": "2026-04-08T22:00:00Z"
   },
   {
     "id": "e1211995-54dd-2c68-a796-31da82931ffd",
@@ -4155,12 +5255,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paani",
       "shower"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-03-31T22:00:00Z"
+    "created_at": "2026-04-09T04:00:00Z"
   },
   {
     "id": "d71b6fbd-ff31-1df9-fe43-61b64fb0d8a0",
@@ -4177,12 +5283,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paudhe",
       "reuse"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-01T04:00:00Z"
+    "created_at": "2026-04-09T10:00:00Z"
   },
   {
     "id": "2ca0f9f5-8459-4aea-8019-f7e06047f018",
@@ -4199,12 +5311,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "paani"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-01T10:00:00Z"
+    "created_at": "2026-04-09T16:00:00Z"
   },
   {
     "id": "62e288be-0262-37a5-bee4-60c7af72e9ba",
@@ -4221,12 +5339,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "chhutti",
       "garden"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-01T16:00:00Z"
+    "created_at": "2026-04-09T22:00:00Z"
   },
   {
     "id": "ae3af167-ad21-6b1c-057a-5dd5d226634d",
@@ -4243,12 +5367,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paani",
       "health"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-01T22:00:00Z"
+    "created_at": "2026-04-10T04:00:00Z"
   },
   {
     "id": "1c4888cc-0731-ac87-62bc-c9b48252c881",
@@ -4265,12 +5395,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "drain",
       "bathroom"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-02T04:00:00Z"
+    "created_at": "2026-04-10T10:00:00Z"
   },
   {
     "id": "c1b20266-2891-b1d1-5bb2-fc5b313be422",
@@ -4287,12 +5423,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thanda",
       "summer"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-02T10:00:00Z"
+    "created_at": "2026-04-10T16:00:00Z"
   },
   {
     "id": "40e5f5ea-df60-8aa9-a860-bfae1ec3fb62",
@@ -4309,12 +5451,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "khus",
       "summer"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-02T16:00:00Z"
+    "created_at": "2026-04-10T22:00:00Z"
   },
   {
     "id": "5617c242-38df-25e2-42dd-ad195aa8a95a",
@@ -4331,34 +5479,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thanda",
       "summer"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-02T22:00:00Z"
-  },
-  {
-    "id": "a66e663d-3c4b-bbb2-1c19-e138d1c3e04f",
-    "title": "Sardi mein kaanch par akhbaar",
-    "description": "Raat ko khidki ke kaanch par akhbaar tape kar do. Kaanch se hi sabse zyada thand aati hai. Subah nikaal do, dhoop andar aane do.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "sardi",
-      "khidki",
-      "thand",
-      "winter"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-03T04:00:00Z"
+    "created_at": "2026-04-11T04:00:00Z"
   },
   {
     "id": "67df1c4f-a31f-54f1-aab9-73097ced9abf",
@@ -4375,12 +5507,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sukhana",
       "monsoon"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-03T10:00:00Z"
+    "created_at": "2026-04-11T10:00:00Z"
   },
   {
     "id": "3c485399-bc2e-cd46-0b11-0ee390efd562",
@@ -4397,12 +5535,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "monsoon",
       "zang"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-03T16:00:00Z"
+    "created_at": "2026-04-11T16:00:00Z"
   },
   {
     "id": "ecb2b084-2cd8-a8a2-5462-5c10df915cda",
@@ -4419,12 +5563,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "health",
       "summer"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-03T22:00:00Z"
+    "created_at": "2026-04-11T22:00:00Z"
   },
   {
     "id": "b9d0c5c4-c711-a8ea-1c71-eff344077396",
@@ -4441,12 +5591,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "seelan",
       "kapde"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-04T04:00:00Z"
+    "created_at": "2026-04-12T04:00:00Z"
   },
   {
     "id": "07275316-095a-58d9-34ba-ec70d15271a7",
@@ -4463,12 +5619,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "oil",
       "maintenance"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-04T10:00:00Z"
+    "created_at": "2026-04-12T10:00:00Z"
   },
   {
     "id": "63ca8220-7534-3e9e-1a77-c126d3e23d15",
@@ -4485,12 +5647,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "bike"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-04T16:00:00Z"
+    "created_at": "2026-04-12T16:00:00Z"
   },
   {
     "id": "f8b3c157-1fd9-8070-bdce-5923002565d3",
@@ -4507,34 +5675,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "shisha",
       "monsoon"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-04T22:00:00Z"
-  },
-  {
-    "id": "a17e2016-5901-6d8e-8410-f651dff69de5",
-    "title": "Petrol khatam? Gaadi ko tedha karo",
-    "description": "Scooter ko ek taraf jhuka ke thoda ruko — tanki ke kone ka petrol pipe tak aa jaata hai. Ek-do kilometre nikal jaate hain, pump tak pahunchne ke liye kaafi.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "petrol",
-      "scooter",
-      "reserve",
-      "bike"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-05T04:00:00Z"
+    "created_at": "2026-04-12T22:00:00Z"
   },
   {
     "id": "34f4de1d-07df-938e-fca3-982b8612899c",
@@ -4551,12 +5703,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kanoon",
       "gaadi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-05T10:00:00Z"
+    "created_at": "2026-04-13T04:00:00Z"
   },
   {
     "id": "1c0f37e4-6a58-641d-afcd-f01180213f4b",
@@ -4573,12 +5731,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "emergency",
       "car"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-05T16:00:00Z"
+    "created_at": "2026-04-13T10:00:00Z"
   },
   {
     "id": "b97ad226-5354-1a94-8352-65476b07bf85",
@@ -4595,34 +5759,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhuan",
       "mosquito"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-05T22:00:00Z"
-  },
-  {
-    "id": "1c08c2f3-24ce-1c2a-85c1-82a36624430d",
-    "title": "Chhoti chot par haldi, gehri par doctor",
-    "description": "Saaf paani se dho ke chutki bhar haldi — chhoti chot ke liye theek hai. Gehri, gandi ya das minute baad bhi bahti chot par yeh nahi, seedha doctor.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "haldi",
-      "chot",
-      "first aid",
-      "health"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-06T04:00:00Z"
+    "created_at": "2026-04-13T16:00:00Z"
   },
   {
     "id": "12b97dc0-0e7a-ac99-c510-86b930cd5867",
@@ -4639,34 +5787,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-06T10:00:00Z"
-  },
-  {
-    "id": "3f1f3f9a-6754-7362-3777-e8be6a297614",
-    "title": "First aid box wahin rakho jahan sab jaante hain",
-    "description": "Jo dabba sirf aapko milta hai woh first aid box nahi hai. Ek hi shelf, kabhi na badle, aur ghar ke sabhi log jaante hon. Saal mein ek baar expiry check kar lo.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "first aid",
-      "emergency",
-      "ghar",
-      "safety"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-06T16:00:00Z"
+    "created_at": "2026-04-13T22:00:00Z"
   },
   {
     "id": "b245f8ef-d3bc-bfda-92e7-2562999e5da7",
@@ -4683,12 +5815,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "light",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-06T22:00:00Z"
+    "created_at": "2026-04-14T04:00:00Z"
   },
   {
     "id": "4957c8d9-1e33-c646-ea35-14f1d51748c8",
@@ -4705,12 +5843,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "mela",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-07T04:00:00Z"
+    "created_at": "2026-04-14T10:00:00Z"
   },
   {
     "id": "26f6c741-5891-2611-2e74-cf5b875f5a40",
@@ -4727,34 +5871,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "medicine",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-07T10:00:00Z"
-  },
-  {
-    "id": "4184c552-ad7d-0671-45ac-626012dbbb18",
-    "title": "सब्ज़ी शाम को सस्ती मिलती है",
-    "description": "बंद होने से पहले सब्ज़ी वाला दाम गिरा देता है क्योंकि माल वापस ले जाना नहीं चाहता। उसी रात पकाने के लिए बढ़िया, हफ्ते भर रखने के लिए नहीं।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "sabzi",
-      "mandi",
-      "sasta",
-      "bachat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-07T16:00:00Z"
+    "created_at": "2026-04-14T16:00:00Z"
   },
   {
     "id": "1e348663-6558-a8fb-fa91-2974ee0c29c5",
@@ -4771,56 +5899,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "plastic",
       "grocery"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-07T22:00:00Z"
-  },
-  {
-    "id": "e692d78f-6b51-8924-228b-13384064c10c",
-    "title": "तीन दिन का नियम",
-    "description": "जो चीज़ अचानक खरीदने का मन करे, उसे कार्ट में डाल कर तीन दिन छोड़ दो। ज़्यादातर चीज़ों की याद ही नहीं आती — और पैसा बिना कुछ किए बच जाता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "kharch",
-      "bachat",
-      "shopping",
-      "aadat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-08T04:00:00Z"
-  },
-  {
-    "id": "e10890c9-39c6-bd1b-feda-10e2048bcc8d",
-    "title": "Autopay ki list saal mein ek baar dekho",
-    "description": "Bank SMS mein 'autopay' aur 'recurring' search karo. Har ghar mein kam se kam ek aisi cheez chalti rehti hai jo koi use hi nahi karta.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "subscription",
-      "autopay",
-      "bachat",
-      "paisa"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-08T10:00:00Z"
+    "created_at": "2026-04-14T22:00:00Z"
   },
   {
     "id": "12e61e0c-bd7b-4ba0-9fa9-40b23ed5ec00",
@@ -4837,12 +5927,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "bachat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-08T16:00:00Z"
+    "created_at": "2026-04-15T04:00:00Z"
   },
   {
     "id": "c80f487f-1d12-e0b0-3fce-383e2eb6edde",
@@ -4859,34 +5955,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "waste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-08T22:00:00Z"
-  },
-  {
-    "id": "7a3cbeec-0318-dc94-f8fb-2a0478f41357",
-    "title": "काम शुरू होने से पहले दाम पूछो",
-    "description": "बिजली वाले, प्लंबर और मैकेनिक — सबसे काम से पहले रेट पूछ लो। यह बदतमीज़ी नहीं, आम बात है और सब इसकी उम्मीद करते हैं।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "mistri",
-      "daam",
-      "bachat",
-      "repair"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-09T04:00:00Z"
+    "created_at": "2026-04-15T10:00:00Z"
   },
   {
     "id": "f00420c5-cf42-0142-b202-df4f4ac9a7b8",
@@ -4903,12 +5983,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "mall",
       "phone"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-09T10:00:00Z"
+    "created_at": "2026-04-15T16:00:00Z"
   },
   {
     "id": "5b1f6c48-3030-da41-3387-79289e41d23b",
@@ -4925,12 +6011,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "yaad",
       "phone"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-09T16:00:00Z"
+    "created_at": "2026-04-15T22:00:00Z"
   },
   {
     "id": "9b2f3811-f26a-683e-5be9-78af4d0a1285",
@@ -4947,12 +6039,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bank",
       "office"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-09T22:00:00Z"
+    "created_at": "2026-04-16T04:00:00Z"
   },
   {
     "id": "1a901ceb-6aab-8b44-bd41-f26c9b0071b1",
@@ -4969,12 +6067,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "medicine",
       "routine"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-10T04:00:00Z"
+    "created_at": "2026-04-16T10:00:00Z"
   },
   {
     "id": "46a8892f-fe4b-578f-fc8f-34db7c89fc88",
@@ -4991,56 +6095,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "neend",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-10T10:00:00Z"
-  },
-  {
-    "id": "8c744c16-8748-da70-8895-90a5f7a0716b",
-    "title": "Bill ki photo kheench lo",
-    "description": "Thermal paper ka bill saal bhar mein mit jaata hai — aur aksar tab jab warranty claim karni ho. Kharidte hi photo kheench lo.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "bill",
-      "warranty",
-      "receipt",
-      "kharidari"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-10T16:00:00Z"
-  },
-  {
-    "id": "727b6344-3f49-7a75-9fa1-370d765bea94",
-    "title": "थैला दरवाज़े पर टाँगो",
-    "description": "कपड़े का थैला अलमारी में रखा रह जाता है, दरवाज़े के हैंडल पर टँगा हुआ हमेशा साथ जाता है। थैला रखने और इस्तेमाल करने में यही फर्क है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "thaila",
-      "plastic",
-      "bazaar",
-      "aadat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-10T22:00:00Z"
+    "created_at": "2026-04-16T16:00:00Z"
   },
   {
     "id": "3fa283b1-5523-9d8d-0a10-1a72a16cdb10",
@@ -5057,12 +6123,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kho jana",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-11T04:00:00Z"
+    "created_at": "2026-04-16T22:00:00Z"
   },
   {
     "id": "c29f8ef9-9e46-5bb9-eb43-8ba3a2171d44",
@@ -5079,12 +6151,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "waste",
       "hostel"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-11T10:00:00Z"
+    "created_at": "2026-04-17T04:00:00Z"
   },
   {
     "id": "3b972732-eb71-1127-d20b-cd15bdfdbaf6",
@@ -5101,12 +6179,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "reuse",
       "bachat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-11T16:00:00Z"
+    "created_at": "2026-04-17T10:00:00Z"
   },
   {
     "id": "1f460fa2-f098-b5ee-26f0-2325eed4dd3f",
@@ -5123,12 +6207,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "akhbaar",
       "smell"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-11T22:00:00Z"
+    "created_at": "2026-04-17T16:00:00Z"
   },
   {
     "id": "2ae19c4e-f81c-0eac-b77d-8cd01ee16337",
@@ -5145,12 +6235,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhuan",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-12T04:00:00Z"
+    "created_at": "2026-04-17T22:00:00Z"
   },
   {
     "id": "bab068a4-52ff-f072-16f2-7d663b77b38d",
@@ -5167,12 +6263,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-12T10:00:00Z"
+    "created_at": "2026-04-18T04:00:00Z"
   },
   {
     "id": "b4ded5d8-d796-658f-ad91-b8fce255383a",
@@ -5189,12 +6291,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "namak",
       "storage"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-12T16:00:00Z"
+    "created_at": "2026-04-18T10:00:00Z"
   },
   {
     "id": "76c780d1-701d-cddb-b425-793e4201e9fb",
@@ -5211,12 +6319,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "fresh"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-12T22:00:00Z"
+    "created_at": "2026-04-18T16:00:00Z"
   },
   {
     "id": "365494ec-f0cf-e36a-49f9-d32c6cd53a44",
@@ -5233,12 +6347,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tarika",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-13T04:00:00Z"
+    "created_at": "2026-04-18T22:00:00Z"
   },
   {
     "id": "bf4ead88-d6ea-85e1-ff8d-3cbcd39e08e8",
@@ -5255,12 +6375,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "bartan"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-13T10:00:00Z"
+    "created_at": "2026-04-19T04:00:00Z"
   },
   {
     "id": "6656d10d-3a3f-630b-4205-0cf20a7dd037",
@@ -5277,12 +6403,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tikki",
       "waste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-13T16:00:00Z"
+    "created_at": "2026-04-19T10:00:00Z"
   },
   {
     "id": "ef57f42e-117b-bd41-cd7a-f4055b82d47e",
@@ -5299,12 +6431,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "ugana",
       "garden"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-13T22:00:00Z"
+    "created_at": "2026-04-19T16:00:00Z"
   },
   {
     "id": "e57cab2c-bcab-9319-f573-83e312372c32",
@@ -5321,12 +6459,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "khaad",
       "paudhe"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-14T04:00:00Z"
+    "created_at": "2026-04-19T22:00:00Z"
   },
   {
     "id": "b09e9f10-69c5-6df2-e0ac-b09f32e91402",
@@ -5343,12 +6487,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "kapde"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-14T10:00:00Z"
+    "created_at": "2026-04-20T04:00:00Z"
   },
   {
     "id": "74ffea22-0894-c33d-fd76-d510ba69bb14",
@@ -5365,12 +6515,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bathroom",
       "mirror"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-14T16:00:00Z"
+    "created_at": "2026-04-20T10:00:00Z"
   },
   {
     "id": "fda1406a-720a-7390-d565-0319b61fc8f5",
@@ -5387,12 +6543,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "reuse",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-14T22:00:00Z"
+    "created_at": "2026-04-20T16:00:00Z"
   },
   {
     "id": "15f0b95c-4d14-6b65-51e5-2a23dd145f21",
@@ -5409,12 +6571,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "deewar",
       "damp"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-15T04:00:00Z"
+    "created_at": "2026-04-20T22:00:00Z"
   },
   {
     "id": "5b6b9b1a-bbcf-23ae-4399-401b658cc07f",
@@ -5431,12 +6599,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "farsh"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-15T10:00:00Z"
+    "created_at": "2026-04-21T04:00:00Z"
   },
   {
     "id": "293939f9-5562-e290-28e6-05fae92aa5a3",
@@ -5453,12 +6627,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhool",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-15T16:00:00Z"
+    "created_at": "2026-04-21T10:00:00Z"
   },
   {
     "id": "4649d8bc-b785-7c97-cfc9-5b088ed5be8b",
@@ -5475,12 +6655,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "ghar",
       "dabba"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-15T22:00:00Z"
+    "created_at": "2026-04-21T16:00:00Z"
   },
   {
     "id": "54613454-d87e-0bff-ef25-b8650076d64a",
@@ -5497,12 +6683,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kamar",
       "neend"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-16T04:00:00Z"
+    "created_at": "2026-04-21T22:00:00Z"
   },
   {
     "id": "8b6e06a0-b978-1da7-3f37-67ee9a07c74c",
@@ -5519,12 +6711,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tedhi",
       "deewar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-16T10:00:00Z"
+    "created_at": "2026-04-22T04:00:00Z"
   },
   {
     "id": "ef2b5848-acd3-8e76-6716-66b4de1f2f2f",
@@ -5541,12 +6739,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "reuse",
       "almirah"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-16T16:00:00Z"
+    "created_at": "2026-04-22T10:00:00Z"
   },
   {
     "id": "ef66b4c0-feb2-a261-e7d7-ed697cbad4d3",
@@ -5563,12 +6767,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bijli",
       "ghar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-16T22:00:00Z"
+    "created_at": "2026-04-22T16:00:00Z"
   },
   {
     "id": "60b08457-1867-0dbe-c0af-2f417a038609",
@@ -5585,12 +6795,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cooling",
       "jugaad"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-17T04:00:00Z"
+    "created_at": "2026-04-22T22:00:00Z"
   },
   {
     "id": "3d8f8f8c-e40a-bad2-d684-453d0d95b23f",
@@ -5607,12 +6823,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dark mode",
       "bachat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-17T10:00:00Z"
+    "created_at": "2026-04-23T04:00:00Z"
   },
   {
     "id": "00742004-5ca9-86cd-fdcc-91c1f9ac221e",
@@ -5629,12 +6851,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "clip",
       "cable"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-17T16:00:00Z"
+    "created_at": "2026-04-23T10:00:00Z"
   },
   {
     "id": "aebc9ce6-afba-d8db-ec9b-2325cb830b34",
@@ -5651,12 +6879,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paani",
       "bijli"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-17T22:00:00Z"
+    "created_at": "2026-04-23T16:00:00Z"
   },
   {
     "id": "7cf95906-e347-009a-789b-4aa4c700ff7a",
@@ -5673,12 +6907,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "jugaad",
       "tv"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-18T04:00:00Z"
+    "created_at": "2026-04-23T22:00:00Z"
   },
   {
     "id": "658d2fa2-d451-6b73-b4dc-2727a9acddf1",
@@ -5695,12 +6935,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paani",
       "bachat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-18T10:00:00Z"
+    "created_at": "2026-04-24T04:00:00Z"
   },
   {
     "id": "2fe106d9-529f-65bf-f27c-9c9e69ef8212",
@@ -5717,12 +6963,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sirka",
       "bathroom"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-18T16:00:00Z"
+    "created_at": "2026-04-24T10:00:00Z"
   },
   {
     "id": "1a8ec264-51bd-693d-0fd7-23e45a62133c",
@@ -5739,12 +6991,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "nahana"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-18T22:00:00Z"
+    "created_at": "2026-04-24T16:00:00Z"
   },
   {
     "id": "a6c4ab72-a796-2b0c-dcd0-7368039e2426",
@@ -5761,12 +7019,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "plastic",
       "health"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-19T04:00:00Z"
+    "created_at": "2026-04-24T22:00:00Z"
   },
   {
     "id": "45e28232-141a-ddf7-298e-986405bb4eb5",
@@ -5783,12 +7047,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cotton",
       "summer"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-19T10:00:00Z"
+    "created_at": "2026-04-25T04:00:00Z"
   },
   {
     "id": "ff398434-a199-8edc-7d15-461e23b747aa",
@@ -5805,12 +7075,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "pankha",
       "monsoon"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-19T16:00:00Z"
+    "created_at": "2026-04-25T10:00:00Z"
   },
   {
     "id": "b455db7e-d635-4013-03cd-8becc449a8f3",
@@ -5827,12 +7103,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thand",
       "winter"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-19T22:00:00Z"
+    "created_at": "2026-04-25T16:00:00Z"
   },
   {
     "id": "f6ce677a-82dd-d6df-ca2b-8843b0d2ca3e",
@@ -5849,12 +7131,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "joota",
       "car"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-20T04:00:00Z"
+    "created_at": "2026-04-25T22:00:00Z"
   },
   {
     "id": "1db1e356-5e68-2473-dc88-31b0defb261e",
@@ -5871,34 +7159,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhoop",
       "garmi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-20T10:00:00Z"
-  },
-  {
-    "id": "44d850c1-52bb-ea8a-3b56-5085eb07bff9",
-    "title": "पेट्रोल पंप पर मीटर ज़ीरो देखो",
-    "description": "भरने से पहले मीटर को ज़ीरो होते देखो और गोल आंकड़े की जगह अजीब रकम बोलो — जैसे 340 नहीं, 337। दोनों में तीन सेकंड लगते हैं।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "petrol",
-      "pump",
-      "meter",
-      "dhokha"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-20T16:00:00Z"
+    "created_at": "2026-04-26T04:00:00Z"
   },
   {
     "id": "4fe4a305-6516-2a0d-662e-bd654457f8c5",
@@ -5915,12 +7187,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "insurance",
       "gaadi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-20T22:00:00Z"
+    "created_at": "2026-04-26T10:00:00Z"
   },
   {
     "id": "2d6e71bf-faf7-44ef-56d9-2395ceb0e4bd",
@@ -5937,12 +7215,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "haath",
       "first aid"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-21T04:00:00Z"
+    "created_at": "2026-04-26T16:00:00Z"
   },
   {
     "id": "2ad082f6-9e65-efc2-ff18-3997dcada1e2",
@@ -5959,34 +7243,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "barish",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-21T10:00:00Z"
-  },
-  {
-    "id": "8491699c-8036-be33-1f92-117c474aff47",
-    "title": "गरम तेल में पानी की बूँद नहीं",
-    "description": "गरम तेल में गीली सब्ज़ी या पानी डालोगे तो तेल उछलेगा। सब्ज़ी पोंछ कर डालो और कड़ाही का ढक्कन पास रखो — आग लगे तो ढक कर बुझाओ, पानी कभी मत डालो।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "tel",
-      "garam",
-      "rasoi",
-      "safety"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-21T16:00:00Z"
+    "created_at": "2026-04-26T22:00:00Z"
   },
   {
     "id": "3545bdbf-57ac-8ada-dddb-ac617084ddba",
@@ -6003,12 +7271,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "emergency"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-21T22:00:00Z"
+    "created_at": "2026-04-27T04:00:00Z"
   },
   {
     "id": "748111ac-f3dc-793a-be72-9cc40ca8d504",
@@ -6025,12 +7299,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kharidari",
       "paisa"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-22T04:00:00Z"
+    "created_at": "2026-04-27T10:00:00Z"
   },
   {
     "id": "32ef5fc2-0045-b932-60d6-103fbe8aaf27",
@@ -6047,12 +7327,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "mobile"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-22T10:00:00Z"
+    "created_at": "2026-04-27T16:00:00Z"
   },
   {
     "id": "ec5bf871-bb96-f37d-ad00-a66f604085e5",
@@ -6069,12 +7355,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "rishta",
       "hisaab"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-22T16:00:00Z"
+    "created_at": "2026-04-27T22:00:00Z"
   },
   {
     "id": "750f110e-f2fb-7d4b-3a84-f27cc1f99f40",
@@ -6091,12 +7383,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "garmi",
       "bachat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-22T22:00:00Z"
+    "created_at": "2026-04-28T04:00:00Z"
   },
   {
     "id": "5c7ce159-c1e7-7f50-d389-4172d08bbe8b",
@@ -6113,34 +7411,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "glasses",
       "tip"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-23T04:00:00Z"
-  },
-  {
-    "id": "dacad82e-5f7a-d666-8e85-865ff1406a1a",
-    "title": "Naya number save karte hi kaam likho",
-    "description": "Naam ke saath 'plumber', 'Rohit ka bhai' ya 'gaadi wala' likh do. Chhe mahine baad naam se koi pehchan nahi aati.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "contact",
-      "phone",
-      "organise",
-      "yaad"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-23T10:00:00Z"
+    "created_at": "2026-04-28T10:00:00Z"
   },
   {
     "id": "e9548d0f-2f4a-c766-6b00-0099fac256c4",
@@ -6157,12 +7439,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "medicine",
       "routine"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-23T16:00:00Z"
+    "created_at": "2026-04-28T16:00:00Z"
   },
   {
     "id": "c51907fb-479c-da4b-88f8-5ac87ac5dc6c",
@@ -6179,12 +7467,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "ghar",
       "routine"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-23T22:00:00Z"
+    "created_at": "2026-04-28T22:00:00Z"
   },
   {
     "id": "d7eaebc5-6ddc-89fa-341a-21edd43e9c98",
@@ -6201,12 +7495,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "phone",
       "zaroori"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-24T04:00:00Z"
+    "created_at": "2026-04-29T04:00:00Z"
   },
   {
     "id": "64847ef1-1833-b50e-1536-1cd8cd2abd3f",
@@ -6223,12 +7523,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "fresh"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-24T10:00:00Z"
+    "created_at": "2026-04-29T10:00:00Z"
   },
   {
     "id": "884aad7c-ec11-16f9-841d-cf813925e848",
@@ -6245,12 +7551,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fridge",
       "nami"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-24T16:00:00Z"
+    "created_at": "2026-04-29T16:00:00Z"
   },
   {
     "id": "bbcb807c-8231-0c25-acc9-6cb92e89509e",
@@ -6267,12 +7579,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fresh",
       "sabzi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-24T22:00:00Z"
+    "created_at": "2026-04-29T22:00:00Z"
   },
   {
     "id": "70498ad4-8b1d-64b4-7858-44b7717072bb",
@@ -6289,12 +7607,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "dabba"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-25T04:00:00Z"
+    "created_at": "2026-04-30T04:00:00Z"
   },
   {
     "id": "b46a46f5-8973-295a-ecf0-0969feff7d1a",
@@ -6311,17 +7635,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "monsoon",
       "storage"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-25T10:00:00Z"
+    "created_at": "2026-04-30T10:00:00Z"
   },
   {
     "id": "f59462d2-d030-fabc-c940-380deeec3049",
     "title": "Ghee ko fridge mein mat rakho",
-    "description": "Ghee mein paani lagbhag hai hi nahi, aur bina paani ke bacteria pनप nahi sakte — isiliye woh kamre ke taapman par mahino theek rehta hai. Sharat ek hai: chammach hamesha sookha ho, kyunki ek boond paani bhi usme jeevan la deti hai. Fridge sirf use patthar banata hai.",
+    "description": "Ghee mein paani lagbhag hai hi nahi, aur bina paani ke bacteria panap nahi sakte — isiliye woh kamre ke taapman par mahino theek rehta hai. Sharat ek hai: chammach hamesha sookha ho, kyunki ek boond paani bhi usme jeevan la deti hai. Fridge sirf use patthar banata hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -6332,12 +7662,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-25T16:00:00Z"
+    "created_at": "2026-04-30T16:00:00Z"
   },
   {
     "id": "32b72be5-160c-631a-29f8-bbcac934f2f3",
@@ -6354,12 +7690,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "freezer"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-25T22:00:00Z"
+    "created_at": "2026-04-30T22:00:00Z"
   },
   {
     "id": "7c266c34-83e8-3c6d-85e6-49dbde68f68c",
@@ -6376,12 +7718,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "kharab"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-26T04:00:00Z"
+    "created_at": "2026-05-01T04:00:00Z"
   },
   {
     "id": "12048db1-218b-6ebd-533f-44d59d442bd0",
@@ -6398,12 +7746,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "oxidation",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-26T10:00:00Z"
+    "created_at": "2026-05-01T10:00:00Z"
   },
   {
     "id": "7bcdfbc6-1f18-d991-05c9-16044cef9d5a",
@@ -6420,12 +7774,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fresh",
       "fridge"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-26T16:00:00Z"
+    "created_at": "2026-05-01T16:00:00Z"
   },
   {
     "id": "8d640d63-b083-9bba-d06e-5469cd061c37",
@@ -6442,12 +7802,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "khushbu",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-26T22:00:00Z"
+    "created_at": "2026-05-01T22:00:00Z"
   },
   {
     "id": "d4078414-38e7-b481-5c6b-2462c59142ef",
@@ -6464,12 +7830,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "upma"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-27T04:00:00Z"
+    "created_at": "2026-05-02T04:00:00Z"
   },
   {
     "id": "cc2b307c-aaf7-3aaa-9358-7a4b17a3cfca",
@@ -6486,12 +7858,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fix",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-27T10:00:00Z"
+    "created_at": "2026-05-02T10:00:00Z"
   },
   {
     "id": "c6e6d845-af27-210e-7308-d58d43dfc9be",
@@ -6508,12 +7886,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fix",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-27T16:00:00Z"
+    "created_at": "2026-05-02T16:00:00Z"
   },
   {
     "id": "d23a3939-9917-0fcf-0353-ae72668ddf65",
@@ -6530,12 +7914,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fix",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-27T22:00:00Z"
+    "created_at": "2026-05-02T22:00:00Z"
   },
   {
     "id": "47f4fbd1-6a8e-0138-4f80-ea30c135778a",
@@ -6552,12 +7942,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fix",
       "naram"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-28T04:00:00Z"
+    "created_at": "2026-05-03T04:00:00Z"
   },
   {
     "id": "845e19ce-d7c5-473c-11f3-9c6ee02e53b6",
@@ -6574,17 +7970,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fix",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-28T10:00:00Z"
+    "created_at": "2026-05-03T10:00:00Z"
   },
   {
     "id": "4d8eb7f6-5790-aca6-9cf3-6407b790eeba",
     "title": "Kadhi phat gayi to thoda besan",
-    "description": "Aanch band karo, alag katori mein besan paani mein ghol ke dheere milao. Dahi ka protein tez garmi par sikud ke alag ho jaata hai — yahi phatna hai. Besan ka starch un kanon ko ghere mein le leta hai. Asli bachav shuruaat mein hai: dahi hamesha besan ke saath phent ke, dheemi aanch par, aur ek hi dishа mein chalate hue daalo.",
+    "description": "Aanch band karo, alag katori mein besan paani mein ghol ke dheere milao. Dahi ka protein tez garmi par sikud ke alag ho jaata hai — yahi phatna hai. Besan ka starch un kanon ko ghere mein le leta hai. Asli bachav shuruaat mein hai: dahi hamesha besan ke saath phent ke, dheemi aanch par, aur ek hi disha mein chalate hue daalo.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -6596,12 +7998,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "fix",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-28T16:00:00Z"
+    "created_at": "2026-05-03T16:00:00Z"
   },
   {
     "id": "e8570fa6-bbff-f7d6-6964-10486c830803",
@@ -6618,12 +8026,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "swaad",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-28T22:00:00Z"
+    "created_at": "2026-05-03T22:00:00Z"
   },
   {
     "id": "80ec7edd-ae15-4c01-2c89-50237353512a",
@@ -6640,12 +8054,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paneer",
       "waste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-29T04:00:00Z"
+    "created_at": "2026-05-04T04:00:00Z"
   },
   {
     "id": "06c8e16f-48a5-13fd-e3b5-b581926cb332",
@@ -6662,12 +8082,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "jaldi",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-29T10:00:00Z"
+    "created_at": "2026-05-04T10:00:00Z"
   },
   {
     "id": "56d36177-6d44-2f87-3b44-e0cdded45830",
@@ -6684,12 +8110,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "jalna",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-29T16:00:00Z"
+    "created_at": "2026-05-04T16:00:00Z"
   },
   {
     "id": "e61d303c-43bf-181e-0f27-239dfa70713b",
@@ -6706,12 +8138,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bhigona",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-29T22:00:00Z"
+    "created_at": "2026-05-04T22:00:00Z"
   },
   {
     "id": "768406a0-87e6-4da9-3c63-359faca52759",
@@ -6728,12 +8166,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "chipakna",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-30T04:00:00Z"
+    "created_at": "2026-05-05T04:00:00Z"
   },
   {
     "id": "69df3781-81a2-d98a-c2a7-976b1c823116",
@@ -6750,12 +8194,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "gravy",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-30T10:00:00Z"
+    "created_at": "2026-05-05T10:00:00Z"
   },
   {
     "id": "3622e4a2-d734-fc4a-8975-299fbf8d9399",
@@ -6772,12 +8222,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cooking",
       "sabzi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-30T16:00:00Z"
+    "created_at": "2026-05-05T16:00:00Z"
   },
   {
     "id": "a95710e3-4101-f631-89e1-0dfa065625c3",
@@ -6794,17 +8250,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-04-30T22:00:00Z"
+    "created_at": "2026-05-05T22:00:00Z"
   },
   {
     "id": "41b06ef2-a774-ba83-a319-d220d0cd4356",
     "title": "Non-stick par steel ka chammach kabhi nahi",
-    "description": "Non-stick ki parat chikni isiliye hai kyunki woh laगातार aur bina khuranch ki hai. Steel ki ek khuranch us parat ka kinara khol deti hai, aur phir garmi aur paani usi kinare se use uthate jaate hain. Lakdi ya silicone hi. Parat uthna shuru ho jaye to tawa badal do — khuranch wale non-stick par pakana uska matlab hi khatam kar deta hai.",
+    "description": "Non-stick ki parat chikni isiliye hai kyunki woh lagataar aur bina khuranch ki hai. Steel ki ek khuranch us parat ka kinara khol deti hai, aur phir garmi aur paani usi kinare se use uthate jaate hain. Lakdi ya silicone hi. Parat uthna shuru ho jaye to tawa badal do — khuranch wale non-stick par pakana uska matlab hi khatam kar deta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -6816,12 +8278,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kharab",
       "utensil"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-01T04:00:00Z"
+    "created_at": "2026-05-06T04:00:00Z"
   },
   {
     "id": "ae515cbb-0ab4-5365-a5b6-f747b460a7aa",
@@ -6838,12 +8306,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "chikna",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-01T10:00:00Z"
+    "created_at": "2026-05-06T10:00:00Z"
   },
   {
     "id": "d858bbb0-1dd7-dc40-06cb-d6a697975097",
@@ -6860,12 +8334,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "fungus"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-01T16:00:00Z"
+    "created_at": "2026-05-06T16:00:00Z"
   },
   {
     "id": "8d05263c-cf0e-58fd-1fbb-e03cd5c0644c",
@@ -6882,17 +8362,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "utensil"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-01T22:00:00Z"
+    "created_at": "2026-05-06T22:00:00Z"
   },
   {
     "id": "75044a79-0662-4105-6a4d-88b9af886a48",
     "title": "Plastic dabbe se haldi ka daag",
-    "description": "Dhoop mein do ghante rakh do. Haldi ka peela rang curcumin hai, jo soorj ki pराbaingani kiran se toot ta hai — isiliye ragadna bekaar hai, woh rang satah par nahi, plastic ke andar baith chuka hota hai. Kaanch ya steel par yeh dikkat hoti hi nahi, kyunki unmein woh ghus nahi sakta.",
+    "description": "Dhoop mein do ghante rakh do. Haldi ka peela rang curcumin hai, jo soorj ki parabaingani kiran se toot ta hai — isiliye ragadna bekaar hai, woh rang satah par nahi, plastic ke andar baith chuka hota hai. Kaanch ya steel par yeh dikkat hoti hi nahi, kyunki unmein woh ghus nahi sakta.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -6904,12 +8390,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "daag",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-02T04:00:00Z"
+    "created_at": "2026-05-07T04:00:00Z"
   },
   {
     "id": "888bdce0-f6b6-fe58-b01e-3bff7e93b002",
@@ -6926,12 +8418,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhakkan",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-02T10:00:00Z"
+    "created_at": "2026-05-07T10:00:00Z"
   },
   {
     "id": "6a93a87b-f8e4-c992-6b5e-bf96538c8a85",
@@ -6948,12 +8446,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-02T16:00:00Z"
+    "created_at": "2026-05-07T16:00:00Z"
   },
   {
     "id": "1893f962-6698-632a-7e22-9a04237cdd38",
@@ -6970,12 +8474,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "gauge",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-02T22:00:00Z"
+    "created_at": "2026-05-07T22:00:00Z"
   },
   {
     "id": "0ab14e32-cb2b-ca69-6834-1163b5b26f11",
@@ -6992,12 +8502,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "swaad",
       "drink"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-03T04:00:00Z"
+    "created_at": "2026-05-08T04:00:00Z"
   },
   {
     "id": "73104924-8d0c-71fc-b458-de07d64715c7",
@@ -7014,12 +8530,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kadwa",
       "drink"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-03T10:00:00Z"
+    "created_at": "2026-05-08T10:00:00Z"
   },
   {
     "id": "7a81381c-3ee7-1af3-6ac2-c7a3264612fd",
@@ -7036,12 +8558,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cooking",
       "tip"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-03T16:00:00Z"
+    "created_at": "2026-05-08T16:00:00Z"
   },
   {
     "id": "053ccdf6-5b05-1e70-6378-c7a627e0ffe0",
@@ -7058,12 +8586,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "khamir",
       "cooking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-03T22:00:00Z"
+    "created_at": "2026-05-08T22:00:00Z"
   },
   {
     "id": "0560eff6-841c-762d-3b5a-18da8791c5fa",
@@ -7080,12 +8614,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "besan",
       "snack"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-04T04:00:00Z"
+    "created_at": "2026-05-09T04:00:00Z"
   },
   {
     "id": "1dad836d-45e5-c2fe-8ffe-6e23dbed4cfc",
@@ -7102,12 +8642,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kurkura",
       "snack"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-04T10:00:00Z"
+    "created_at": "2026-05-09T10:00:00Z"
   },
   {
     "id": "fd761ff6-5f72-fc6b-f5ed-1c6471f0c5bc",
@@ -7124,12 +8670,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "baking",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-04T16:00:00Z"
+    "created_at": "2026-05-09T16:00:00Z"
   },
   {
     "id": "ccd004eb-e83e-3615-1788-1715ead849a1",
@@ -7146,12 +8698,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "baking",
       "vegetarian"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-04T22:00:00Z"
+    "created_at": "2026-05-09T22:00:00Z"
   },
   {
     "id": "a60ff9df-191e-bff0-93f1-99549bbbc70a",
@@ -7168,12 +8726,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kadhai",
       "baking"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-05T04:00:00Z"
+    "created_at": "2026-05-10T04:00:00Z"
   },
   {
     "id": "a5ea0ab6-66a2-3749-0bb8-6a5ad6ba1438",
@@ -7190,12 +8754,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "test",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-05T10:00:00Z"
+    "created_at": "2026-05-10T10:00:00Z"
   },
   {
     "id": "1401fc54-f0ba-c576-6896-8ec918c719bf",
@@ -7212,12 +8782,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "jama",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-05T16:00:00Z"
+    "created_at": "2026-05-10T16:00:00Z"
   },
   {
     "id": "5e578fdb-036d-5d12-5993-9ef99557a2f2",
@@ -7234,12 +8810,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "freezer"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-05T22:00:00Z"
+    "created_at": "2026-05-10T22:00:00Z"
   },
   {
     "id": "ca648a7e-d0b9-b4b4-9912-6ac4a278dbe3",
@@ -7256,12 +8838,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "jaldi",
       "kitchen"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-06T04:00:00Z"
+    "created_at": "2026-05-11T04:00:00Z"
   },
   {
     "id": "60aff0f9-5a1c-3739-ec7b-e93f42a693c8",
@@ -7278,12 +8866,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "chiti"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-06T10:00:00Z"
+    "created_at": "2026-05-11T10:00:00Z"
   },
   {
     "id": "95c95ba2-ad1c-ef8d-01fa-8fd8d7fb7624",
@@ -7300,12 +8894,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "bistar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-06T16:00:00Z"
+    "created_at": "2026-05-11T16:00:00Z"
   },
   {
     "id": "06e5f9bd-627d-2a32-7455-14a44a09e299",
@@ -7322,12 +8922,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "joint"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-06T22:00:00Z"
+    "created_at": "2026-05-11T22:00:00Z"
   },
   {
     "id": "51d7c7d7-fe07-3048-b486-9cd8f323f16f",
@@ -7344,12 +8950,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bijli",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-07T04:00:00Z"
+    "created_at": "2026-05-12T04:00:00Z"
   },
   {
     "id": "fcacd476-1970-03f5-36da-f6e4af80a377",
@@ -7366,39 +8978,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "ghar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-07T10:00:00Z"
-  },
-  {
-    "id": "4faea797-f3db-bfb5-c275-a945ae005772",
-    "title": "Nali mein garam paani har hafte",
-    "description": "Hafte mein ek kettle garam paani. Rasoi ki nali thande paani mein jami chiknai se band hoti hai — woh deewaron par parat banke dheere-dheere rasta sankra karti hai. Garam paani use pighla ke baha deta hai, isliye yeh rokne ka upay hai, kholne ka nahi. PVC pipe par ubalta paani mat daalna, woh jod dhila kar deta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "nali",
-      "drain",
-      "choke",
-      "safai"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-07T16:00:00Z"
+    "created_at": "2026-05-12T10:00:00Z"
   },
   {
     "id": "022ac86b-3d78-7103-fd9b-84be78c0beda",
     "title": "Sofa par baking soda phir vacuum",
-    "description": "Soda chhidak ke aadha ghanta, phir jhaad ya vacuum. Boo ke zyadातar anu amliya hote hain, aur soda kshariya hokar unhe bandh leta hai — woh gandh dhakta nahi, use rasayanik roop se khatam karta hai. Isiliye perfume se alag, woh lautti nahi. Rangeen kapde par pehle ek chhote kone par try kar lena.",
+    "description": "Soda chhidak ke aadha ghanta, phir jhaad ya vacuum. Boo ke zyadatar anu amliya hote hain, aur soda kshariya hokar unhe bandh leta hai — woh gandh dhakta nahi, use rasayanik roop se khatam karta hai. Isiliye perfume se alag, woh lautti nahi. Rangeen kapde par pehle ek chhote kone par try kar lena.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -7410,12 +9006,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "soda"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-07T22:00:00Z"
+    "created_at": "2026-05-12T16:00:00Z"
   },
   {
     "id": "c7886aa7-bc44-e796-561b-a10392e77756",
@@ -7432,12 +9034,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "boo"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-08T04:00:00Z"
+    "created_at": "2026-05-12T22:00:00Z"
   },
   {
     "id": "ea45e133-ff45-f7c1-4767-11534e833f91",
@@ -7454,12 +9062,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-08T10:00:00Z"
+    "created_at": "2026-05-13T04:00:00Z"
   },
   {
     "id": "c0174c92-5b53-1b01-f536-43d04bc25ea1",
@@ -7476,12 +9090,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dheela",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-08T16:00:00Z"
+    "created_at": "2026-05-13T10:00:00Z"
   },
   {
     "id": "02ef06b8-ae7a-f782-d51b-d4d04a20b0a7",
@@ -7498,12 +9118,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "hinge",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-08T22:00:00Z"
+    "created_at": "2026-05-13T16:00:00Z"
   },
   {
     "id": "72936037-7be6-e1ae-c17c-62bb969dd265",
@@ -7520,12 +9146,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "mombatti",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-09T04:00:00Z"
+    "created_at": "2026-05-13T22:00:00Z"
   },
   {
     "id": "c335aeeb-5bf4-00a1-fc50-b03a5cc9ae67",
@@ -7542,12 +9174,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "rubber",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-09T10:00:00Z"
+    "created_at": "2026-05-14T04:00:00Z"
   },
   {
     "id": "f28b0066-7041-12fd-07a7-b0b6b8c7cce9",
@@ -7564,12 +9202,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "furniture",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-09T16:00:00Z"
+    "created_at": "2026-05-14T10:00:00Z"
   },
   {
     "id": "2ecd1c28-94bd-6fc0-6fda-f0fb4f97ca02",
@@ -7586,12 +9230,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "farsh",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-09T22:00:00Z"
+    "created_at": "2026-05-14T16:00:00Z"
   },
   {
     "id": "d4ccc614-4a84-371d-706e-83f1b1a76697",
@@ -7608,12 +9258,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "chaabi",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-10T04:00:00Z"
+    "created_at": "2026-05-14T22:00:00Z"
   },
   {
     "id": "8394d02d-2adc-18d4-bd42-a92adf629930",
@@ -7630,12 +9286,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "paint"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-10T10:00:00Z"
+    "created_at": "2026-05-15T04:00:00Z"
   },
   {
     "id": "7a8f3beb-32ad-6ced-3949-a0f24f843975",
@@ -7652,12 +9314,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-10T16:00:00Z"
+    "created_at": "2026-05-15T10:00:00Z"
   },
   {
     "id": "54ef79cc-d35a-257d-2146-0b30f3150df1",
@@ -7674,12 +9342,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "tidy"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-10T22:00:00Z"
+    "created_at": "2026-05-15T16:00:00Z"
   },
   {
     "id": "e2fc1187-9d78-0d18-b82f-bb63873c5746",
@@ -7696,12 +9370,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "monsoon",
       "kapde"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-11T04:00:00Z"
+    "created_at": "2026-05-15T22:00:00Z"
   },
   {
     "id": "e88c6af0-f3b9-1349-3c2e-ec05d8c8f22f",
@@ -7718,12 +9398,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "organise",
       "mausam"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-11T10:00:00Z"
+    "created_at": "2026-05-16T04:00:00Z"
   },
   {
     "id": "3fe05e93-381a-c70f-54c5-03b30fc04748",
@@ -7740,12 +9426,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "daraaz",
       "reuse"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-11T16:00:00Z"
+    "created_at": "2026-05-16T10:00:00Z"
   },
   {
     "id": "685308bd-c399-51cc-f40c-b474b92d37de",
@@ -7762,12 +9454,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "haldi",
       "ghar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-11T22:00:00Z"
+    "created_at": "2026-05-16T16:00:00Z"
   },
   {
     "id": "67050a9f-36e1-4f91-cd7f-17be3ebfb83a",
@@ -7784,12 +9482,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "soda",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-12T04:00:00Z"
+    "created_at": "2026-05-16T22:00:00Z"
   },
   {
     "id": "60fbcd0a-d97b-58e9-24fb-a5a90e031c3f",
@@ -7806,12 +9510,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "ghar",
       "storage"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-12T10:00:00Z"
+    "created_at": "2026-05-17T04:00:00Z"
   },
   {
     "id": "e69f8c73-20f3-8b63-5942-349ae3c8cf66",
@@ -7828,12 +9538,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "monsoon",
       "storage"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-12T16:00:00Z"
+    "created_at": "2026-05-17T10:00:00Z"
   },
   {
     "id": "58927b45-1e1e-39af-ef9f-84f5574a5a55",
@@ -7850,12 +9566,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhulai",
       "stain"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-12T22:00:00Z"
+    "created_at": "2026-05-17T16:00:00Z"
   },
   {
     "id": "0fb17806-ce24-11bb-1b8e-9711122027dd",
@@ -7872,12 +9594,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapde",
       "dhoop"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-13T04:00:00Z"
+    "created_at": "2026-05-17T22:00:00Z"
   },
   {
     "id": "6e0f4e13-f6cf-7cee-bc2c-a3a47be0ca2d",
@@ -7894,12 +9622,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapde",
       "powder"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-13T10:00:00Z"
+    "created_at": "2026-05-18T04:00:00Z"
   },
   {
     "id": "2b7645ec-65ab-6591-f0a9-18fe50a712a2",
@@ -7916,12 +9650,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhulai",
       "kapde"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-13T16:00:00Z"
+    "created_at": "2026-05-18T10:00:00Z"
   },
   {
     "id": "b5fb4198-95fd-9e09-3383-1af0f2382f10",
@@ -7938,17 +9678,51 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapde",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-13T22:00:00Z"
+    "created_at": "2026-05-18T16:00:00Z"
+  },
+  {
+    "id": "3b10cc8a-647d-2816-38e3-b171afe687b5",
+    "title": "इन्वर्टर की बैटरी में हर दो महीने पानी",
+    "description": "डिस्टिल्ड वॉटर जाँच कर निशान तक भरो। बैटरी चार्ज होते वक्त पानी को तोड़ कर गैस बनाती है, इसलिए स्तर गिरता जाता है — और प्लेटें जब हवा के संपर्क में आती हैं तो स्थायी रूप से खराब होती हैं। यही एक आदत उम्र दोगुनी कर देती है। नल का पानी कभी नहीं: उसके खनिज प्लेटों पर जम कर करंट रोक देते हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "inverter",
+      "battery",
+      "paani",
+      "power cut"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-18T22:00:00Z"
   },
   {
     "id": "a1c61c19-1a30-2206-d2ad-f838aa4619cb",
     "title": "Inverter ke terminal par jama safedi",
-    "description": "Terminal par safed parat jam jaati hai jo current rokti hai. Inverter band karke garam paani aur soda se saaf karao — ya electrician se, agar theek na lage.",
+    "description": "Terminal par safed-neeli parat sulphate hai, jo acid ki bhaap aur dhaatu milke banate hain — woh bijli ki raah mein rukawat hai, isliye battery bhari hoke bhi kam deti hai. Inverter band karke garam paani aur soda se saaf karao. Thoda sa bhi shak ho to electrician se: yeh acid hai, aur aankh mein chhinta jaana asli khatra hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -7960,17 +9734,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "terminal",
       "maintenance"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-14T04:00:00Z"
+    "created_at": "2026-05-19T04:00:00Z"
   },
   {
     "id": "9f5d4c33-4423-1b93-ee36-234f40427336",
     "title": "फोन धीरे चार्ज हो रहा है? पोर्ट साफ करो",
-    "description": "जेब का रूई-धागा पोर्ट में जम जाता है और केबल पूरी तरह नहीं बैठती। फोन बंद करके लकड़ी के टूथपिक से हल्के से निकालो। धातु कभी मत डालना।",
+    "description": "जेब का रूई-धागा पोर्ट की तली में दब कर एक गद्दी बना देता है, और केबल पूरी तरह नहीं बैठती — संपर्क अधूरा रहता है इसलिए करंट कम जाता है। फोन बंद करके लकड़ी के टूथपिक से हल्के से निकालो। धातु कभी मत डालना: अंदर के पिन पास-पास हैं और एक खरोंच उन्हें जोड़ देती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -7982,39 +9762,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "port",
       "dheere"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-14T10:00:00Z"
-  },
-  {
-    "id": "32cdcfd1-192a-1edd-a587-b100b9d043df",
-    "title": "Charger ki gardan par pen ki spring",
-    "description": "Charger wahin tootta hai jahan roz mudta hai. Purane pen ki spring nikaal ke gardan par chadha do — tez mod rukta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "charger",
-      "taar",
-      "tootna",
-      "repair"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-14T16:00:00Z"
+    "created_at": "2026-05-19T10:00:00Z"
   },
   {
     "id": "3f41abb2-e0e4-c1d4-d698-4de016af3ffd",
     "title": "चार्ज करते वक्त कवर उतार दो",
-    "description": "कवर उतार देने से चार्जिंग की गर्मी काफी कम होती है। तकिए के नीचे रख कर चार्ज करना सबसे बुरा है — गर्मी ही बैटरी की उम्र खाती है।",
+    "description": "चार्जिंग में बैटरी गर्मी छोड़ती है और वो केस से होकर बाहर निकलती है। मोटा कवर उसे अंदर रोक लेता है, और लिथियम बैटरी की उम्र सीधे तापमान से तय होती है — गर्मी ही उसे खाती है, चार्ज की संख्या नहीं। तकिए के नीचे रख कर चार्ज करना इसका सबसे बुरा रूप है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -8026,17 +9790,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "charging",
       "battery"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-14T22:00:00Z"
+    "created_at": "2026-05-19T16:00:00Z"
   },
   {
     "id": "c4548108-717d-5f72-15c2-4bd8055cfc9a",
     "title": "Battery 20 par lagao, 80 par hatao",
-    "description": "Lithium battery dono siron par sabse jaldi ghisti hai. Roz 20 se 80 ke beech rakhna saalon ka farak daalta hai. Safar se pehle poora charge karna theek hai.",
+    "description": "Lithium cell dono siron par sabse zyada daba mein hoti hai — poori bhari aur poori khali, dono uske andar ki parat ko ghisate hain. Beech ka hissa sabse aaram ka hai, isliye 20 se 80 ke beech rakhna saalon ka farak daalta hai. Safar se pehle poora charge karna theek hai; woh roz ki aadat nahi honi chahiye.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -8048,39 +9818,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "charging",
       "umar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-15T04:00:00Z"
-  },
-  {
-    "id": "087f5a67-c70f-214f-84da-1e486512ead7",
-    "title": "हवाई जहाज़ मोड में चार्जिंग तेज़",
-    "description": "एयरप्लेन मोड चालू करके चार्ज करो — रेडियो बंद होने से खपत घटती है और चार्जिंग सचमुच तेज़ होती है। पंद्रह मिनट में फर्क दिखता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "phone",
-      "charging",
-      "jaldi",
-      "battery"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-15T10:00:00Z"
+    "created_at": "2026-05-19T22:00:00Z"
   },
   {
     "id": "00a3c172-8dde-a680-3d10-67a15e030a36",
     "title": "Router ko zameen par mat rakho",
-    "description": "Zameen par rakha router apna aadha signal neeche slab mein daal deta hai. Chaati ki uchai par, almirah ke bahar — plan badalne se zyada farak padta hai.",
+    "description": "Router har disha mein barabar signal bhejta hai, isliye zameen par rakha woh aadha hissa neeche slab mein daal deta hai jahan koi nahi hai. Chaati ki uchai par aur almirah ke bahar rakhna plan badalne se zyada farak deta hai. Deewar jitni moti, signal utna kam — concrete sabse zyada khaata hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -8092,39 +9846,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "signal",
       "internet"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-15T16:00:00Z"
+    "created_at": "2026-05-20T04:00:00Z"
   },
   {
-    "id": "7518cad4-0798-0950-1e0f-799faedf7917",
-    "title": "वाई-फाई माइक्रोवेव से दूर",
-    "description": "माइक्रोवेव और कॉर्डलेस फोन उसी बैंड पर चलते हैं और सिग्नल काटते हैं। राउटर को रसोई से एक कमरा दूर रखो।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "wifi",
-      "router",
-      "signal",
-      "internet"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-15T22:00:00Z"
-  },
-  {
-    "id": "94c8142f-ed38-bc48-3520-056eab4ce40d",
-    "title": "रिमोट का बटन घिस गया? फॉयल",
-    "description": "रिमोट खोल कर घिसे बटन के पीछे चिपकने वाली फॉयल का छोटा टुकड़ा लगा दो। संपर्क वापस बन जाता है और महीनों चलता है।",
+    "id": "760c5736-3244-6269-5645-a0ea1929961e",
+    "title": "Remote ki battery ghuma ke dekho",
+    "description": "Battery nikaal ke ungliyon ke beech ghumao aur wapas daalo. Khatam hoti cell mein andar ka paste asamaan ho jaata hai aur sirf kuch hisse se current nikalta hai; ghumane se woh phir mil jaata hai aur sampark ke bindu bhi saaf ho jaate hain. Yeh kuch din deta hai, nayi battery nahi — aadhi baar kaam karta hai aur das second lagte hain.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -8132,21 +9870,55 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "suggested_category": null,
     "problem_tags": [
       "remote",
-      "button",
-      "repair",
-      "tv"
+      "battery",
+      "tv",
+      "jugaad"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-16T04:00:00Z"
+    "created_at": "2026-05-20T10:00:00Z"
   },
   {
-    "id": "9e887324-fec6-317c-2fee-21bead0aa7f3",
-    "title": "Fridge ke peeche ki jaali saaf karo",
-    "description": "Peeche ki coil par dhool jam jaati hai aur garmi nikalna band ho jaati hai. Saal mein do baar jhaad do — bijli ka bill girta hai.",
+    "id": "3df2500e-4b24-53b0-2e12-7341b24a49df",
+    "title": "Tubelight jhilmila rahi hai? Starter",
+    "description": "Purani tubelight ka jhilmilana aksar starter ka kaam hai, tube ka nahi. Starter ek chhota switch hai jo tube ko shuru karne ka jhatka deta hai; ghisne par woh baar-baar koshish karta rehta hai, aur wahi jhilmilahat hai. Woh bahut sasta aata hai — switch band karke badal do aur tube bach jaati hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "tubelight",
+      "starter",
+      "repair",
+      "bijli"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-20T16:00:00Z"
+  },
+  {
+    "id": "b88e76c9-5c21-e241-2683-78b3ed75e8c6",
+    "title": "फ्रिज दीवार से चार इंच दूर",
+    "description": "फ्रिज ठंडा नहीं बनाता, वो अंदर की गर्मी बाहर फेंकता है — पीछे की जाली वही गर्मी हवा में छोड़ती है। दीवार से चिपका दोगे तो वो गर्मी वहीं जमा होगी और कंप्रेसर उसे फिर से हटाने के लिए ज़्यादा चलेगा। चार इंच जगह और पीछे की जाली की साल में दो बार सफाई, दोनों सीधे बिल घटाते हैं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -8154,21 +9926,27 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "suggested_category": null,
     "problem_tags": [
       "fridge",
-      "dhool",
       "bijli",
-      "maintenance"
+      "bachat",
+      "cooling"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-16T10:00:00Z"
+    "created_at": "2026-05-20T22:00:00Z"
   },
   {
-    "id": "e239a300-12da-083d-4593-856247a94cd8",
-    "title": "Geyser ko ek ghanta pehle mat chalao",
-    "description": "Aaj ke geyser bees minute mein garam kar dete hain. Ek ghanta pehle chalu karna seedha bijli jalana hai.",
+    "id": "5279cda4-c296-bef2-3b85-2538230542a7",
+    "title": "गीज़र का तापमान बीच में रखो",
+    "description": "सबसे ऊँचे तापमान पर पानी गरम करके फिर ठंडा मिलाना दो बार बिजली जलाना है — आप उस गर्मी के लिए भुगतान करते हो जिसे तुरंत ठंडा कर देते हो। बीच में रखो, सीधे नहाने लायक। टंकी जितनी गरम, आसपास से गर्मी उतनी तेज़ी से निकलती भी है, इसलिए खड़े-खड़े नुकसान भी बढ़ता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -8178,63 +9956,25 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "geyser",
       "bijli",
       "bachat",
-      "aadat"
+      "paani"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-16T16:00:00Z"
-  },
-  {
-    "id": "17550467-8bd4-faa2-8c4d-b775c6907f69",
-    "title": "पंखा हिल रहा है? पत्तियाँ पोंछो",
-    "description": "पत्तियों पर असमान धूल पंखे का संतुलन बिगाड़ देती है और आवाज़ आने लगती है। पोंछ कर देखो — आधी बार यही वजह होती है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "pankha",
-      "hilna",
-      "dhool",
-      "balance"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-16T22:00:00Z"
-  },
-  {
-    "id": "d4bc2096-c994-24fb-a265-7fb2f92b5eeb",
-    "title": "Sardi mein pankha ulta chalao",
-    "description": "Bahut se pankhon mein disha badalne ka switch hota hai. Sardi mein ulta chalao — upar jami garam hawa neeche aati hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "pankha",
-      "sardi",
-      "winter",
-      "heating"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-17T04:00:00Z"
+    "created_at": "2026-05-21T04:00:00Z"
   },
   {
     "id": "6db1ce04-ab78-775c-8c29-053b01f335f2",
     "title": "एमसीबी पर नाम लिख दो",
-    "description": "एक बार बीस मिनट लगा कर हर एमसीबी बंद करो और नोट करो क्या बंद हुआ, फिर मार्कर से लिख दो। रात को ट्रिप हो तो अंदाज़ा नहीं लगाना पड़ेगा।",
+    "description": "एक बार बीस मिनट लगा कर हर एमसीबी बंद करो, नोट करो क्या बंद हुआ, और मार्कर से लिख दो। रात को कुछ ट्रिप हो तो आप एक ही स्विच पर जाओगे, बाकी घर अंधेरे में डाले बिना — और इलेक्ट्रीशियन को भी ठीक वही हिस्सा बंद करने को मिलेगा जिस पर काम है। बीस मिनट, सालों का फायदा।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -8246,358 +9986,12 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bijli",
       "safety"
     ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-17T10:00:00Z"
-  },
-  {
-    "id": "db3a697b-f11b-680e-c245-14e8b53fdb13",
-    "title": "बोर्ड को बोर्ड में मत लगाओ",
-    "description": "एक एक्सटेंशन बोर्ड में दूसरा बोर्ड लगाना सबसे आम और सबसे खतरनाक जुगाड़ है। एक ही लंबा बोर्ड लो, दो जोड़ो मत।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "extension",
-      "safety",
-      "bijli",
-      "ghar"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-17T16:00:00Z"
-  },
-  {
-    "id": "239e78a7-c352-d664-489e-24501bc8ae7e",
-    "title": "Standby par TV aur set-top box",
-    "description": "Set-top box aur purane TV standby par asli bijli khaate hain. Raat ko board se band karna chhota par pakka bachat hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "standby",
-      "bijli",
-      "bachat",
-      "tv"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-17T22:00:00Z"
-  },
-  {
-    "id": "7c392c9d-c2b1-dcf8-88d2-8bebc3dc2b7d",
-    "title": "Purana phone CCTV ki tarah",
-    "description": "Retired smartphone ko charger par laga ke koi free IP-camera app chala do. Darwaza ya sota bachcha dikhta rehta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "phone",
-      "camera",
-      "reuse",
-      "security"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-18T04:00:00Z"
-  },
-  {
-    "id": "d0fa911b-2e52-28c7-2610-b957b0590e8c",
-    "title": "Mobile ka data bachane ke liye auto-update band",
-    "description": "App ka auto-update sirf wifi par rakho. Mahine ka aadha data wahi khaata hai, bina kuch diye.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "data",
-      "mobile",
-      "bachat",
-      "phone"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-18T10:00:00Z"
-  },
-  {
-    "id": "ba0e17d2-f5ff-732b-6d58-75b8f4d50b68",
-    "title": "पावर कट में फ्रिज मत खोलो",
-    "description": "बंद फ्रिज चार घंटे तक ठंडा रहता है। हर बार खोलने पर वो समय आधा हो जाता है। ज़रूरत का सामान पहले निकाल कर बाहर रख लो।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "power cut",
-      "fridge",
-      "khana",
-      "garmi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-18T16:00:00Z"
-  },
-  {
-    "id": "4df981b8-515c-1f7a-c1f0-0aa718ca0980",
-    "title": "Bijli jaane par motor ka switch band",
-    "description": "Bijli jaate hi motor ka switch band kar do. Current wapas aane par woh khali tanki par chalti rehti hai aur jal jaati hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "motor",
-      "bijli",
-      "safety",
-      "paani"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-18T22:00:00Z"
-  },
-  {
-    "id": "4dca8248-6145-63ba-8d33-2f75c9d2c41b",
-    "title": "Tanki par tape ka nishan",
-    "description": "Paardarshi tanki par us level par tape laga do jahan motor chalani chahiye. Andaaza khatam, aur motor khali chal ke jalti nahi.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "tanki",
-      "motor",
-      "level",
-      "paani"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-19T04:00:00Z"
-  },
-  {
-    "id": "bb55903b-d419-6f2b-b9a5-dd54fefc3897",
-    "title": "नल टपक रहा है? साइकिल ट्यूब",
-    "description": "पुरानी साइकिल ट्यूब से गोल टुकड़ा काट कर वॉशर की जगह लगाओ। प्लंबर आने तक टपकना बंद। स्थायी हल नहीं, पर रात भर की टप-टप रुक जाती है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "nal",
-      "tapakna",
-      "washer",
-      "repair"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-19T10:00:00Z"
-  },
-  {
-    "id": "f7bd6b1b-ef8e-bc52-a652-fa26571c46dc",
-    "title": "Nal sputter kar raha hai to jaali",
-    "description": "Nal ke mooh par lagi jaali kholo, sirke mein ek ghanta bhigao, brush se saaf karo. Aadhe 'kharab' nal sirf jammed aerator hote hain.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "nal",
-      "aerator",
-      "hard water",
-      "safai"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-19T16:00:00Z"
-  },
-  {
-    "id": "6ff658de-5156-410b-6233-bac5c8fb125f",
-    "title": "फ्लश टंकी में एक भरी बोतल",
-    "description": "सिस्टर्न में पानी से भरी बोतल रख दो — हर फ्लश उतना कम पानी लेता है। चलने वाले पुर्जों से दूर रखना। साल भर में हज़ारों लीटर।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "flush",
-      "paani",
-      "bachat",
-      "toilet"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-19T22:00:00Z"
-  },
-  {
-    "id": "f23e129b-46a6-ce80-1889-fb767c2b0f57",
-    "title": "Geyser ka thanda paani balti mein",
-    "description": "Garam paani aane ka intezar karte waqt jo thanda paani behta hai woh ek minute mein balti bhar deta hai. Wahi flush ya paudhon mein.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "geyser",
-      "paani",
-      "bachat",
-      "nahana"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-20T04:00:00Z"
-  },
-  {
-    "id": "6e01a39f-865a-13ef-71a5-c4051fccd7be",
-    "title": "बाल्टी से नहाओ, शावर से नहीं",
-    "description": "शावर से नहाने में बाल्टी से तीन गुना पानी लगता है। जिस दिन सचमुच थक कर आए हो, शावर — बाकी दिन बाल्टी।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "nahana",
-      "shower",
-      "bachat",
-      "paani"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-20T10:00:00Z"
-  },
-  {
-    "id": "505ac10f-4987-d1c8-f449-4a5fce974fa9",
-    "title": "चावल का माँड़ फेंको मत",
-    "description": "माँड़ में नमक-जीरा डाल कर पी लो, या ठंडा करके पौधों में डालो, या कपड़ों में कलफ़ की जगह इस्तेमाल करो।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "chawal",
-      "maand",
-      "reuse",
-      "paudhe"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-20T16:00:00Z"
-  },
-  {
-    "id": "74ee2d3d-16cc-179c-cfe9-4c34b2d37d92",
-    "title": "नाली पर पुरानी छलनी",
-    "description": "बाथरूम की नाली पर पतली जाली या पुरानी छलनी रख दो। बाल और कचरा ऊपर ही रुकता है — नाली खुलवाने का खर्च बच जाता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "nali",
-      "choke",
-      "baal",
-      "bathroom"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-20T22:00:00Z"
-  },
-  {
-    "id": "fedb812f-10f6-4b01-d8fb-b24251d6bd32",
-    "title": "RO ke neeche ek tray",
-    "description": "RO ke neeche shallow tray rakh do. Dheemi leak tray mein puddle banke mahino pehle dikh jaati hai, cabinet ke phoolne se pehle.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "ro",
-      "leak",
-      "rissna",
-      "kitchen"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-21T04:00:00Z"
-  },
-  {
-    "id": "3a2b744f-bf18-c01f-9003-fb290a3d474e",
-    "title": "RO का बचा पानी पोंछे में",
-    "description": "RO से निकलने वाला खारा पानी पोंछा लगाने, बर्तन का पहला धुलाव और फ्लश के काम आता है। पीने और पौधों के लिए नहीं।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "ro",
-      "reject",
-      "paani",
-      "reuse"
-    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -8606,20 +10000,26 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-21T10:00:00Z"
   },
   {
-    "id": "f1c89070-ec92-fec9-d3cd-c784642a2813",
-    "title": "पानी गँदला आ रहा है तो पहली बाल्टी छोड़ दो",
-    "description": "बारिश के बाद पहली बाल्टी हमेशा गँदली होती है — वो फेंक दो या पोंछे में लगाओ। पीने का पानी तब भी उबालना या RO से ही।",
+    "id": "9cb69f77-b6ad-4763-af49-fd20e3a046c4",
+    "title": "Extension board par ek hi heavy appliance",
+    "description": "Geyser, iron aur heater — har ek akela hi poora board bhar deta hai. Zyada current taar ko garam karta hai, aur garmi plastic ki parat ko dheere-dheere kamzor karti hai; aag ek jhatke mein nahi, mahino ghiste insulation se lagti hai. Plug garam lage to woh pehli aur aakhri chetavani hai — turant band karo.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
-    "category": "paani",
+    "category": "bijli",
     "suggested_category": null,
     "problem_tags": [
-      "paani",
-      "gandla",
-      "monsoon",
-      "health"
+      "extension",
+      "safety",
+      "load",
+      "bijli"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -8628,20 +10028,26 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-21T16:00:00Z"
   },
   {
-    "id": "93a4ecfc-28c1-c0bd-23e1-d040605b5afe",
-    "title": "Motor chalane ka samay fix kar lo",
-    "description": "Roz ek hi samay par motor — subah aur shaam. Aadat ban jaane par koi bhoolta nahi aur tanki kabhi khali nahi milti.",
+    "id": "a1d24a90-4f36-73f3-9fee-cc89fd180b97",
+    "title": "Laptop ke peeche do kitaabein",
+    "description": "Laptop neeche se thandi hawa kheenchta hai. Mez par sidha rakha woh usi hawa ko rok leta hai, aur bistar par rakha to rajai chhed hi band kar deti hai — isliye fan tez chalta hai aur machine phir bhi dheemi padti hai. Peeche do kitaabein rakh ke uthao: hawa chalti hai aur gardan bhi seedhi rehti hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
-    "category": "paani",
+    "category": "bijli",
     "suggested_category": null,
     "problem_tags": [
-      "motor",
-      "paani",
-      "routine",
-      "bachat"
+      "laptop",
+      "garam",
+      "cooling",
+      "jugaad"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -8650,20 +10056,26 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-21T22:00:00Z"
   },
   {
-    "id": "e242199a-bf34-0cf5-8df2-6b43f0197dcf",
-    "title": "सर्दी में पाइप पर पुराना कपड़ा",
-    "description": "पहाड़ी या बहुत ठंडी जगहों पर खुले पाइप पर पुराना कपड़ा या बोरी लपेट दो। पानी जमता नहीं और पाइप फटने से बचता है।",
+    "id": "6a2faa91-958e-e6f4-4456-a949e4548272",
+    "title": "मीटर की फोटो हर महीने",
+    "description": "हर महीने एक ही तारीख को मीटर की फोटो। गलत बिल आने पर बहस की जगह आपके पास तारीख वाला सबूत होता है — और दो महीने की तस्वीरों का अंतर आपकी असली खपत बता देता है, जो बिल के अनुमान से अलग हो सकती है। जिस महीने खपत अचानक बढ़े, वहीं कोई चीज़ खराब हो रही होती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
-    "category": "paani",
+    "category": "bijli",
     "suggested_category": null,
     "problem_tags": [
-      "pipe",
-      "sardi",
-      "jamna",
-      "winter"
+      "meter",
+      "bill",
+      "bijli",
+      "record"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -8672,20 +10084,26 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-22T04:00:00Z"
   },
   {
-    "id": "3397d41c-1aa4-0c20-2de2-585735b1444e",
-    "title": "Washing machine ka paani balti mein",
-    "description": "Machine ka nikasi paani balti mein le lo — bathroom ka farsh dhone aur flush ke liye kaafi hai. Ek dhulai se do balti nikal aati hain.",
+    "id": "de9f0517-d7f6-5152-63c5-2db6fd305719",
+    "title": "पुराना फोन रसोई की घड़ी बना दो",
+    "description": "पुराने फोन को चार्जर पर रसोई में रखो — घड़ी, टाइमर, रेसिपी और गाने सब उसी पर, और असली फोन तेल से दूर रहता है। पुरानी बैटरी के लिए यह सबसे अच्छा इस्तेमाल है: लगातार प्लग पर रहने से उसकी घटती क्षमता मायने ही नहीं रखती। सूजी हुई बैटरी दिखे तो यह मत करना, उसे निकलवाओ।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
-    "category": "paani",
+    "category": "bijli",
     "suggested_category": null,
     "problem_tags": [
-      "machine",
-      "paani",
+      "phone",
       "reuse",
-      "safai"
+      "purana",
+      "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -8694,2627 +10112,9 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-05-22T10:00:00Z"
   },
   {
-    "id": "efeff57d-dec7-d279-b353-7c159a33d668",
-    "title": "Shaam ko chhat par paani chhidko",
-    "description": "Din bhar ki jama garmi bhaap bankar nikal jaati hai aur upar wala kamra raat mein thanda rehta hai. Dopahar mein mat chhidko, bhaap andar aati hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "chhat",
-      "garmi",
-      "thanda",
-      "summer"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-22T16:00:00Z"
-  },
-  {
-    "id": "92bec6d7-138f-4350-1aab-a3bfc130ba74",
-    "title": "खिड़की पर गीला खस का पर्दा",
-    "description": "खस या बाँस की चिक बाहर टाँग कर दोपहर में गीली कर दो। हवा ठंडी होकर आती है और खस की महक अलग। उमस वाले शहरों में उल्टा असर करता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "khus",
-      "garmi",
-      "thanda",
-      "summer"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-22T22:00:00Z"
-  },
-  {
-    "id": "cafb4dab-71fc-c489-bee5-89cb965ccd5d",
-    "title": "Pankha khidki se bahar ki taraf",
-    "description": "Garm taraf ki khidki par pankha bahar ki taraf mooh karke rakho, aur chhaya wali khidki kholo. Garm hawa bahar jaati hai — kamre mein ghumane se behtar.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "pankha",
-      "garmi",
-      "hawa",
-      "ventilation"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-23T04:00:00Z"
-  },
-  {
-    "id": "bb493fa6-0bf9-7815-4dcd-8af575cefd1e",
-    "title": "दोपहर में पर्दे बंद, शाम को खोलो",
-    "description": "ग्यारह से चार तक पर्दे बंद रखो — सबसे ज़्यादा गर्मी शीशे से आती है। सूरज ढलते ही खोल कर क्रॉस वेंटिलेशन चालू करो।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "parda",
-      "garmi",
-      "thanda",
-      "summer"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-23T10:00:00Z"
-  },
-  {
-    "id": "73e36916-ed5f-715a-81cd-2213b36c8bef",
-    "title": "Kalai aur gardan par thanda paani",
-    "description": "Kalai aur gardan ke peeche thanda paani tees second. Khoon wahan satah ke paas behta hai, isliye poore sharir ko jaldi thanda karta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "garmi",
-      "loo",
-      "thanda",
-      "health"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-23T16:00:00Z"
-  },
-  {
-    "id": "23e02528-fc67-36c9-859f-cf4ddf5f923f",
-    "title": "Cooler ki paddi geeli, hawa ka rasta khula",
-    "description": "Cooler tabhi kaam karta hai jab kamre se garam hawa nikalne ka rasta ho. Ek khidki thodi khuli rakho — warna sirf umas badhti hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "cooler",
-      "garmi",
-      "khus",
-      "summer"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-23T22:00:00Z"
-  },
-  {
-    "id": "06c4b04f-2092-c423-c6ea-9745bfddce64",
-    "title": "रात को खिड़की खोल कर सोओ",
-    "description": "रात की हवा दिन से कई डिग्री ठंडी होती है। जाली लगी खिड़की खोल कर सोओ — सुबह कमरा खुद ठंडा मिलता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "garmi",
-      "raat",
-      "hawa",
-      "summer"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-24T04:00:00Z"
-  },
-  {
-    "id": "82eaca5d-2356-03ee-c988-66b73cf60c16",
-    "title": "दरवाज़े के नीचे मुड़ा तौलिया",
-    "description": "दरवाज़े के नीचे की दरार से ठंडी हवा सीधे फर्श पर आती है। मुड़ा तौलिया या पुरानी चादर रख दो — कमरा तुरंत गर्म लगता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "sardi",
-      "darwaza",
-      "thand",
-      "winter"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-24T10:00:00Z"
-  },
-  {
-    "id": "f286d943-0dc0-bc27-7ce1-527f0a33c301",
-    "title": "Moze pehan ke soyo",
-    "description": "Sharir ki garmi sabse tez pairon se jaati hai. Razai par razai daalne se pehle moze pehan lo — farak turant mehsoos hota hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "sardi",
-      "moze",
-      "thand",
-      "winter"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-24T16:00:00Z"
-  },
-  {
-    "id": "54db9ec8-caee-8cfb-b40e-01fdc6744680",
-    "title": "गद्दे के नीचे अख़बार की परत",
-    "description": "गद्दे और चादर के बीच अख़बार की परत अच्छा इन्सुलेटर है। करवट बदलने पर चरचराती है, यही कीमत है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "sardi",
-      "gadda",
-      "thand",
-      "winter"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-24T22:00:00Z"
-  },
-  {
-    "id": "22ff054f-74fc-5edf-506a-6040354fc9f0",
-    "title": "कपड़े अंदर सुखाओ तो हवा चलाओ",
-    "description": "मस्टी बदबू धीरे सूखते कपड़े पर पनपे बैक्टीरिया से आती है। कपड़े फैला कर रखो और पंखा चालू — गर्मी से ज़्यादा हवा मायने रखती है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "monsoon",
-      "kapde",
-      "sukhana",
-      "smell"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-25T04:00:00Z"
-  },
-  {
-    "id": "9e437dfd-40bf-9c0b-1eea-7f40ac8c03ef",
-    "title": "Rinse mein aadha cup sirka",
-    "description": "Aakhri rinse mein aadha cup safed sirka daal do. Boo nahi aati aur sirke ki apni mehak sookhte hi chali jaati hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "monsoon",
-      "kapde",
-      "smell",
-      "dhulai"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-25T10:00:00Z"
-  },
-  {
-    "id": "21a647bf-baa6-7780-24a3-87ed44ca816e",
-    "title": "छाता सुखा कर ही बंद करो",
-    "description": "गीला छाता बंद करके रख दोगे तो जंग लगेगी और अगली बारिश में खुलेगा ही नहीं। खोल कर सुखाओ, फिर बंद करो।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "chhata",
-      "monsoon",
-      "jang",
-      "barish"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-25T16:00:00Z"
-  },
-  {
-    "id": "7f13817a-2891-9883-165d-c3035a70f360",
-    "title": "Joote mein akhbaar, har do ghante badlo",
-    "description": "Gile jooton mein akhbaar thoonso aur har do ghante badlo. Nami kheenchta hai aur joote ka aakar bhi bana rehta hai. Heater ke saamne mat rakho, chamda phat jaata hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "joote",
-      "barish",
-      "sukhana",
-      "monsoon"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-25T22:00:00Z"
-  },
-  {
-    "id": "75847aa4-ac6d-f861-d689-45fb2448fbc6",
-    "title": "मानसून में अलमारी थोड़ी खुली",
-    "description": "बारिश के दिनों में अलमारी दिन में थोड़ी देर खुली छोड़ दो। बंद अलमारी में नमी बैठी रहती है और कपड़ों से बू आने लगती है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "monsoon",
-      "almirah",
-      "seelan",
-      "kapde"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-26T04:00:00Z"
-  },
-  {
-    "id": "5b944cde-6f6d-b9c0-a9a9-1330a142a101",
-    "title": "Chhat ki nali barish se pehle saaf",
-    "description": "Monsoon se pehle chhat ki nali se patte aur kachra nikaal do. Ruka paani hi deewar ki seelan ki sabse badi wajah hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "chhat",
-      "nali",
-      "barish",
-      "monsoon"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-26T10:00:00Z"
-  },
-  {
-    "id": "6d1cb4e3-3056-a470-9eca-243aeb4e3e58",
-    "title": "Barish mein bijli ka board upar",
-    "description": "Monsoon mein extension board zameen se upar. Bharā paani aur bijli ka board ek saath nahi hone chahiye.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "barish",
-      "bijli",
-      "safety",
-      "paani"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-26T16:00:00Z"
-  },
-  {
-    "id": "579d475f-1852-8a45-7db2-160658c86495",
-    "title": "जून के पहले हफ्ते से छाता बैग में",
-    "description": "जून के पहले हफ्ते से सितंबर के आखिर तक छाता बैग में ही रहता है, आसमान चाहे जैसा हो। हर साल पहली भीगन वही होती है जब वो घर पर था।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "chhata",
-      "monsoon",
-      "aadat",
-      "barish"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-26T22:00:00Z"
-  },
-  {
-    "id": "1aae3367-c091-512c-d5f2-d7e7442610f3",
-    "title": "हवा सुबह ठंडे टायर पर नापो",
-    "description": "चलने के बाद हवा गरम होकर ज़्यादा दिखती है। सुबह ठंडी गाड़ी पर नापो — सही हवा माइलेज बढ़ाने का सबसे सस्ता तरीका है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "tyre",
-      "hawa",
-      "mileage",
-      "bike"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-27T04:00:00Z"
-  },
-  {
-    "id": "9541fdcc-655c-bc6f-d495-38441e5c022a",
-    "title": "Chain ko dhone ke baad hamesha lube",
-    "description": "Dhulai chain ka tel dho deti hai aur monsoon mein woh dinon mein zang pakad leti hai. Lube lagao aur bacha hua pochh do, warna dhool chipakti hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "bike",
-      "chain",
-      "jang",
-      "maintenance"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-27T10:00:00Z"
-  },
-  {
-    "id": "e382dffb-bbee-83f6-e0f2-81eaf0e974e1",
-    "title": "शीशे मोड़ कर मत चलाओ",
-    "description": "आधी बाइकों के शीशे मुड़े रहते हैं। उन्हें ऐसे सेट करो कि कंधे के पीछे की लेन दिखे — यह पहले से लगी सबसे सस्ती सुरक्षा है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "mirror",
-      "safety",
-      "bike",
-      "riding"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-27T16:00:00Z"
-  },
-  {
-    "id": "ef4c4ce6-0377-03c0-e438-2673d7773412",
-    "title": "बाइक पर पुरानी चादर",
-    "description": "धूप सीट को बारिश से ज़्यादा जल्दी बर्बाद करती है। बाहर खड़ी बाइक पर कोई भी पुरानी चादर डाल दो — सीट सालों ज़्यादा चलती है और 4 बजे जलती नहीं।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "bike",
-      "dhoop",
-      "seat",
-      "parking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-27T22:00:00Z"
-  },
-  {
-    "id": "f2f12339-f639-ff0d-cc22-c3acf6181f94",
-    "title": "Gaadi ke neeche raat bhar cardboard",
-    "description": "Flattened carton engine ke neeche raat bhar rakho. Bhoora matlab engine oil, laal transmission, hara coolant, saaf sirf AC ka paani aur chinta ki baat nahi.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "car",
-      "leak",
-      "tel",
-      "diagnosis"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-28T04:00:00Z"
-  },
-  {
-    "id": "c211884d-4f11-cedf-e2fd-b8a773cd84a3",
-    "title": "कार का एसी चलाने से पहले खिड़कियाँ",
-    "description": "एसी चालू करने से पहले तीस सेकंड सारी खिड़कियाँ खोल कर चलो। फँसी गरम हवा निकल जाती है और एसी छोटी समस्या पर काम करता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "car",
-      "ac",
-      "garmi",
-      "cooling"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-28T10:00:00Z"
-  },
-  {
-    "id": "97533d37-b90f-9991-cb7f-e042c8e86b5e",
-    "title": "Spare chaabi padosi ke paas",
-    "description": "Magnet wale dabbe ka jugaad unhi logon ko pata hai jinse aap chhupa rahe ho. Spare chaabi padosi ya office ki daraaz mein rakho.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "chaabi",
-      "spare",
-      "safety",
-      "gaadi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-28T16:00:00Z"
-  },
-  {
-    "id": "d8b07598-c661-7c52-ac9d-2dd62a11c0fe",
-    "title": "नंबर प्लेट साफ रखना कानून है",
-    "description": "धूल से ढकी या टेढ़ी नंबर प्लेट पर चालान कटता है। हफ्ते में एक बार गीला कपड़ा — सबसे आसान बचा हुआ पैसा।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "number plate",
-      "challan",
-      "kanoon",
-      "gaadi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-28T22:00:00Z"
-  },
-  {
-    "id": "a11ec280-5374-b235-4e71-de8f62ff64de",
-    "title": "Barish mein shishe par shampoo",
-    "description": "Shishe par halka shampoo ya kata aloo ragad ke pochh do. Boondein phisal jaati hain. Wiper ki jagah nahi leta, uske saath chalta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "gaadi",
-      "barish",
-      "shisha",
-      "monsoon"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-29T04:00:00Z"
-  },
-  {
-    "id": "a0495c2b-ef69-bb8a-7771-353f0dfffef6",
-    "title": "साइकिल की चेन ढीली है तो जाँच करो",
-    "description": "चेन को बीच से उठाओ — एक-डेढ़ इंच से ज़्यादा उठे तो ढीली है। ढीली चेन उतरती भी है और गियर भी घिसाती है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "cycle",
-      "chain",
-      "dheeli",
-      "repair"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-29T10:00:00Z"
-  },
-  {
-    "id": "07f042f8-cb72-89ff-4be6-4bcd231112de",
-    "title": "Gaadi dhone ka samay subah ya shaam",
-    "description": "Dhoop mein gaadi dhone se paani sookh ke dhabbe chhod deta hai. Subah ya shaam — aur sookhe kapde se turant pochh do.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "gaadi",
-      "dhulai",
-      "dhoop",
-      "car"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-29T16:00:00Z"
-  },
-  {
-    "id": "2f299e1f-d8fc-6800-502a-4a6ce9c56001",
-    "title": "Bike ko pehle gear mein khada karo",
-    "description": "Dhalan par khadi bike ko pehle gear mein chhodo, neutral mein nahi. Stand par khadi bike apne aap lurhak jaati hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "gaadi",
-    "suggested_category": null,
-    "problem_tags": [
-      "bike",
-      "parking",
-      "safety",
-      "dhalan"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-29T22:00:00Z"
-  },
-  {
-    "id": "967fddff-34c7-9f06-ca30-db85845835f1",
-    "title": "Tel mein aag lage to dhakkan, paani nahi",
-    "description": "Garam tel mein aag lage to aanch band karo aur dhakkan ya geela kapda daal do. Paani daalne par aag phatt ke phailti hai — yeh sabse khatarnak galti hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "tel",
-      "aag",
-      "rasoi",
-      "safety"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-30T04:00:00Z"
-  },
-  {
-    "id": "a13ddef5-4915-1bb7-2682-e99c73e84fd0",
-    "title": "जले पर ठंडा बहता पानी, बर्फ नहीं",
-    "description": "छोटे जले पर दस मिनट ठंडा बहता पानी। बर्फ, टूथपेस्ट और मक्खन सब नुकसान करते हैं। छाला बड़ा हो या फैला हो तो डॉक्टर।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "jalna",
-      "burn",
-      "first aid",
-      "health"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-30T10:00:00Z"
-  },
-  {
-    "id": "1c8dcc85-282b-8a38-b8c1-0a1c6ee1fa8d",
-    "title": "Jaali par neem ka tel",
-    "description": "Shaam ko khidki ki jaali par patla kiya neem ka tel pochh do. Macchar uski mehak se door rehte hain aur kamre mein vaporiser ka dhuan nahi bharta.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "macchar",
-      "neem",
-      "khidki",
-      "natural"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-30T16:00:00Z"
-  },
-  {
-    "id": "d61f57ef-71de-9adc-e84d-b8f5c39ac88a",
-    "title": "पानी जमा मत होने दो",
-    "description": "गमले की तश्तरी, कूलर, टायर और छत की बाल्टी — मच्छर वहीं पैदा होते हैं। हफ्ते में एक बार खाली करो। स्प्रे से ज़्यादा यही काम करता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "macchar",
-      "dengue",
-      "paani",
-      "safety"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-30T22:00:00Z"
-  },
-  {
-    "id": "2bc07246-c89b-0e74-b90e-b06fed3495a6",
-    "title": "ज़रूरी नंबर कागज़ पर",
-    "description": "दो-तीन नंबर कागज़ पर रसोई की अलमारी के दरवाज़े के अंदर। फोन मर जाए, खो जाए या घबराए बच्चे के हाथ में हो — लिखा नंबर तभी काम आता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "emergency",
-      "number",
-      "safety",
-      "ghar"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-31T04:00:00Z"
-  },
-  {
-    "id": "e790cfa0-839f-b633-7fc9-acbd9472a909",
-    "title": "Raat ki torch aur chappal bistar ke neeche",
-    "description": "Ek torch aur ek joda chappal hamesha ek hi jagah. Raat ke power cut mein toota kaanch ya saanp — tabhi dono nahi milte.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "power cut",
-      "raat",
-      "torch",
-      "safety"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-31T10:00:00Z"
-  },
-  {
-    "id": "af211409-2f6e-da61-8500-30f857ab1638",
-    "title": "Bathroom mein rubber mat",
-    "description": "Geeli tiles par rubber mat ya anti-skid sticker. Ghar mein sabse zyada chot yahin lagti hai, aur sabse aasan yahin rukti hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "bathroom",
-      "phisalna",
-      "budhape",
-      "safety"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-31T16:00:00Z"
-  },
-  {
-    "id": "35094449-36b8-e419-e248-43babc90cff6",
-    "title": "बच्चे की जेब में नाम और नंबर",
-    "description": "भीड़ में जाते वक्त बच्चे की जेब में नाम और मोबाइल नंबर का पर्चा। बच्चे को सिखाओ कि खो जाए तो एक जगह रुक जाए, ढूँढने न निकले।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "bachcha",
-      "kho jana",
-      "mela",
-      "safety"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-05-31T22:00:00Z"
-  },
-  {
-    "id": "a3899452-50c3-17ca-bfba-1ba485cf94b4",
-    "title": "Namak wale paani ka gargle",
-    "description": "Aadha chammach namak garam paani mein, din mein teen baar. Gale ki kharash mein sach mein aaram deta hai. Do din se zyada bukhar ho to doctor.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "gala",
-      "gargle",
-      "sardi",
-      "home remedy"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-01T04:00:00Z"
-  },
-  {
-    "id": "6f750981-9dd5-1859-ca11-7a9a2fd84daa",
-    "title": "सीढ़ी पर दो हाथ, एक काम",
-    "description": "सीढ़ी पर चढ़ कर सामान पकड़ने की कोशिश मत करो। कोई नीचे खड़ा हो, या सामान पहले ऊपर रख दो। घर की सबसे आम गंभीर चोट यही है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "seedhi",
-      "girna",
-      "safety",
-      "ghar"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-01T10:00:00Z"
-  },
-  {
-    "id": "b20746d9-5085-322e-eef3-d59de94503c5",
-    "title": "Documents ki photo DigiLocker mein",
-    "description": "Aadhaar, PAN, licence, insurance aur ghar ke kaagaz ki photo cloud mein. Jis din ek khoya, woh din yeh shuru karne ka nahi hota.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "documents",
-      "backup",
-      "aadhaar",
-      "emergency"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-01T16:00:00Z"
-  },
-  {
-    "id": "8f635d62-3309-936e-bdc5-6ea2e74666eb",
-    "title": "छत पर गीली चप्पल मत पहनो",
-    "description": "गीली छत पर घिसी चप्पल सबसे बड़ा खतरा है। नंगे पाँव या अच्छी पकड़ वाले जूते — गिरने के बाद पछताने से बेहतर है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "chhat",
-      "phisalna",
-      "barish",
-      "safety"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-01T22:00:00Z"
-  },
-  {
-    "id": "e4425e65-0dd1-5339-6bfa-e42b896d9596",
-    "title": "Prati kilo ka daam dekho, kul daam nahi",
-    "description": "Packet par per kg ya per litre ka daam dekho. Kai baar chhota pack offer mein sasta padta hai — dukaandar maan ke chalta hai ki aap nahi dekhoge.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "daam",
-      "bachat",
-      "kharidari",
-      "packet"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-02T04:00:00Z"
-  },
-  {
-    "id": "8c03d86e-b0d1-1f61-c6f9-a819353261ad",
-    "title": "रिफिल लो, नई बोतल नहीं",
-    "description": "हैंडवॉश, फिनाइल, तेल और डिटर्जेंट सब रिफिल पाउच में आधे दाम पर मिलते हैं। एक बोतल सालों चलती है और प्लास्टिक भी बचता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "refill",
-      "bachat",
-      "plastic",
-      "grocery"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-02T10:00:00Z"
-  },
-  {
-    "id": "ebd37002-e5ad-82dc-2b07-cb52009e8794",
-    "title": "Mochi ko tala ukhadte hi dikhao",
-    "description": "Tala ukhadna shuru ho tabhi silwa lo — bahut kam paise mein. Poora phat jaane ke baad poori jodi bekaar.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "mochi",
-      "chappal",
-      "repair",
-      "bachat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-02T16:00:00Z"
-  },
-  {
-    "id": "eafd7acb-8635-82fe-1fe9-1fd4bc4739f8",
-    "title": "मोबाइल प्लान हर तीन महीने देखो",
-    "description": "नए प्लान आते रहते हैं और पुराना वही पैसा लेकर कम देता रहता है। तीन महीने में एक बार दो मिनट का काम है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "recharge",
-      "plan",
-      "bachat",
-      "mobile"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-02T22:00:00Z"
-  },
-  {
-    "id": "e8fb540c-d107-5709-f5f9-8c4fedbb5376",
-    "title": "Ek card, ek UPI app",
-    "description": "Sab kuch ek app aur ek card se — statement poori kahani ban jaati hai. Itwaar ko paanch minute dekhna kisi budgeting app se zyada kaam karta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "paisa",
-      "budget",
-      "upi",
-      "tracking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-03T04:00:00Z"
-  },
-  {
-    "id": "6f55208e-022b-2e3c-ab8e-aa379208b051",
-    "title": "मरम्मत बनाम नया — आधे का नियम",
-    "description": "मरम्मत का खर्च नई चीज़ के आधे से ज़्यादा हो और चीज़ आधी उम्र जी चुकी हो, तो नई लो। वरना मरम्मत।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "repair",
-      "naya",
-      "kharch",
-      "bachat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-03T10:00:00Z"
-  },
-  {
-    "id": "e8c079f7-3585-3459-87e8-e11b5e338686",
-    "title": "सीज़न के बाद खरीदो",
-    "description": "स्वेटर फरवरी में, कूलर सितंबर में, छाता अक्टूबर में। दाम आधे होते हैं और चीज़ वही रहती है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "kharidari",
-      "season",
-      "bachat",
-      "kapde"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-03T16:00:00Z"
-  },
-  {
-    "id": "4f81c416-6731-910d-b7a5-7d994de364c2",
-    "title": "Dukaan par cash, online par wishlist",
-    "description": "Online jo chahiye woh wishlist mein daalo aur hafte baad dekho. Bahut kam cheezein doosri baar bhi chahiye hoti hain.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paisa",
-    "suggested_category": null,
-    "problem_tags": [
-      "kharidari",
-      "bachat",
-      "online",
-      "aadat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-03T22:00:00Z"
-  },
-  {
-    "id": "d4c2bea1-9473-43b1-d15e-63cc4ca179d0",
-    "title": "एक जेब, एक चीज़",
-    "description": "फोन बाएँ, चाबी दाएँ, पर्स पीछे। मामूली लगता है और रोज़ का ढूँढना लगभग खत्म कर देता है — हाथ दिमाग से पहले वहीं जाता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "chaabi",
-      "phone",
-      "kho jana",
-      "aadat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-04T04:00:00Z"
-  },
-  {
-    "id": "0101a4e7-991d-3d77-9090-263446eaaee9",
-    "title": "Doosra alarm kamre ke us paar",
-    "description": "Band karne ke liye uthna padega — yahi poora tarika hai. Sir ke paas wale phone se koi nahi uthta.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "alarm",
-      "subah",
-      "neend",
-      "aadat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-04T10:00:00Z"
-  },
-  {
-    "id": "f5786cea-8945-58d7-5165-3682c2b5e007",
-    "title": "दवा के दो डिब्बे — सुबह और रात",
-    "description": "खाली डिब्बा देख कर पता चल जाता है कि दवा ली या नहीं। याद रखने की कोशिश से कहीं बेहतर।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "dawa",
-      "yaad",
-      "medicine",
-      "routine"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-04T16:00:00Z"
-  },
-  {
-    "id": "70c602a9-68b2-8d05-6925-0e4d8ef96008",
-    "title": "Thaila darwaze ke handle par",
-    "description": "Almirah mein rakha kapde ka thaila kabhi saath nahi jaata, darwaze par tanga hamesha jaata hai. Yahi poora farak hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "thaila",
-      "plastic",
-      "bazaar",
-      "aadat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-04T22:00:00Z"
-  },
-  {
-    "id": "4542d525-22e7-437e-cbdf-a4d7ce88f6cd",
-    "title": "पैकेट खोलने की तारीख लिख दो",
-    "description": "आटा, तेल, मसाला — जिस दिन खोलो, मार्कर से तारीख। तीन हफ्ते या सात महीने, अंदाज़ा लगाना बंद।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "storage",
-      "date",
-      "rasoi",
-      "freshness"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-05T04:00:00Z"
-  },
-  {
-    "id": "7885b78e-5fb4-ea86-da9a-8c93a615f3c7",
-    "title": "Phone ka backup mahine ki pehli tareekh",
-    "description": "Photo aur zaroori kaagaz ka backup ek hi din. Phone girne ya chori hone ka din woh din nahi hota jab aap yeh shuru karna chahenge.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "backup",
-      "photo",
-      "phone",
-      "zaroori"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-05T10:00:00Z"
-  },
-  {
-    "id": "ce1d1c99-fdbe-b848-17c9-256b9ede615c",
-    "title": "पुराना चश्मा दराज़ में रहने दो",
-    "description": "पिछला नंबर नए से खराब है और कुछ न होने से बहुत बेहतर — जिस सुबह आप अपने चश्मे पर बैठ जाएँ। पिछली जोड़ी रखो, उससे पिछली फेंको।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "chashma",
-      "spare",
-      "backup",
-      "aankh"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-05T16:00:00Z"
-  },
-  {
-    "id": "4ed9e480-1cd5-0c6a-38b7-08d4dcc3d500",
-    "title": "Chashma sabun aur gungune paani se",
-    "description": "Ek boond sabun, gunguna paani, phir sooti kapda. Kameez ke kone se pochhna hi use khurachta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "chashma",
-      "safai",
-      "glasses",
-      "tip"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-05T22:00:00Z"
-  },
-  {
-    "id": "b94961ed-c52a-b66b-2151-c66a0f5ab48a",
-    "title": "छोटी चीज़ों के लिए एक डिब्बा",
-    "description": "चार्जर, चाबी, बैटरी, पेन — सब एक डिब्बे में। जो चीज़ रोज़ खोती है उसका एक पता होना चाहिए, और घर में सबको मालूम हो।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "organise",
-      "khona",
-      "ghar",
-      "dabba"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-06T04:00:00Z"
-  },
-  {
-    "id": "0e2c9ec7-8dcd-e95f-5d78-b93d6ac85d06",
-    "title": "Bike ke dashboard mein chutta",
-    "description": "Das-bees ke kuch note parking, toll aur us tempo wale ke liye jiske paas change nahi hai. UPI sab sambhal leta hai, par network jis din gaya.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "change",
-      "cash",
-      "parking",
-      "toll"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-06T10:00:00Z"
-  },
-  {
-    "id": "ec4b41a4-1fa3-0d26-c5d7-fef24c062c6a",
-    "title": "काम शुरू करने से पहले दो मिनट की सूची",
-    "description": "दिन शुरू करने से पहले तीन काम लिख लो, ज़्यादा नहीं। लंबी सूची देख कर कोई शुरू ही नहीं करता।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rozmarra",
-    "suggested_category": null,
-    "problem_tags": [
-      "samay",
-      "kaam",
-      "aadat",
-      "routine"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-06T16:00:00Z"
-  },
-  {
-    "id": "88646956-2015-984a-6cac-771d14abed94",
-    "title": "अचार का चम्मच हमेशा सूखा",
-    "description": "अचार में गीला चम्मच डालोगे तो फफूंद आ जाएगी — पानी की एक बूँद काफी है। अलग सूखा चम्मच रखो और तेल अचार के ऊपर तक रहने दो।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "achar",
-      "pickle",
-      "fungus",
-      "storage"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-06T22:00:00Z"
-  },
-  {
-    "id": "086547f7-3630-7f21-40da-d14ded58c7e1",
-    "title": "Achar ko dhoop dikhao mahine mein ek baar",
-    "description": "Mahine mein ek baar barni dhoop mein rakh do. Nami nikal jaati hai aur achar saal bhar chalta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "achar",
-      "dhoop",
-      "storage",
-      "pickle"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-07T04:00:00Z"
-  },
-  {
-    "id": "21d06581-dcc9-07d0-ebc4-8416da73ab12",
-    "title": "दही जमाने के लिए एक चम्मच पुराना दही",
-    "description": "गुनगुने दूध में एक चम्मच पुराना दही फेंट कर डालो और हिलाओ मत। ज़्यादा जामन डालोगे तो दही खट्टा और पतला बनेगा।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "dahi",
-      "jamana",
-      "doodh",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-07T10:00:00Z"
-  },
-  {
-    "id": "63901a4b-2d49-6b70-4438-6d722e61d7d5",
-    "title": "Chhachh ke liye dahi aur thanda paani",
-    "description": "Dahi, thanda paani, chutki namak aur bhuna jeera. Garmi mein nimbu paani se behtar — pet ko bhi theek rakhta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "chhachh",
-      "dahi",
-      "garmi",
-      "drink"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-07T16:00:00Z"
-  },
-  {
-    "id": "3b99f3d3-583a-2695-3c7e-999a408f2126",
-    "title": "मलाई जमा कर घी बना लो",
-    "description": "रोज़ की मलाई एक डिब्बे में फ्रीज़र में जमा करो। भर जाए तो मथ कर मक्खन और फिर घी — बाज़ार के घी से सस्ता और भरोसेमंद।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "malai",
-      "ghee",
-      "doodh",
-      "bachat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-07T22:00:00Z"
-  },
-  {
-    "id": "005560f2-a691-79e2-3e36-fb540dfc81e6",
-    "title": "Paneer ghar par — doodh aur nimbu",
-    "description": "Ubalte doodh mein nimbu ka ras daalo, phat jaye to kapde mein chhano aur dabaa ke rakho. Aadhe daam mein taza paneer.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "paneer",
-      "doodh",
-      "nimbu",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-08T04:00:00Z"
-  },
-  {
-    "id": "ec36dd6d-45e3-b782-a213-b4b2260fd6d7",
-    "title": "बचे हुए पानी से आटा गूंधो",
-    "description": "पनीर बनाने के बाद बचा पानी फेंको मत — उससे आटा गूंधो या दाल में डालो। प्रोटीन उसी में रह जाता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "paneer",
-      "paani",
-      "reuse",
-      "atta"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-08T10:00:00Z"
-  },
-  {
-    "id": "7fc21deb-7fcb-12a1-5b33-cb93258c70a5",
-    "title": "Karela kadwa kam karne ke liye namak",
-    "description": "Kate karele par namak laga ke bees minute rakho, phir nichod do. Kadwa paani nikal jaata hai aur sabzi khane layak banti hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "karela",
-      "kadwa",
-      "sabzi",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-08T16:00:00Z"
-  },
-  {
-    "id": "6201b7db-5f48-70d2-0445-2cc2632522f2",
-    "title": "बैंगन काटते ही पानी में डालो",
-    "description": "कटा बैंगन हवा में काला पड़ता है। नमक वाले पानी में डाल दो जब तक बाकी तैयारी हो — रंग भी बचता है और कड़वाहट भी जाती है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "baingan",
-      "kaala",
-      "sabzi",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-08T22:00:00Z"
-  },
-  {
-    "id": "45b4ec90-492e-7963-208a-4588bb1b8fb0",
-    "title": "Lauki ka chhilka mat phenko",
-    "description": "Lauki ke chhilke ki chutney ban jaati hai — bhun ke, nariyal aur mirchi ke saath peeso. Ek sabzi se do cheez.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "lauki",
-      "chhilka",
-      "sabzi",
-      "waste"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-09T04:00:00Z"
-  },
-  {
-    "id": "6a7cd861-b756-afce-5713-883623e8822c",
-    "title": "पालक को ज़्यादा मत पकाओ",
-    "description": "पालक दो मिनट में पक जाता है। ज़्यादा पकाने से रंग और पोषण दोनों जाते हैं। डंठल पहले, पत्ते आखिर में।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "palak",
-      "sabzi",
-      "poshan",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-09T10:00:00Z"
-  },
-  {
-    "id": "2b37dae6-a0c4-a1c4-f3aa-14ce109e6c7d",
-    "title": "Matar chhil ke blanch karke freezer mein",
-    "description": "Season mein sasta matar chhil ke do minute ubaalo, thande paani mein daalo, sukha ke freezer mein. Saal bhar hara rehta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "matar",
-      "storage",
-      "freezer",
-      "season"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-09T16:00:00Z"
-  },
-  {
-    "id": "99ad0c16-9af5-18d7-980e-e9c5fb88b904",
-    "title": "मूंगफली भून कर कपड़े में मलो",
-    "description": "भुनी मूंगफली सूती कपड़े में डाल कर मलो — छिलका एक झटके में उतर जाता है। हाथ से एक-एक करने की ज़रूरत नहीं।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "moongfali",
-      "chhilka",
-      "snack",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-09T22:00:00Z"
-  },
-  {
-    "id": "d50467de-ddcb-19c6-0cce-4b925b6fe467",
-    "title": "Imli ko garam paani mein bhigao",
-    "description": "Imli garam paani mein bees minute bhigao, phir haath se mal ke chhan lo. Thande paani mein ghanton lagte hain.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "imli",
-      "chutney",
-      "rasoi",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-10T04:00:00Z"
-  },
-  {
-    "id": "2ed35b13-52c3-fe90-6e54-d721a5d4ca06",
-    "title": "नारियल कद्दूकस करने से पहले फ्रीज़ करो",
-    "description": "ताज़ा नारियल आधा घंटा फ्रीज़र में रख दो — कद्दूकस करना आसान हो जाता है और हाथ नहीं छिलते।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "nariyal",
-      "ghisna",
-      "rasoi",
-      "tip"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-10T10:00:00Z"
-  },
-  {
-    "id": "aaac165c-a43f-39ef-f296-532b95ff8895",
-    "title": "Sarson ka saag mein makai ka atta",
-    "description": "Saag patla lag raha ho to do chammach makai ka atta ghol ke daalo aur das minute pakao. Swaad bhi badhta hai aur gadhapan bhi aata hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "saag",
-      "sarson",
-      "gaadha",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-10T16:00:00Z"
-  },
-  {
-    "id": "6565b411-ddee-91a2-2b53-c14945c4c749",
-    "title": "खिचड़ी में घी आखिर में",
-    "description": "घी पकाते वक्त डालोगे तो खुशबू उड़ जाती है। परोसते वक्त ऊपर से डालो — वही असली स्वाद है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "khichdi",
-      "ghee",
-      "swaad",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-10T22:00:00Z"
-  },
-  {
-    "id": "22ce0508-545e-742b-3b9e-d5fca0cf11d1",
-    "title": "Idli ke bache batter se uttapam",
-    "description": "Bacha batter khatta ho gaya to uttapam ya dosa bana lo — khattapan wahan swaad deta hai. Phenkne ki zaroorat kabhi nahi.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "idli",
-      "batter",
-      "waste",
-      "nashta"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-11T04:00:00Z"
-  },
-  {
-    "id": "28e90641-371d-e2d3-2b93-b207bf1a7a8f",
-    "title": "सांभर में इमली और गुड़ दोनों",
-    "description": "इमली का खट्टापन और गुड़ की मिठास साथ में सांभर को संतुलित करते हैं। सिर्फ इमली डालोगे तो तीखा-खट्टा लगेगा।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "sambhar",
-      "imli",
-      "gud",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-11T10:00:00Z"
-  },
-  {
-    "id": "b8d83c35-b393-0b5c-0eaa-593df9c46da0",
-    "title": "Puri ka tel garam hai ya nahi",
-    "description": "Atte ki chhoti goli daalo — turant upar aa jaye to tel tayyar. Dheere uthe to thanda hai aur puri tel pi jaayegi.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "puri",
-      "tel",
-      "garam",
-      "test"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-11T16:00:00Z"
-  },
-  {
-    "id": "f9c34fd7-42f7-3a50-2289-4e32c03b5829",
-    "title": "रोटी सेंकते वक्त तवा बीच-बीच में पोंछो",
-    "description": "तवे पर जमा सूखा आटा जल कर रोटी पर काले धब्बे छोड़ता है। हर तीन-चार रोटी के बाद सूखे कपड़े से पोंछ दो।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "roti",
-      "tawa",
-      "jalna",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-11T22:00:00Z"
-  },
-  {
-    "id": "01d03e03-b365-b9f7-b7d9-b0f968ce36af",
-    "title": "Dal ko pressure cooker mein doob kar",
-    "description": "Dal paani mein doobi honi chahiye, do ungli upar tak. Kam paani se neeche jalti hai aur upar kachchi rehti hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "dal",
-      "cooker",
-      "galna",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-12T04:00:00Z"
-  },
-  {
-    "id": "0f34d787-cb56-c15f-8883-83310c1a0e89",
-    "title": "हींग को तेल में, सीधे दाल में नहीं",
-    "description": "हींग गरम तेल में एक सेकंड के लिए — तभी उसकी खुशबू खुलती है। सीधे दाल में डालोगे तो कच्ची लगेगी।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "hing",
-      "tadka",
-      "swaad",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-12T10:00:00Z"
-  },
-  {
-    "id": "4b466feb-9a74-fc81-7326-c9fa618c7a3e",
-    "title": "Kadhai ka tel chhan ke dobara",
-    "description": "Talne ke baad thanda hone par kapde se chhan ke alag dabbe mein. Do baar aur chal jaata hai — teesri ke baad phenk do.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "tel",
-      "reuse",
-      "bachat",
-      "talna"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-12T16:00:00Z"
-  },
-  {
-    "id": "8b1ffee4-eb38-fc90-7df5-0e7968cb6980",
-    "title": "मीठी चीज़ में चुटकी नमक",
-    "description": "हलवे, खीर या केक में चुटकी भर नमक मिठास को उभार देता है। नमकीन नहीं लगता — बस स्वाद गहरा हो जाता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "mithai",
-      "namak",
-      "swaad",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-12T22:00:00Z"
-  },
-  {
-    "id": "02b43b50-16dc-6aef-1d16-e26688d04298",
-    "title": "Chawal ko chhanni mein dho",
-    "description": "Bartan mein dhone se daane toot te hain. Chhanni mein behte paani ke neeche — saaf bhi hota hai aur toota bhi nahi.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "chawal",
-      "dhona",
-      "rasoi",
-      "tip"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-13T04:00:00Z"
-  },
-  {
-    "id": "4bc5e35b-acdc-dbc9-1677-3c0cbe346603",
-    "title": "कुकर खोलने से पहले प्रेशर खुद जाने दो",
-    "description": "ठंडे पानी के नीचे कुकर रख कर प्रेशर निकालना धातु को कमज़ोर करता है। खुद उतरने दो — पाँच मिनट की बात है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "cooker",
-      "pressure",
-      "safety",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-13T10:00:00Z"
-  },
-  {
-    "id": "9729cb31-c569-e9b2-2e9b-9a9f97be2ea3",
-    "title": "Sabzi mein paani ki jagah doodh",
-    "description": "Aloo-gobhi jaisi sookhi sabzi mein thoda doodh daalo paani ki jagah. Swaad gol aur malaidar ho jaata hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "sabzi",
-      "gravy",
-      "doodh",
-      "swaad"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-13T16:00:00Z"
-  },
-  {
-    "id": "873b0b19-8d35-170d-9cb5-5b29cb6fae4b",
-    "title": "पूरी आटे में थोड़ी सूजी",
-    "description": "पूरी के आटे में दो चम्मच सूजी मिला दो — ज़्यादा कुरकुरी बनती है और देर तक फूली रहती है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "puri",
-      "suji",
-      "kurkura",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-13T22:00:00Z"
-  },
-  {
-    "id": "8d42f4e5-0891-7c7a-884d-1d188b8c79b7",
-    "title": "Sookhi mirchi ko kaat ke bheego",
-    "description": "Sookhi lal mirchi garam paani mein das minute bhigao phir peeso. Chutney ka rang gehra aur peesna aasan.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "mirchi",
-      "chutney",
-      "peesna",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-14T04:00:00Z"
-  },
-  {
-    "id": "0b959a98-558e-fd0d-0f5e-5170071250e8",
-    "title": "दूध उबलते वक्त चम्मच रख दो",
-    "description": "बर्तन पर लंबा स्टील चम्मच तिरछा रख दो — झाग उससे टकरा कर बैठ जाता है। चम्मच गरम हो जाता है, ध्यान रखना।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "doodh",
-      "ubalna",
-      "gas",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-14T10:00:00Z"
-  },
-  {
-    "id": "282a0168-b87e-3c94-2c27-3d609feaaae2",
-    "title": "Bartan mein doodh se pehle paani",
-    "description": "Doodh daalne se pehle bartan ko paani se geela kar lo. Tali par doodh chipakta nahi aur dhona aasan ho jaata hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "doodh",
-      "jalna",
-      "bartan",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-14T16:00:00Z"
-  },
-  {
-    "id": "23d0d09e-09ac-9a8e-d1f0-c70e76cbdb56",
-    "title": "चीनी की जगह गुड़, पर आँच धीमी",
-    "description": "गुड़ तेज़ आँच पर कड़वा हो जाता है और दूध फाड़ सकता है। आँच बंद करके डालो, फिर घोलो।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "gud",
-      "chini",
-      "cooking",
-      "swaad"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-14T22:00:00Z"
-  },
-  {
-    "id": "de01f349-46cd-e37a-921d-63cc7ff5e137",
-    "title": "Kaju-badam freezer mein",
-    "description": "Meva mein tel hota hai jo garmi mein kharab ho jaata hai. Freezer mein mahino tak taza — nikaal ke seedha istemal.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "meva",
-      "storage",
-      "kharab",
-      "freezer"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-15T04:00:00Z"
-  },
-  {
-    "id": "6da413d1-957b-0ff5-c8f2-498a38d7417a",
-    "title": "मसाला पीसने से पहले भून लो",
-    "description": "साबुत मसाले सूखे तवे पर हल्का भून कर पीसो। खुशबू कई गुना बढ़ती है और घर का मसाला बाज़ार से अलग लगता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "masala",
-      "bhunna",
-      "khushbu",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-15T10:00:00Z"
-  },
-  {
-    "id": "e0ea6b4e-da89-620c-9e5f-3b02d84f81d4",
-    "title": "कील ठोकते वक्त कंघी से पकड़ो",
-    "description": "छोटी कील को कंघी के दाँतों के बीच फँसा कर पकड़ो, फिर ठोको। उँगली हथौड़े के नीचे नहीं आती।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "keel",
-      "hathoda",
-      "ungli",
-      "repair"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-15T16:00:00Z"
-  },
-  {
-    "id": "a48f69c6-a633-d88c-da71-28cf261fd17d",
-    "title": "Drill karne se pehle pencil se nishan",
-    "description": "Do nishan lagao aur unke beech ki doori naap ke likh lo. Pehla chhed ho jaane ke baad doosra napna hamesha tedha baithta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "drill",
-      "deewar",
-      "nishan",
-      "repair"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-15T22:00:00Z"
-  },
-  {
-    "id": "74f57127-0b5a-41b9-68b1-ea4ee819506b",
-    "title": "ड्रिल की धूल के लिए लिफ़ाफ़ा",
-    "description": "छेद के ठीक नीचे दीवार पर टेप से लिफ़ाफ़ा चिपका दो। सारी धूल उसी में गिरती है और फर्श साफ रहता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "drill",
-      "dhool",
-      "safai",
-      "deewar"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-16T04:00:00Z"
-  },
-  {
-    "id": "55cc2c1e-67de-6c44-5c36-0a596b722e51",
-    "title": "दीवार पर टेप लगाने से पहले साफ करो",
-    "description": "धूल वाली दीवार पर कोई टेप नहीं टिकता। सूखे कपड़े से पोंछो, फिर लगाओ — आधी बार यही पूरी समस्या है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "tape",
-      "deewar",
-      "chipakna",
-      "repair"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-16T10:00:00Z"
-  },
-  {
-    "id": "d08f7bf2-d220-55cd-1890-93df2237dfd3",
-    "title": "Darwaze ka latch nahi lag raha",
-    "description": "Latch plate par lipstick ya chalk laga ke darwaza band karo — jahan nishan padega wahi adjust karna hai. Andaaze se peech kholna hi galti hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "darwaza",
-      "latch",
-      "repair",
-      "ghar"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-16T16:00:00Z"
-  },
-  {
-    "id": "86842638-7578-6aa4-13b3-862f87611b69",
-    "title": "पुरानी बाल्टी को गमला बना दो",
-    "description": "फूटी बाल्टी की तली में चार छेद करो और गमला बना लो। प्लास्टिक के गमले से मजबूत और मुफ्त।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "balti",
-      "gamla",
-      "reuse",
-      "bagicha"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-16T22:00:00Z"
-  },
-  {
-    "id": "1f1d2f1d-e950-0dfc-d8ce-d6366c1f1cfc",
-    "title": "Almirah ke peeche gatta aur jagah",
-    "description": "Deewar se sati almirah ke peeche seelan aati hai. Beech mein mota gatta aur thodi jagah chhod do — kapdon tak nami nahi pahunchti.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "almirah",
-      "seelan",
-      "deewar",
-      "damp"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-17T04:00:00Z"
-  },
-  {
-    "id": "df35f459-2dd8-8c13-2254-c1cad3319585",
-    "title": "पंखे का नट साल में एक बार कसो",
-    "description": "छत के पंखे का नट धीरे-धीरे ढीला होता है और आवाज़ आने लगती है। मेन बंद करके साल में एक बार कस दो, या इलेक्ट्रीशियन से।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "pankha",
-      "nut",
-      "awaaz",
-      "safety"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-17T10:00:00Z"
-  },
-  {
-    "id": "271efa8b-4502-6ac3-a16e-670c2c30388c",
-    "title": "खिड़की की पटरी पर मोम",
-    "description": "सरकने वाली खिड़की अटकती है तो पटरी साफ करके मोमबत्ती रगड़ दो। तेल से बेहतर, क्योंकि धूल नहीं चिपकती।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "khidki",
-      "sarkna",
-      "mom",
-      "repair"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-17T16:00:00Z"
-  },
-  {
-    "id": "ba52f44d-c8f6-9025-3265-c797d053de4f",
-    "title": "Purane toothbrush ka dabba rakho",
-    "description": "Har retired toothbrush ek dabbe mein. Nal ka joint, tile ka joint, keyboard, joote — chaaron mein yahi sabse achha औzaar hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "toothbrush",
-      "safai",
-      "reuse",
-      "tool"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-17T22:00:00Z"
-  },
-  {
-    "id": "a757ea34-a840-27f0-fa4c-86131afbf0ae",
-    "title": "फर्श पर गोंद गिर गया तो बर्फ",
-    "description": "गिरे गोंद या च्युइंग गम पर बर्फ रखो — सख्त होने पर चाकू की पीठ से खुरच जाता है। गीला करने से और फैलता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "gond",
-      "daag",
-      "farsh",
-      "safai"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-18T04:00:00Z"
-  },
-  {
-    "id": "12c8fa46-98a2-b6e1-f291-e6d923aa8073",
-    "title": "Deewar ka paint milane ke liye bacha hua dabba",
-    "description": "Painting ke baad bacha paint chhote jar mein bhar ke rakho, aur dabbe par kamre ka naam likho. Do saal baad ka touch-up tabhi match karta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "paint",
-      "deewar",
-      "repair",
-      "rang"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-18T10:00:00Z"
-  },
-  {
-    "id": "645cb1d8-5098-fb15-cad3-0d3d94c24776",
-    "title": "मच्छरदानी की जाली में छेद — नेल पॉलिश",
-    "description": "जाली के छोटे छेद पर साफ नेल पॉलिश की बूँद। सूख कर सख्त हो जाती है और छेद बढ़ता नहीं।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "jaali",
-      "chhed",
-      "repair",
-      "macchar"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-18T16:00:00Z"
-  },
-  {
-    "id": "0ecbefa5-a731-8ba2-fb8c-2d8d321a3178",
-    "title": "Ghar mein ek basic toolkit",
-    "description": "Ek screwdriver set, plier, hathoda, measuring tape aur tape. Yahi paanch cheezein ghar ke nabbe pratishat chhote kaam kar deti hain.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "tool",
-      "repair",
-      "ghar",
-      "zaroori"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-18T22:00:00Z"
-  },
-  {
-    "id": "1183e3bd-84cb-0bc7-dc3f-46e0be50da7b",
-    "title": "फोन की स्क्रीन कम रोशनी में",
-    "description": "स्क्रीन की चमक सबसे ज़्यादा बैटरी खाती है। ऑटो-ब्राइटनेस चालू करो — दिन भर में फर्क साफ दिखता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "phone",
-      "battery",
-      "screen",
-      "bachat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-19T04:00:00Z"
-  },
-  {
-    "id": "d9ed63ae-dcd5-06bd-9a19-55cdb9335788",
-    "title": "Hard disk aur pen drive ko seedha nikalo mat",
-    "description": "Safely remove karke hi nikalo. Beech mein likhte waqt nikalna hi file corrupt hone ki sabse aam wajah hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "pendrive",
-      "data",
-      "safety",
-      "laptop"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-19T10:00:00Z"
-  },
-  {
-    "id": "509d72e4-fbf1-f4d4-4e75-b3391e29a7c1",
-    "title": "पुराना लैपटॉप धीमा है तो स्टार्टअप देखो",
-    "description": "शुरू होते ही चलने वाले आधे प्रोग्राम कभी इस्तेमाल नहीं होते। उन्हें बंद कर दो — पुराना लैपटॉप नया जैसा चलने लगता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "laptop",
-      "dheema",
-      "startup",
-      "tip"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-19T16:00:00Z"
-  },
-  {
-    "id": "4a8ee709-d1a7-8f12-8192-2e49c83bd4ef",
-    "title": "Mobile ka cache mahine mein ek baar",
-    "description": "WhatsApp aur gallery ka cache sabse zyada jagah khaata hai. Mahine mein ek baar saaf karo — nayi photo ke liye jagah ban jaati hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "phone",
-      "storage",
-      "cache",
-      "tip"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-19T22:00:00Z"
-  },
-  {
-    "id": "c13c3c36-dbba-9dab-1e10-6bb2e5b58cea",
-    "title": "फोन का बैकअप अपने आप हो जाए",
-    "description": "गूगल फोटो या क्लाउड बैकअप सिर्फ वाई-फाई पर चालू कर दो। हाथ से करना याद नहीं रहता, अपने आप होने वाला चलता रहता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "backup",
-      "phone",
-      "photo",
-      "zaroori"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-20T04:00:00Z"
-  },
-  {
-    "id": "f3ef1795-7271-4cc6-7fc0-a56665174048",
-    "title": "Bijli ke taar par tape sirf asthayi",
-    "description": "Nanga taar tape se dhakna sirf us raat ka hal hai, agli subah ka nahi. Electrician se badalwao — chhipa hua taar bhoola hua taar ban jaata hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "taar",
-      "tape",
-      "safety",
-      "bijli"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-20T10:00:00Z"
-  },
-  {
-    "id": "9b5280a2-ec61-67e2-bb46-9769cb23e37a",
-    "title": "मिक्सी को लगातार दो मिनट से ज़्यादा नहीं",
-    "description": "लगातार चलाने से मोटर गरम होकर जल जाती है। दो मिनट चलाओ, एक मिनट रोको — मिक्सी सालों ज़्यादा चलती है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "mixer",
-      "motor",
-      "jalna",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-20T16:00:00Z"
-  },
-  {
-    "id": "ac374ff6-e2cb-8289-b5b1-f589c6d14757",
-    "title": "Washing machine ka filter har mahine",
-    "description": "Neeche ka chhota filter khol ke saaf karo. Usmein jama roon hi paani nikalne ki raftaar ghatata hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "machine",
-      "filter",
-      "safai",
-      "kapde"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-20T22:00:00Z"
-  },
-  {
-    "id": "59189700-b537-fcc4-1a4f-4cc33d3b6eba",
-    "title": "यूपीएस की बैटरी तीन साल में बदलो",
-    "description": "यूपीएस चलता दिखता है पर बैटरी कमज़ोर हो चुकी होती है। तीन साल बाद जाँच करा लो — वरना जिस दिन ज़रूरत होगी उसी दिन धोखा देगी।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "ups",
-      "battery",
-      "computer",
-      "bijli"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-21T04:00:00Z"
-  },
-  {
     "id": "03108b2b-8255-5ef1-2b2a-bd967d692c43",
     "title": "Switch board garam lage to turant band",
-    "description": "Garam switch ya plug ka matlab hai dheela connection ya zyada load. Band karo aur dikhwao — jalne ki shuruaat yahin se hoti hai.",
+    "description": "Garam switch ya plug ka matlab hai ki wahan bijli ko rukawat mil rahi hai — dheela connection ya zarurat se zyada load. Rukawat garmi banati hai, aur garmi aur rukawat ek doosre ko badhate hain. Band karo aur dikhwao. Yeh woh ek nishani hai jise nazarandaaz karna ghar mein aag ki sabse aam shuruaat hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11326,611 +10126,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "bijli"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-21T10:00:00Z"
+    "created_at": "2026-05-22T16:00:00Z"
   },
   {
-    "id": "8d99d29b-a09e-8a5c-3bfe-0c0e3415992b",
-    "title": "चार्जर को दीवार से निकाल कर रखो",
-    "description": "खाली चार्जर भी थोड़ी बिजली खींचता है और गरम होता रहता है। आदत डालो — निकाल कर रखने की।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "charger",
-      "bijli",
-      "bachat",
-      "safety"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-21T16:00:00Z"
-  },
-  {
-    "id": "ab2cf236-d01e-ce7d-8e82-3e35ef188ecc",
-    "title": "Earphone ki taar ko aath ki shakal mein",
-    "description": "Haath par aath banake lapeto, kas ke mat baandho. Taar ke andar ke pतले taar wahi mudkar tootte hain.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "earphone",
-      "taar",
-      "tootna",
-      "tip"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-21T22:00:00Z"
-  },
-  {
-    "id": "ee0ffbfc-cabf-0047-3b3e-cfecfc813d9d",
-    "title": "टीवी की स्क्रीन सूखे माइक्रोफाइबर से",
-    "description": "सूखा माइक्रोफाइबर कपड़ा ही। पानी, स्प्रे या कोई क्लीनर स्क्रीन की ऊपरी परत खा जाता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "tv",
-      "screen",
-      "safai",
-      "tip"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-22T04:00:00Z"
-  },
-  {
-    "id": "0c36e065-533e-7585-d716-a039a35b28a0",
-    "title": "Bijli ka bill dekhne ka sabse seedha tarika",
-    "description": "Har appliance ka watt dekho aur ghante se guna karo. Geyser, iron aur AC hi nabbe pratishat bill hain — baaki par mehnat bekaar hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "bill",
-      "bijli",
-      "bachat",
-      "meter"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-22T10:00:00Z"
-  },
-  {
-    "id": "39fdea1f-0883-dfb4-c20e-73fa1e3acf26",
-    "title": "पंखे का रेगुलेटर पुराना है तो बदलो",
-    "description": "पुराना रेगुलेटर धीमी स्पीड पर भी पूरी बिजली खाता है — बस गर्मी बना कर फेंकता है। इलेक्ट्रॉनिक रेगुलेटर सस्ता है और सचमुच बचत करता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "bijli",
-    "suggested_category": null,
-    "problem_tags": [
-      "pankha",
-      "regulator",
-      "bijli",
-      "bachat"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-22T16:00:00Z"
-  },
-  {
-    "id": "6e791b2f-f1f6-a7ad-1b22-385cf1d35c0b",
-    "title": "तिफ़िन की सब्ज़ी थोड़ी सूखी रखो",
-    "description": "ग्रेवी वाली सब्ज़ी डिब्बे में रिसती है और बैग खराब करती है। तिफ़िन के लिए थोड़ी सूखी बनाओ — स्वाद भी बेहतर लगता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "tiffin",
-      "sabzi",
-      "leak",
-      "office"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-22T22:00:00Z"
-  },
-  {
-    "id": "693d0b28-3a15-0fd7-530c-4ff9faabd1cf",
-    "title": "Tiffin mein roti par halka ghee",
-    "description": "Roti par halka ghee laga ke rakho — dopahar tak naram rehti hai. Sookhi roti chaar ghante mein patthar ho jaati hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "tiffin",
-      "roti",
-      "sakht",
-      "office"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-23T04:00:00Z"
-  },
-  {
-    "id": "09c524f6-91bd-927b-6f43-6b2ba941b1c7",
-    "title": "पराठे के बीच बटर पेपर",
-    "description": "डिब्बे में पराठे एक दूसरे से चिपक जाते हैं। बीच में बटर पेपर या अख़बार का टुकड़ा रख दो।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "paratha",
-      "tiffin",
-      "chipakna",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-23T10:00:00Z"
-  },
-  {
-    "id": "c578122c-8034-4c22-4c0b-14c2e4a2bd18",
-    "title": "Dahi ko tiffin mein alag dabbe mein",
-    "description": "Garmi mein dahi char ghante mein khatta ho jaata hai. Alag chhote dabbe mein aur bag ke andar ki taraf — bahar ki taraf garmi lagti hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "dahi",
-      "tiffin",
-      "kharab",
-      "office"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-23T16:00:00Z"
-  },
-  {
-    "id": "68211ff8-dd43-5373-ab9b-3977ad00922d",
-    "title": "नाश्ते का आटा रात को गूंध लो",
-    "description": "रात को आटा गूंध कर फ्रिज में। सुबह सिर्फ बेलना है — पंद्रह मिनट बचते हैं और वही सबसे कीमती पंद्रह मिनट हैं।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "nashta",
-      "atta",
-      "subah",
-      "samay"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-23T22:00:00Z"
-  },
-  {
-    "id": "892d5443-5754-ce89-8083-58ff441d12be",
-    "title": "Upma mein sabzi pehle, suji baad mein",
-    "description": "Sabzi pehle bhuno, phir paani, ubaal aane par suji dheere-dheere chalate hue. Ulta karoge to gaanthein ban jaayengi.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "upma",
-      "nashta",
-      "cooking",
-      "tarika"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-24T04:00:00Z"
-  },
-  {
-    "id": "c671dfd3-2712-5ceb-f33d-12847231bcac",
-    "title": "दही बड़े के लिए बड़े गुनगुने पानी में",
-    "description": "तले बड़े गुनगुने पानी में दस मिनट डालो, फिर हल्के हाथ से निचोड़ो। तभी वो दही सोखते हैं और नरम रहते हैं।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "dahi bada",
-      "naram",
-      "cooking",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-24T10:00:00Z"
-  },
-  {
-    "id": "b2b77ffb-864c-5c16-da65-a53751746a4f",
-    "title": "Gulab jamun ka chashni garam, jamun thanda nahi",
-    "description": "Tale jamun ko garam chashni mein daalo. Dono thande ya dono garam honge to woh chashni nahi peeyenge.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "mithai",
-      "chashni",
-      "cooking",
-      "tarika"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-24T16:00:00Z"
-  },
-  {
-    "id": "b886316d-53f1-b46a-b666-f27cd1bcabb3",
-    "title": "लड्डू बाँधने से पहले मिश्रण थोड़ा ठंडा",
-    "description": "बहुत गरम मिश्रण हाथ जलाता है और बहुत ठंडा बँधता नहीं। हल्का गुनगुना — तभी लड्डू गोल बनता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "laddu",
-      "mithai",
-      "cooking",
-      "tarika"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-24T22:00:00Z"
-  },
-  {
-    "id": "26f2fb6f-b43e-9ddb-df69-b903a59d466d",
-    "title": "Kheer mein chawal bhun ke daalo",
-    "description": "Thode ghee mein chawal bhun ke doodh mein daalo. Daane alag rehte hain aur kheer lei nahi banti.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "kheer",
-      "chawal",
-      "mithai",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-25T04:00:00Z"
-  },
-  {
-    "id": "ab71f1eb-cf34-fdf8-559b-0d04e675852b",
-    "title": "कॉफी के लिए पहले चीनी और पाउडर फेंटो",
-    "description": "एक चम्मच कॉफी, एक चीनी, थोड़ा पानी — दो मिनट फेंटो जब तक झाग न बने, फिर दूध। बाहर जैसी कॉफी घर पर।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "coffee",
-      "jhaag",
-      "drink",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-25T10:00:00Z"
-  },
-  {
-    "id": "8971c385-661f-6190-df7b-b1296e4ab3d9",
-    "title": "Lassi ke liye dahi thanda hona chahiye",
-    "description": "Kamre ke taapman ka dahi lassi ko patla aur khatta bana deta hai. Thanda dahi, thoda paani, phir chini — isi kram mein.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "lassi",
-      "dahi",
-      "drink",
-      "garmi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-25T16:00:00Z"
-  },
-  {
-    "id": "c730cfe2-eacd-1737-bbf6-801f92b7c78a",
-    "title": "शरबत में चीनी पहले घोलो",
-    "description": "ठंडे पानी में चीनी नीचे बैठी रहती है। थोड़े गुनगुने पानी में पहले घोलो, फिर ठंडा पानी और बर्फ।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "sharbat",
-      "chini",
-      "drink",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-25T22:00:00Z"
-  },
-  {
-    "id": "fd4a15bd-ba4e-f0ec-8e8e-2a94261b564d",
-    "title": "Namkeen banate waqt tel ka taapman",
-    "description": "Tel kam garam ho to cheez tel pi jaati hai, zyada garam ho to bahar se jalti aur andar kachchi. Atte ki goli se test karo.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "talna",
-      "tel",
-      "kurkura",
-      "snack"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-26T04:00:00Z"
-  },
-  {
-    "id": "1811ff4f-2a35-7e6a-caf5-ece72313a8f0",
-    "title": "पापड़ तवे पर भी सेक सकते हो",
-    "description": "तेल में तलने की ज़रूरत नहीं — सूखे तवे पर दोनों तरफ चिमटे से घुमाते हुए सेक लो। कुरकुरा और बिना तेल।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "papad",
-      "sekna",
-      "tel",
-      "snack"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-26T10:00:00Z"
-  },
-  {
-    "id": "e311a480-d4e3-a646-8133-0d5666863662",
-    "title": "Chutney mein nimbu aakhir mein",
-    "description": "Nimbu peeste waqt daaloge to hari chutney ka rang ud jaata hai. Peesne ke baad milao — rang hara rehta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "chutney",
-      "rang",
-      "nimbu",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-26T16:00:00Z"
-  },
-  {
-    "id": "f489b12d-b0ae-e1c3-ec2d-0c5cd29ca4da",
-    "title": "रायता बनाने से आधा घंटा पहले खीरा निचोड़ो",
-    "description": "कद्दूकस खीरे में नमक लगा कर निचोड़ दो। वरना वो अपना पानी छोड़ कर रायता पतला कर देता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "raita",
-      "kheera",
-      "patla",
-      "cooking"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-26T22:00:00Z"
-  },
-  {
-    "id": "84731ef0-940c-824f-434f-2adb3c61120e",
-    "title": "Besan ke pakode mein thoda garam tel",
-    "description": "Ghol mein ek chammach garam tel milao. Pakode andar se halke aur bahar se kurkure bante hain.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "pakoda",
-      "besan",
-      "kurkura",
-      "snack"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-27T04:00:00Z"
-  },
-  {
-    "id": "7e25910d-d23d-fad0-844c-b9a2ee138128",
-    "title": "मसाला दूध के लिए केसर गरम दूध में",
-    "description": "केसर को थोड़े गरम दूध में दस मिनट भिगो कर फिर मिलाओ। सीधे डालोगे तो रंग और खुशबू दोनों नहीं खुलेंगे।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "kesar",
-      "doodh",
-      "drink",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-27T10:00:00Z"
-  },
-  {
-    "id": "81acc8ae-fc43-be23-da45-67646a9216aa",
-    "title": "Khoya ghar par — doodh aur dhairya",
-    "description": "Gaadhe doodh ko lagataar chalate hue dheemi aanch par gaadha karo. Bazaar ke khoye se sasta aur milawat ka sawal nahi.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "rasoi",
-    "suggested_category": null,
-    "problem_tags": [
-      "khoya",
-      "mithai",
-      "doodh",
-      "rasoi"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-27T16:00:00Z"
-  },
-  {
-    "id": "0eb7fc4a-f8f9-cb18-b0ad-7cec42c3faf0",
-    "title": "नल बंद करने की आदत — ब्रश करते वक्त",
-    "description": "ब्रश करते वक्त नल खुला छोड़ना दिन में कई लीटर बहा देता है। मग में पानी ले लो — उतने से ही काम हो जाता है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "nal",
-      "bachat",
-      "brush",
-      "paani"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-27T22:00:00Z"
-  },
-  {
-    "id": "415586e3-f00c-abe8-da72-126c0c42ed7b",
-    "title": "Bartan dhote waqt nal band",
-    "description": "Sabun lagate waqt nal band. Ek tub mein sabun wala paani aur doosre mein saaf — dhulai bhi tez aur paani bhi aadha.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "bartan",
-      "nal",
-      "bachat",
-      "paani"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-28T04:00:00Z"
-  },
-  {
-    "id": "d2594dac-7f1a-ad29-7100-9e29c258b04c",
-    "title": "पानी की टंकी का ढक्कन हमेशा बंद",
-    "description": "खुली टंकी में पत्ते, कीड़े और पक्षी गिरते हैं। ढक्कन ढीला हो तो पत्थर रख दो — यह सबसे सस्ती सावधानी है।",
+    "id": "30a3ee97-ec69-ef57-4982-cad6ec96844b",
+    "title": "टंकी के ओवरफ्लो पाइप पर सीटी",
+    "description": "ओवरफ्लो पाइप के मुँह पर सस्ती सीटी बाँध दो। टंकी भरते ही पानी उस पाइप से निकलता है और हवा को सीटी से धकेलता है — आवाज़ पूरे घर को सुनाई देती है। यह काम करता है क्योंकि संकेत खुद उसी घटना से बनता है जिसे आप पकड़ना चाहते हो, किसी के याद रखने पर नहीं टिकता। छत पर खड़े होकर देखने से कहीं भरोसेमंद।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -11938,87 +10150,55 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "suggested_category": null,
     "problem_tags": [
       "tanki",
-      "dhakkan",
-      "safai",
-      "health"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-28T10:00:00Z"
-  },
-  {
-    "id": "f7a2f86e-a1f6-f97f-1fbf-d4e61120b8b3",
-    "title": "Motor ka switch timer par",
-    "description": "Sasta mechanical timer lagva do. Motor khud band ho jaati hai — na tanki chhalakti hai, na motor jalti hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
+      "overflow",
       "motor",
-      "timer",
-      "bachat",
       "paani"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-28T16:00:00Z"
+    "created_at": "2026-05-22T22:00:00Z"
   },
   {
-    "id": "21e4f570-e4bc-8962-c1aa-a7e373f0eafd",
-    "title": "गर्मी में पानी सुबह भर लो",
-    "description": "गर्मी में सप्लाई का वक्त बदलता रहता है। सुबह ही बाल्टियाँ भर लो — दोपहर में नल सूखा मिलना आम है।",
+    "id": "4dca8248-6145-63ba-8d33-2f75c9d2c41b",
+    "title": "Tanki par tape ka nishan",
+    "description": "Paardarshi tanki par us level par tape laga do jahan motor chalani chahiye. Andaaze se chalana do tarah se mehnga hai: bhari tanki par chalao to paani chhalakta hai, aur khali par chalte rehne do to pump bina paani ke garam hoke jal jaata hai. Ek nishan dono rok deta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
     "category": "paani",
     "suggested_category": null,
     "problem_tags": [
-      "paani",
-      "garmi",
-      "supply",
-      "bachat"
+      "tanki",
+      "motor",
+      "level",
+      "paani"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-28T22:00:00Z"
+    "created_at": "2026-05-23T04:00:00Z"
   },
   {
-    "id": "f01f401a-cba2-c495-3405-e99f29b086f7",
-    "title": "Paani ka filter badalne ki tareekh likho",
-    "description": "Filter badalne ki tareekh unit par marker se likh do. Purana filter saaf karne ke bajay gandagi jodta hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "paani",
-    "suggested_category": null,
-    "problem_tags": [
-      "ro",
-      "filter",
-      "health",
-      "yaad"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-29T04:00:00Z"
-  },
-  {
-    "id": "511a91d0-c25e-4c02-954b-9e02345259b7",
-    "title": "बाथरूम का नल टपके तो रात में सुनो",
-    "description": "दिन में आवाज़ दब जाती है। रात को सन्नाटे में सुनो — टपकता नल महीने में सैकड़ों लीटर ले जाता है।",
+    "id": "bb55903b-d419-6f2b-b9a5-dd54fefc3897",
+    "title": "नल टपक रहा है? साइकिल ट्यूब",
+    "description": "पुरानी साइकिल ट्यूब से गोल टुकड़ा काट कर वॉशर की जगह लगाओ। नल बंद तब होता है जब रबर की यह चकती सीट पर दब कर रास्ता सील करती है; घिसी चकती पूरी तरह नहीं दबती और वही टपकन है। यह स्थायी हल नहीं — साइकिल रबर गरम पानी में जल्दी घिसता है — पर रात भर की टप-टप रुक जाती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12026,43 +10206,727 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "suggested_category": null,
     "problem_tags": [
       "nal",
-      "leak",
-      "paani",
-      "bachat"
+      "tapakna",
+      "washer",
+      "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-29T10:00:00Z"
+    "created_at": "2026-05-23T10:00:00Z"
   },
   {
-    "id": "5bfee751-afaa-0542-68f1-aa4afd614091",
-    "title": "महीने में एक बार गाड़ी के नीचे देखो",
-    "description": "एक टॉर्च और दो मिनट। ढीला तार, रिसता तेल या लटकता पुर्जा — महँगी खराबी हमेशा सस्ते इशारे से शुरू होती है।",
+    "id": "f7bd6b1b-ef8e-bc52-a652-fa26571c46dc",
+    "title": "Nal sputter kar raha hai to jaali",
+    "description": "Nal ke mooh par lagi jaali kholo, sirke mein ek ghanta bhigao, brush se saaf karo. Woh jaali paani mein hawa milati hai taaki dhaar seedhi rahe; kade paani ka calcium uske chhed par parat jama deta hai aur dhaar bikharne lagti hai. Aadhe 'kharab' nal sirf jammed aerator hote hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "nal",
+      "aerator",
+      "hard water",
+      "safai"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-23T16:00:00Z"
+  },
+  {
+    "id": "6ff658de-5156-410b-6233-bac5c8fb125f",
+    "title": "फ्लश टंकी में एक भरी बोतल",
+    "description": "सिस्टर्न में पानी से भरी बोतल रख दो। फ्लश टंकी को खाली करके काम करता है, इसलिए उसमें जितना पानी होगा उतना हर बार जाएगा — बोतल उस जगह को घेर लेती है और उतना पानी बचता है। चलने वाले पुर्जों से दूर रखना, वरना फ्लोट अटकता है। आज के डुअल-फ्लश में यह ज़रूरी नहीं, वहाँ पहले से यही तय है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "flush",
+      "paani",
+      "bachat",
+      "toilet"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-23T22:00:00Z"
+  },
+  {
+    "id": "f23e129b-46a6-ce80-1889-fb767c2b0f57",
+    "title": "Geyser ka thanda paani balti mein",
+    "description": "Garam paani aane ka intezar karte waqt jo paani behta hai woh pipe mein bhara thanda paani hai — geyser garam bana chuka hai, woh bas abhi tak pahuncha nahi. Woh poora saaf hai. Ek balti mein le lo, flush ya paudhon mein jaayega. Ek minute mein balti bhar jaati hai aur woh roz ka hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "geyser",
+      "paani",
+      "bachat",
+      "nahana"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-24T04:00:00Z"
+  },
+  {
+    "id": "6e01a39f-865a-13ef-71a5-c4051fccd7be",
+    "title": "बाल्टी से नहाओ, शावर से नहीं",
+    "description": "शावर लगातार बहता है — पानी की खपत वक्त से तय होती है, ज़रूरत से नहीं, और साबुन लगाते वक्त भी वो चलता रहता है। बाल्टी एक तय मात्रा है, इसलिए आप उसी में निपट लेते हो। औसतन तीन गुना फर्क पड़ता है। ठंड में शावर का मन करे तो करो; बाकी दिन आदत बाल्टी की रखो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "nahana",
+      "shower",
+      "bachat",
+      "paani"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-24T10:00:00Z"
+  },
+  {
+    "id": "74ee2d3d-16cc-179c-cfe9-4c34b2d37d92",
+    "title": "नाली पर पुरानी छलनी",
+    "description": "बाथरूम की नाली पर पतली जाली या पुरानी छलनी रख दो। नाली बालों से बंद होती है, मैल से नहीं — बाल जाल बना कर साबुन और धूल को फँसाते हैं और वही गुच्छा रास्ता रोकता है। ऊपर रुका गुच्छा दो सेकंड में उठाया जा सकता है; अंदर पहुँचा हुआ प्लंबर का काम है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "nali",
+      "choke",
+      "baal",
+      "bathroom"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-24T16:00:00Z"
+  },
+  {
+    "id": "9339f509-1f9d-9bc4-e5dc-6a9a1d18d48d",
+    "title": "Nali mein hafte mein ek kettle garam paani",
+    "description": "Rasoi ki nali thande paani mein jami chiknai se bandh hoti hai — woh deewaron par parat banke dheere-dheere rasta sankra karti hai, aur ek din achanak band lagta hai. Garam paani use pighla ke baha deta hai. Yeh rokne ka upay hai, kholne ka nahi. PVC par ubalta paani mat daalna, jod dheele padte hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "nali",
+      "drain",
+      "chiknai",
+      "safai"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-24T22:00:00Z"
+  },
+  {
+    "id": "01044965-543c-847f-58e4-b4169fb645f7",
+    "title": "छत की टंकी साल में दो बार",
+    "description": "टंकी की तली में गाद बैठती है और दीवारों पर काई जमती है — दोनों पानी के साथ नीचे नल तक आते हैं, और आप उन्हें तब तक नहीं देखते जब तक पानी से बू न आने लगे। गर्मी शुरू होने से पहले और बारिश के बाद — वही दो वक्त हैं जब वो सबसे तेज़ी से बढ़ती है। ढक्कन हमेशा बंद रहे, वरना सफाई हर बार से शुरू होगी।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "tanki",
+      "safai",
+      "paani",
+      "health"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-25T04:00:00Z"
+  },
+  {
+    "id": "3a2b744f-bf18-c01f-9003-fb290a3d474e",
+    "title": "RO का बचा पानी पोंछे में",
+    "description": "RO हर लीटर साफ पानी के लिए कई लीटर खारा पानी फेंकता है — उसमें वही खनिज हैं जो झिल्ली ने रोके, गंदगी नहीं। वो पोंछा लगाने, बर्तन का पहला धुलाव और फ्लश के काम आता है। पीने और पौधों के लिए नहीं: पौधे उस नमक को जमा करते हैं और धीरे-धीरे मर जाते हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "ro",
+      "reject",
+      "paani",
+      "reuse"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-25T10:00:00Z"
+  },
+  {
+    "id": "f1c89070-ec92-fec9-d3cd-c784642a2813",
+    "title": "पानी गँदला आ रहा है तो पहली बाल्टी छोड़ दो",
+    "description": "बारिश के बाद पहली बाल्टी अक्सर गँदली होती है — दबाव गिरने पर पाइप में जमी गाद उखड़ती है और लाइन लौटते वक्त वही पहले आती है। वो बाल्टी पोंछे में लगाओ। यह साफ दिखने को ठीक करता है, सुरक्षित होने को नहीं: पीने का पानी तब भी उबाल कर या RO से ही।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "paani",
+      "gandla",
+      "monsoon",
+      "health"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-25T16:00:00Z"
+  },
+  {
+    "id": "3b8e3c33-1dfe-dda4-cd76-68d353d3a25a",
+    "title": "छत पर सफेद रंग, कमरा ठंडा",
+    "description": "छत पर सफेद चूना या रिफ्लेक्टिव पेंट। गहरी छत धूप सोख कर गरम होती है और वो गर्मी नीचे वाले कमरे में उतरती है; सफेद सतह उसी धूप का बड़ा हिस्सा वापस आसमान में भेज देती है। ऊपर वाला कमरा कई डिग्री ठंडा रहता है। हर दो साल में दोहराना पड़ता है — धूल जमते ही परावर्तन घटने लगता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "garmi",
+      "chhat",
+      "thanda",
+      "summer"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-25T22:00:00Z"
+  },
+  {
+    "id": "efeff57d-dec7-d279-b353-7c159a33d668",
+    "title": "Shaam ko chhat par paani chhidko",
+    "description": "Shaam ko paani chhidko. Paani bhaap banne ke liye garmi leta hai, aur woh garmi chhat se nikalti hai — isiliye chhat thandi hoti hai aur raat bhar kam garmi neeche deti hai. Dopahar mein mat chhidkna: tab woh turant bhaap bankar kamre ki umas badha deta hai, aur chhat waise bhi phir se garam ho jaati hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "chhat",
+      "garmi",
+      "thanda",
+      "summer"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-26T04:00:00Z"
+  },
+  {
+    "id": "92bec6d7-138f-4350-1aab-a3bfc130ba74",
+    "title": "खिड़की पर गीला खस का पर्दा",
+    "description": "खस या बाँस की चिक बाहर टाँग कर दोपहर में गीली कर दो। आती हवा गीले पर्दे से गुज़रते वक्त अपनी गर्मी पानी को भाप बनाने में दे देती है, इसलिए कमरे में ठंडी पहुँचती है। यही कूलर का भी सिद्धांत है। इसीलिए यह सूखी गर्मी में ही चलता है — उमस वाले शहरों में हवा पहले से भरी है और सिर्फ चिपचिपाहट बढ़ती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "khus",
+      "garmi",
+      "thanda",
+      "summer"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-26T10:00:00Z"
+  },
+  {
+    "id": "cafb4dab-71fc-c489-bee5-89cb965ccd5d",
+    "title": "Pankha khidki se bahar ki taraf",
+    "description": "Garm taraf ki khidki par pankha bahar ki taraf mooh karke rakho, aur chhaya wali khidki kholo. Kamre mein pankha ghumane se hawa chalti to hai par garmi wahin rehti hai — woh sirf pasina udata hai. Bahar ki taraf chalane se garam hawa nikalti hai aur uski jagah thandi taraf se aati hai, yaani aap garmi hata rahe ho, ghuma nahi rahe.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "pankha",
+      "garmi",
+      "hawa",
+      "ventilation"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-26T16:00:00Z"
+  },
+  {
+    "id": "bb493fa6-0bf9-7815-4dcd-8af575cefd1e",
+    "title": "दोपहर में पर्दे बंद, शाम को खोलो",
+    "description": "ग्यारह से चार तक पर्दे बंद। शीशा धूप को अंदर आने देता है पर उससे बनी गर्मी को बाहर नहीं जाने देता — कमरा छोटा ग्रीनहाउस बन जाता है, और यही सबसे बड़ा स्रोत है। हल्के रंग के पर्दे ज़्यादा लौटाते हैं। सूरज ढलते ही खोल कर आमने-सामने की खिड़कियाँ चालू करो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "parda",
+      "garmi",
+      "thanda",
+      "summer"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-26T22:00:00Z"
+  },
+  {
+    "id": "73e36916-ed5f-715a-81cd-2213b36c8bef",
+    "title": "Kalai aur gardan par thanda paani",
+    "description": "Kalai aur gardan ke peeche thanda paani tees second. Un do jagahon par badi khoon ki naliyan satah ke bahut paas hain, isliye wahan thanda hua khoon poore sharir mein jaata hai — yahi poore sharir ko jaldi thanda karta hai. Sir par geela tauliya achha lagta hai par utna kaam nahi karta.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "garmi",
+      "loo",
+      "thanda",
+      "health"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-27T04:00:00Z"
+  },
+  {
+    "id": "fda9f4cb-f578-24d8-360d-76d13358679b",
+    "title": "सूती कपड़े ही गर्मी में",
+    "description": "सूती कपड़ा पसीना सोख कर उसे सतह तक लाता है जहाँ वो उड़ता है, और उड़ता पसीना ही शरीर को ठंडा करता है। पॉलिएस्टर पानी नहीं सोखता, इसलिए पसीना त्वचा पर बैठा रहता है और ठंडक मिलती ही नहीं। एक ही तापमान में सूती में ठंडा लगना इसी वजह से है, कपड़े के रंग या मोटाई से नहीं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "garmi",
+      "kapde",
+      "cotton",
+      "summer"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-27T10:00:00Z"
+  },
+  {
+    "id": "23e02528-fc67-36c9-859f-cf4ddf5f923f",
+    "title": "Cooler ki paddi geeli, hawa ka rasta khula",
+    "description": "Cooler hawa ko paani se thanda karta hai, yaani woh kamre mein nami bhi daalta hai. Agar kamra poora band ho to nami badhti jaati hai, aur bhari hawa mein paani udna band ho jaata hai — tab cooler sirf umas banata hai. Ek khidki thodi khuli rakho. Yahi AC se uska sabse bada farak hai: AC band kamre mein behtar chalta hai, cooler khule mein.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "cooler",
+      "garmi",
+      "khus",
+      "summer"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-27T16:00:00Z"
+  },
+  {
+    "id": "a66e663d-3c4b-bbb2-1c19-e138d1c3e04f",
+    "title": "Sardi mein kaanch par akhbaar",
+    "description": "Raat ko khidki ke kaanch par akhbaar ya gatta laga do. Kaanch deewar se kahin tez garmi bahar nikalta hai — kamre ki garmi usi se sabse zyada jaati hai. Kaagaz ke beech ki hawa rukawat ka kaam karti hai. Subah hata do: usi kaanch se din ki dhoop andar aati hai, jo muft ki garmi hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "sardi",
+      "khidki",
+      "thand",
+      "winter"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-27T22:00:00Z"
+  },
+  {
+    "id": "82eaca5d-2356-03ee-c988-66b73cf60c16",
+    "title": "दरवाज़े के नीचे मुड़ा तौलिया",
+    "description": "दरवाज़े के नीचे की दरार से ठंडी हवा सीधे फर्श पर बहती है — ठंडी हवा भारी होती है इसलिए वो नीचे ही रहती है, वहीं जहाँ पैर हैं, और इसीलिए यह दरार बाकी किसी से ज़्यादा महसूस होती है। मुड़ा तौलिया उसे रोक देता है। गर्मी में यही धूल और गंध भी रोकता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "sardi",
+      "darwaza",
+      "thand",
+      "winter"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-28T04:00:00Z"
+  },
+  {
+    "id": "f286d943-0dc0-bc27-7ce1-527f0a33c301",
+    "title": "Moze pehan ke soyo",
+    "description": "Sharir pairon aur haathon se sabse tez garmi chhodta hai — wahan khoon ki naliyan satah ke paas hain aur satah ka kshetrafal zyada hai. Thande paer dimaag ko sharir thanda hone ka sanket dete hain, isliye neend nahi aati. Ek jodi moze do razai se zyada farak deta hai, aur razai ke neeche pasina bhi nahi aata.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "sardi",
+      "moze",
+      "thand",
+      "winter"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-28T10:00:00Z"
+  },
+  {
+    "id": "22ff054f-74fc-5edf-506a-6040354fc9f0",
+    "title": "कपड़े अंदर सुखाओ तो हवा चलाओ",
+    "description": "बरसात में कपड़ों से आने वाली मस्टी बू धीरे सूखते गीले कपड़े पर पनपे बैक्टीरिया से आती है — वो नमी के घंटों में बढ़ते हैं, इसलिए जल्दी सूखना ही पूरा इलाज है। कपड़े फैला कर रखो और पंखा चालू करो: चलती हवा गर्मी से ज़्यादा काम करती है। आखिरी खंगाल में आधा कप सिरका बचे बैक्टीरिया को भी हटा देता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "mausam",
+    "suggested_category": null,
+    "problem_tags": [
+      "monsoon",
+      "kapde",
+      "sukhana",
+      "smell"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-28T16:00:00Z"
+  },
+  {
+    "id": "1aae3367-c091-512c-d5f2-d7e7442610f3",
+    "title": "हवा सुबह ठंडे टायर पर नापो",
+    "description": "चलने के बाद टायर की हवा घर्षण से गरम होती है और गरम गैस फैलती है, इसलिए गेज ज़्यादा दिखाता है — उस पढ़त पर हवा निकालोगे तो ठंडा होने पर टायर कम हवा वाला रह जाएगा। सुबह ठंडी गाड़ी पर नापो। कम हवा वाला टायर ज़्यादा मुड़ता है, ज़्यादा घिसता है और माइलेज सीधे गिराता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
     "category": "gaadi",
     "suggested_category": null,
     "problem_tags": [
-      "gaadi",
-      "maintenance",
-      "leak",
-      "car"
+      "tyre",
+      "hawa",
+      "mileage",
+      "bike"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-29T16:00:00Z"
+    "created_at": "2026-05-28T22:00:00Z"
   },
   {
-    "id": "538dbcef-ad89-3c50-e8c9-721419006196",
-    "title": "Bike ka mirror ghumane se pehle baitho",
-    "description": "Mirror khade hoke set karna bekaar hai. Baith ke, sidhe baith ke set karo — tabhi woh sahi jagah dikhayega.",
+    "id": "9541fdcc-655c-bc6f-d495-38441e5c022a",
+    "title": "Chain ko dhone ke baad hamesha lube",
+    "description": "Paani chain ke jodon ke beech ka tel dho deta hai aur khud wahin baith jaata hai — nangi dhaatu monsoon mein dinon mein zang pakad leti hai. Lube lagao aur bahar ka bacha hua pochh do: bachi parat dhool aur reth kheenchti hai, aur woh mishran ragad ke chain ko ghisata hai. Sookhi chain gear bhi khaati hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "bike",
+      "chain",
+      "jang",
+      "maintenance"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-29T04:00:00Z"
+  },
+  {
+    "id": "44d850c1-52bb-ea8a-3b56-5085eb07bff9",
+    "title": "पेट्रोल पंप पर मीटर ज़ीरो देखो",
+    "description": "भरने से पहले मीटर ज़ीरो होते देखो, और गोल आंकड़े की जगह अजीब रकम बोलो — 300 नहीं, 287। दोनों तरीके इसलिए काम करते हैं क्योंकि दोनों आम चालों पर टिके हैं: पिछली रकम का बचा रह जाना, और आम रकमों के लिए पहले से सेट किए बटन। तीन सेकंड लगते हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "petrol",
+      "pump",
+      "meter",
+      "dhokha"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-29T10:00:00Z"
+  },
+  {
+    "id": "8d16930f-c7e5-d148-40a7-2b9f1c097885",
+    "title": "Scooter tedha karke reserve nikalo",
+    "description": "Petrol khatam lagne par scooter ko ek taraf jhuka ke thoda ruko. Tanki ke pendhe mein hamesha thoda petrol bachta hai jo pipe ke mooh tak nahi pahunchta; jhukane se woh ek kone mein jama hoke pipe tak aa jaata hai. Ek-do kilometre nikal jaate hain — pump tak pahunchne ke liye, aage chalte rehne ke liye nahi.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "petrol",
+      "scooter",
+      "reserve",
+      "bike"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-29T16:00:00Z"
+  },
+  {
+    "id": "e382dffb-bbee-83f6-e0f2-81eaf0e974e1",
+    "title": "शीशे मोड़ कर मत चलाओ",
+    "description": "शीशे ऐसे सेट करो कि कंधे के पीछे की लेन दिखे, अपनी बाँह नहीं। मुड़े शीशे वाली बाइक हर लेन बदलाव को अंदाज़े पर कर रही होती है, और सबसे आम दुर्घटना यही है — मुड़ने वाले ने देखा नहीं। यह पहले से लगी हुई सबसे सस्ती सुरक्षा है और इसे ठीक करने में दस सेकंड लगते हैं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12070,21 +10934,195 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "suggested_category": null,
     "problem_tags": [
       "mirror",
-      "bike",
       "safety",
+      "bike",
       "riding"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-29T22:00:00Z"
+    "created_at": "2026-05-29T22:00:00Z"
+  },
+  {
+    "id": "462ef0cb-b606-3c94-055a-32a8dc488116",
+    "title": "Helmet ki padding nikaal ke dho lo",
+    "description": "Andar ki padding nikal ke dho lo aur helmet ulta karke dhoop mein rakho. Boo pasine se nahi, pasine mein panapte bacteria se aati hai — woh nam, andhere foam mein sabse tez badhte hain. Dhoop unhe maarti hai aur foam sukhati hai. Bahar ka shell kabhi dhoop mein lamba mat chhodna, plastic kamzor hota hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "helmet",
+      "smell",
+      "safai",
+      "bike"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-30T04:00:00Z"
+  },
+  {
+    "id": "ef4c4ce6-0377-03c0-e438-2673d7773412",
+    "title": "बाइक पर पुरानी चादर",
+    "description": "धूप सीट को बारिश से ज़्यादा जल्दी बर्बाद करती है: पराबैंगनी किरणें रेक्सीन के अणुओं को तोड़ती हैं, वो भुरभुरा होकर फटता है। कोई भी पुरानी चादर उन किरणों को रोक देती है। दूसरा फायदा तुरंत है — 4 बजे लौट कर बैठने लायक सीट मिलती है, क्योंकि गहरा रंग धूप में सबसे ज़्यादा गरम होता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "bike",
+      "dhoop",
+      "seat",
+      "parking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-30T10:00:00Z"
+  },
+  {
+    "id": "f2f12339-f639-ff0d-cc22-c3acf6181f94",
+    "title": "Gaadi ke neeche raat bhar cardboard",
+    "description": "Flattened carton engine ke neeche raat bhar rakho. Rang se hi pata chal jaata hai: bhoora ya kaala engine oil, laal transmission, hara ya neela coolant, aur saaf paani sirf AC ka hai aur chinta ki baat nahi. Jagah bhi batati hai ki ris kahan se hai. Dheemi leak ko mahino pehle pakadna hi use sasta rakhta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "car",
+      "leak",
+      "tel",
+      "diagnosis"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-30T16:00:00Z"
+  },
+  {
+    "id": "c211884d-4f11-cedf-e2fd-b8a773cd84a3",
+    "title": "कार का एसी चलाने से पहले खिड़कियाँ",
+    "description": "एसी चालू करने से पहले तीस सेकंड सारी खिड़कियाँ खोल कर चलो। धूप में खड़ी कार के अंदर की हवा बाहर से कहीं ज़्यादा गरम हो जाती है — एसी को पहले उसी हवा को ठंडा करना पड़ता है। उसे बाहर निकाल दो तो वो बहुत छोटी समस्या पर काम करता है और ठंडक जल्दी मिलती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "car",
+      "ac",
+      "garmi",
+      "cooling"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-30T22:00:00Z"
+  },
+  {
+    "id": "d8b07598-c661-7c52-ac9d-2dd62a11c0fe",
+    "title": "नंबर प्लेट साफ रखना कानून है",
+    "description": "धूल से ढकी, टूटी या मनमाने फॉन्ट वाली नंबर प्लेट पर चालान कटता है, और कैमरे वाले चालान में बहस की गुंजाइश भी नहीं होती। हफ्ते में एक बार गीला कपड़ा — यह सबसे आसान बचा हुआ पैसा है। टोल और पार्किंग के कैमरे भी उसी प्लेट से आपको पहचानते हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "number plate",
+      "challan",
+      "kanoon",
+      "gaadi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-31T04:00:00Z"
+  },
+  {
+    "id": "bffac5bb-65a1-8d9d-6dc9-7befc33e66db",
+    "title": "डिक्की में एक पुराना तौलिया",
+    "description": "एक तौलिया चार काम करता है: भीतर से धुँधलाया शीशा पोंछना, भीगी सीट सुखाना, गिरा पानी साफ करना और धूप में तपे स्टीयरिंग को ढकना। शीशा पोंछना सबसे ज़रूरी है — बारिश में अंदर की नमी शीशे पर जमती है और वाइपर उसका कुछ नहीं कर सकते, क्योंकि वो बाहर हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "gaadi",
+      "tauliya",
+      "emergency",
+      "car"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-31T10:00:00Z"
   },
   {
     "id": "c8c696fc-775b-8fac-1c4c-c871a039e9d1",
     "title": "टायर का घिसाव सिक्के से नापो",
-    "description": "टायर की खाँचे में सिक्का डालो — बहुत कम दिखे तो बदलने का वक्त है। गंजा टायर बरसात में सबसे बड़ा खतरा है।",
+    "description": "टायर की खाँचे में सिक्का डालो; बहुत कम दिखे तो बदलने का वक्त है। वो खाँचे सजावट नहीं हैं — गीली सड़क पर उनका एक ही काम है, टायर और सड़क के बीच से पानी बाहर निकालना। घिस जाने पर टायर पानी की परत पर तैरने लगता है और ब्रेक का कोई मतलब नहीं रहता। सूखी सड़क पर गंजा टायर ठीक पकड़ता है, और यही भ्रम बनाता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12096,6 +11134,3316 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "gaadi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-31T16:00:00Z"
+  },
+  {
+    "id": "a1393948-adb5-697a-eb65-18f40ed47ea1",
+    "title": "गैस की बू आए तो स्विच मत छुओ",
+    "description": "रेगुलेटर बंद करो, खिड़कियाँ खोलो, बाहर निकलो। कोई भी स्विच मत दबाओ — न चालू, न बंद। स्विच के अंदर संपर्क टूटते वक्त एक छोटी चिंगारी बनती है, और हवा में भरी गैस को बस वही चाहिए। एलपीजी हवा से भारी है इसलिए वो फर्श पर बैठती है: दरवाज़ा खोलना झाड़ू से हवा निकालने से ज़्यादा काम करता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "gas",
+      "leak",
+      "safety",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-05-31T22:00:00Z"
+  },
+  {
+    "id": "967fddff-34c7-9f06-ca30-db85845835f1",
+    "title": "Tel mein aag lage to dhakkan, paani nahi",
+    "description": "Aanch band karo aur dhakkan ya geela kapda daal do — aag ko oxygen chahiye aur dhakkan wahi kaat deta hai. Paani kabhi nahi: woh tel se bhaari hai isliye neeche jaata hai, wahan turant bhaap banta hai, aur phailta hua bhaap jalte tel ko poore rasoi mein uchhal deta hai. Yahi woh ek galti hai jo chhoti aag ko bada haadsa banati hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "tel",
+      "aag",
+      "rasoi",
+      "safety"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-01T04:00:00Z"
+  },
+  {
+    "id": "ea781743-55f6-6325-6704-5f53eb1befea",
+    "title": "मिर्ची हाथ में लगे तो तेल, पानी नहीं",
+    "description": "हाथ पर सरसों तेल या दूध मलो, फिर साबुन से धोओ। मिर्च का तीखापन कैप्सेसिन है, जो तेल में घुलता है और पानी में नहीं — इसीलिए नल के नीचे हाथ रखने से जलन फैलती है, जाती नहीं। दूध इसलिए काम करता है क्योंकि उसमें वसा है। आँख मत मलना, वहाँ धोने का कोई तरीका नहीं है, सिर्फ इंतज़ार है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "mirchi",
+      "jalan",
+      "first aid",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-01T10:00:00Z"
+  },
+  {
+    "id": "a13ddef5-4915-1bb7-2682-e99c73e84fd0",
+    "title": "जले पर ठंडा बहता पानी, बर्फ नहीं",
+    "description": "दस मिनट ठंडा बहता पानी। जलने के बाद त्वचा में बची गर्मी अंदर की परतों को जलाती रहती है, और बहता पानी उसे लगातार बाहर ले जाता है — इसीलिए दस मिनट चाहिए, दस सेकंड नहीं। बर्फ खून की नलियाँ सिकोड़ कर नुकसान बढ़ाती है, और टूथपेस्ट या मक्खन गर्मी अंदर बंद कर देते हैं। छाला बड़ा हो या फैला हो तो डॉक्टर।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "jalna",
+      "burn",
+      "first aid",
+      "health"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-01T16:00:00Z"
+  },
+  {
+    "id": "1c08c2f3-24ce-1c2a-85c1-82a36624430d",
+    "title": "Chhoti chot par haldi, gehri par doctor",
+    "description": "Saaf paani se dho ke chutki bhar haldi. Woh halka rogaanu-rodhi hai aur sadiyon se yahi ghar ka pehla jawab hai — chhoti, saaf chot ke liye theek hai. Dhone wala hissa dawa se zyada zaroori hai: zyadatar sankraman mitti se aata hai, hawa se nahi. Gehri, gandi, ya das minute baad bhi behti chot par yeh nahi — seedha doctor, aur tetanus ka sawal bhi unhi ka hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "haldi",
+      "chot",
+      "first aid",
+      "health"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-01T22:00:00Z"
+  },
+  {
+    "id": "d61f57ef-71de-9adc-e84d-b8f5c39ac88a",
+    "title": "पानी जमा मत होने दो",
+    "description": "गमले की तश्तरी, कूलर, टायर और छत की बाल्टी हफ्ते में एक बार खाली करो। डेंगू वाला मच्छर साफ ठहरे पानी में अंडे देता है और उसे उड़ने लायक बनने में लगभग एक हफ्ता लगता है — साप्ताहिक खाली करना उस चक्र को पूरा ही नहीं होने देता। स्प्रे उड़ते मच्छर मारता है; वो अगले हफ्ते फिर पैदा हो जाते हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "macchar",
+      "dengue",
+      "paani",
+      "safety"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-02T04:00:00Z"
+  },
+  {
+    "id": "3f1f3f9a-6754-7362-3777-e8be6a297614",
+    "title": "First aid box wahin rakho jahan sab jaante hain",
+    "description": "Jo dabba sirf aapko milta hai woh first aid box nahi hai. Chot ke waqt dhoondhne wala aksar woh hota hai jo ghabraya hua hai, aur ghabrahat mein yaad sabse pehle jaati hai. Ek hi shelf, kabhi na badle, ghar ke sab jaante hon. Saal mein ek baar expiry dekho — purana antiseptic kaam nahi karta aur bharose ki jagah le leta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "first aid",
+      "emergency",
+      "ghar",
+      "safety"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-02T10:00:00Z"
+  },
+  {
+    "id": "2bc07246-c89b-0e74-b90e-b06fed3495a6",
+    "title": "ज़रूरी नंबर कागज़ पर",
+    "description": "दो-तीन नंबर कागज़ पर, रसोई की अलमारी के दरवाज़े के अंदर। फोन मर सकता है, खो सकता है, लॉक हो सकता है, या घबराए बच्चे के हाथ में हो सकता है — और आजकल किसी को कोई नंबर याद नहीं रहता क्योंकि फोन याद रखता है। लिखा नंबर उन सब हालात में काम करता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "emergency",
+      "number",
+      "safety",
+      "ghar"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-02T16:00:00Z"
+  },
+  {
+    "id": "e790cfa0-839f-b633-7fc9-acbd9472a909",
+    "title": "Raat ki torch aur chappal bistar ke neeche",
+    "description": "Ek torch aur ek joda chappal hamesha ek hi jagah, bistar ke neeche. Raat ke power cut mein uthna hi woh waqt hai jab farsh par toota kaanch, gira paani ya saanp ho sakta hai — aur wahi waqt hai jab aap dono dhoondh nahi paoge. Phone ki torch chalti hai, par phone aksar doosre kamre mein charge ho raha hota hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "power cut",
+      "raat",
+      "torch",
+      "safety"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-02T22:00:00Z"
+  },
+  {
+    "id": "e79ccaf8-98ae-91d3-5681-3996fab6731f",
+    "title": "बुजुर्गों के रास्ते में नाइट लाइट",
+    "description": "बिस्तर से बाथरूम के रास्ते में एक छोटी नाइट लाइट। उम्र के साथ आँख को अंधेरे में ढलने में कई गुना ज़्यादा समय लगता है, और संतुलन भी आँख पर ज़्यादा निर्भर हो जाता है — इसलिए वो रास्ता जो दिन में आसान है, रात में सबसे खतरनाक हो जाता है। बिजली न के बराबर लगती है और कूल्हे की हड्डी टूटना बुढ़ापे की सबसे बड़ी मोड़ वाली चोट है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "budhape",
+      "raat",
+      "light",
+      "safety"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-03T04:00:00Z"
+  },
+  {
+    "id": "8491699c-8036-be33-1f92-117c474aff47",
+    "title": "गरम तेल में पानी की बूँद नहीं",
+    "description": "सब्ज़ी पोंछ कर ही गरम तेल में डालो। पानी तेल से भारी है इसलिए वो तली में जाता है, और वहाँ का तापमान उसके उबाल से कहीं ऊपर होता है — वो तुरंत भाप बन कर हज़ार गुना फैलता है और तेल को ऊपर उछाल देता है। यही छींटे जलाते हैं। कड़ाही का ढक्कन पास रखो, और आग लगे तो ढक कर बुझाओ।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "tel",
+      "garam",
+      "rasoi",
+      "safety"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-03T10:00:00Z"
+  },
+  {
+    "id": "6f750981-9dd5-1859-ca11-7a9a2fd84daa",
+    "title": "सीढ़ी पर दो हाथ, एक काम",
+    "description": "सीढ़ी पर चढ़ कर सामान पकड़ने की कोशिश मत करो। दोनों हाथ भरे होने पर शरीर संतुलन सिर्फ पैरों से सँभालता है, और सीढ़ी पर पैर एक सीधी रेखा में होते हैं — वहाँ से झुकाव लौटाने का कोई रास्ता नहीं बचता। कोई नीचे खड़ा हो, या सामान पहले ऊपर रख दो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "safety",
+    "suggested_category": null,
+    "problem_tags": [
+      "seedhi",
+      "girna",
+      "safety",
+      "ghar"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-03T16:00:00Z"
+  },
+  {
+    "id": "e692d78f-6b51-8924-228b-13384064c10c",
+    "title": "तीन दिन का नियम",
+    "description": "अचानक खरीदने का मन करे तो कार्ट में डाल कर तीन दिन छोड़ दो। खरीदने की इच्छा एक लहर है जो उठती और गिरती है, और दुकानें तथा ऐप उसी उठान पर पकड़ने के लिए बने हैं — टाइमर, 'सिर्फ दो बचे', एक-क्लिक। देरी उस लहर को गिरने देती है। जो चीज़ तीन दिन बाद भी चाहिए वो सचमुच चाहिए, और वो तब भी मिल जाएगी।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "kharch",
+      "bachat",
+      "shopping",
+      "aadat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-03T22:00:00Z"
+  },
+  {
+    "id": "e4425e65-0dd1-5339-6bfa-e42b896d9596",
+    "title": "Prati kilo ka daam dekho, kul daam nahi",
+    "description": "Packet par per kg ya per litre ka daam dekho. Bade pack hamesha saste nahi hote — kai baar chhota pack offer mein kam padta hai, aur 'family pack' ka bharosa hi woh cheez hai jiska daam liya jaata hai. Kanoon se yeh daam likha hona zaroori hai, aksar sabse chhote akshar mein. Dus second ka kaam hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "daam",
+      "bachat",
+      "kharidari",
+      "packet"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-04T04:00:00Z"
+  },
+  {
+    "id": "8c03d86e-b0d1-1f61-c6f9-a819353261ad",
+    "title": "रिफिल लो, नई बोतल नहीं",
+    "description": "हैंडवॉश, फिनाइल, तेल और डिटर्जेंट सब रिफिल पाउच में काफी सस्ते मिलते हैं। आप असल में साबुन का दाम नहीं चुका रहे होते — पंप, मोटी बोतल और उसकी ढुलाई उसमें बड़ा हिस्सा है, और वो हर बार दोबारा चुकाना बेवकूफी है। एक बोतल सालों चलती है। पाउच काटते वक्त ऊपर से, वरना आधा बाहर जाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "refill",
+      "bachat",
+      "plastic",
+      "grocery"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-04T10:00:00Z"
+  },
+  {
+    "id": "3d6a5026-f577-6f3e-e275-828a8d8ab8df",
+    "title": "Autopay ki list saal mein ek baar",
+    "description": "Bank SMS mein 'autopay' aur 'recurring' search karo. Subscription isliye chalti rehti hai kyunki use rokne ke liye kuch karna padta hai aur chalne ke liye kuch nahi — har ghar mein kam se kam ek aisi cheez hai jo koi khol ke nahi dekhta. Saal mein ek baar bees minute, aur woh har mahine wapas deta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "subscription",
+      "autopay",
+      "bachat",
+      "paisa"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-04T16:00:00Z"
+  },
+  {
+    "id": "5887de64-a0ae-c454-8ba2-0a949a74bc35",
+    "title": "सब्ज़ी शाम को सस्ती",
+    "description": "बंद होने से पहले दाम गिरते हैं क्योंकि बचा माल वापस ले जाना ढुलाई का खर्च है और कल तक वो और खराब होगा — विक्रेता के लिए आधा दाम शून्य से बेहतर है। उसी रात पकाने के लिए यह बढ़िया है। हफ्ते भर रखने के लिए नहीं, और यही वजह है कि वो सस्ता था।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "sabzi",
+      "mandi",
+      "sasta",
+      "bachat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-04T22:00:00Z"
+  },
+  {
+    "id": "ebd37002-e5ad-82dc-2b07-cb52009e8794",
+    "title": "Mochi ko tala ukhadte hi dikhao",
+    "description": "Tala ukhadna kinare se shuru hota hai aur har kadam us darar ko thoda aur kholta hai — ek hafte ki der poora tala alag kar deti hai. Shuru mein mochi use silke jod deta hai, bahut kam paise mein. Poora khulne ke baad silai ke liye kuch bachta hi nahi aur poori jodi jaati hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "mochi",
+      "chappal",
+      "repair",
+      "bachat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-05T04:00:00Z"
+  },
+  {
+    "id": "7a3cbeec-0318-dc94-f8fb-2a0478f41357",
+    "title": "काम शुरू होने से पहले दाम पूछो",
+    "description": "बिजली वाले, प्लंबर और मैकेनिक से काम से पहले रेट पूछ लो। काम हो जाने के बाद आपकी मोलभाव की ताकत शून्य होती है — गाड़ी खुली पड़ी है, नल निकल चुका है, और दोनों पक्ष यह जानते हैं। पहले पूछना बदतमीज़ी नहीं, आम बात है और सब इसकी उम्मीद करते हैं। पुर्जे का दाम अलग से पूछो, वो अक्सर अलग होता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "mistri",
+      "daam",
+      "repair",
+      "bachat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-05T10:00:00Z"
+  },
+  {
+    "id": "c9e6dd71-6ebf-bd6d-dfe8-54681faa4445",
+    "title": "AC ka filter garmi se pehle",
+    "description": "Ganda filter hawa ka rasta rok deta hai, isliye machine utni hi der chalti hai par kamre se kam garmi nikaal pati hai — bijli poori lagti hai aur thandak aadhi milti hai. March mein saaf karao, season shuru hone se pehle. Kharcha aksar ek mahine ke bill mein nikal aata hai, aur filter ghar par bhi dhoya ja sakta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paisa",
+    "suggested_category": null,
+    "problem_tags": [
+      "ac",
+      "filter",
+      "bijli",
+      "bachat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-05T16:00:00Z"
+  },
+  {
+    "id": "06633332-2d59-76be-5b57-e0e88cf6f1ff",
+    "title": "गाड़ी कहाँ खड़ी की — खंभे की फोटो",
+    "description": "निकलते वक्त खंभे के नंबर की एक फोटो। याद रखना इसलिए नाकाम होता है क्योंकि बेसमेंट का हर हिस्सा एक जैसा दिखता है — दिमाग को जगह याद रखने के लिए कोई अलग निशानी नहीं मिलती, और दो घंटे बाद वो निशानी बनाई ही नहीं गई थी। फोटो में तारीख भी होती है, इसलिए पिछली बार वाली तस्वीर से धोखा नहीं होता।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "parking",
+      "yaad",
+      "mall",
+      "phone"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-05T22:00:00Z"
+  },
+  {
+    "id": "d4c2bea1-9473-43b1-d15e-63cc4ca179d0",
+    "title": "एक जेब, एक चीज़",
+    "description": "फोन बाएँ, चाबी दाएँ, पर्स पीछे — हमेशा। रोज़ का ढूँढना इसलिए होता है क्योंकि चीज़ हर बार नई जगह रखी जाती है और याद रखने का बोझ दिमाग पर आता है। एक तय जगह उस बोझ को हटा देती है: हाथ सोचने से पहले वहीं जाता है। मामूली लगता है और यही सबसे ज़्यादा वक्त बचाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "chaabi",
+      "phone",
+      "kho jana",
+      "aadat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-06T04:00:00Z"
+  },
+  {
+    "id": "0101a4e7-991d-3d77-9090-263446eaaee9",
+    "title": "Doosra alarm kamre ke us paar",
+    "description": "Doosra alarm kamre ke doosre sire par. Snooze isliye jeet ta hai kyunki uthne ka faisla aadhi neend mein, bistar ki garmi mein liya jaata hai — us haalat mein dimaag hamesha paanch minute chunega. Band karne ke liye khada hona padna us faisle ko hata deta hai, aur khade hone ke baad wapas letna mushkil hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "alarm",
+      "subah",
+      "neend",
+      "aadat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-06T10:00:00Z"
+  },
+  {
+    "id": "f5786cea-8945-58d7-5165-3682c2b5e007",
+    "title": "दवा के दो डिब्बे — सुबह और रात",
+    "description": "दो अलग डिब्बे, एक सुबह का और एक रात का। 'दवा ली या नहीं' याद करना नाकाम होता है क्योंकि रोज़ दोहराई जाने वाली चीज़ की यादें आपस में मिल जाती हैं — कल की याद आज जैसी लगती है। खाली डिब्बा एक बाहरी सबूत है जो याद पर निर्भर नहीं। बुज़ुर्गों के लिए यह सबसे काम का बदलाव है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "dawa",
+      "yaad",
+      "medicine",
+      "routine"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-06T16:00:00Z"
+  },
+  {
+    "id": "4542d525-22e7-437e-cbdf-a4d7ce88f6cd",
+    "title": "पैकेट खोलने की तारीख लिख दो",
+    "description": "आटा, तेल, मसाला — जिस दिन खोलो, मार्कर से तारीख। पैकेट पर छपी एक्सपायरी बंद पैकेट की है; खुलने के दिन से हवा, नमी और रोशनी एक नई घड़ी शुरू कर देते हैं, और वही असल में मायने रखती है। 'तीन हफ्ते या सात महीने' का अंदाज़ा हमेशा गलत दिशा में होता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "storage",
+      "date",
+      "rasoi",
+      "freshness"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-06T22:00:00Z"
+  },
+  {
+    "id": "8c744c16-8748-da70-8895-90a5f7a0716b",
+    "title": "Bill ki photo kheench lo",
+    "description": "Thermal paper par chhapai nahi hoti — garmi se kaagaz ka rasayan kaala padta hai, aur wahi rasayan garmi, dhoop aur waqt se dheere-dheere phir se safed ho jaata hai. Isliye bill saal bhar mein khali kaagaz ban jaata hai, aksar theek us waqt jab warranty claim karni ho. Kharidte hi photo, do second ka kaam.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "bill",
+      "warranty",
+      "receipt",
+      "kharidari"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-07T04:00:00Z"
+  },
+  {
+    "id": "727b6344-3f49-7a75-9fa1-370d765bea94",
+    "title": "थैला दरवाज़े पर टाँगो",
+    "description": "कपड़े का थैला अलमारी में रखा कभी साथ नहीं जाता, दरवाज़े के हैंडल पर टँगा हमेशा जाता है। फर्क इरादे का नहीं, रास्ते का है — निकलते वक्त वो आपके हाथ के रास्ते में है, और जो रास्ते में है वो उठ जाता है। थैला रखने और इस्तेमाल करने में यही पूरा अंतर है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "thaila",
+      "plastic",
+      "bazaar",
+      "aadat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-07T10:00:00Z"
+  },
+  {
+    "id": "dacad82e-5f7a-d666-8e85-865ff1406a1a",
+    "title": "Naya number save karte hi kaam likho",
+    "description": "Naam ke saath 'plumber', 'Rohit ka bhai' ya 'gaadi wala' likh do. Chhe mahine baad naam akela kuch nahi batata — aur aap use dhoondh bhi nahi paoge kyunki search ke liye aapko wahi shabd chahiye jo aapko yaad nahi. Kaam likha ho to search usi se mil jaata hai. Likhne mein paanch second lagte hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rozmarra",
+    "suggested_category": null,
+    "problem_tags": [
+      "contact",
+      "phone",
+      "organise",
+      "yaad"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-07T16:00:00Z"
+  },
+  {
+    "id": "88646956-2015-984a-6cac-771d14abed94",
+    "title": "अचार का चम्मच हमेशा सूखा",
+    "description": "अचार के लिए अलग सूखा चम्मच रखो और तेल अचार के ऊपर तक बना रहने दो। फफूंद को पनपने के लिए नमी चाहिए और अचार में नमक-तेल ने वही नमी खत्म कर रखी है — गीले चम्मच की एक बूँद उसे लौटा देती है, और तेल की परत हवा को भी रोकती है। ऊपर फफूंद दिख जाए तो पूरी बरनी गई: धागे दिखने वाले धब्बे से गहरे जाते हैं, खुरच कर बचाना खुद को धोखा देना है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "achar",
+      "pickle",
+      "fungus",
+      "storage"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-07T22:00:00Z"
+  },
+  {
+    "id": "086547f7-3630-7f21-40da-d14ded58c7e1",
+    "title": "Achar ko dhoop dikhao mahine mein ek baar",
+    "description": "Mahine mein ek baar barni dhoop mein rakh do, dhakkan hata ke aur mooh par patla kapda baandh ke. Dhoop upar jami nami ko bhaap bana ke nikaal deti hai, aur nami girne par fungus badh hi nahi sakta. Dhakkan band rakhoge to bhaap andar hi jama hoke wapas achar par tapkegi — ulta nuksan. Baadal wale monsoon ke din bekaar hain, hawa mein nami pehle se bhari hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "achar",
+      "dhoop",
+      "storage",
+      "pickle"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-08T04:00:00Z"
+  },
+  {
+    "id": "21d06581-dcc9-07d0-ebc4-8416da73ab12",
+    "title": "दही जमाने के लिए एक चम्मच पुराना दही",
+    "description": "गुनगुने दूध में एक चम्मच पुराना दही फेंट कर डालो और फिर हिलाओ मत। जामन में जीवित बैक्टीरिया हैं जो दूध की शक्कर को लैक्टिक एसिड में बदलते हैं, और वही एसिड दूध के प्रोटीन को जाल की तरह बाँध देता है; हिलाने से बनता जाल टूटता रहता है। बहुत गरम दूध उन बैक्टीरिया को मार देता है और ठंडा उन्हें सुला देता है — दोनों हाल में दही नहीं जमेगा। ज़्यादा जामन का नतीजा खट्टा और पतला दही है, न कि जल्दी।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "dahi",
+      "jamana",
+      "doodh",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-08T10:00:00Z"
+  },
+  {
+    "id": "63901a4b-2d49-6b70-4438-6d722e61d7d5",
+    "title": "Chhachh ke liye dahi aur thanda paani",
+    "description": "Dahi, thanda paani, chutki namak aur bhuna jeera. Pasine ke saath sirf paani nahi, namak bhi jaata hai — sirf paani peene se pyaas bujhti hai par kamzori nahi jaati, aur chhachh dono wapas deti hai. Lactose se dikkat ho to yeh pet bigaad degi, aur garmi mein baahar rakhi chhachh do-teen ghante mein khatti ho jaati hai. Chakkar aa rahe hon ya pasina bilkul band ho gaya ho to yeh loo ka ilaaj nahi — woh aspataal ka mamla hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "chhachh",
+      "dahi",
+      "garmi",
+      "drink"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-08T16:00:00Z"
+  },
+  {
+    "id": "3b99f3d3-583a-2695-3c7e-999a408f2126",
+    "title": "मलाई जमा कर घी बना लो",
+    "description": "रोज़ की मलाई एक डिब्बे में फ्रीज़र में जमा करो; भर जाए तो मथ कर मक्खन निकालो और उसे धीमी आँच पर गरम करो। मथने से वसा की बिखरी बूँदें टकरा कर जुड़ती हैं, और गरम करने पर बचा पानी भाप बन कर उड़ जाता है और दूध के ठोस कण नीचे बैठ जाते हैं — जो बचता है उसमें पानी नहीं है, इसीलिए वो महीनों खराब नहीं होता। तेज़ आँच पर वो कण जल जाते हैं और कड़वाहट पूरे घी में उतर जाती है, जिसे निकाला नहीं जा सकता। फ्रीज़र में भी मलाई तीन महीने से ज़्यादा रखी तो बासी गंध पकड़ लेती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "malai",
+      "ghee",
+      "doodh",
+      "bachat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-08T22:00:00Z"
+  },
+  {
+    "id": "005560f2-a691-79e2-3e36-fb540dfc81e6",
+    "title": "Paneer ghar par — doodh aur nimbu",
+    "description": "Doodh mein ubaal aane par aanch band karo, phir nimbu ka ras daalo; phat jaye to kapde mein chhano aur aadhe ghante dabaa ke rakho. Nimbu ka acid doodh ke casein protein ka aapsi dhakka khatm kar deta hai, isliye woh ek doosre se chipak ke thos ban jaata hai aur paani alag ho jaata hai. Full-fat doodh chahiye — toned doodh se paneer kam nikalta hai aur bhurbhura hota hai. Aanch chalu rakhte hue acid daaloge to protein zyada kas jaata hai aur paneer rubber jaisa ho jaata hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "paneer",
+      "doodh",
+      "nimbu",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-09T04:00:00Z"
+  },
+  {
+    "id": "ec36dd6d-45e3-b782-a213-b4b2260fd6d7",
+    "title": "बचे हुए पानी से आटा गूंधो",
+    "description": "पनीर बनाने के बाद बचा हरा-पीला पानी फेंको मत — उससे आटा गूंधो या दाल में डालो। दूध के घुलनशील प्रोटीन और शक्कर पनीर में नहीं, उसी पानी में रह जाते हैं, इसलिए वो फेंकना असल में आधा पोषण फेंकना है। वो खट्टा है, इसलिए एक-दो दिन में इस्तेमाल करो और मीठी चीज़ में मत डालो, वरना खट्टापन साफ पकड़ में आएगा।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "paneer",
+      "paani",
+      "reuse",
+      "atta"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-09T10:00:00Z"
+  },
+  {
+    "id": "7fc21deb-7fcb-12a1-5b33-cb93258c70a5",
+    "title": "Karela kadwa kam karne ke liye namak",
+    "description": "Kate karele par namak laga ke bees minute rakho, phir nichod ke dho do. Namak osmosis se karele ke cells se paani bahar kheenchta hai, aur kadwa tatv usi paani mein ghula hua nikal jaata hai. Dhona zaroori hai, warna sabzi namkeen banegi. Ek baat saaf: karele ka jo kadwa hissa logon ko shugar ke liye faydemand bataya jaata hai, nichodne se wahi kam hota hai — aur kisi bhi haalat mein karela dawa ka vikalp nahi hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "karela",
+      "kadwa",
+      "sabzi",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-09T16:00:00Z"
+  },
+  {
+    "id": "6201b7db-5f48-70d2-0445-2cc2632522f2",
+    "title": "बैंगन काटते ही पानी में डालो",
+    "description": "कटा बैंगन नमक वाले पानी में डाल दो जब तक बाकी तैयारी हो। कटने पर बैंगन का एक एंज़ाइम हवा की ऑक्सीजन से मिल कर भूरा रंग बनाता है; पानी ऑक्सीजन को सतह तक पहुँचने ही नहीं देता, इसलिए रंग बचा रहता है। आधे घंटे से ज़्यादा भिगोया तो बैंगन खुद पानी सोख लेता है, और वही पानी गरम तेल में छींटे मारता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "baingan",
+      "kaala",
+      "sabzi",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-09T22:00:00Z"
+  },
+  {
+    "id": "45b4ec90-492e-7963-208a-4588bb1b8fb0",
+    "title": "Lauki ka chhilka mat phenko",
+    "description": "Lauki ke chhilke bhun ke, nariyal aur mirchi ke saath pees lo — chutney ban jaati hai. Chhilke mein resha aur swaad ke tatv gudde se zyada hote hain, isliye woh phenkna sabse poshak hissa phenkna hai. Par ek chetavani: lauki chakhne par kadwi lage to chhilka aur gudda dono phenk do. Kadwi lauki mein woh tatv hota hai jo ulti aur pet ke khoon tak le jaa sakta hai, aur pakane se woh khatm nahi hota — ek chammach chakh ke dekhna hi uska ek test hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "lauki",
+      "chhilka",
+      "sabzi",
+      "waste"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-10T04:00:00Z"
+  },
+  {
+    "id": "6a7cd861-b756-afce-5713-883623e8822c",
+    "title": "पालक को ज़्यादा मत पकाओ",
+    "description": "डंठल पहले डालो, पत्ते सबसे आखिर में — पालक दो मिनट में पक जाता है। विटामिन सी और फोलेट गर्मी से टूटते हैं और पानी में घुल कर बहते हैं, और पकाने का पानी फेंक देने से वो भी चला जाता है; हरा रंग भी ज़्यादा गर्मी में जैतूनी पड़ जाता है। पालक में ऑक्सलेट भी ज़्यादा होता है, जो कैल्शियम से जुड़ कर पथरी बना सकता है — गुर्दे की पथरी की शिकायत रही हो तो रोज़ का पालक डॉक्टर से पूछ कर।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "palak",
+      "sabzi",
+      "poshan",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-10T10:00:00Z"
+  },
+  {
+    "id": "2b37dae6-a0c4-a1c4-f3aa-14ce109e6c7d",
+    "title": "Matar chhil ke blanch karke freezer mein",
+    "description": "Season mein sasta matar chhil ke do minute ubaalo, turant barfeele paani mein daalo, sukha ke hawa-band thaile mein freezer mein. Do minute ki garmi un enzymes ko nishkriya kar deti hai jo freezer ke andar bhi dheere-dheere rang aur meethapan khaate rehte hain, aur thanda paani pakne ko wahin rok deta hai. Blanch bina jamaya matar teen mahine mein feeka aur bhoosa jaisa nikalta hai. Sukhana zaroori hai — bachi nami barf ke dhele bana deti hai aur daane ek saath chipak jaate hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "matar",
+      "storage",
+      "freezer",
+      "season"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-10T16:00:00Z"
+  },
+  {
+    "id": "99ad0c16-9af5-18d7-980e-e9c5fb88b904",
+    "title": "मूंगफली भून कर कपड़े में मलो",
+    "description": "भुनी मूंगफली गरम रहते ही सूती कपड़े में डाल कर मलो — छिलका एक झटके में उतर जाता है। भूनने से छिलके की नमी उड़ती है और वो सिकुड़ कर दाने से अलग हो जाता है, रगड़ बस उसे झाड़ देती है। ठंडी होने पर छिलका हवा से नमी सोख कर फिर चिपक जाता है, और तब एक-एक दाना हाथ से छीलना पड़ता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "moongfali",
+      "chhilka",
+      "snack",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-10T22:00:00Z"
+  },
+  {
+    "id": "d50467de-ddcb-19c6-0cce-4b925b6fe467",
+    "title": "Imli ko garam paani mein bhigao",
+    "description": "Imli garam paani mein bees minute bhigao, phir haath se mal ke chhan lo. Garam paani gudde ko baandh ke rakhne wale pectin ko dhila kar deta hai, isliye acid aur meethapan minton mein ghul jaate hain — thande paani mein ghanton lagte hain. Ubalta paani mat daalo: beej aur reshe bhi ghul ke lugdi gaadhi kar dete hain aur chhanna mushkil ho jaata hai. Bhigi imli ko fridge se bahar ek din se zyada mat chhodo, woh jaldi khatti-sadi ho jaati hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "imli",
+      "chutney",
+      "rasoi",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-11T04:00:00Z"
+  },
+  {
+    "id": "2ed35b13-52c3-fe90-6e54-d721a5d4ca06",
+    "title": "नारियल कद्दूकस करने से पहले फ्रीज़ करो",
+    "description": "आधा नारियल आधा घंटा फ्रीज़र में रख दो, फिर कद्दूकस करो। ठंड से नारियल की वसा सख्त हो जाती है, इसलिए गिरी भुरभुराने की जगह साफ कतरती है और हाथ फिसल कर छिलते नहीं। पूरा जमा दिया तो उलटा होता है — कद्दूकस उस पर से फिसलने लगता है। आधा घंटा काफी है, रात भर नहीं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "nariyal",
+      "ghisna",
+      "rasoi",
+      "tip"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-11T10:00:00Z"
+  },
+  {
+    "id": "aaac165c-a43f-39ef-f296-532b95ff8895",
+    "title": "Sarson ka saag mein makai ka atta",
+    "description": "Saag patla lag raha ho to do chammach makai ka atta thode thande paani mein ghol ke daalo aur das minute pakao. Makai ke starch ke daane garam paani mein phool ke use apne andar baandh lete hain, isliye paani alag hoke neeche nahi baithta. Ghol thande paani mein banao, warna gaanthein pad jaati hain. Daal ke turant utaroge to kachche aate ka swaad saaf aata hai — das minute ki pakai usi ke liye hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "saag",
+      "sarson",
+      "gaadha",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-11T16:00:00Z"
+  },
+  {
+    "id": "6565b411-ddee-91a2-2b53-c14945c4c749",
+    "title": "खिचड़ी में घी आखिर में",
+    "description": "घी पकाने में नहीं, परोसते वक्त ऊपर से डालो। घी की खुशबू उड़नशील अणुओं से बनती है जो गरम होने पर सबसे पहले हवा में चले जाते हैं — देर तक पका घी बचता है, उसकी महक नहीं। यह बात सिर्फ उस घी पर लागू है जो खुशबू के लिए डाला जा रहा है; तड़का लगाने या भूनने के लिए घी पहले ही चाहिए, वहाँ उसका काम गर्मी पहुँचाना है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "khichdi",
+      "ghee",
+      "swaad",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-11T22:00:00Z"
+  },
+  {
+    "id": "22ce0508-545e-742b-3b9e-d5fca0cf11d1",
+    "title": "Idli ke bache batter se uttapam",
+    "description": "Do din purana khatta batter idli ke liye bekaar hai par uttapam aur dose ke liye behtar. Batter mein bacteria lactic acid banate hain: acid badhta jaata hai aur gas banana kam ho jaata hai, isliye idli phooli nahi rehti — par tawe par wahi acid swaad deta hai aur kinara crisp karta hai. Seema saaf hai: jhaag ke saath badbu aaye, rang badla ho ya chipchipa ho to woh khatta nahi, sada hua hai. Us haalat mein phenk do.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "idli",
+      "batter",
+      "waste",
+      "nashta"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-12T04:00:00Z"
+  },
+  {
+    "id": "28e90641-371d-e2d3-2b93-b207bf1a7a8f",
+    "title": "सांभर में इमली और गुड़ दोनों",
+    "description": "इमली के साथ थोड़ा गुड़ भी डालो। जीभ पर खट्टा और मीठा एक-दूसरे की तीव्रता घटाते हैं, इसलिए दोनों साथ होने पर कोई एक स्वाद आगे नहीं निकलता और सांभर गोल लगता है; सिर्फ इमली से वो तीखा-खट्टा रहता है। गुड़ थोड़ा-थोड़ा डालो — ज़्यादा पड़ जाने पर उसे निकाला नहीं जा सकता, और सांभर मीठा हो गया तो उसका कोई सुधार नहीं है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "sambhar",
+      "imli",
+      "gud",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-12T10:00:00Z"
+  },
+  {
+    "id": "b8d83c35-b393-0b5c-0eaa-593df9c46da0",
+    "title": "Puri ka tel garam hai ya nahi",
+    "description": "Atte ki chhoti goli daalo — turant upar aa jaye to tel tayyar hai, dheere uthe to thanda hai aur puri tel pi jaayegi. Goli ki nami garam tel mein turant bhaap banti hai aur wahi bubble use upar uthate hain; thande tel mein bhaap banti hi nahi. Doosri taraf dekhna bhi zaroori hai: tel se dhuan uthne lage to woh zyada garam hai, aur us tel mein puri bahar se kaali aur andar kachchi banegi. Baar-baar dhuan utha tel sehat ke liye bhi theek nahi, use phenk do.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "puri",
+      "tel",
+      "garam",
+      "test"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-12T16:00:00Z"
+  },
+  {
+    "id": "f9c34fd7-42f7-3a50-2289-4e32c03b5829",
+    "title": "रोटी सेंकते वक्त तवा बीच-बीच में पोंछो",
+    "description": "हर तीन-चार रोटी के बाद तवे को सूखे कपड़े से पोंछ दो। तवे पर जमा सूखा आटा जल कर कार्बन बन जाता है, जो अगली रोटी पर चिपक कर काले धब्बे और कड़वा स्वाद छोड़ता है। गीला कपड़ा मत लगाओ — गरम लोहे पर पानी भाप का झटका देता है और तवा चटक सकता है। कपड़े को चिमटे से पकड़ो, हाथ से नहीं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "roti",
+      "tawa",
+      "jalna",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-12T22:00:00Z"
+  },
+  {
+    "id": "01d03e03-b365-b9f7-b7d9-b0f968ce36af",
+    "title": "Dal ko pressure cooker mein doob kar",
+    "description": "Dal paani mein doobi honi chahiye, do ungli upar tak. Cooker ke andar garmi bhaap se pahunchti hai, par dal ko galne ke liye paani chahiye jo uske daane soakhein — jo daane paani se bahar hain woh bhaap mein sukhte rehte hain, isliye upar kachchi aur neeche jali dal nikalti hai. Cooker ko teen-chauthai se zyada kabhi mat bharo: dal ka jhaag safety valve band kar deta hai, aur cooker phatne ki sabse aam wajah yahi hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "dal",
+      "cooker",
+      "galna",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-13T04:00:00Z"
+  },
+  {
+    "id": "0f34d787-cb56-c15f-8883-83310c1a0e89",
+    "title": "हींग को तेल में, सीधे दाल में नहीं",
+    "description": "हींग गरम तेल में एक सेकंड के लिए डालो, फिर दाल में। हींग की खुशबू तेल में घुलने वाले यौगिकों से आती है, पानी में घुलने वाले से नहीं — गरम तेल उन्हें खोल देता है, जबकि सीधे दाल में डाली हींग कच्ची रह जाती है। एक सेकंड से ज़्यादा और वो कड़वी हो जाती है। बाज़ार की हींग में आटा मिला होता है, इसलिए अगर शुद्ध हींग मिली हो तो चौथाई मात्रा काफी है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "hing",
+      "tadka",
+      "swaad",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-13T10:00:00Z"
+  },
+  {
+    "id": "4b466feb-9a74-fc81-7326-c9fa618c7a3e",
+    "title": "Kadhai ka tel chhan ke dobara",
+    "description": "Talne ke baad tel thanda hone par kapde se chhan ke alag dabbe mein rakho. Tale hue kan tel mein rehke agli baar sabse pehle jalte hain aur tel kaala kar dete hain; chhanna unhe nikaal deta hai. Halke talne ke baad tel do baar aur chalta hai. Par agar tel gaadha ho gaya ho, pehle se kam taapman par dhuan de, ya badbu aaye to phenk do: baar-baar garam kiya tel mein woh yaugik ban jaate hain jo sehat ke liye theek nahi, aur woh bachaye hue paise se mehnge padte hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "tel",
+      "reuse",
+      "bachat",
+      "talna"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-13T16:00:00Z"
+  },
+  {
+    "id": "8b1ffee4-eb38-fc90-7df5-0e7968cb6980",
+    "title": "मीठी चीज़ में चुटकी नमक",
+    "description": "हलवे, खीर या केक में चुटकी भर नमक डालो। नमक जीभ के कड़वाहट वाले संकेत को दबाता है, और कड़वाहट हटने पर मिठास ज़्यादा साफ सुनाई देती है — मिठाई मीठी नहीं होती, उसका स्वाद गहरा लगता है। चुटकी का मतलब चुटकी है: ज़रा ज़्यादा पड़ा तो नमकीनपन अलग से पकड़ में आने लगता है और उसे निकालने का कोई तरीका नहीं है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "mithai",
+      "namak",
+      "swaad",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-13T22:00:00Z"
+  },
+  {
+    "id": "02b43b50-16dc-6aef-1d16-e26688d04298",
+    "title": "Chawal ko chhanni mein dho",
+    "description": "Chawal bartan mein nahi, chhanni mein behte paani ke neeche dho. Bartan mein daane ek doosre se aur deewar se ragadte hain aur toot te hain; chhanni mein behta paani upar ka starch bahaa deta hai bina ragad. Yeh sab jagah theek nahi: biryani ya pulav mein alag daane chahiye isliye starch nikalna faydemand hai, par kheer mein wahi starch gaadhapan deta hai — us waqt ek hi baar halka dho lo.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "chawal",
+      "dhona",
+      "rasoi",
+      "tip"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-14T04:00:00Z"
+  },
+  {
+    "id": "4bc5e35b-acdc-dbc9-1677-3c0cbe346603",
+    "title": "कुकर खोलने से पहले प्रेशर खुद जाने दो",
+    "description": "कुकर का प्रेशर खुद उतरने दो, पाँच मिनट की बात है। ठंडे पानी के नीचे रखने पर धातु अचानक सिकुड़ती है जबकि अंदर दबाव बना हुआ है, और यही खिंचाव बार-बार होने पर धातु में दरार और गैसकेट में ढीलापन लाता है। ढक्कन को ज़बरदस्ती घुमाने की कोशिश कभी मत करो: अंदर का दबाव उसे झटके से खोल सकता है और उबलती दाल के साथ ढक्कन छत तक जाता है। सीटी का वज़न भी गरम कुकर पर हाथ से मत उठाओ, भाप सीधे हाथ पर आती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "cooker",
+      "pressure",
+      "safety",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-14T10:00:00Z"
+  },
+  {
+    "id": "9729cb31-c569-e9b2-2e9b-9a9f97be2ea3",
+    "title": "Sabzi mein paani ki jagah doodh",
+    "description": "Aloo-gobhi jaisi sookhi sabzi mein thoda doodh daalo paani ki jagah. Doodh ki chikni boondein aur protein jeebh par woh gol, malaidar ehsaas dete hain jo sirf paani nahi de sakta, aur sabzi ko mithas bhi milti hai. Jahan tamatar, nimbu ya amchur pehle se pad chuka ho wahan nahi — acid doodh ke protein ko phaad deta hai aur gravy dane-dane ho jaati hai. Doodh daal ke tez aanch par lamba mat pakao, wahi nateeja milta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "sabzi",
+      "gravy",
+      "doodh",
+      "swaad"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-14T16:00:00Z"
+  },
+  {
+    "id": "873b0b19-8d35-170d-9cb5-5b29cb6fae4b",
+    "title": "पूरी आटे में थोड़ी सूजी",
+    "description": "पूरी के आटे में प्रति कटोरी दो चम्मच सूजी मिला दो। सूजी के मोटे कण आटे के लस के लचीले जाल को जगह-जगह तोड़ते हैं, इसलिए पूरी नरम पड़ने की जगह कुरकुरी बनती है, और सूजी पानी देर से छोड़ती है इसलिए वो देर तक कड़ी रहती है। मात्रा बढ़ाई तो उल्टा होता है — जाल इतना टूट जाता है कि पूरी फूलती ही नहीं और चपटी तली जाती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "puri",
+      "suji",
+      "kurkura",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-14T22:00:00Z"
+  },
+  {
+    "id": "8d42f4e5-0891-7c7a-884d-1d188b8c79b7",
+    "title": "Sookhi mirchi ko kaat ke bheego",
+    "description": "Sookhi lal mirchi garam paani mein das minute bhigao phir peeso. Mirchi ka laal rang uske cell ke andar band hai; nami cell ki deewar naram karti hai, isliye peesne par rang bahar aata hai aur chutney gehri laal banti hai. Teekhapan us paani mein bhi utarta hai: paani phenk doge to chutney halki rahegi, daal doge to tez. Bhigi mirchi usi din peeso — kamre ke taapman par rakhi bhigi mirchi ek din mein fungus pakad leti hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "mirchi",
+      "chutney",
+      "peesna",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-15T04:00:00Z"
+  },
+  {
+    "id": "0b959a98-558e-fd0d-0f5e-5170071250e8",
+    "title": "दूध उबलते वक्त चम्मच रख दो",
+    "description": "बर्तन के ऊपर लंबा स्टील चम्मच तिरछा रख दो। दूध की सतह पर प्रोटीन और वसा की परत बन जाती है जो नीचे बनती भाप को रोक लेती है, और दबाव बढ़ने पर वही झाग एक साथ उबल कर बाहर आता है; चम्मच उस परत को तोड़ कर भाप को निकलने का रास्ता देता रहता है। यह उबाल को धीमा करता है, रोकता नहीं — गैस जला कर रसोई से चले जाना वैसे ही गलत है। चम्मच भी तप जाता है, उसे खाली हाथ से मत पकड़ो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "doodh",
+      "ubalna",
+      "gas",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-15T10:00:00Z"
+  },
+  {
+    "id": "282a0168-b87e-3c94-2c27-3d609feaaae2",
+    "title": "Bartan mein doodh se pehle paani",
+    "description": "Doodh daalne se pehle bartan ko paani se geela kar lo, bas ek patli parat. Doodh ka protein garam dhaatu se seedha chipak ke jalta hai, aur paani ki parat us seedhe sampark ko tod deti hai — isliye tali par parat nahi jamti aur bartan dhona aasan rehta hai. Jo doodh ek baar jal gaya, uski boo poore doodh mein utar jaati hai aur use nikala nahi ja sakta — isliye yeh kaam baad mein sudharne wala nahi, pehle karne wala hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "doodh",
+      "jalna",
+      "bartan",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-15T16:00:00Z"
+  },
+  {
+    "id": "55afadcb-996f-2409-cdbc-58eae4d37153",
+    "title": "चीनी की जगह गुड़, पर आँच बंद करके",
+    "description": "गुड़ डालने से पहले आँच बंद करो, फिर घोलो। गुड़ में एसिड और खनिज होते हैं जो ऊँचे तापमान पर दूध के प्रोटीन को फाड़ देते हैं और उसे कड़वा भी कर सकते हैं; आँच बंद होने पर तापमान गिरता है और यह दोनों नहीं होता। खीर जैसी चीज़ में जोखिम फिर भी रहता है, क्योंकि दूध देर तक गरम रहा है — वहाँ गुड़ अलग कटोरी में घोल कर परोसते वक्त मिलाना सबसे सुरक्षित है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "gud",
+      "chini",
+      "cooking",
+      "swaad"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-15T22:00:00Z"
+  },
+  {
+    "id": "de01f349-46cd-e37a-921d-63cc7ff5e137",
+    "title": "Kaju-badam freezer mein",
+    "description": "Meva hawa-band dabbe mein freezer mein rakho, nikaal ke seedha istemal karo. Meve ka tel hawa ki oxygen se mil ke dheere-dheere kharab hota hai, aur garmi us reaction ko tez karti hai — thand use lagbhag rok deti hai, isliye freezer mein woh mahino taza rehta hai. Dabba band hona zaroori hai: khula rakha meva freezer ki nami aur doosri cheezon ki boo seedhe soakh leta hai. Kharab meve ki pehchaan uski tel-jaisi boo hai; woh aaye to phenk do, bhun ke theek nahi hota.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "meva",
+      "storage",
+      "kharab",
+      "freezer"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-16T04:00:00Z"
+  },
+  {
+    "id": "6da413d1-957b-0ff5-c8f2-498a38d7417a",
+    "title": "मसाला पीसने से पहले भून लो",
+    "description": "साबुत मसाले सूखे तवे पर धीमी आँच पर हल्का भून कर, ठंडा करके पीसो। गर्मी मसाले के तेलों को कोशिकाओं से बाहर ले आती है और नए सुगंधित अणु भी बनाती है, इसलिए घर का भुना मसाला बाज़ार के पिसे मसाले से अलग दर्जे का लगता है। धुआँ उठने तक भूना तो वो कड़वा हो जाता है और उसे ठीक नहीं किया जा सकता। भुना मसाला खुशबू जल्दी खोता है — महीने भर का ही बनाओ, साल भर का नहीं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "masala",
+      "bhunna",
+      "khushbu",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-16T10:00:00Z"
+  },
+  {
+    "id": "e0ea6b4e-da89-620c-9e5f-3b02d84f81d4",
+    "title": "कील ठोकते वक्त कंघी से पकड़ो",
+    "description": "छोटी कील को कंघी के दाँतों के बीच फँसा कर पकड़ो, फिर ठोको। दाँत कील को सीधा खड़ा रखते हैं और आपका हाथ हथौड़े की पहुँच से छह इंच दूर हो जाता है — छोटी कील पर चूक सबसे ज़्यादा होती है क्योंकि निशाना छोटा है और उँगलियाँ उसी से सटी हुई हैं। सस्ती कंघी लो, दाँत टूटते हैं। मोटी कील के लिए यह नहीं चलेगा, वहाँ सरौता चाहिए।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "keel",
+      "hathoda",
+      "ungli",
+      "repair"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-16T16:00:00Z"
+  },
+  {
+    "id": "a48f69c6-a633-d88c-da71-28cf261fd17d",
+    "title": "Drill karne se pehle pencil se nishan",
+    "description": "Dono chhedon ke nishan pehle lagao, aur unke beech ki doori likh bhi lo. Pehla chhed ho jaane ke baad deewar par naapne ke liye koi saaf bindu nahi bachta — tape ka sira chhed ke andar baith jaata hai, isliye doosri naap kendra se nahi kinare se ho jaati hai, aur do-teen millimetre ka farq shelf ko saaf tedha dikha deta hai. Pencil se nishan lagao, pen ya marker se nahi: paint par unki lakeer baad mein bhi dikhti rehti hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "drill",
+      "deewar",
+      "nishan",
+      "repair"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-16T22:00:00Z"
+  },
+  {
+    "id": "74f57127-0b5a-41b9-68b1-ea4ee819506b",
+    "title": "ड्रिल की धूल के लिए लिफ़ाफ़ा",
+    "description": "छेद के ठीक नीचे दीवार पर टेप से खुला लिफ़ाफ़ा चिपका दो। ड्रिल की धूल सीधी नीचे गिरती है, इसलिए रास्ते में रखा लिफ़ाफ़ा लगभग सारी पकड़ लेता है और फर्श पोंछने का काम बचता है। छत में ड्रिल करते वक्त यह बेकार है — वहाँ धूल चेहरे पर आती है, और चश्मा ज़रूरी है। कंक्रीट की बारीक धूल सांस में जाती है और खाँसी छोड़ती है, इसलिए मास्क पहन कर ही करो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "drill",
+      "dhool",
+      "safai",
+      "deewar"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-17T04:00:00Z"
+  },
+  {
+    "id": "55cc2c1e-67de-6c44-5c36-0a596b722e51",
+    "title": "दीवार पर टेप लगाने से पहले साफ करो",
+    "description": "सूखे कपड़े से पोंछो, फिर टेप लगाओ — आधी बार यही पूरी समस्या है। टेप का गोंद चिपकने के लिए सतह से बहुत नज़दीकी संपर्क मांगता है, और धूल के कण उसे दीवार से दूर रखते हैं; नतीजा यह कि टेप धूल से चिपक जाता है और धूल दीवार से चिपकी नहीं होती, इसलिए वो दो दिन में गिर जाता है। चूने या डिस्टेंपर वाली दीवार पर कोई टेप नहीं टिकेगा, चाहे कितना साफ करो — वहाँ ऊपरी परत ही ढीली है और उसके साथ ही उतरती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "tape",
+      "deewar",
+      "chipakna",
+      "repair"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-17T10:00:00Z"
+  },
+  {
+    "id": "d08f7bf2-d220-55cd-1890-93df2237dfd3",
+    "title": "Darwaze ka latch nahi lag raha",
+    "description": "Latch par lipstick ya chalk laga ke darwaza band karo — plate par jahan nishan padega, latch wahan takra raha hai, aur utna hi hatana hai. Andaaze se peech kholne mein aap dono dishaon mein ghumate rehte ho kyunki latch band darwaze ke andar chhipa hai, dikhta nahi. Par agar darwaza khud jhuk gaya hai aur neeche ragad raha hai to latch adjust karna lakshan theek karna hai — pehle hinge ke peech kaso, latch aksar us se apne aap baithne lagta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "darwaza",
+      "latch",
+      "repair",
+      "ghar"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-17T16:00:00Z"
+  },
+  {
+    "id": "86842638-7578-6aa4-13b3-862f87611b69",
+    "title": "पुरानी बाल्टी को गमला बना दो",
+    "description": "फूटी बाल्टी की तली में चार-पाँच छेद करो, नीचे कंकड़ की एक परत डालो, फिर मिट्टी। छेद शौक नहीं हैं: जड़ों को हवा चाहिए, और खड़ा पानी उन्हें सड़ा देता है, जो गमले में पौधे मरने की सबसे आम वजह है। गहरी बाल्टी में नीचे की मिट्टी देर तक गीली रहती है, इसलिए कंकड़ की परत ज़रूरी है। काली बाल्टी धूप में मिट्टी को बहुत गरम कर देती है और जड़ें झुलसती हैं — हल्के रंग की लो या उसे छाँव में रखो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "balti",
+      "gamla",
+      "reuse",
+      "bagicha"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-17T22:00:00Z"
+  },
+  {
+    "id": "1f1d2f1d-e950-0dfc-d8ce-d6366c1f1cfc",
+    "title": "Almirah ke peeche gatta aur jagah",
+    "description": "Almirah ko deewar se do ungli hatake rakho aur beech mein mota gatta laga do. Bahar ki deewar kamre se thandi rehti hai, aur kamre ki nam hawa us thandi satah par pahunch ke paani ban jaati hai — band jagah mein woh paani sookhta nahi, isliye wahin fungus aur boo baithti hai. Thodi jagah hawa behne deti hai. Par agar deewar khud andar se nam hai, chhat ya pipe ki leak se, to jagah chhodna sirf kapde bachaata hai — deewar wahi rahegi aur uski marammat karani hi padegi.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "almirah",
+      "seelan",
+      "deewar",
+      "damp"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-18T04:00:00Z"
+  },
+  {
+    "id": "a5f2097d-40a9-f948-d1ee-ca6f0f91e92c",
+    "title": "पंखे का नट ढीला लगे तो मिस्त्री",
+    "description": "छत का पंखा चलते वक्त हल्का कंपन करता है, और वही कंपन धागे वाले जोड़ को धीरे-धीरे ढीला करता है — इसीलिए पुराने पंखे से खड़खड़ाहट आने लगती है। आवाज़ आना इशारा है कि जोड़ देखा जाना चाहिए, और साल में एक बार जाँच रखनी चाहिए। यह उन जुगाड़ों में नहीं है जो खुद किए जाते हैं: पंखा चार-पाँच किलो का है, वो छत के हुक पर लटका है, और स्टूल पर खड़े होकर अंदाज़े से कसा गया नट उससे भी बुरा नतीजा देता है। मेन बंद करके इलेक्ट्रीशियन से करवाओ।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "pankha",
+      "nut",
+      "awaaz",
+      "safety"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-18T10:00:00Z"
+  },
+  {
+    "id": "271efa8b-4502-6ac3-a16e-670c2c30388c",
+    "title": "खिड़की की पटरी पर मोम",
+    "description": "अटकती सरकने वाली खिड़की की पटरी पहले सूखे ब्रश से साफ करो, फिर मोमबत्ती रगड़ दो। मोम ठोस चिकनाई है — वो घर्षण घटाता है पर अपनी जगह रुका रहता है, जबकि तेल बहता है और धूल पकड़ कर गाढ़ी लेई बना देता है जो पहले से ज़्यादा अटकाती है। धूल पहले निकालना ज़रूरी है, वरना मोम उसी को चिपका देगा। दक्षिण-मुखी खिड़की पर यह कम टिकता है, वहाँ पटरी गरम होकर मोम पिघला देती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "khidki",
+      "sarkna",
+      "mom",
+      "repair"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-18T16:00:00Z"
+  },
+  {
+    "id": "ba52f44d-c8f6-9025-3265-c797d053de4f",
+    "title": "Purane toothbrush ka dabba rakho",
+    "description": "Har retired toothbrush dho ke ek dabbe mein rakho. Uske bristles ek hi waqt mein patli khaanch ke andar ghus bhi sakte hain aur ragad bhi sakte hain — nal ka joint, tile ka joint, keyboard, joote ki silai — aur kapda ya sponge in dono mein se ek hi kaam karta hai. Dabba bathroom se bahar rakho aur brush sookha: nam, band jagah mein rakha purana brush khud bacteria ka ghar ban jaata hai. Jis cheez mein khana jaata ho uske andar wala hissa isse mat saaf karo.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "toothbrush",
+      "safai",
+      "reuse",
+      "tool"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-18T22:00:00Z"
+  },
+  {
+    "id": "a863d50f-ba0d-ebaf-17a1-9465b78a2444",
+    "title": "फर्श पर गोंद या गम गिर गया तो बर्फ",
+    "description": "गिरे गोंद या च्युइंग गम पर बर्फ रखो, दस मिनट बाद किनारे से खुरचो। ठंडा होने पर वो लचीले से सख्त और भुरभुरे में बदल जाता है, इसलिए खिंचने की जगह टूट कर उतरता है; गीला या गरम करने पर वो नरम होकर और फैलता है और रेशों में घुस जाता है। कालीन पर यह सबसे अच्छा चलता है। पॉलिश वाली लकड़ी पर चाकू निशान छोड़ेगा, वहाँ पुराने कार्ड का किनारा लो। सुपर-ग्लू पर यह काम नहीं करता, वो ठंड से और सख्त ही रहता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "gond",
+      "daag",
+      "farsh",
+      "safai"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-19T04:00:00Z"
+  },
+  {
+    "id": "12c8fa46-98a2-b6e1-f291-e6d923aa8073",
+    "title": "Deewar ka paint milane ke liye bacha hua dabba",
+    "description": "Bacha paint chhote jar mein poora bhar ke rakho aur jar par kamre ka naam likh do. Paint ka rang batch ke hisab se zara-zara badalta hai, aur deewar par laga paint dhoop se halka padta jaata hai — isliye do saal baad naya dabba kharid ke kiya gaya touch-up patch ki tarah dikhta hai. Jar poora bhara hona chahiye: aadhe jar mein bachi hawa paint ko upar se sukha ke parat bana deti hai. Do saal se zyada purana paint khud bhi badal jaata hai, isliye yeh anant nahi hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "paint",
+      "deewar",
+      "repair",
+      "rang"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-19T10:00:00Z"
+  },
+  {
+    "id": "645cb1d8-5098-fb15-cad3-0d3d94c24776",
+    "title": "मच्छरदानी की जाली में छेद — नेल पॉलिश",
+    "description": "जाली के छोटे छेद पर साफ नेल पॉलिश की एक बूँद, दोनों तरफ से। छेद बढ़ता है क्योंकि कटा धागा तनाव में अपने पड़ोसियों को खींचता है और वो एक-एक करके खिसकते जाते हैं; सूखी पॉलिश उन सिरों को आपस में जोड़ कर वो खिंचाव रोक देती है। यह सिक्के से बड़े छेद पर नहीं टिकेगा, वहाँ जाली का टुकड़ा सिलना पड़ेगा। और यह मच्छर रोकता है — चूहे या गिलहरी के काटे छेद के लिए यह बेकार है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "jaali",
+      "chhed",
+      "repair",
+      "macchar"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-19T16:00:00Z"
+  },
+  {
+    "id": "0ecbefa5-a731-8ba2-fb8c-2d8d321a3178",
+    "title": "Ghar mein ek basic toolkit",
+    "description": "Ek screwdriver set, plier, hathoda, measuring tape aur insulation tape — paanch cheezein, ek dabbe mein. Yeh samaan rakhne ki baat nahi, kaam taalne se rokne ki baat hai: dheela handle ya khadakta hinge theek karane ke liye mistri bulane mein uska aana-jaana aur kam se kam charge, dono us chhote kaam se bade padte hain, isliye log woh kaam mahino taalte hain aur chhota kaam bada ho jaata hai. Bijli aur gas ka kaam is list mein nahi hai — wahan auzaar hona aur kaam karna do alag baatein hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "tool",
+      "repair",
+      "ghar",
+      "zaroori"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-19T22:00:00Z"
+  },
+  {
+    "id": "a389f0a7-499f-f6b3-fdc5-9e1a67c85db6",
+    "title": "फोन की स्क्रीन सबसे ज़्यादा बैटरी खाती है",
+    "description": "ऑटो-ब्राइटनेस चालू करो और रात में डार्क मोड। स्क्रीन फोन का सबसे बड़ा खपतकर्ता है क्योंकि उसे पूरे पैनल को लगातार जलाए रखना पड़ता है, जबकि प्रोसेसर झटकों में काम करके सो जाता है — यही वजह है कि पाँच ऐप बंद करने से कुछ नहीं बदलता और चमक आधी करने से बदलता है। धूप में ऑटो-ब्राइटनेस चमक बढ़ाएगा ही, वहाँ बचत नहीं होगी। और बहुत कम चमक पर अंधेरे में आँखों पर ज़ोर पड़ता है — वहाँ डार्क मोड बेहतर रास्ता है, चमक और घटाना नहीं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "phone",
+      "battery",
+      "screen",
+      "bachat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-20T04:00:00Z"
+  },
+  {
+    "id": "20abf9a7-eead-833e-c68a-e7eb8c26e86f",
+    "title": "Pen drive ko seedha nikalo mat",
+    "description": "Safely remove ya Eject karke hi nikalo. Computer likhai turant nahi karta — woh use yaad mein jama karke faarig waqt mein likhta hai, isliye progress bar khatm hone ka matlab likhai khatm hona nahi hai; Eject ka aadesh hi use sab bacha hua likh dene ko kehta hai. Jokhim sirf us file ka nahi jo copy ho rahi thi: beech mein nikalne par drive ka woh panna aadha likha reh jaata hai jo batata hai ki kaunsi file kahan hai, aur us ek panne ke saath poori drive ka saara samaan jaa sakta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "pendrive",
+      "data",
+      "safety",
+      "laptop"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-20T10:00:00Z"
+  },
+  {
+    "id": "509d72e4-fbf1-f4d4-4e75-b3391e29a7c1",
+    "title": "पुराना लैपटॉप धीमा है तो स्टार्टअप देखो",
+    "description": "सेटिंग में स्टार्टअप की सूची खोलो और जो प्रोग्राम आप कभी इस्तेमाल नहीं करते उन्हें वहाँ से हटाओ। हर स्टार्टअप प्रोग्राम RAM मांगता है, और RAM भर जाने पर सिस्टम डिस्क को RAM की तरह इस्तेमाल करने लगता है, जो सैकड़ों गुना धीमी है — बिना वजह अचानक अटक जाने की असली वजह यही अदला-बदली है। एंटीवायरस और ड्राइवर इस सूची से मत हटाओ। और अगर डिस्क पुरानी घूमने वाली किस्म की है तो यह बस राहत है, असली हल SSD लगवाना है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "laptop",
+      "dheema",
+      "startup",
+      "tip"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-20T16:00:00Z"
+  },
+  {
+    "id": "0bd4c9f8-2082-4ac9-4cdf-7a705dfd1180",
+    "title": "Cache saaf karo, data nahi",
+    "description": "Jagah khatm ho rahi ho to app ki settings mein Clear cache. Cache woh copy hai jo app dobara download na karne ke liye rakhti hai, isliye use mitane se kuch khota nahi — app zarurat par use phir bana leti hai, bas pehli baar thoda dheema chalega. Clear data bilkul alag cheez hai: woh aapko logout kar deta hai aur app ki saari setting mita deta hai. WhatsApp mein bhi cache aur media alag hain — media mitane ka matlab aapki photo aur video chale jaana hai, aur woh wapas nahi aati.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "phone",
+      "storage",
+      "cache",
+      "tip"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-20T22:00:00Z"
+  },
+  {
+    "id": "c13c3c36-dbba-9dab-1e10-6bb2e5b58cea",
+    "title": "फोन का बैकअप अपने आप हो जाए",
+    "description": "क्लाउड बैकअप सिर्फ वाई-फाई पर चालू कर दो, और महीने में एक बार उसकी तारीख देख लो। एक जगह रखी फाइल एक घटना से चली जाती है, और फोन गिरना, चोरी, पानी तीन अलग घटनाएँ नहीं — एक ही नतीजा हैं। हाथ से बैकअप करना याद नहीं रहता; अपने आप होने वाला चलता रहता है। खतरा यह है कि मुफ्त जगह भर जाने पर बैकअप चुपचाप रुक जाता है और आप सालों यह मानते रहते हैं कि चल रहा है। इसीलिए तारीख देखना बैकअप चालू करने से कम ज़रूरी नहीं है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "backup",
+      "phone",
+      "photo",
+      "zaroori"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-21T04:00:00Z"
+  },
+  {
+    "id": "0f11228e-95df-2cf6-253b-454a9ab37185",
+    "title": "Bijli ke taar par tape sirf us raat ka hal hai",
+    "description": "Nanga taar tape se dhakna sirf us raat ka hal hai, agli subah ka nahi. Tape ka gond garmi se naram hoke behta hai aur bijli ka taar garam hota hai, isliye kuch mahino mein woh apne aap khul jaata hai — aur tab nanga taar wahin hota hai, is baar bhula hua. Electrician se badalwao. Aur agar woh taar paani ke paas hai, zameen par hai, ya bachchon ki pahunch mein hai to raat bhar bhi mat chhodo: us haalat mein tape bharosa nahi, parda hai. Main switch band karo aur us line ko aaj hi band rakho.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "taar",
+      "tape",
+      "safety",
+      "bijli"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-21T10:00:00Z"
+  },
+  {
+    "id": "9b5280a2-ec61-67e2-bb46-9769cb23e37a",
+    "title": "मिक्सी को लगातार दो मिनट से ज़्यादा नहीं",
+    "description": "दो मिनट चलाओ, एक मिनट रुको, फिर चलाओ। मोटर की तार में बहती बिजली गर्मी बनाती है, और छोटी मिक्सी में उस गर्मी को बाहर निकालने का एक ही रास्ता है — चलती हवा; लगातार चलने पर गर्मी बनने की रफ्तार निकलने से तेज़ हो जाती है और तार का इन्सुलेशन पिघल जाता है, जिसके बाद मरम्मत नहीं होती, मोटर बदलती है। गाढ़ी चीज़ में यह और जल्दी होता है क्योंकि मोटर पर ज़ोर ज़्यादा है — इडली का बैटर या सूखी चटनी पीसते वक्त एक मिनट ही सही है। जार से जलने की गंध आए तो वहीं रोक दो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "mixer",
+      "motor",
+      "jalna",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-21T16:00:00Z"
+  },
+  {
+    "id": "ac374ff6-e2cb-8289-b5b1-f589c6d14757",
+    "title": "Washing machine ka filter har mahine",
+    "description": "Neeche ka chhota filter khol ke saaf karo. Usmein jama roon aur baal paani nikalne ka raasta chhota kar dete hain, isliye pump zyada der chalta hai aur kapde poore nahi nichude nikalte — machine ki boo bhi usi jami gandagi mein baithti hai. Kholne se pehle machine ka paani nikal jaana chahiye, aur phir bhi filter ke peeche thoda paani ruka rehta hai: neeche ek purana tauliya aur katori rakho, warna poora farsh bhar jaata hai. Machine ka plug nikaal ke karo.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "machine",
+      "filter",
+      "safai",
+      "kapde"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-21T22:00:00Z"
+  },
+  {
+    "id": "59189700-b537-fcc4-1a4f-4cc33d3b6eba",
+    "title": "यूपीएस की बैटरी तीन साल में बदलो",
+    "description": "तीन साल बाद बैटरी की जाँच करा लो, और बीच में महीने में एक बार जान कर प्लग निकाल कर देखो कि कितनी देर चलती है। बैटरी की प्लेटों पर समय के साथ परत जमती जाती है और क्षमता घटती रहती है, जबकि यूपीएस की हरी बत्ती सिर्फ यह बताती है कि चार्ज हो रहा है — कितनी देर चलेगा, यह वो कभी नहीं बताती। इसीलिए वो ठीक उस दिन धोखा देता है जिस दिन ज़रूरत होती है। पुरानी बैटरी फूल जाए तो उसे खुद खोलने या फेंकने की कोशिश मत करो, उसमें एसिड होता है — दुकान पर वापस करो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "ups",
+      "battery",
+      "computer",
+      "bijli"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-22T04:00:00Z"
+  },
+  {
+    "id": "8c8c7fc8-325c-3110-f220-55ae55298a42",
+    "title": "Khali charger deewar se nikaal ke rakho — par bill ke liye nahi",
+    "description": "Khali charger thodi bijli kheenchta hai, par woh itni kam hai ki bill mein dikhegi hi nahi — isliye yeh bachat ka tarika hai, yeh kehna galat hoga aur aap se aksar yahi kaha jaata hai. Asli wajah doosri hai: sasta charger khali bhi garam rehta hai, aur bijli ke jhatke sabse pehle usi par padte hain, isliye wahi jalta hai aur kabhi aag bhi pakadta hai. Isi liye lamba bahar jaate waqt use nikaalna samajhdari hai, roz ke do rupaye bachane ke liye nahi. Achhe brand ke charger mein yeh jokhim bahut kam hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "charger",
+      "bijli",
+      "bachat",
+      "safety"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-22T10:00:00Z"
+  },
+  {
+    "id": "ab2cf236-d01e-ce7d-8e82-3e35ef188ecc",
+    "title": "Earphone ki taar ko aath ki shakal mein",
+    "description": "Haath par aath banake lapeto, kas ke mat baandho. Taar ke andar baal se patle taanbe ke tar hain; kas ke ek dishaa mein lapetne par bahar ka hissa khincha aur andar ka dabaa rehta hai, aur baar-baar wahi mod milne par dhaatu thak ke toot jaati hai — isliye taar bahar se theek dikhta hai par awaaz ek kaan mein aana band ho jaati hai. Aath dono dishaon ka maror barabar kar deti hai. Jo taar plug ke paas pehle se mud chuka hai use yeh nahi bachaayega: wahan pen ki ek chhoti spring chadha do, woh mod ko tez hone se rokti hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "earphone",
+      "taar",
+      "tootna",
+      "tip"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-22T16:00:00Z"
+  },
+  {
+    "id": "ee0ffbfc-cabf-0047-3b3e-cfecfc813d9d",
+    "title": "टीवी की स्क्रीन सूखे माइक्रोफाइबर से",
+    "description": "सूखा माइक्रोफाइबर कपड़ा, हल्के हाथ से। स्क्रीन पर चमक कम करने वाली एक बहुत पतली परत चढ़ी होती है, और अल्कोहल या अमोनिया वाले घरेलू क्लीनर उसे घोल देते हैं — उसके बाद स्क्रीन पर धुँधले धब्बे रह जाते हैं जो कभी नहीं जाते। माइक्रोफाइबर के बारीक रेशे धूल को उठा लेते हैं, रगड़ कर नहीं हटाते। उँगली के निशान के लिए कपड़े को ज़रा नम करो — पानी कपड़े पर, स्क्रीन पर नहीं, क्योंकि किनारे से अंदर गया पानी पैनल ही खराब कर देता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "tv",
+      "screen",
+      "safai",
+      "tip"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-22T22:00:00Z"
+  },
+  {
+    "id": "26513bce-098c-fd47-3c05-af522c770fb0",
+    "title": "Bijli ka bill samajhne ka sabse seedha tarika",
+    "description": "Har upkaran ka watt uske sticker par likha hota hai; use roz ke ghanton se guna karo. Pehli hi baar saaf ho jaata hai ki geyser, iron, AC aur motor hi bill hain aur baaki par mehnat bekaar hai — ek 9 watt ka LED bulb raat bhar jalne par bhi ek geyser ke paanch minute ke barabar nahi hota. Sirf watt dekhna kaafi nahi, watt aur ghante dono dekhne hote hain: fridge ka watt chhota hai par woh chobees ghante chalta hai, isliye woh bhi badi line hai. Isi ginti se pata chalta hai ki kis cheez ko badalne se farq padega.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "bill",
+      "bijli",
+      "bachat",
+      "meter"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-23T04:00:00Z"
+  },
+  {
+    "id": "39fdea1f-0883-dfb4-c20e-73fa1e3acf26",
+    "title": "पंखे का रेगुलेटर पुराना है तो बदलो",
+    "description": "पुराने घूमने वाले रेगुलेटर की जगह इलेक्ट्रॉनिक रेगुलेटर लगवाओ। पुराना रेगुलेटर असल में एक प्रतिरोध है: वो बिजली रोकता नहीं, उसे गर्मी में बदल कर फेंक देता है — इसीलिए धीमी स्पीड पर पंखा धीमा चलता है पर बिजली पूरी लगती है, और रेगुलेटर खुद गरम हो जाता है। इलेक्ट्रॉनिक रेगुलेटर बिजली को बहुत तेज़ झटकों में काटता है, इसलिए गर्मी नहीं बनती। बचत सिर्फ कम स्पीड पर है — पूरी स्पीड पर दोनों बराबर हैं। यह दीवार के अंदर के तार का काम है, इलेक्ट्रीशियन से करवाओ।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "bijli",
+    "suggested_category": null,
+    "problem_tags": [
+      "pankha",
+      "regulator",
+      "bijli",
+      "bachat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-23T10:00:00Z"
+  },
+  {
+    "id": "6e791b2f-f1f6-a7ad-1b22-385cf1d35c0b",
+    "title": "तिफ़िन की सब्ज़ी थोड़ी सूखी रखो",
+    "description": "तिफ़िन के लिए सब्ज़ी जान कर थोड़ी सूखी बनाओ। ग्रेवी डिब्बे के ढक्कन और किनारे के बीच की पतली जगह से रिसती है, और बैग में डिब्बा सीधा नहीं रहता — पतली चीज़ हर झटके पर उस दरार तक पहुँचती है, गाढ़ी नहीं पहुँचती। दूसरा फायदा स्वाद का है: चार घंटे में ग्रेवी सब्ज़ी में उतर कर उसे गूदा बना देती है। दाल या कढ़ी इस तरीके से नहीं बचती, उनके लिए अलग से कसा हुआ ढक्कन वाला डिब्बा ही काम देता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "tiffin",
+      "sabzi",
+      "leak",
+      "office"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-23T16:00:00Z"
+  },
+  {
+    "id": "693d0b28-3a15-0fd7-530c-4ff9faabd1cf",
+    "title": "Tiffin mein roti par halka ghee",
+    "description": "Garam roti par halka ghee laga ke rakho. Roti sakht hoti hai kyunki uski nami bhaap bann ke nikal jaati hai aur starch thanda hoke phir se jam jaata hai; tel ki patli parat us nami ko bahar jaane se rokti hai, isliye roti dopahar tak naram rehti hai. Ghee garam roti par lagao, thandi par nahi — thandi roti par woh sirf upar baith jaata hai. Teen-chaar ghante se zyada par yeh bhi haar jaata hai, aur zyada ghee roti ko chikna aur bhaari kar deta hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "tiffin",
+      "roti",
+      "sakht",
+      "office"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-23T22:00:00Z"
+  },
+  {
+    "id": "09c524f6-91bd-927b-6f43-6b2ba941b1c7",
+    "title": "पराठे के बीच बटर पेपर",
+    "description": "डिब्बे में पराठों के बीच बटर पेपर या अख़बार का टुकड़ा रख दो। गरम पराठे से उठती भाप डिब्बे में फँस कर ऊपर-नीचे की सतह पर पानी बनाती है, और वही गीला स्टार्च दो पराठों को आपस में चिपका देता है; कागज़ उस नमी को सोख कर दोनों के बीच से हटा देता है। छपे अख़बार का रुख़ खाने की तरफ नहीं होना चाहिए — स्याही खाने में नहीं जानी चाहिए। और कागज़ उस गीलेपन को नहीं रोक सकता जो पराठे को डिब्बा बंद करने से पहले ठंडा न करने से आता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "paratha",
+      "tiffin",
+      "chipakna",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-24T04:00:00Z"
+  },
+  {
+    "id": "c578122c-8034-4c22-4c0b-14c2e4a2bd18",
+    "title": "Dahi ko tiffin mein alag dabbe mein",
+    "description": "Dahi alag chhote dabbe mein, aur dabba bag ke andar ki taraf — jahan aapki peeth lagti hai wahan nahi, balki beech mein. Dahi ke bacteria garmi mein tezi se acid banate hain, isliye woh khatta hota jaata hai; garmi se door rakhna us raftaar ko dheema karta hai. Bag ki bahar ki deewar dhoop aur hawa se garam hoti hai. Char ghante se zyada ki garmi mein dahi par bharosa mat karo — khatta dahi khaya ja sakta hai, par jisme paani alag ho gaya ho, boo badal gayi ho ya chipchipapan aa gaya ho woh phenkne layak hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "dahi",
+      "tiffin",
+      "kharab",
+      "office"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-24T10:00:00Z"
+  },
+  {
+    "id": "68211ff8-dd43-5373-ab9b-3977ad00922d",
+    "title": "नाश्ते का आटा रात को गूंध लो",
+    "description": "रात को आटा गूंध कर ढक कर फ्रिज में रख दो। आटा गूंधने के बाद लस को पानी सोख कर फैलने का वक्त मिलता है, इसलिए सुबह वो ज़्यादा मुलायम होता है और रोटी बेलते वक्त कम टूटती है — यानी देर करने से नुकसान नहीं, फायदा है। सुबह सिर्फ बेलना बचता है। दो दिन से ज़्यादा रखा आटा खट्टा पड़ने लगता है और रंग भूरा होता है; गेहूँ का आटा फ्रिज में एक रात ठीक है, बाहर रखा गरमी में छह घंटे में ही खट्टा हो जाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "nashta",
+      "atta",
+      "subah",
+      "samay"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-24T16:00:00Z"
+  },
+  {
+    "id": "892d5443-5754-ce89-8083-58ff441d12be",
+    "title": "Upma mein sabzi pehle, suji baad mein",
+    "description": "Sabzi aur tadka pehle, phir paani, aur ubaal aane par suji dheere-dheere chalate hue. Suji ke daane paani chhoote hi upar se chipchipe ho jaate hain; agar woh sookhe dher ki tarah girein to bahar ke daane andar ke sookhe daanon ko ghere mein le lete hain aur gaanth ban jaati hai, jo phir khulti nahi. Dheere giraane se har daana alag se paani pakad leta hai. Bhuni suji istemal karo — bina bhuni suji paani pakad ke lei ban jaati hai, chahe kitna hi dheere daalo.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "upma",
+      "nashta",
+      "cooking",
+      "tarika"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-24T22:00:00Z"
+  },
+  {
+    "id": "c671dfd3-2712-5ceb-f33d-12847231bcac",
+    "title": "दही बड़े के लिए बड़े गुनगुने पानी में",
+    "description": "तले बड़ों को गुनगुने पानी में दस मिनट डालो, फिर हथेलियों के बीच हल्के दबाव से निचोड़ो। तलने से बड़े की बाहरी सतह सूख कर सख्त हो जाती है; गरम पानी उसे फिर से नरम करता है और निचोड़ने पर अंदर का तेल और पानी निकल जाता है, जिससे खाली जगह बनती है — वही जगह बाद में दही सोखती है। ठंडा पानी सतह नरम नहीं करता और बड़ा दही नहीं पीता। ज़ोर से निचोड़ा तो बड़ा टूट जाता है, और आधे घंटे से ज़्यादा भिगोया तो वो गलकर बैठ जाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "dahi bada",
+      "naram",
+      "cooking",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-25T04:00:00Z"
+  },
+  {
+    "id": "036cb41c-fac3-597f-1e38-d194fd23e735",
+    "title": "Gulab jamun garam chashni mein",
+    "description": "Tale garam jamun ko garam chashni mein daalo, dono ka taapman paas-paas. Jamun andar se garam hota hai to uske andar ki hawa aur bhaap phailte hain, aur thodi thandi hone par woh sikudte hain — wahi sikudna chashni ko andar kheenchta hai. Dono thande ya dono ek jaise kadak garam honge to yeh pump kaam nahi karta aur jamun bahar se cheepta, andar se sookha reh jaata hai. Chashni ko taar waali gaadhi mat karo: gaadhi chashni jamun ke andar jaa hi nahi sakti.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "mithai",
+      "chashni",
+      "cooking",
+      "tarika"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-25T10:00:00Z"
+  },
+  {
+    "id": "b886316d-53f1-b46a-b666-f27cd1bcabb3",
+    "title": "लड्डू बाँधने से पहले मिश्रण थोड़ा ठंडा",
+    "description": "मिश्रण को हल्का गुनगुना होने तक छोड़ो, फिर लड्डू बाँधो। लड्डू को जोड़े रखने वाली चीज़ पिघला घी और चाशनी है: बहुत गरम में वो पूरी तरह बही हुई है इसलिए मिश्रण हाथ में फिसलता है, और ठंडा होने पर वो जम कर भुरभुरा कर देती है। बीच की हालत में वो चिपकाने लायक गाढ़ी होती है। बहुत गरम मिश्रण हाथ भी जलाता है — बेसन और घी हथेली से चिपक कर गर्मी छोड़ते नहीं, यह साधारण जलन नहीं होती। बाँध लेने के बाद ठंडा होने पर लड्डू अपने आप कस जाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "laddu",
+      "mithai",
+      "cooking",
+      "tarika"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-25T16:00:00Z"
+  },
+  {
+    "id": "26f2fb6f-b43e-9ddb-df69-b903a59d466d",
+    "title": "Kheer mein chawal bhun ke daalo",
+    "description": "Thode ghee mein chawal do minute bhun ke doodh mein daalo. Ghee ki parat har daane ko ghere leti hai, isliye starch dheere-dheere bahar nikalta hai aur daane alag-alag rehte hain — bina bhune chawal se starch ek saath nikalta hai aur kheer lei ban jaati hai. Chawal ko bhunte waqt rang mat badlo: bhoora hone par woh doodh mein naram nahi hota. Yeh daane alag rakhne ka tarika hai; agar aapko gaadhi, ek-jaisi kheer pasand hai to bhunna chhod do aur chawal todke daalo.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "kheer",
+      "chawal",
+      "mithai",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-25T22:00:00Z"
+  },
+  {
+    "id": "ab71f1eb-cf34-fdf8-559b-0d04e675852b",
+    "title": "कॉफी के लिए पहले चीनी और पाउडर फेंटो",
+    "description": "एक चम्मच कॉफी, एक चीनी और बस कुछ बूँद पानी — दो मिनट एक ही दिशा में फेंटो जब तक रंग हल्का और झाग गाढ़ा न हो, फिर गरम दूध। फेंटने से मिश्रण में हवा के बारीक बुलबुले फँसते हैं और चीनी के दाने उस झाग को टिकाए रखते हैं; बहुत पानी डाल दिया तो मिश्रण पतला रहता है और हवा उसमें रुक नहीं पाती। यह सिर्फ इंस्टैंट कॉफी के साथ होता है — फिल्टर कॉफी का पाउडर इस तरह झाग नहीं बनाता, वो दूसरी चीज़ है। बिना चीनी वाली कॉफी में भी यह काम नहीं करेगा।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "coffee",
+      "jhaag",
+      "drink",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-26T04:00:00Z"
+  },
+  {
+    "id": "8971c385-661f-6190-df7b-b1296e4ab3d9",
+    "title": "Lassi ke liye dahi thanda hona chahiye",
+    "description": "Thanda dahi, phir thoda paani, phir chini — isi kram mein. Kamre ke taapman par dahi ke bacteria kaam karte rehte hain aur acid banate jaate hain, isliye woh lassi khatti nikalti hai; thand us kaam ko lagbhag rok deti hai. Paani pehle thoda daalo: gaadhe dahi mein ghuma ke phenta hua jaal toot jaata hai aur lassi malaidar banti hai, par shuru mein poora paani daal doge to woh sirf patli ho jaayegi. Barf seedhe mat peeso, woh lassi ko patla kar deti hai — barf alag se glass mein.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "lassi",
+      "dahi",
+      "drink",
+      "garmi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-26T10:00:00Z"
+  },
+  {
+    "id": "c730cfe2-eacd-1737-bbf6-801f92b7c78a",
+    "title": "शरबत में चीनी पहले घोलो",
+    "description": "थोड़े गुनगुने पानी में चीनी पहले घोलो, फिर ठंडा पानी और बर्फ। पानी एक तापमान पर एक हद तक ही चीनी घोल सकता है, और वो हद ठंडे पानी में बहुत कम होती है — इसीलिए ठंडे शरबत में चीनी गिलास के पेंदे में बैठी रह जाती है और आखिरी घूँट ही मीठा लगता है। गरम पानी वो हद बढ़ा देता है और घुली चीनी ठंडा होने पर भी घुली रहती है। उबलता पानी मत लो: नींबू या फल के रस में डालने पर उसकी ताज़ी महक उड़ जाती है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "sharbat",
+      "chini",
+      "drink",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-26T16:00:00Z"
+  },
+  {
+    "id": "fd4a15bd-ba4e-f0ec-8e8e-2a94261b564d",
+    "title": "Namkeen banate waqt tel ka taapman",
+    "description": "Atte ki chhoti goli daal ke dekho: woh dheere uthe to tel thanda hai, turant tez jhaag ke saath upar aaye to zyada garam, aur ginti ke do-teen second mein aaram se upar aaye to theek. Kam garam tel cheez ke andar ki nami ko bhaap banane layak garmi nahi deta, isliye tel andar ghus jaata hai; zyada garam tel bahar ka hissa jala deta hai pehle ki andar paka ho. Ek saath bahut saara daal dene se tel ka taapman gir jaata hai aur wahi tel-pine wali haalat ban jaati hai — thode-thode mein talo.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "talna",
+      "tel",
+      "kurkura",
+      "snack"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-26T22:00:00Z"
+  },
+  {
+    "id": "1811ff4f-2a35-7e6a-caf5-ece72313a8f0",
+    "title": "पापड़ तवे पर भी सेक सकते हो",
+    "description": "सूखे तवे पर मध्यम आँच पर पापड़ को चिमटे से घुमाते हुए दोनों तरफ सेक लो। पापड़ फूलता तेल से नहीं, अपने अंदर की थोड़ी नमी के भाप बनने से है — गरम तवा वो भाप पैदा करने लायक गर्मी देता है, और तेल में तलना उसी काम का दूसरा रास्ता है। इसलिए बिना तेल भी वो कुरकुरा होता है, और प्रति पापड़ कई चम्मच तेल बचता है। आँच तेज़ होने पर वो बीच से जल कर कड़वा हो जाता है और कभी भी समान रूप से नहीं सिंकता — घुमाना बंद मत करो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "papad",
+      "sekna",
+      "tel",
+      "snack"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-27T04:00:00Z"
+  },
+  {
+    "id": "e311a480-d4e3-a646-8133-0d5666863662",
+    "title": "Chutney mein nimbu aakhir mein",
+    "description": "Dhania-pudina peeso, aur nimbu peesne ke baad milao. Hare rang ka tatv acid ke sampark mein apni sanrachna khoke jaitooni-bhoora ho jaata hai, aur mixer ki blade ki garmi us badlav ko tez karti hai — isliye nimbu ke saath peesi chutney minton mein rang khoti hai. Baad mein milaya nimbu khattapan deta hai bina us garmi ke. Phir bhi yeh sirf der karta hai, rokta nahi: nimbu wali chutney fridge mein bhi ek din mein rang khone lagti hai, isliye utni hi banao jitni usi waqt chahiye.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "chutney",
+      "rang",
+      "nimbu",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-27T10:00:00Z"
+  },
+  {
+    "id": "f489b12d-b0ae-e1c3-ec2d-0c5cd29ca4da",
+    "title": "रायता बनाने से आधा घंटा पहले खीरा निचोड़ो",
+    "description": "कद्दूकस खीरे पर चुटकी नमक लगा कर दस मिनट रखो, फिर निचोड़ कर दही में मिलाओ। खीरा वज़न में नब्बे फीसदी से ज़्यादा पानी है, और नमक उस पानी को कोशिकाओं से बाहर खींच लेता है; वो पानी पहले निकाल देने से रायता आधे घंटे बाद भी पतला नहीं होता। दही में डालने के बाद यह नहीं किया जा सकता। निचोड़ने के बाद नमक दोबारा नापो — कुछ नमक खीरे के साथ रह जाता है, इसलिए रायते में सीधा पूरा नमक डालने पर वो तेज़ हो जाता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "raita",
+      "kheera",
+      "patla",
+      "cooking"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-27T16:00:00Z"
+  },
+  {
+    "id": "84731ef0-940c-824f-434f-2adb3c61120e",
+    "title": "Besan ke pakode mein thoda garam tel",
+    "description": "Ghol mein ek chammach garam tel milao aur phento. Tel besan ke protein ke jaal ko jagah-jagah todta hai, isliye ghol talte waqt kadak khol nahi banata aur pakoda andar se halka rehta hai; phentne se aayi hawa bhi usi dhile jaal mein ruk jaati hai. Garam tel isliye ki woh ghol mein turant mil jaata hai, thanda tel upar tairta rehta hai. Ek chammach se zyada mat daalo — pakode bikharne lagte hain aur kadhai mein bhurbhura ke toot jaate hain.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "pakoda",
+      "besan",
+      "kurkura",
+      "snack"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-27T22:00:00Z"
+  },
+  {
+    "id": "7e25910d-d23d-fad0-844c-b9a2ee138128",
+    "title": "मसाला दूध के लिए केसर गरम दूध में",
+    "description": "केसर के कुछ धागे दो चम्मच गरम दूध में दस मिनट भिगोओ, फिर पूरे दूध में मिलाओ। केसर का रंग और खुशबू देने वाले यौगिक धागे के अंदर बंद हैं और पानी में घुलते हैं — भिगोने से वो बाहर आकर दूध में फैल जाते हैं, जबकि सीधे डाले धागे पूरे बर्तन में रंग नहीं फैला पाते और प्याली में कहीं-कहीं दिखते हैं। धागों को उँगलियों से हल्का मसल दो, इससे यह जल्दी होता है। उबलते दूध में मत डालो, खुशबू वाले अणु सबसे पहले भाप के साथ उड़ते हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "kesar",
+      "doodh",
+      "drink",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-28T04:00:00Z"
+  },
+  {
+    "id": "81acc8ae-fc43-be23-da45-67646a9216aa",
+    "title": "Khoya ghar par — doodh aur dhairya",
+    "description": "Full-fat doodh ko chaude bartan mein dheemi aanch par lagataar chalate hue gaadha karo, jab tak woh kinaron se bartan chhodne lage. Chauda bartan isliye ki bhaap sirf satah se nikalti hai — zyada satah, kam waqt. Lagataar chalana isliye ki neeche baithe doodh ke kan jalte hain aur ek baar jali boo poore khoye mein utar jaati hai, jise nikala nahi ja sakta. Isme aadhe ghante se zyada lagta hai aur bartan chhoda nahi ja sakta; kam doodh se shuru karoge to bahut kam khoya nikalta hai — ek litre se lagbhag ek katori.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "khoya",
+      "mithai",
+      "doodh",
+      "rasoi"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-28T10:00:00Z"
+  },
+  {
+    "id": "ac9ae03d-ee65-ffe9-0ea9-72265f9eca5d",
+    "title": "ब्रश करते वक्त मग में पानी",
+    "description": "ब्रश करते वक्त नल खुला छोड़ने की जगह मग में पानी ले लो। खुला नल मिनट में कई लीटर बहाता है और ब्रश को उस पूरे वक्त पानी चाहिए ही नहीं — मग इस बात को आदत बना देता है, क्योंकि जो पानी सामने नापा हुआ रखा है वो बहता नहीं। ईमानदारी से: घर की असली बर्बादी इसमें नहीं है। एक टपकता नल और एक छलकती टंकी इस आदत की महीने भर की बचत एक दिन में ले जाते हैं, इसलिए यह आदत अच्छी है पर इसे बड़ी बचत मत समझो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "nal",
+      "bachat",
+      "brush",
+      "paani"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-28T16:00:00Z"
+  },
+  {
+    "id": "446ec042-89c0-de5c-bcd4-ee355356ce84",
+    "title": "Bartan dhote waqt do tub",
+    "description": "Ek tub mein sabun wala paani, doosre mein saaf, aur beech mein nal band. Behte paani mein sabun lagte hi bah jaata hai, isliye aap use baar-baar lagate ho; tub mein woh bartan par bana rehta hai aur chikna ghulne ke liye sabun ko waqt milta hai, jo uska kaam karne ki shart hai. Jhoothan pehle khurach ke phenko, warna pehle tub ka paani jaldi chikna hoke kaam band kar deta hai aur use beech mein badalna padta hai. Bahut chikne bartan aur doodh ke bartan ke liye garam paani hi chalega.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "bartan",
+      "nal",
+      "bachat",
+      "paani"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-28T22:00:00Z"
+  },
+  {
+    "id": "d2594dac-7f1a-ad29-7100-9e29c258b04c",
+    "title": "पानी की टंकी का ढक्कन हमेशा बंद",
+    "description": "ढक्कन ढीला हो तो ऊपर पत्थर रख दो। खुली टंकी में गिरे पत्ते और मरे कीड़े उसी पानी में सड़ते हैं जो नहाने और पीने में आता है, और अंदर जाती धूप दीवारों पर काई उगा देती है — दोनों का कोई इलाज फिल्टर नहीं है, क्योंकि गंदगी फिल्टर से पहले बन रही है। ढक्कन काफी नहीं: साल में दो बार टंकी खाली करके रगड़ना ही असली सफाई है। और अगर अंदर कोई मरा पक्षी या चूहा मिले तो वो पानी उबाल कर भी पीने लायक नहीं — टंकी पूरी खाली करके धोनी पड़ेगी।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "tanki",
+      "dhakkan",
+      "safai",
+      "health"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-29T04:00:00Z"
+  },
+  {
+    "id": "f7a2f86e-a1f6-f97f-1fbf-d4e61120b8b3",
+    "title": "Motor ka switch timer par",
+    "description": "Sasta mechanical timer lagva do. Motor ko paani ki zarurat nahi hoti, use band karne wale aadmi ki zarurat hoti hai — aur timer usi aadmi ki jagah leta hai. Dono taraf nuksan bachta hai: chhalakti tanki ka paani bill aur deewar dono mein jaata hai, aur khali tanki par chalti motor bina paani garam hoke jal jaati hai, kyunki behta paani hi use thanda rakhta hai. Seema saaf hai: timer waqt janta hai, paani ka star nahi — jis din supply der se aayi, woh khali motor poora waqt chala dega. Float switch us se behtar hai, bas mehnga hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "motor",
+      "timer",
+      "bachat",
+      "paani"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-29T10:00:00Z"
+  },
+  {
+    "id": "6ce7e94f-2b35-476d-d950-2a201856e343",
+    "title": "गर्मी में पानी सुबह भर लो, पर ढक कर",
+    "description": "गर्मी में सुबह ही बाल्टियाँ भर लो। मांग बढ़ने पर लाइन का दबाव गिरता है और ऊपर की मंज़िलों तक पानी चढ़ना पहले बंद होता है — इसीलिए दोपहर में ऊँची मंज़िल का नल सबसे पहले सूखता है, जबकि नीचे तब भी आ रहा होता है। भरा पानी ढका होना ज़रूरी है: डेंगू का मच्छर साफ, खड़े पानी में ही अंडे देता है और वो एक हफ्ते में उड़ने लायक हो जाता है, इसलिए हर बर्तन हफ्ते में एक बार खाली करो — भरा रखना और भूल जाना इस जुगाड़ को उलटा कर देता है।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "paani",
+      "garmi",
+      "supply",
+      "bachat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-29T16:00:00Z"
+  },
+  {
+    "id": "f01f401a-cba2-c495-3405-e99f29b086f7",
+    "title": "Paani ka filter badalne ki tareekh likho",
+    "description": "Filter badalne ki tareekh unit par marker se likh do. Membrane se pehle wala carbon filter bhar jaane par woh rokna band kar deta hai, aur usi jami gandagi par baithe paani mein bacteria panapte hain — us haalat mein filter saaf karne ke bajay ganda karne lagta hai, aur paani dekhne mein waisa hi rehta hai. Unit ka indicator waqt ya litre ginta hai, gandagi nahi: kam istemal par bhi filter badalna padta hai, kyunki mahino baithe paani mein bacteria utni hi tezi se badhte hain. Isi liye tareekh likhna indicator se behtar hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "ro",
+      "filter",
+      "health",
+      "yaad"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-29T22:00:00Z"
+  },
+  {
+    "id": "511a91d0-c25e-4c02-954b-9e02345259b7",
+    "title": "बाथरूम का नल टपके तो रात में सुनो",
+    "description": "रात के सन्नाटे में हर नल सुनो — दिन में उसकी आवाज़ बाकी शोर में दब जाती है, इसलिए टपकना महीनों बाद तब पकड़ में आता है जब बिल या सीलन बताती है। एक सेकंड में एक बूँद महीने में सैकड़ों लीटर है। ज़्यादातर मामलों में यह दस रुपये के वॉशर का काम है, जो घिस कर सीट पर पूरी तरह बैठना बंद कर देता है। पर जो नल पूरा बंद करने पर भी बहता रहे, या जिसके हैंडल के नीचे से रिसे, वो वॉशर नहीं — वहाँ सीट खुद घिस चुकी है और प्लंबर चाहिए।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "paani",
+    "suggested_category": null,
+    "problem_tags": [
+      "nal",
+      "leak",
+      "paani",
+      "bachat"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -12104,9 +14452,65 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-06-30T04:00:00Z"
   },
   {
-    "id": "428dbdf5-0524-bc03-2da4-8313f574f52d",
-    "title": "Gaadi mein pani ki bottle hamesha",
-    "description": "Radiator garam ho ya kisi ko pyaas — ek bottle paani dono mein kaam aata hai. Garmi mein do rakho.",
+    "id": "0326b972-385c-e003-ea74-04d1b2db29e7",
+    "title": "हफ्तों खड़ी गाड़ी का बोनट खोल कर देखो",
+    "description": "कई हफ्ते एक जगह खड़ी गाड़ी का बोनट खोलो और टॉर्च से तारों पर नज़र डालो। खड़ी गाड़ी का इंजन हिस्सा चूहों के लिए सबसे अच्छी जगह है — गरम, ढका, और कोई आता-जाता नहीं; और वो तारों का इन्सुलेशन कुतरते हैं क्योंकि उनके दाँत बढ़ते रहते हैं और उन्हें कुतरना ही पड़ता है। कुतरा तार महीनों बाद ऐसी खराबी देता है जो किसी तर्क से नहीं पकड़ी जाती। घोंसला, बीट या कुतरे तार दिखें तो चलाने से पहले मिस्त्री को दिखाओ, और गाड़ी के नीचे ज़हर मत रखो — चूहा उसे खाकर अंदर मरेगा।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "gaadi",
+      "chuha",
+      "taar",
+      "car"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-30T10:00:00Z"
+  },
+  {
+    "id": "be8572c0-9792-cc8f-9888-df9bb42af5bc",
+    "title": "Bike ka mirror baith ke set karo",
+    "description": "Mirror khade hoke set karna bekaar hai — baith ke, seedhe baith ke set karo. Aapka wazan bike ke suspension ko dabaa deta hai, isliye poori bike ka kon badal jaata hai aur uske saath mirror ka nishana bhi; khade hoke set kiya mirror baithne par sadak ki jagah aasman ya apni baanh dikhata hai. Pillion baithne par kon phir badalta hai, par us ek-do digree ke liye roz mirror ghumane ki zarurat nahi — jo dikhna chahiye woh kandhe ke peeche ki lane hai, aur woh dono haalaton mein dikhti rehti hai.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "gaadi",
+    "suggested_category": null,
+    "problem_tags": [
+      "mirror",
+      "bike",
+      "safety",
+      "riding"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-06-30T16:00:00Z"
+  },
+  {
+    "id": "afacb416-bb0b-22d9-9729-5e001bb67c55",
+    "title": "Gaadi mein paani ki bottle hamesha",
+    "description": "Ek bottle paani dikki mein, garmi mein do. Pyaas, garam hui gaadi, geela kapda — teenon kaam ek hi bottle karti hai, aur jahan gaadi band hoti hai wahan dukaan hone ka koi niyam nahi. Par radiator ke bare mein ek baat saaf samajh lo: garam engine ka radiator ka dhakkan kabhi mat kholo. Andar dabaav mein ubalta paani hai, aur dhakkan dheela karte hi woh bhaap ke saath seedha chehre aur haathon par aata hai — yeh garmiyon ki aam aur gambheer jalan hai. Engine thanda hone tak, kam se kam aadha ghanta, ruko.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12118,17 +14522,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "emergency",
       "garmi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-30T10:00:00Z"
+    "created_at": "2026-06-30T22:00:00Z"
   },
   {
     "id": "47136f03-0327-581e-cba2-c47804aa3649",
     "title": "लंबी पार्किंग से पहले हैंडब्रेक नहीं",
-    "description": "कई दिन के लिए खड़ी करनी हो तो हैंडब्रेक मत खींचो — वो जाम हो जाता है। गियर में छोड़ो और पहिये के आगे पत्थर रख दो।",
+    "description": "कई दिन के लिए खड़ी करनी हो तो हैंडब्रेक मत खींचो — गियर में छोड़ो और पहिये के आगे-पीछे पत्थर रख दो। हैंडब्रेक पिछले ब्रेक को तार से खींच कर दबाए रखता है, और दबी हुई धातु नम मौसम में जंग से चिपक जाती है; कुछ दिन बाद ब्रेक छूटता नहीं और गाड़ी घिसटती है या तार टूट जाता है। यह ढलान पर मत करो: वहाँ हैंडब्रेक, गियर और पत्थर तीनों चाहिए, क्योंकि गियर अकेला गाड़ी को रोकने के लिए नहीं बना है। ऑटोमैटिक गाड़ी में Park मोड पर छोड़ो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12140,17 +14550,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "parking",
       "jam"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-30T16:00:00Z"
+    "created_at": "2026-07-01T04:00:00Z"
   },
   {
-    "id": "bb76bdf3-6311-3e59-8eb3-a32c28abd2c3",
-    "title": "Bike dhone ke baad chalao",
-    "description": "Dhone ke turant baad brake geela hota hai aur pakadta nahi. Dheere chala ke halka brake lagao — sukhne tak.",
+    "id": "10b217e6-824a-e8cd-63a0-5b3b05a029c5",
+    "title": "Bike dhone ke baad dheere chalao",
+    "description": "Dhone ke turant baad pehle do-teen baar halka brake lagate hue dheere chalao. Paani brake pad aur rim ke beech ek patli parat bana deta hai jo gharshan gira deta hai, isliye pehla brake lagbhag khali jaata hai — aur yeh theek us waqt hota hai jab aap ghar se nikal rahe ho aur dhyan brake par nahi hai. Halka brake lagane se bani garmi us paani ko uda deti hai. Drum brake mein paani andar ruk jaata hai, isliye usme zyada waqt lagta hai — teen-chaar baar lagao, aur pehli badi sadak tak dheere raho.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12162,17 +14578,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "brake",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-06-30T22:00:00Z"
+    "created_at": "2026-07-01T10:00:00Z"
   },
   {
     "id": "93abc781-abac-7748-bc0c-19671d4df19b",
     "title": "हॉर्न कम, इंडिकेटर ज़्यादा",
-    "description": "हॉर्न किसी को नहीं बताता कि आप क्या करने वाले हो, इंडिकेटर बताता है। ज़्यादातर दुर्घटना इसी फर्क से होती है।",
+    "description": "हॉर्न किसी को नहीं बताता कि आप क्या करने वाले हो — वो बस इतना कहता है कि कोई पीछे है, और सुनने वाला उससे कोई अनुमान नहीं लगा सकता। इंडिकेटर इरादा बताता है, और सड़क पर सबसे ज़्यादा टकराव इरादा न जानने से होता है, आवाज़ न सुनने से नहीं। यह आदत मुफ्त है और दूसरे की चाल बदल देती है। एक जगह हॉर्न असली काम करता है: अंधे मोड़ पर, जहाँ सामने वाला आपको देख ही नहीं सकता। बाकी भीड़ में बजता हॉर्न शोर है, संदेश नहीं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12184,17 +14606,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sadak",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-01T04:00:00Z"
+    "created_at": "2026-07-01T16:00:00Z"
   },
   {
     "id": "c5b872f1-a401-b680-d8d8-939bbb8ea72f",
     "title": "रात को अगले दिन के कपड़े निकाल लो",
-    "description": "सुबह का सबसे बड़ा वक्त कपड़े चुनने में जाता है। रात को निकाल कर रख दो — दस मिनट रोज़ बचते हैं।",
+    "description": "रात को अगले दिन के कपड़े निकाल कर रख दो। सुबह का वक्त कपड़े पहनने में नहीं, चुनने में जाता है — और सुबह वाला दिमाग सबसे कमज़ोर फैसले लेता है, इसलिए वही चुनाव जो रात में दो मिनट लेता है सुबह दस ले लेता है। रात में फैसला ले लेने से सुबह सिर्फ अमल बचता है। असर तभी है जब कपड़े इस्तरी किए और पूरे हो: मोज़े और बेल्ट तक। आधा निकाल कर रखा सेट सुबह उसी ढूँढ पर लौटा देता है, जिससे बचने के लिए यह किया था।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12206,17 +14634,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "samay",
       "routine"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-01T10:00:00Z"
+    "created_at": "2026-07-01T22:00:00Z"
   },
   {
-    "id": "5a1c4af4-6e08-e5ee-9153-4e90e3ddf6b6",
-    "title": "Ghar se nikalte waqt teen cheez",
-    "description": "Darwaze par rukо aur teen cheez chhuo — chaabi, phone, purse. Do second ki aadat, aur taala lagne ke baad wapas aana khatam.",
+    "id": "22f3c748-5e0f-55fc-09a8-e78200cf0938",
+    "title": "Darwaze par ruko aur teen cheez chhuo",
+    "description": "Nikalte waqt darwaze par ek pal ruko aur teen cheez chhuo — chaabi, phone, purse. Yaad karna is jagah nakaam hota hai kyunki nikalna ek chali hui aadat hai jo dhyan maangti hi nahi, aur bina dhyan kiya kaam yaad mein darj nahi hota; chhuna us aadat ke beech ek chhota rukna daal deta hai, aur haath par pata chal jaata hai jo soch par nahi chalta. Teen se zyada cheez is list mein mat daalo: lambi list khud bhool jaati hai. Jo roz nahi chahiye — chhata, dawa — uski jagah darwaze ka hook hai, yeh list nahi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12228,17 +14662,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "purse",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-01T16:00:00Z"
+    "created_at": "2026-07-02T04:00:00Z"
   },
   {
-    "id": "c805c713-a84c-c0af-8c53-f84539d9c443",
-    "title": "हफ्ते की सब्ज़ी एक बार में",
-    "description": "रोज़ मंडी जाना दिन का सबसे बड़ा वक्त खाता है। हफ्ते में दो बार — जल्दी खराब होने वाली चीज़ अलग दिन।",
+    "id": "f848b223-0c2c-22ea-4694-1b70eaed6207",
+    "title": "हफ्ते की सब्ज़ी एक बार में, जल्दी खराब होने वाली अलग",
+    "description": "हफ्ते में दो चक्कर: एक बड़ा, और एक छोटा सिर्फ जल्दी खराब होने वाली चीज़ के लिए। रोज़ मंडी जाना दिन का सबसे बड़ा टुकड़ा खाता है क्योंकि खर्च जाने-आने में है, खरीदने में नहीं — और एक चक्कर में पाँच दिन की खरीद उसी आने-जाने में हो जाती है। पर सब कुछ हफ्ते भर नहीं टिकता: धनिया, पालक, टमाटर और दूध तीन दिन में बिगड़ते हैं, और उन्हें हफ्ते भर के लिए खरीदना असल में फेंकने के लिए खरीदना है। इसी लिए दो चक्कर, एक नहीं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12250,17 +14690,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bazaar",
       "routine"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-01T22:00:00Z"
+    "created_at": "2026-07-02T10:00:00Z"
   },
   {
-    "id": "9e1e1366-b0a6-225c-3274-9cff41ca273b",
-    "title": "Ek list, phone mein",
-    "description": "Jo khatam ho raha ho usi waqt list mein daalo, bazaar jaane se pehle nahi. Bhoolna tabhi rukta hai.",
+    "id": "10c97113-cfd6-7df3-551a-090779a33d6d",
+    "title": "Ek list, phone mein, usi waqt",
+    "description": "Jo cheez khatm ho rahi ho use usi waqt list mein daalo, bazaar jaane se pehle nahi. Bazaar jaane se pehle yaad karne mein aap un cheezon ko dhoondhte ho jo dikhai nahi de rahi hain — khali dabba almari mein hai, aapke saamne nahi — aur yaad wahi cheez sabse pehle chhodti hai jiski zarurat sabse kam baar padti hai. Jis pal aapne aakhiri chammach nikala, us pal woh cheez saamne thi. Ek hi list rakho, poore ghar ke liye ek: do list ka matlab hai do baar bhoolna, aur ghar mein doosra aadmi usi list mein jod sake, yeh usse aadhi kar deta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12272,17 +14718,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "yaad",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T04:00:00Z"
+    "created_at": "2026-07-02T16:00:00Z"
   },
   {
     "id": "8f4d9251-d575-f40e-1351-8c34a9909d81",
     "title": "रविवार को पंद्रह मिनट — हफ्ते की तैयारी",
-    "description": "कपड़े, तिफ़िन, बिल और अगले हफ्ते की तारीखें — पंद्रह मिनट में। हफ्ता आधा शांत हो जाता है।",
+    "description": "रविवार को पंद्रह मिनट: कपड़े, तिफ़िन का सामान, बिल की तारीखें और हफ्ते की तय जगहें। हफ्ते के छोटे फैसले अलग-अलग दिन लेने पर हर दिन का थोड़ा दिमाग खाते हैं, और वो थकान जुड़ती जाती है; एक बार में साथ लेने पर वही फैसले सस्ते पड़ते हैं क्योंकि हफ्ता पूरा सामने है और एक चीज़ दूसरी से टकराती नहीं। पंद्रह मिनट का मतलब पंद्रह मिनट है: यह घंटे भर की योजना में बदल गया तो अगले रविवार नहीं होगा, और जो आदत एक हफ्ते छूट जाती है वो अक्सर लौटती नहीं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12294,17 +14746,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "hafta",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T10:00:00Z"
+    "created_at": "2026-07-02T22:00:00Z"
   },
   {
     "id": "4121b33a-367d-aa30-cfea-48121814dae1",
     "title": "Jo do minut mein ho jaye, abhi karo",
-    "description": "Bartan, mail, reply — do minut wala kaam list mein daalne se karne mein kam waqt lagta hai.",
+    "description": "Jo kaam do minut mein ho jaata hai use abhi kar lo — bartan, ek reply, bijli ka bill. Us kaam ko baad ke liye rakhne mein usse zyada waqt lagta hai jitna karne mein: use yaad rakhna padta hai, list mein likhna padta hai, aur phir list mein baar-baar dikhta rehta hai, aur yeh teen kaam hain ek ke badle. Adhoora kaam dhyan bhi maangta rehta hai, chahe aap use na kar rahe ho. Seema bhi saaf hai: yeh sirf do minut wale kaam ka niyam hai. Isse bade kaam par lagaya to din doosron ke chhote kaamon mein chala jaayega aur apna kaam shuru hi nahi hoga.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12316,17 +14774,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "aadat",
       "samay"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T16:00:00Z"
+    "created_at": "2026-07-03T04:00:00Z"
   },
   {
     "id": "51bf4915-8d8d-2107-0b50-2441a8a87a46",
     "title": "मेहमान जाने के बाद दस मिनट",
-    "description": "जाते ही दस मिनट में बर्तन और कुर्सियाँ। सुबह उठ कर वही काम तीन गुना बड़ा लगता है।",
+    "description": "मेहमान जाते ही दस मिनट — बर्तन सिंक में, कुर्सियाँ जगह पर, जूठन कूड़े में। वही काम सुबह तीन गुना बड़ा होता है और यह सिर्फ मन का धोखा नहीं है: सूखी चाय, जमी चिकनाई और रात भर खुला खाना सचमुच ज़्यादा मेहनत मांगते हैं, क्योंकि चिकनाई ठंडी होकर जम जाती है और बचा खाना कीड़े बुलाता है। रात को थकान में यह सही फैसला नहीं लगता, इसी लिए इसे फैसला मत बनाओ — दस मिनट का तय नियम बना लो। पूरी सफाई नहीं, बस वो जो सुबह तक बिगड़ती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12338,17 +14802,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "ghar",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-02T22:00:00Z"
+    "created_at": "2026-07-03T10:00:00Z"
   },
   {
-    "id": "4b94f388-d906-6161-5361-c257cf99e3e3",
-    "title": "ट्रेन में चार्जर के साथ एक्सटेंशन",
-    "description": "कोच में सॉकेट एक और माँगने वाले चार। छोटा एक्सटेंशन बोर्ड साथ रखो — आप भी चार्ज करोगे और डिब्बे में दोस्त भी बन जाएँगे।",
+    "id": "13ad5052-2083-55b1-4d74-4a0859388023",
+    "title": "ट्रेन में चार्जर के साथ छोटा एक्सटेंशन",
+    "description": "छोटा एक्सटेंशन बोर्ड साथ रखो। कोच में सॉकेट एक होता है और माँगने वाले चार, इसलिए चार्जिंग बारी का मामला बन जाती है और रात में बारी किसी की नहीं आती — एक बोर्ड उसे एक साथ चार लोगों का काम बना देता है। उस सॉकेट की सीमा समझ लो: वो सिर्फ फोन और लैपटॉप के लिए है, और उस पर हीटर, केतली या कोई गरम करने वाली चीज़ लगाना डिब्बे का फ्यूज़ उड़ाता है और आग का असली खतरा है। कई ट्रेनों में रात को बिजली बंद भी कर दी जाती है, इसलिए चार्ज दिन में कर लो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12360,17 +14830,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safar",
       "bijli"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T04:00:00Z"
+    "created_at": "2026-07-03T16:00:00Z"
   },
   {
     "id": "0dbd7508-d6af-c6a1-c6ad-f75645a26d5d",
     "title": "Safar se pehle ticket ki photo",
-    "description": "Ticket aur ID ki photo gallery mein rakho, app ke bharose mat raho. Platform par network aksar nahi milta.",
+    "description": "Ticket aur ID ki photo gallery mein rakh lo, app ke bharose mat raho. App ticket har baar server se maangti hai, aur platform, metro ke andar aur pahaadi raste — teenon jagah network sabse kamzor hota hai, theek us waqt jab TC saamne khada hota hai. Gallery ki photo phone ke andar hai, network ki zarurat nahi. Ek seema hai: jo QR har kuch second mein naya banta hai uski photo kaam nahi karti, aur kuch jagah asli ID maangi jaati hai — photo wahan sirf ginti ke liye hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12382,17 +14858,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safar",
       "phone"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T10:00:00Z"
+    "created_at": "2026-07-03T22:00:00Z"
   },
   {
-    "id": "15996f2c-af07-9ca7-e248-0cee8f78aeeb",
-    "title": "बैग का ताला छोटा ही सही",
-    "description": "छोटा ताला किसी पेशेवर को नहीं रोकता, पर भीड़ में हाथ डालने वाले को रोक देता है। ज़्यादातर चोरी यही मौके वाली होती है।",
+    "id": "3ebde6c9-23e2-16e7-0522-f87a592908e5",
+    "title": "बैग का छोटा ताला भी काम का है",
+    "description": "बैग की ज़िप पर छोटा ताला लगा दो। ज़्यादातर चोरी पेशेवर नहीं, मौके वाली होती है — भीड़ में किसी का हाथ कुछ सेकंड के लिए खाली बैग तक पहुँचता है, और ताला उन कुछ सेकंड को खत्म कर देता है; चोर अगले बैग पर चला जाता है, ताला तोड़ने नहीं बैठता। जो यह नहीं रोकता वो भी साफ है: कपड़े के बैग में ब्लेड चल जाता है, और ताला बैग खुलने के बाद किसी काम का नहीं। इसी लिए पैसे, कागज़ और दवा बड़े बैग में कभी नहीं जाते।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12404,17 +14886,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "taala",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T16:00:00Z"
+    "created_at": "2026-07-04T04:00:00Z"
   },
   {
-    "id": "556c0f5d-dcef-c050-8127-de46b1694304",
-    "title": "Train mein chain se bag baandho",
-    "description": "Raat ki train mein bag ko seat ke neeche wali rod se patli chain se baandh do. Sona aaram se ho jaata hai.",
+    "id": "b26742d7-9494-7a3f-e14a-b987319848bd",
+    "title": "Raat ki train mein bag ko chain se baandho",
+    "description": "Raat ki train mein bag seat ke neeche wali rod se patli chain aur taale se baandh do. Chori raat ke un stations par hoti hai jahan gaadi do minute rukti hai aur poora coach so raha hota hai — bag uthana us haalat mein do second ka kaam hai, aur chain use us se bahut lamba kaam bana deti hai. Chain bag kholne se nahi rokti, sirf uthane se: isliye zip par taala bhi chahiye. Chain ko raste mein ya darwaze ke paas mat baandho — aapat ki haalat mein wahi raasta sabka nikalne ka raasta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12426,17 +14914,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "chori",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-03T22:00:00Z"
+    "created_at": "2026-07-04T10:00:00Z"
   },
   {
-    "id": "cbbc0964-3629-8130-f658-b61d34f1179c",
-    "title": "सफर में पानी की बोतल आधी जमा लो",
-    "description": "बोतल आधी भर कर रात भर फ्रीज़र में, सुबह ऊपर तक पानी भर लो। दोपहर तक ठंडा रहता है।",
+    "id": "4ea93379-c5d0-07ba-ed79-9c693d05c7b2",
+    "title": "सफर की बोतल आधी जमा कर ले जाओ",
+    "description": "बोतल आधी भर कर रात भर फ्रीज़र में रखो, सुबह ऊपर तक पानी भर लो। बर्फ पिघलते वक्त बहुत ज़्यादा गर्मी सोखती है और उस पूरे दौरान अपना तापमान नहीं बढ़ाती — इसीलिए आधी बर्फ वाली बोतल ठंडे पानी से कई घंटे ज़्यादा ठंडी रहती है। आधी ही भरनी है: पानी जमते वक्त फैलता है, और ऊपर तक भरी बोतल फ्रीज़र में फूल कर चटक जाती है। काँच की बोतल इस तरह कभी मत जमाओ।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12448,17 +14942,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "garmi",
       "train"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T04:00:00Z"
+    "created_at": "2026-07-04T16:00:00Z"
   },
   {
-    "id": "3880313b-0796-57bc-f4d8-2bb6fa3c82b5",
-    "title": "Lambi gaadi ke liye kagaz ka naksha nahi, screenshot",
-    "description": "Pahaadi ya gaon ke raste par network gayab ho jaata hai. Nikalne se pehle raste ka offline map download kar lo.",
+    "id": "5f014f0a-29c8-96c8-fdd1-31b3ae534ad1",
+    "title": "Nikalne se pehle offline map download",
+    "description": "Nikalne se pehle poore ilaake ka offline map download kar lo, sirf raste ka nahi. Map app naksha tukdon mein server se maangti rehti hai, isliye network gayab hone par woh wahin ruk jaati hai jahan madad sabse zyada chahiye — pahaad, jungle aur gaon ke raste. Offline naksha phone mein pehle se hai. Do baatein woh nahi deta: live traffic aur band raste. Aur agar aap raste se hat gaye to sirf raste ka download kiya naksha khatm ho jaata hai — isi liye ilaaka download karo, lakeer nahi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12470,17 +14970,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "network",
       "road"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T10:00:00Z"
+    "created_at": "2026-07-04T22:00:00Z"
   },
   {
     "id": "d52c4a75-3db9-3cb6-cb7a-45f22709ec2e",
     "title": "रात की ड्राइव में हर दो घंटे रुको",
-    "description": "थकान शराब जैसी ही खतरनाक है और उतनी ही धीरे चढ़ती है। हर दो घंटे पंद्रह मिनट — यही पूरा नियम है।",
+    "description": "हर दो घंटे पंद्रह मिनट रुको, और थकान लगे तो वहीं रुको। थकान शराब की तरह काम करती है: प्रतिक्रिया धीमी होती है और फैसले खराब होते हैं, पर सबसे खतरनाक बात यह है कि वो खुद अपनी हालत आँकने की ताकत पहले छीन लेती है — इसीलिए हर थका ड्राइवर मानता है कि वो ठीक है। नींद के कुछ सेकंड के झटके पलक झपकने जैसे लगते हैं और उनमें गाड़ी सौ मीटर चलती है। चाय-कॉफी बीस मिनट खरीदती है, नींद नहीं देती। पलकें भारी लगें या मोड़ छूटने लगे तो अगला ठेका नहीं, अभी रुको — बीस मिनट की झपकी ही असली इलाज है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12492,17 +14998,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safar",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T16:00:00Z"
+    "created_at": "2026-07-05T04:00:00Z"
   },
   {
     "id": "e468aea9-bb9c-62ca-2896-7e40275fa359",
     "title": "Bus mein aage ki seat, agar ulti aati hai",
-    "description": "Aage ki seat par hilna sabse kam hota hai aur bahar dekhna aasan. Khidki ke paas baitho aur door dekho, phone mat dekho.",
+    "description": "Aage ki seat, khidki ke paas, aur nazar door sadak par — phone par nahi. Ulti aati hai kyunki kaan ke andar ka santulan wala hissa hilna mehsoos karta hai jabki aankhein bus ke andar sab kuch sthir dekhti hain, aur dimaag is virodh ko zehar ka sanket maan leta hai. Door dekhna dono ko ek baat kehne lagta hai. Aage hilna bhi sabse kam hota hai, kyunki peechhe ki seat pichhle pahiye ke aage-peechhe zyada jhoolti hai. Phone aur kitaab ulta kaam karte hain. Bahut takleef ho to dawa safar se ek ghanta pehle leni padti hai, baad mein nahi — aur woh doctor se poochh ke.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12514,17 +15026,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safar",
       "health"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-04T22:00:00Z"
+    "created_at": "2026-07-05T10:00:00Z"
   },
   {
     "id": "75913e47-f27a-133c-0383-bca373904a06",
     "title": "सफर के कपड़े रोल करो, मोड़ो नहीं",
-    "description": "रोल किए कपड़े कम जगह लेते हैं और सलवटें कम पड़ती हैं। जूते किनारों पर, मोज़े जूतों के अंदर।",
+    "description": "टी-शर्ट, जींस और अंदर के कपड़े रोल करो; जूते किनारों पर और मोज़े जूतों के अंदर। रोल करने से कपड़े के बीच की हवा निकल जाती है, इसलिए वो कम जगह लेते हैं, और सलवट एक गहरी लकीर की जगह हल्के गोल मोड़ में बँट जाती है जो लटकाने पर खुद चली जाती है। यह सब कपड़ों पर नहीं चलता: लिनन, फॉर्मल शर्ट और कुरते रोल करने पर ऐसी सलवट पकड़ते हैं जो इस्तरी ही निकालती है — उन्हें चपटा तह करके सबसे ऊपर रखो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12536,17 +15054,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapde",
       "packing"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T04:00:00Z"
+    "created_at": "2026-07-05T16:00:00Z"
   },
   {
-    "id": "76ec492a-d648-c23c-6103-b38811ac2907",
-    "title": "Ek jodi kapda hamesha hath wale bag mein",
-    "description": "Bada bag der se aaye ya kho jaaye — ek jodi kapda aur dawa saath wale bag mein hi rakho.",
+    "id": "c64090f0-bfeb-acc0-a2c9-5eec0177f754",
+    "title": "Ek jodi kapda aur dawa hamesha haath wale bag mein",
+    "description": "Ek jodi kapda, brush aur saari dawa haath wale bag mein. Bada bag aapse alag safar karta hai, isliye uska der se aana ya kho jaana aapke kabu se bahar hai — aur jo cheez us ek raat ke bina nahi chal sakti, usko us bag mein rakhna hi galti hai. Dawa is list mein sabse upar hai: anjaan shahar mein raat ko wahi dawa dhoondhna sabse mushkil kaam hai, aur kai dawaein parche ke bina milti bhi nahi. Dawa ke saath parche ki ek photo bhi rakho. Jahan flight badalni hai, wahan bag sabse zyada khote hain.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12558,17 +15082,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "packing",
       "flight"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T10:00:00Z"
+    "created_at": "2026-07-05T22:00:00Z"
   },
   {
     "id": "f132b491-860b-e06b-8d28-3ff2a14d0cdd",
     "title": "होटल में पहुँचते ही दरवाज़े की चेन",
-    "description": "कमरे में घुसते ही चेन या डेडबोल्ट लगाओ और खिड़की जाँच लो। तीस सेकंड का काम है।",
+    "description": "कमरे में घुसते ही चेन या डेडबोल्ट लगाओ, और दरवाज़ा बंद करके एक बार खींच कर देखो कि वो सचमुच लगा है। होटल का कार्ड वाला ताला कई हाथों से खुलता है — स्टाफ के पास मास्टर होता है और पिछले मेहमान का कार्ड कभी-कभी चलता रह जाता है; चेन और डेडबोल्ट वो एक ताला है जो बाहर से नहीं खुलता। तीस सेकंड का काम है। कोई दरवाज़े पर स्टाफ बता कर आए तो पहले रिसेप्शन पर फोन करके पूछो, फिर खोलो — यह बदतमीज़ी नहीं, आम एहतियात है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12580,17 +15110,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "raat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T16:00:00Z"
+    "created_at": "2026-07-06T04:00:00Z"
   },
   {
-    "id": "fcb5f32e-c990-e0e5-ee5c-5152df49dc34",
-    "title": "Safar mein nakli note se bachne ke liye UPI",
-    "description": "Anjaan jagah par bade note ka change lene se behtar UPI hai. Nakli note aksar safar mein hi thamaya jaata hai.",
+    "id": "237c4088-be61-86b3-9301-80d1114589ea",
+    "title": "Safar mein bade note ka change nahi, UPI",
+    "description": "Anjaan jagah par bade note todne se behtar UPI hai. Nakli note wahin thamaya jaata hai jahan aap jaldi mein ho, bhaasha nahi jaante aur note ko dhyan se dekhne ka mauka nahi — station, bus adda, mela; aur ek baar jeb mein aa jaane ke baad woh aapka nuksan hai, uska koi ilaaj nahi. UPI mein woh jokhim hi nahi rehta aur record bhi bana rehta hai. Par UPI network maangta hai, isliye chhote note pehle se rakh lo. Aur jo QR koi apne phone par dikhaye use paise lene ke liye kabhi scan mat karo — scan karne wala deta hai, leta nahi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12602,50 +15138,12 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "nakli",
       "safety"
     ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-05T22:00:00Z"
-  },
-  {
-    "id": "c0f31b4f-b706-a779-193c-c9de5f60f325",
-    "title": "दिवाली की सफाई ऊपर से नीचे",
-    "description": "छत और पंखे पहले, फर्श सबसे आखिर में। उल्टा करोगे तो साफ फर्श पर दोबारा धूल गिरेगी और दिन दोगुना लगेगा।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "diwali",
-      "safai",
-      "ghar",
-      "tyohar"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-06T04:00:00Z"
-  },
-  {
-    "id": "8990773d-5fac-329a-2d69-2344d831390e",
-    "title": "Diwali ki safai ek din mein nahi",
-    "description": "Roz ek kamra, dus din pehle se. Ek hi din mein poora ghar karne ki koshish hi hai jo har saal jhagda karati hai.",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "ghar",
-    "suggested_category": null,
-    "problem_tags": [
-      "diwali",
-      "safai",
-      "ghar",
-      "tyohar"
-    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -12654,9 +15152,65 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-07-06T10:00:00Z"
   },
   {
-    "id": "68122a1c-da13-55f6-c53d-2d46a47032b9",
-    "title": "दीये में सरसों तेल ज़्यादा चलता है",
-    "description": "सरसों का तेल घी से सस्ता है और देर तक जलता है। बाती को तेल में डुबो कर पहले से भिगो दो — जल्दी पकड़ती है।",
+    "id": "c0f31b4f-b706-a779-193c-c9de5f60f325",
+    "title": "दिवाली की सफाई ऊपर से नीचे",
+    "description": "छत, जाले और पंखे पहले; अलमारी और खिड़की उसके बाद; फर्श सबसे आखिर में। धूल हर झाड़ू के बाद नीचे गिरती है, इसलिए नीचे से शुरू करने का मतलब है साफ फर्श पर दोबारा धूल गिराना और वही काम दो बार करना — यह मेहनत का हिसाब है, सलीके का नहीं। पंखे की पंखुड़ियों के नीचे अख़बार बिछा दो। सीलिंग का काम स्टूल पर खड़े होकर अकेले मत करो, और पंखे की सफाई के लिए मेन स्विच बंद करना याद रखो।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "diwali",
+      "safai",
+      "ghar",
+      "tyohar"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-07-06T16:00:00Z"
+  },
+  {
+    "id": "8990773d-5fac-329a-2d69-2344d831390e",
+    "title": "Diwali ki safai ek din mein nahi",
+    "description": "Roz ek kamra, das din pehle se shuru. Poora ghar ek din mein karne ki koshish do wajah se nakaam hoti hai: aisa kaam shuru hone se pehle hi bhaari lagta hai isliye woh aakhri hafte tak taala jaata hai, aur jo ek din mein nipta nahi woh aadha khula pada reh jaata hai — ghar pehle se zyada bikhra, aur ghar mein jhagda. Ek kamra apne aap khatm hota hai aur khatm hua dikhta bhi hai. Jo kaam mistri ya bahar se karana hai — parda, sofa, paint — woh sabse pehle tay karo, kyunki unki tareekh aapke haath mein nahi hoti.",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "ghar",
+    "suggested_category": null,
+    "problem_tags": [
+      "diwali",
+      "safai",
+      "ghar",
+      "tyohar"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-07-06T22:00:00Z"
+  },
+  {
+    "id": "171ace1d-6710-e798-1653-42faf04b9072",
+    "title": "दीये में सरसों का तेल, बाती पहले से भिगो दो",
+    "description": "सरसों का तेल भरो और बातियाँ आधा घंटा पहले तेल में भिगो कर रखो। भीगी बाती केशिका क्रिया से तेल ऊपर खींच चुकी होती है, इसलिए वो तुरंत पकड़ती है — सूखी बाती पहले खुद जलती है, बुझती है, और दोबारा जलानी पड़ती है। सरसों का तेल घी से सस्ता है और गाढ़ा होने से देर तक जलता है। उसका नुकसान भी जानो: वो घी से ज़्यादा धुआँ और काजल देता है, इसलिए दीये दीवार, परदे और लकड़ी से हाथ भर दूर रखो, और बंद कमरे में बहुत सारे दीये मत जलाओ।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12668,17 +15222,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tel",
       "tyohar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-06T16:00:00Z"
+    "created_at": "2026-07-07T04:00:00Z"
   },
   {
     "id": "a16338d8-a7c6-6d41-ade3-1a9426cb3d39",
     "title": "Rangoli ke rang mein chawal ka atta milao",
-    "description": "Rangoli ke rang mein chawal ka atta milao — rang zyada chalta hai, phailta achha hai aur hawa se udta kam hai.",
+    "description": "Rangoli ke rang mein chawal ka atta milao, lagbhag aadha-aadha. Atta rang ko wazan aur thos pan deta hai, isliye woh ungliyon se barabar girta hai, hawa ke jhonke se udta nahi, aur mehnga rang do guna chalta hai — sirf rang baareek hota hai aur woh zara si hawa mein bikhar jaata hai. Do seemaein hain: atta cheentiyan bulata hai, isliye khane ki jagah ke paas nahi, aur barish ya oas mein woh lei ban ke farsh par chipak jaata hai. Bahar ki rangoli ke liye sirf rang aur paani se bani lakeerein behtar hain.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12690,17 +15250,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "rang",
       "tyohar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-06T22:00:00Z"
+    "created_at": "2026-07-07T10:00:00Z"
   },
   {
-    "id": "3d5fcbaa-7e67-e659-8350-5863b5980af6",
-    "title": "होली से पहले बालों में तेल",
-    "description": "होली से पहले बालों और त्वचा पर नारियल या सरसों का तेल लगा लो। रंग ऊपर ही रहता है और नहाते ही उतर जाता है।",
+    "id": "9ceaef4f-c1ad-be3c-a14d-44b84d2597d6",
+    "title": "होली से पहले बालों और त्वचा पर तेल",
+    "description": "होली से पहले बालों और खुली त्वचा पर नारियल या सरसों का तेल अच्छी तरह लगा लो। रंग का कण त्वचा और बाल की ऊपरी परत से चिपक कर उसमें बैठ जाता है, और तेल की परत उस संपर्क को होने ही नहीं देती — इसलिए रंग ऊपर तैरता रहता है और नहाते ही बह जाता है। जो यह नहीं बचाता वो ज़्यादा ज़रूरी है: आँखों के लिए तेल कुछ नहीं करता, और चाँदी, काले या 'पक्के' कहे जाने वाले रंगों में वो चीज़ें होती हैं जो त्वचा जलाती हैं और आँख की रोशनी तक ले जा सकती हैं। उन्हें तेल से नहीं, मना करके रोका जाता है। रंग आँख में जाए तो सादे पानी से धोते रहो और डॉक्टर के पास जाओ।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12712,17 +15278,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "baal",
       "tyohar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T04:00:00Z"
+    "created_at": "2026-07-07T16:00:00Z"
   },
   {
-    "id": "19ae1843-91de-877b-be54-4613ded2ab0d",
-    "title": "Holi ke rang se pehle naakhun par nail polish",
-    "description": "Saaf nail polish ki parat lagaa lo — rang naakhun ke andar nahi baithta, jo hafton tak jaata nahi.",
+    "id": "d65a54c2-1bf9-a76c-6d00-7e506889ce55",
+    "title": "Holi se pehle naakhun par nail polish",
+    "description": "Saaf nail polish ki ek parat naakhun par laga lo. Naakhun dekhne mein thos hai par usme bahut baareek chhed hote hain, aur rang ka kan unme ghus ke baith jaata hai — isliye haath ka rang shaam ko chala jaata hai aur naakhun ka hafton tak nahi jaata, kyunki woh naakhun badhne ke saath hi bahar aata hai. Polish un chhedon ko band kar deti hai. Naakhun ke neeche aur kinaron par bhi lagao, wahi sabse zyada pakadte hain. Yeh rang rokta hai, nuksan nahi: jo rang tvacha jalaye woh naakhun ke neeche bhi wahi karega.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12734,17 +15306,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "naakhun",
       "tyohar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T10:00:00Z"
+    "created_at": "2026-07-07T22:00:00Z"
   },
   {
-    "id": "112a8462-7898-2d70-98e9-f278bdddaf84",
-    "title": "मिठाई का डिब्बा फ्रिज में नहीं",
-    "description": "दूध वाली मिठाई फ्रिज में, पर सूखी मिठाई और मिठाई जैसे लड्डू बाहर ही बेहतर रहते हैं। फ्रिज उन्हें सख्त कर देता है।",
+    "id": "4737aa81-08d6-ec7d-45d4-5d52924f9df2",
+    "title": "मिठाई — दूध वाली फ्रिज में, सूखी बाहर",
+    "description": "बर्फी, रसगुल्ला और छेने की मिठाई फ्रिज में; बेसन के लड्डू, सूखा मेवा और चिक्की बाहर डिब्बे में। दूध वाली मिठाई में पानी और प्रोटीन दोनों हैं और उसमें बैक्टीरिया कमरे के तापमान पर घंटों में बढ़ते हैं, इसलिए वो फ्रिज की चीज़ है — गर्मी में उसे दो घंटे से ज़्यादा बाहर रखना सचमुच बीमार करता है, और मिठाई से होने वाली ज़्यादातर गड़बड़ी इसी से होती है। सूखी मिठाई में पानी नहीं है, इसलिए उसे फ्रिज की ज़रूरत नहीं और ठंड उसकी चिकनाई जमा कर उसे सख्त और भुरभुरा कर देती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12756,17 +15334,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tyohar",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T16:00:00Z"
+    "created_at": "2026-07-08T04:00:00Z"
   },
   {
-    "id": "65158fb2-5761-4205-3790-82dedd993c86",
-    "title": "Tyohar par mehmaan — chai ka paani pehle se",
-    "description": "Adrak-elaichi kuta hua aur chai ka masala pehle se ek dabbe mein. Har baar mehmaan aane par shuru se shuru karna nahi padta.",
+    "id": "1b245f5f-9b5e-99d5-a5a9-23a8bd4150fd",
+    "title": "Tyohar par mehmaan — chai ka masala pehle se",
+    "description": "Adrak kuta hua, elaichi peesi hui aur chai ka masala — teenon ek dabbe mein pehle se. Mehmaan ek saath nahi aate, char baar aate hain, aur har baar shuru se adrak kootna wahi kaam chaar baar karna hai; ek baar ka kaam char baar kaam deta hai. Masala chhoti maatra mein banao: peesa masala kuch hafton mein khushbu kho deta hai, kyunki uske tel hawa mein ud jaate hain. Kuta adrak fridge mein do din se zyada nahi, uske baad woh kaala aur kadwa padne lagta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12778,17 +15362,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tyohar",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-07T22:00:00Z"
+    "created_at": "2026-07-08T10:00:00Z"
   },
   {
-    "id": "51843958-6397-549e-0b02-e263d15d5bd7",
-    "title": "पटाखे जलाते वक्त बाल्टी पास",
-    "description": "पानी की एक भरी बाल्टी और एक रेत की बाल्टी पास रखो। जूते पहनो, सूती कपड़े पहनो — सिंथेटिक पिघल कर त्वचा से चिपकता है।",
+    "id": "62128f8a-4d30-45a1-4243-c9cb26826329",
+    "title": "पटाखे जलाते वक्त दो बाल्टी — पानी और रेत",
+    "description": "पानी की एक भरी बाल्टी और रेत की एक बाल्टी पास रखो, जूते पहनो, और सूती कपड़े पहनो। सिंथेटिक कपड़ा आग से जलता नहीं, पिघलता है और त्वचा से चिपक जाता है — इसीलिए उसकी जलन सूती कपड़े की जलन से कहीं गहरी होती है। रेत इसलिए कि कुछ चीज़ें पानी से और भड़कती हैं, और वो उन्हें हवा से काट देती है। जल जाने पर जली जगह को बहते ठंडे पानी के नीचे बीस मिनट रखो — टूथपेस्ट, तेल, मक्खन या बर्फ कभी नहीं, वो गर्मी अंदर रोक लेते हैं और चोट बढ़ाते हैं। हथेली से बड़ी जलन, चेहरे की जलन या छाले अस्पताल जाते हैं, घरेलू नुस्खे नहीं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12800,17 +15390,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "aag"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T04:00:00Z"
+    "created_at": "2026-07-08T16:00:00Z"
   },
   {
-    "id": "ab31fd4e-d9fa-bd76-fcdf-44d742273d9b",
-    "title": "Patakhe ke baad bachhe hue ko paani mein",
-    "description": "Na chale patakhe ko dobara mat chhuo — paani ki balti mein daal do aur subah phenko. Zyadातar chot wahi se lagti hai.",
+    "id": "d0b63e01-abf5-f41f-6ddf-cddfc28fb4f9",
+    "title": "Na chale patakhe ko dobara mat chhuo",
+    "description": "Jo patakha na chale use dobara jalane ki koshish kabhi mat karo — door se paani ki balti mein daal do aur subah phenko. Uski baati andar hi andar bina dikhe sulagti reh sakti hai, isliye use uthane ya naya diya lagane ke us ek pal mein woh phat ta hai — aur us waqt woh haath aur chehre se chipka hua hota hai. Diwali ki sabse aam gambheer chot theek yahi hai, aur yeh bachchon ke saath sabse zyada hoti hai. Paani use bujhata nahi, use bekaar karta hai. Bachche ke haath mein patakha kabhi nahi, aur kisi ko use uthane ke liye mat bhejo.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12822,17 +15418,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "bachche"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T10:00:00Z"
+    "created_at": "2026-07-08T22:00:00Z"
   },
   {
-    "id": "a784abf8-775c-e6b2-df10-1715bac381ce",
-    "title": "शादी के कपड़े पहले से पहन कर देखो",
-    "description": "फंक्शन से तीन दिन पहले पूरा सेट पहन कर देखो — बटन, ज़िप, लंबाई, जूते। उसी दिन पता चलना सबसे बुरा है।",
+    "id": "556df197-31b4-105b-d0e5-7963caf4aac7",
+    "title": "शादी के कपड़े तीन दिन पहले पहन कर देखो",
+    "description": "फंक्शन से तीन दिन पहले पूरा सेट पहन कर देखो — बटन, ज़िप, लंबाई, जूते और जो नीचे पहना जाएगा वो भी। कपड़े महीनों पहले सिलते या खरीदे जाते हैं और शरीर तब से बदल जाता है, और सबसे ज़्यादा गड़बड़ी छोटी चीज़ों में निकलती है: टूटा हुक, छोटा ब्लाउज़, लंबी पैंट, काटने वाले जूते। तीन दिन इसलिए कि दर्जी को वक्त मिल जाए — उसी दिन सुबह पता चलना सबसे बुरी हालत है, क्योंकि उस दिन हर दर्जी के पास यही काम होता है। नए जूते दो-तीन दिन घर में पहन लो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12844,17 +15446,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tyohar",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T16:00:00Z"
+    "created_at": "2026-07-09T04:00:00Z"
   },
   {
-    "id": "d77b6837-5a03-74c8-ee61-5663be961b83",
-    "title": "Function mein phone ka power bank",
-    "description": "Pure din photo aur call — phone dopahar tak khatam. Ek chhota power bank jeb mein, charger dhoondhne se behtar.",
+    "id": "ce7df78f-d7eb-c306-fc20-80c3ec387f36",
+    "title": "Function ke din power bank jeb mein",
+    "description": "Ek chhota power bank jeb mein, aur charger alag. Function mein phone subah se photo, video aur call teenon par chalta hai aur screen lagataar jali rehti hai, isliye woh dopahar tak khatm ho jaata hai — aur theek us waqt woh aapka camera, paisa aur milne ki jagah teenon hota hai. Shaadi ke hall mein khali socket dhoondhna aur phir phone wahan chhodna, dono bure vikalp hain. Flight mein power bank haath wale bag mein hi rakha jaata hai, check-in bag mein nahi — niyam ki baat hai aur aag ki bhi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12866,17 +15474,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "charge",
       "tyohar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-08T22:00:00Z"
+    "created_at": "2026-07-09T10:00:00Z"
   },
   {
-    "id": "637a64cf-b293-ff6c-7058-406bf5373ce1",
-    "title": "तेल के दिये के नीचे थाली",
-    "description": "दीये सीधे फर्श या रेलिंग पर मत रखो — नीचे थाली या फॉयल। तेल का दाग पत्थर से महीनों नहीं जाता।",
+    "id": "1811adb1-d3c1-5323-ad4e-2edfd18fa952",
+    "title": "तेल के दीये के नीचे थाली",
+    "description": "दीये सीधे फर्श, रेलिंग या लकड़ी पर मत रखो — नीचे थाली, टाइल का टुकड़ा या फॉयल रखो। पत्थर और सीमेंट में बारीक छेद होते हैं और तेल उनमें नीचे तक उतर जाता है, इसलिए वो सतह का दाग नहीं रहता जिसे पोंछा जा सके — वहीं जम कर वो महीनों में गहरा होता जाता है। ताज़ा गिरे तेल पर तुरंत टैल्कम या सूखा आटा डाल दो, वो सोख लेता है; सूख चुके दाग पर यह काम नहीं करता। थाली आग के लिहाज़ से भी ठीक है, क्योंकि दीया उस पर फिसलता नहीं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12888,17 +15502,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "tyohar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T04:00:00Z"
+    "created_at": "2026-07-09T16:00:00Z"
   },
   {
-    "id": "a5872477-3a82-3c56-f7d8-2c0742b6f69f",
-    "title": "Ganpati ke phool aur nirmalya alag",
-    "description": "Phool aur patte alag thaili mein — woh khaad ban jaate hain. Plastic aur thermocol alag. Visarjan ke baad ka kaam aadha ho jaata hai.",
+    "id": "aea6d529-16f2-ac77-53ac-50bf54a08843",
+    "title": "Ganpati ke phool aur nirmalya alag thaili mein",
+    "description": "Phool, patte aur nariyal ek thaili mein; plastic, thermocol aur chamki doosri mein. Phool aur patte kuch hafton mein khaad ban jaate hain, par ek plastic ki thaili unke saath mil jaaye to poora dher na khaad banta hai na kahin jaata hai — isliye alag karna visarjan ke baad nahi, pehle hota hai. Nadi aur talab mein woh dono alag kism ka nuksan karte hain: phool paani ka oxygen khaa jaate hain, aur thermocol tootta hi nahi. Bade shahron mein society ya nagar palika phool alag se le jaati hai — ek baar pooch lo, phir woh har saal ka tarika ban jaata hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12910,17 +15530,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kooda",
       "tyohar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T10:00:00Z"
+    "created_at": "2026-07-09T22:00:00Z"
   },
   {
     "id": "4b561e9e-2235-af5a-a2db-ba90df577e4d",
     "title": "स्कूल बैग रात को ही लगाओ",
-    "description": "बैग, यूनिफॉर्म, जूते और पानी की बोतल रात को तैयार। सुबह की आधी चिल्लाहट वहीं खत्म हो जाती है।",
+    "description": "बैग, यूनिफॉर्म, जूते और पानी की बोतल रात को तैयार करके दरवाज़े के पास रख दो। सुबह की चिल्लाहट आलस से नहीं, एक तय समय में कई काम साथ पड़ने से होती है — बस का वक्त हिल नहीं सकता, इसलिए दबाव पूरा घर पर आता है, और वही काम रात में बिना दबाव के हो जाता है। बच्चे से खुद लगवाओ, आप मत लगाओ: तब वो उसकी आदत बनती है और भूली चीज़ का नतीजा भी उसी का होता है। डायरी रात को देखो — सुबह पता चलने वाली कॉपी ही सबसे बुरी खबर है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12932,17 +15558,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "subah",
       "routine"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T16:00:00Z"
+    "created_at": "2026-07-10T04:00:00Z"
   },
   {
     "id": "42db262e-0a3f-f993-91a4-51a039685ed1",
     "title": "Tiffin ka chawal thali par thanda karo",
-    "description": "Garam chawal seedha dabbe mein band karoge to bhaap andar baithegi aur lunch tak boo aayegi. Thali par phaila ke thanda karo.",
+    "description": "Garam chawal ya sabzi thali par phaila ke thanda karo, phir dabbe mein band karo. Garam khana band dabbe mein bhaap chhodta hai, aur woh bhaap wahin paani ban ke khane par wapas girti hai — isliye lunch tak woh gila, lei jaisa aur boo wala ho jaata hai. Yeh swaad se zyada ki baat hai: gungune, nam, band dabbe mein bacteria sabse tezi se badhte hain, aur chaar ghante uske liye kaafi hote hain. Garmi mein dahi aur doodh wali cheez tiffin mein mat bhejo, aur dabba bag ke beech mein rakho, bahar ki taraf nahi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12954,17 +15586,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "school",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-09T22:00:00Z"
+    "created_at": "2026-07-10T10:00:00Z"
   },
   {
     "id": "a669ee61-2e10-61b0-a1ac-f378e9512ac4",
     "title": "किताब पर कवर — पुराना कैलेंडर",
-    "description": "पुराना कैलेंडर मोटा और मुफ्त है, और ब्राउन पेपर से ज़्यादा चलता है। उल्टी तरफ नाम लिखने की जगह भी बन जाती है।",
+    "description": "पुराने कैलेंडर के पन्ने किताब के कवर के लिए सबसे अच्छे हैं: वो मोटे हैं और एक तरफ से चिकने, इसलिए पानी की बूँद तुरंत अंदर नहीं जाती और कोने ब्राउन पेपर की तरह जल्दी नहीं मुड़ते — और वो मुफ्त हैं, जबकि हर साल कवर खरीदना एक पूरी किताब के बराबर खर्च बन जाता है। उल्टी सफेद तरफ नाम लिखने की जगह बन जाती है। चमकदार छपाई वाले पन्ने पर पेन नहीं चलता, वहाँ नाम के लिए अलग कागज़ चिपकाओ।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12976,17 +15614,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "school",
       "reuse"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T04:00:00Z"
+    "created_at": "2026-07-10T16:00:00Z"
   },
   {
     "id": "eeaaa71a-2b4b-2d54-0569-e8dadcd31b42",
     "title": "Padhai ka ek hi kona",
-    "description": "Ek hi mez, ek hi kursi, har roz. Dimaag us jagah ko padhai se jodna seekh leta hai — bistar par padhne se yahi nahi hota.",
+    "description": "Ek hi mez, ek hi kursi, har roz. Dimaag jagah ko kaam se jodna seekh leta hai — wahi mez par baithne par dhyan lagne mein kam waqt lagta hai, kyunki shuru karne ka faisla aadat ban chuka hota hai. Isi karan bistar par padhna dono taraf se nuksan karta hai: wahan padhai mein dhyan nahi lagta, aur raat ko neend aane mein bhi der hoti hai, kyunki bistar ab jaagne ki jagah bhi ban gaya hai. Kona chhota ho to chalega, par wahan uska saman rahe aur TV ka shor na pahunche.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -12998,17 +15642,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachche",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T10:00:00Z"
+    "created_at": "2026-07-10T22:00:00Z"
   },
   {
     "id": "868f285d-20f9-be17-ee1d-fbcf4726f9fe",
     "title": "पचास मिनट पढ़ो, दस मिनट उठो",
-    "description": "लगातार तीन घंटे बैठने से पचास-दस का चक्र ज़्यादा याद रहता है। ब्रेक में फोन नहीं — उठ कर पानी पियो।",
+    "description": "पचास मिनट पढ़ाई, दस मिनट उठ कर चलना — लगातार तीन घंटे बैठने से यह ज़्यादा याद रहता है। ध्यान की क्षमता लगातार घटती है, और एक हद के बाद पढ़ा हुआ दर्ज होना लगभग बंद हो जाता है जबकि कुर्सी पर बैठा वक्त बढ़ता रहता है — इसीलिए लंबे घंटे मेहनत जैसे लगते हैं और नतीजा नहीं देते। ब्रेक में फोन नहीं: अभी पढ़ी बात को जमने में कुछ मिनट लगते हैं, और उस बीच आई नई जानकारी उसे दबा देती है। उठो, पानी पियो, खिड़की से बाहर देखो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13020,17 +15670,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "samay",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T16:00:00Z"
+    "created_at": "2026-07-11T04:00:00Z"
   },
   {
-    "id": "0edf8ed0-d52f-6c9e-66fb-9fad4bfdc552",
-    "title": "Bachche ki drawing diwar par, almirah mein nahi",
-    "description": "Ek chhoti jagah tay kar do jahan uski banayi cheezein lagti hain, aur mahine mein badlo. Purani photo kheench ke rakh lo.",
+    "id": "0df209aa-1e8f-e998-8dbe-0cbd017a945f",
+    "title": "Bachche ki banayi cheezein diwar par",
+    "description": "Ek chhoti jagah tay kar do jahan uski banayi cheezein lagti hain, aur mahine mein badlo. Almirah mein rakhi drawing bachche ke liye phenki hui ke barabar hai — use farq is baat se padta hai ki uska kaam dikhta hai aur ghar mein uski jagah hai, aur yahi woh cheez hai jo use phir banane ke liye uthati hai. Jagah tay honi chahiye, poori deewar nahi: har cheez lagane par koi cheez khaas nahi rehti. Purani drawing phenkne se pehle uski photo kheench lo, taareekh ke saath.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13042,17 +15698,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "ghar",
       "khushi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-10T22:00:00Z"
+    "created_at": "2026-07-11T10:00:00Z"
   },
   {
-    "id": "7b7b9f26-5794-9708-6825-05ac4918f9e1",
-    "title": "होमवर्क के लिए टाइमर",
-    "description": "घड़ी लगा दो और टेबल पर रख दो। बच्चे को दिखता है कि कितना बचा है — 'और कितनी देर' वाला झगड़ा खत्म।",
+    "id": "067d7962-0880-4ee3-58bf-3602ee1f030b",
+    "title": "होमवर्क के लिए टाइमर मेज़ पर",
+    "description": "घड़ी या टाइमर लगा कर मेज़ पर बच्चे के सामने रख दो। छोटे बच्चे के पास वक्त का अंदाज़ा नहीं होता, इसलिए 'थोड़ी देर और' उसे अनंत लगता है और वही 'और कितनी देर' का झगड़ा हर रोज़ होता है — दिखती घड़ी उस बहस को हटा देती है, क्योंकि अब सीमा आपकी नहीं, घड़ी की है। बीस-पच्चीस मिनट से शुरू करो। टाइमर को सज़ा मत बनाओ: बजने पर काम अधूरा हो तो उसे बढ़ाना है, और अगले दिन का वक्त उसी हिसाब से तय करना है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13064,17 +15726,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "samay",
       "padhai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T04:00:00Z"
+    "created_at": "2026-07-11T16:00:00Z"
   },
   {
-    "id": "42ca8067-c8b1-e7ee-99ab-3875c2115f8c",
-    "title": "बच्चों के कपड़े पर नाम",
-    "description": "स्वेटर, पानी की बोतल और लंच बॉक्स पर नाम लिख दो। स्कूल में सबसे ज़्यादा यही तीन खोते हैं।",
+    "id": "59600eba-9b64-7660-511c-f1c4b312633b",
+    "title": "बच्चों की चीज़ों पर नाम",
+    "description": "स्वेटर, पानी की बोतल और लंच बॉक्स पर नाम लिखो — स्कूल में सबसे ज़्यादा यही तीन खोते हैं। तीनों में एक बात आम है: बच्चा इन्हें पहन कर या पकड़ कर नहीं बैठता, वो इन्हें कहीं रख कर भूल जाता है, और एक जैसी सौ बोतलों में बिना नाम की बोतल किसी की नहीं रहती। नाम उसे खो जाने से नहीं बचाता, वापस आने लायक बनाता है। स्वेटर पर नाम अंदर के लेबल पर लिखो और धुलाई के बाद देख लो — मार्कर की स्याही दो-तीन धुलाई में हल्की पड़ जाती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13086,17 +15754,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapde",
       "kho jana"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T10:00:00Z"
+    "created_at": "2026-07-11T22:00:00Z"
   },
   {
     "id": "0422e82c-0ba3-9d39-2e6a-d0eef02a85d7",
     "title": "Bachche ko paise ka hisaab chhoti umar se",
-    "description": "Hafte ka thoda paisa aur apna hisaab rakhne ki azaadi. Bees saal ki umar mein seekhne se das saal ki umar mein seekhna sasta padta hai.",
+    "description": "Hafte mein thoda tay paisa do, aur use kharch karne ki poori azaadi bhi — galat kharch par bhi. Paise ka hisaab padhane se nahi, galti se aata hai: jo bachcha apna hafte ka paisa do din mein kharch karke paanch din khali baithta hai, woh us baat ko samajh jaata hai jo samjhane se kabhi samajh nahi aati. Yeh seekh das saal ki umar mein saste mein milti hai, kyunki tab galti ka daam chhota hai; bees saal ki umar mein wahi galti udhaar aur card ke saath aati hai. Bachaye paise par sawal mat karo, aur kami poori karne ke liye beech mein paisa mat do.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13108,17 +15782,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "aadat",
       "seekh"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T16:00:00Z"
+    "created_at": "2026-07-12T04:00:00Z"
   },
   {
     "id": "0d0b34cc-d49e-245f-78cd-c1586d3dae39",
     "title": "Chai patti aur sabzi ke chhilke se khaad",
-    "description": "Chai patti dho ke, sabzi ke chhilke aur ande ke chhilke ek dabbe mein. Teen hafte mein khaad. Pakka khana, doodh aur tel kabhi nahi daalna — badbu aur chuhe.",
+    "description": "Chai patti dho ke, sabzi ke chhilke aur ande ke chhilke ek hawadaar dabbe mein — teen-chaar hafte mein khaad ban jaati hai. Khaad banana bacteria aur fungus ka kaam hai, aur unhe hawa chahiye; hawa milne par woh cheezon ko todte hain aur boo nahi aati. Pakka khana, doodh, tel aur maans kabhi nahi daalna: unme chikanai aur protein hai, woh hawa ke bina sadte hain, aur wahi badbu aur chuhe laate hain. Dabbe ko hafte mein ek baar hilao, aur usme nami itni rahe ki mutthi mein daba ke ek-do boond nikle — poora gila dher kaala hoke badbu dene lagta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13130,17 +15810,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paudhe",
       "bagicha"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-11T22:00:00Z"
+    "created_at": "2026-07-12T10:00:00Z"
   },
   {
-    "id": "34310f7d-bf87-b9a1-d9c7-a8b828a0dac6",
-    "title": "पौधों को उँगली से जाँचो",
-    "description": "मिट्टी में उँगली एक इंच डालो — गीली लगे तो पानी मत दो। ज़्यादातर घरेलू पौधे ज़्यादा पानी से मरते हैं, कम से नहीं।",
+    "id": "a5d1e7ae-34f9-b9ba-59a4-ec9ce0d1b2c2",
+    "title": "पौधों को उँगली से जाँचो, घड़ी से नहीं",
+    "description": "मिट्टी में उँगली एक इंच डालो — नीचे गीली लगे तो पानी मत दो, चाहे ऊपर से सूखी दिख रही हो। घर के ज़्यादातर पौधे कम पानी से नहीं, ज़्यादा पानी से मरते हैं: भरी मिट्टी में जड़ को हवा नहीं मिलती और वो सड़ जाती है, और सड़ी जड़ पानी उठाना बंद कर देती है — इसलिए पौधा मुरझा जाता है, जो देखने में प्यास जैसा लगता है, और लोग और पानी डाल देते हैं। यही चक्र उसे मार देता है। रसीले पौधे और कैक्टस इससे भी कम पानी चाहते हैं, और फर्न ज़्यादा — एक नियम सब गमलों पर नहीं चलता।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13152,17 +15838,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bagicha",
       "garden"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T04:00:00Z"
+    "created_at": "2026-07-12T16:00:00Z"
   },
   {
-    "id": "baacb3c1-e434-3a28-d400-a75710f161ac",
-    "title": "Gamla ghumate raho hafte mein ek baar",
-    "description": "Paudha roshni ki taraf jhuk jaata hai. Hafte mein ek baar gamla ghuma do — seedha badhta hai.",
+    "id": "4b55a35b-1045-6a51-b4fa-cc27e5b2ee0d",
+    "title": "Gamla hafte mein ek baar ghumao",
+    "description": "Hafte mein ek baar gamle ko thoda ghuma do. Paudhe ke andar ek hormone roshni se door wali taraf jama hota hai aur wahi hissa zyada badhta hai, isliye poora paudha roshni ki taraf jhuk jaata hai — balcony aur khidki ke paudhe isi karan ek taraf se bhare aur doosri taraf se khali dikhte hain, aur bahut jhuk jaane ke baad woh seedha nahi hota. Ghumane se dono taraf barabar roshni milti rehti hai. Jis paudhe par kaliyan aa rahi hon use us waqt mat ghumao: kai paudhe us haalat mein jagah badalne par kaliyan gira dete hain.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13174,17 +15866,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bagicha",
       "garden"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T10:00:00Z"
+    "created_at": "2026-07-12T22:00:00Z"
   },
   {
     "id": "5d7c3d02-c745-7b2e-ee8f-d15bd9f6ca79",
     "title": "अंडे के छिलके पीस कर मिट्टी में",
-    "description": "सूखे छिलके पीस कर मिट्टी में मिला दो — कैल्शियम मिलता है और टमाटर-मिर्च को खास फायदा होता है।",
+    "description": "सूखे अंडे के छिलके बारीक पीस कर मिट्टी में मिला दो। छिलका लगभग पूरा कैल्शियम है, और टमाटर और मिर्च में फल के पेंदे का काला पड़ना अक्सर कैल्शियम न पहुँचने से होता है — इसलिए यह काम का है। पर ईमानदारी से: यह धीमा है। छिलका मिट्टी में घुलने में महीनों लेता है, इसलिए यह आज की कमी का इलाज नहीं, अगले मौसम की तैयारी है, और मोटे टुकड़े सालों पड़े रहते हैं — पीसना इसीलिए ज़रूरी है। एक आम बात गलत है: छिलके की धार घोंघे या चींटी को नहीं रोकती, वो उस पर से आराम से निकल जाते हैं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13196,17 +15894,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paudhe",
       "bagicha"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T16:00:00Z"
+    "created_at": "2026-07-13T04:00:00Z"
   },
   {
     "id": "2d9570a8-4321-27ae-5690-1f34be61cda6",
     "title": "छत के गमले सीधे फर्श पर नहीं",
-    "description": "गमले के नीचे ईंट या स्टैंड रखो। सीधे फर्श पर रखा गमला नीचे वाली छत में सीलन कर देता है।",
+    "description": "हर गमले के नीचे दो ईंट या लोहे का स्टैंड रखो। गमले से रिसा पानी छत की सतह पर उसी जगह ठहरा रहता है, और सीमेंट में बारीक छेद होते हैं जिनसे वो धीरे-धीरे अंदर उतरता है — इसलिए नीचे वाले कमरे की छत में सीलन और पपड़ी गमले के ठीक नीचे बनती है, और यह मरम्मत महँगी होती है। ईंट उस पानी को बहने और सूखने देती है। एक ध्यान रखने की बात: गमले के नीचे रखी तश्तरी में जमा पानी मच्छर का घर बन जाता है, इसलिए तश्तरी के बजाय ईंट ही बेहतर है, और जमा पानी हफ्ते में एक बार गिरा दो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13218,17 +15922,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "seelan",
       "bagicha"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-12T22:00:00Z"
+    "created_at": "2026-07-13T10:00:00Z"
   },
   {
     "id": "3313622e-10cc-1a4a-05fa-f7d1cfe46bd8",
     "title": "Kadi patta ka paudha har ghar mein",
-    "description": "Kadi patta balcony mein aaram se ugta hai aur saal bhar milta rehta hai. Dukaan se roz lane ki jhanjhat khatam.",
+    "description": "Ek kadi patte ka paudha balcony mein lagao. Dukaan se laaya patta do din mein kaala pad jaata hai kyunki tootne ke baad uske khushbu wale tel ud jaate hain — isliye kadi patta woh cheez hai jiska taza hona sabse zyada mayne rakhta hai, aur paudhe se toda patta usi waqt ka hota hai. Woh gamle mein aaram se chalta hai aur saal bhar milta hai. Use dhoop chahiye, kam se kam chaar-paanch ghante; chhaanv wali balcony mein woh patla aur kamzor rehta hai. Sardi mein uske patte girte hain aur badhna ruk jaata hai — woh marna nahi hai, use us waqt kam paani do aur chhodo.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13240,17 +15950,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "rasoi",
       "bagicha"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T04:00:00Z"
+    "created_at": "2026-07-13T16:00:00Z"
   },
   {
-    "id": "684513b1-8104-59ff-fcec-a8a8d055dffd",
-    "title": "पौधों पर नीम का पानी",
-    "description": "नीम के पत्ते रात भर पानी में भिगो कर छान लो और पौधों पर छिड़को। छोटे कीड़े कम होते हैं और रसायन नहीं लगता।",
+    "id": "a9097f2d-a1d8-b1de-bba3-61221c36a73a",
+    "title": "पौधों पर नीम का पानी, शाम को",
+    "description": "नीम के पत्ते रात भर पानी में भिगो कर, मसल कर, छान कर पौधों पर छिड़को — पत्तों के नीचे की तरफ भी। नीम में एक यौगिक होता है जो नरम शरीर वाले कीड़ों का खाना और बढ़ना दोनों रोक देता है, इसलिए यह माहू और सफेद मक्खी जैसे कीड़ों पर सचमुच काम करता है, और रसायन नहीं लगता। सीमाएँ साफ हैं: यह हर कीड़े पर नहीं चलता और सख्त खोल वाले कीड़ों पर लगभग बेअसर है, और यह तुरंत नहीं मारता — कई दिन दोहराना पड़ता है। बारिश इसे धो देती है, और धूप में छिड़काव पत्ते जला देता है, इसलिए शाम को ही।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13262,17 +15978,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "neem",
       "bagicha"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T10:00:00Z"
+    "created_at": "2026-07-13T22:00:00Z"
   },
   {
     "id": "47e7f756-1c2d-6fc0-eac8-ef1ee7a88ff9",
     "title": "तिफ़िन का कपड़ा ही मेज़ की चटाई",
-    "description": "जिस कपड़े में डिब्बा बँधा है वही मेज़ पर बिछा लो। कुछ गिरे तो मेज़ नहीं, कपड़ा गंदा होता है।",
+    "description": "जिस कपड़े में डिब्बा बँधा है उसी को मेज़ पर बिछा लो। दफ्तर की मेज़ खाने की मेज़ नहीं है: उस पर कागज़, कीबोर्ड और तार होते हैं, और गिरा तेल या दाल कागज़ में समा जाती है और कीबोर्ड की चाबियों के नीचे चली जाती है, जहाँ से वो निकलती नहीं। कपड़ा उस पूरे खतरे को एक धुल जाने वाली चीज़ पर ले आता है। कपड़े को रोज़ बदलो — वही कपड़ा हफ्ते भर डिब्बे के साथ बँधा रहे तो वो डिब्बे को ही गंदा करता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13284,17 +16006,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "lunch",
       "kapda"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T16:00:00Z"
+    "created_at": "2026-07-14T04:00:00Z"
   },
   {
     "id": "24a0141b-5cfb-f79c-047a-7f854a9c5e55",
     "title": "Laptop ko peeche se uthao",
-    "description": "Do kitaabein peeche rakh ke laptop uthao — neeche hawa chalti hai aur gardan bhi seedhi rehti hai.",
+    "description": "Do kitaabein peeche rakh ke laptop ka pichhla hissa uthao. Laptop neeche ke chhedon se thandi hawa kheenchta hai, aur chapti mez us raaste ko lagbhag band kar deti hai — aur garam hone par processor khud apni raftaar ghata leta hai, apne aap ko bachane ke liye; isliye garam laptop sirf garam nahi hota, dheema bhi ho jaata hai. Uthane se hawa ka raasta khul jaata hai aur gardan bhi seedhi rehti hai. Gadde ya bistar par laptop sabse bura hai, wahan kapda chhed hi band kar deta hai. Lambe kaam ke liye alag keyboard behtar hai, kyunki uthe laptop par kalaai mud jaati hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13306,39 +16034,51 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "office",
       "cooling"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-13T22:00:00Z"
+    "created_at": "2026-07-14T10:00:00Z"
   },
   {
-    "id": "924a8426-e11f-d09b-a7bb-aecd45fd9138",
-    "title": "मेज़ पर पानी की बोतल, गिलास नहीं",
-    "description": "भरी बोतल सामने दिखती रहे तो पानी पीना याद रहता है। गिलास खाली होते ही भूल जाते हैं।",
+    "id": "3da2e8bc-43c2-4f64-7811-a7c0268a74cb",
+    "title": "फोन उल्टा रखो, स्क्रीन नीचे",
+    "description": "काम करते वक्त फोन मेज़ पर उल्टा रखो, या दराज़ में। एक नोटिफिकेशन देख लेने के बाद ध्यान वापस उस काम पर लौटने में मिनट लगते हैं, और उस बीच का आधा ध्यान उसी खबर पर लगा रहता है — यानी नुकसान उन दस सेकंड का नहीं जो फोन देखने में गए, उसके बाद के उन मिनटों का है। दिखती स्क्रीन यह बार-बार करवाती है। साइलेंट करना काफी नहीं, क्योंकि जलती स्क्रीन खुद एक इशारा है। जिस काम में फोन पर कॉल आनी है वहाँ यह नहीं चलेगा — वहाँ बस नोटिफिकेशन बंद करो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
     "category": "rozmarra",
     "suggested_category": null,
     "problem_tags": [
-      "paani",
+      "phone",
+      "dhyan",
       "office",
-      "aadat",
-      "health"
+      "kaam"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T04:00:00Z"
+    "created_at": "2026-07-14T16:00:00Z"
   },
   {
     "id": "df8a1fdd-39eb-edcc-d98e-e3fabf317b7f",
     "title": "Din ke teen kaam, subah hi likh lo",
-    "description": "Teen, zyada nahi. Lambi list dekh ke koi shuru hi nahi karta, aur chhoti list poori ho jaati hai.",
+    "description": "Subah teen kaam likho, teen hi — zyada nahi. Lambi list dekh ke kaam shuru nahi hota, kyunki pehle yeh chunna padta hai ki kahan se shuru karein, aur wahi chunav sabse thakane wala hissa hai; teen kaam mein chunav khatm ho jaata hai aur list poori bhi ho jaati hai, jo agle din use dohrane ki wajah banti hai. Teenon mein se ek sabse bhaari kaam ho aur woh pehla ho. Yeh list baaki kaamon ko mitati nahi — chhote kaam din bhar aate rehte hain; yeh sirf tay karti hai ki din ke aakhir mein kya hona hi chahiye tha.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13350,17 +16090,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "samay",
       "routine"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T10:00:00Z"
+    "created_at": "2026-07-14T22:00:00Z"
   },
   {
     "id": "9be28721-3463-1afd-c019-ea942dce60dc",
     "title": "मीटिंग के बाद दो लाइन लिख लो",
-    "description": "क्या तय हुआ और किसे करना है — दो लाइन, उसी वक्त। हफ्ते बाद किसी को याद नहीं रहता और यही लिखा हुआ काम आता है।",
+    "description": "क्या तय हुआ और किसे करना है — दो लाइन, उसी वक्त, और उन्हीं लोगों को भेज दो। बातचीत की याद घंटों में धुँधली होती है, और उससे बड़ी बात यह है कि हर आदमी अपना हिस्सा अलग याद रखता है — इसलिए हफ्ते बाद झगड़ा 'किसने क्या कहा' पर नहीं, 'क्या तय हुआ था' पर होता है, और वहाँ किसी की याद सबूत नहीं होती। लिखा हुआ वो सबूत बन जाता है। पूरा ब्यौरा मत लिखो, वो कोई नहीं पढ़ता: फैसला, काम और नाम — बस यही तीन चीज़ें।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13372,17 +16118,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "yaad",
       "kaam"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T16:00:00Z"
+    "created_at": "2026-07-15T04:00:00Z"
   },
   {
     "id": "f16c3153-51dd-1b32-fd05-9df4f8c8e892",
     "title": "Keyboard ulta karke jhaado",
-    "description": "Mahine mein ek baar keyboard ulta karke halke se thapthapao. Jo girta hai woh dekh ke hi pata chalta hai ki kyun atak raha tha.",
+    "description": "Mahine mein ek baar laptop band karke keyboard ulta karo aur peeth par halke se thapthapao. Roti ke tukde, dhool aur baal chaabi ke neeche jaa ke uski spring ko poora uthne nahi dete — isliye chaabi atakti hai ya do baar chalti hai, aur bahar se keyboard saaf dikhta rehta hai. Yeh sirf sookhi gandagi ke liye hai. Agar chai ya paani gir gaya ho to kaam ulta hai aur jaldi ka hai: turant band karo, plug nikalo, ulta karke rakho aur use kholne ya sukhane ke liye service par le jao — thapthapana wahan kaafi nahi hota.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13394,17 +16146,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "laptop",
       "office"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-14T22:00:00Z"
+    "created_at": "2026-07-15T10:00:00Z"
   },
   {
-    "id": "cad963e6-369b-c180-e1aa-ac653ea788fc",
-    "title": "स्क्रीन आँख से एक हाथ दूर",
-    "description": "स्क्रीन एक हाथ की दूरी पर और आँख के स्तर से थोड़ी नीचे। हर बीस मिनट में बीस सेकंड दूर देखो — आँख का दर्द आधा हो जाता है।",
+    "id": "8ced87ba-8068-d6fb-cfc9-a12faaa53b16",
+    "title": "स्क्रीन एक हाथ दूर, आँख के स्तर से नीचे",
+    "description": "स्क्रीन को एक फैली बाँह की दूरी पर रखो, और उसका ऊपरी किनारा आँख के स्तर से थोड़ा नीचे। बहुत पास की स्क्रीन आँख को लगातार ज़्यादा ज़ोर लगाने पर मजबूर करती है, और आँख के स्तर से ऊपर रखी स्क्रीन देखने के लिए पलक ज़्यादा खुली रखनी पड़ती है, जिससे आँख तेज़ी से सूखती है — गर्दन का दर्द और शाम की जलन दोनों अक्सर इन्हीं दो चीज़ों से हैं, चश्मे से नहीं। लैपटॉप को इस ऊँचाई पर रखने के लिए उसे उठाना पड़ता है, और तब अलग कीबोर्ड चाहिए। धुँधला या दोहरा दिखना मेज़ का मामला नहीं, डॉक्टर का है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13416,17 +16174,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "office",
       "health"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T04:00:00Z"
+    "created_at": "2026-07-15T16:00:00Z"
   },
   {
-    "id": "b6dcd5d8-2758-824b-d9b0-d6da2c42b5fe",
-    "title": "Office ke daraaz mein spare charger",
-    "description": "Ek purana charger office ki daraaz mein hamesha. Jis din ghar bhool aaye, wahi din zaroori call aata hai.",
+    "id": "eed19f04-52d6-a2a2-c2a0-e2d162750475",
+    "title": "Office ke daraaz mein ek spare charger",
+    "description": "Ek purana charger office ki daraaz mein hamesha pada rehne do. Charger roz ghar aur office ke beech safar karta hai, isliye uska kabhi na kabhi chhoot jaana tay hai — aur woh theek us din chhootta hai jab phone subah se chala hua hai. Daraaz ka charger us poore sawal ko khatm kar deta hai, aur purane charger ki keemat kuch nahi hoti. Ek seema hai: bahut purana ya sasta charger naye phone ko bahut dheere charge karta hai, isliye use aakhri sahara samjho, roz ka tarika nahi. Office ka charger office mein hi rehna chahiye, warna woh bhi safar karne lagta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13438,17 +16202,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "spare",
       "phone"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T10:00:00Z"
+    "created_at": "2026-07-15T22:00:00Z"
   },
   {
     "id": "d01139ff-21ec-599b-f8b9-993f4cf6ac87",
     "title": "सुबह उठते ही एक गिलास पानी",
-    "description": "रात भर शरीर सूखता है। उठते ही एक गिलास पानी — पाचन और सिरदर्द दोनों पर फर्क दिखता है। बोतल रात को ही सिरहाने रख दो।",
+    "description": "रात को बोतल सिरहाने रख दो और उठते ही एक गिलास पी लो। सात-आठ घंटे में शरीर से सांस और पसीने के रास्ते पानी जाता रहता है और लौटता कुछ नहीं, इसलिए सुबह थोड़ी कमी होती ही है — और सिरहाने रखी बोतल इसे फैसले से आदत में बदल देती है। इससे ज़्यादा का दावा मत मानो: यह शरीर की सफाई नहीं करता, और जो सिरदर्द नींद, चश्मे के नंबर या रक्तचाप से है वो पानी से नहीं जाएगा। रोज़ का सिरदर्द डॉक्टर का विषय है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13460,17 +16230,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "subah",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T16:00:00Z"
+    "created_at": "2026-07-16T04:00:00Z"
   },
   {
     "id": "20577b90-70b5-4b53-0ea9-fe0a6154fe23",
     "title": "Khane ke turant baad chai nahi",
-    "description": "Khane ke saath ya turant baad chai lohe ka avshoshan ghatati hai. Aadha ghanta ruk jao — chai utni hi achhi lagegi.",
+    "description": "Khane ke saath ya turant baad chai chhod do, aadha ghanta ruko. Chai aur coffee mein woh tatv hote hain jo dal, sabzi aur anaj ke lohe se jud ke use aisi shakal de dete hain jise aant soakh nahi sakti — isliye khana wahi rehta hai par uska loha kam milta hai. Yeh baat zyada mayne rakhti hai agar khana shakahari hai ya khoon ki kami pehle se hai; maans aur ande ka loha doosri kism ka hai aur us par asar kam padta hai. Khoon ki kami ka shak ho to jaanch karao, chai chhodna uska ilaaj nahi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13482,17 +16258,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sehat",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-15T22:00:00Z"
+    "created_at": "2026-07-16T10:00:00Z"
   },
   {
     "id": "86787851-dfb5-b540-c15a-15ae269bb315",
     "title": "गले की खराश पर भाप",
-    "description": "गरम पानी के बर्तन पर तौलिया डाल कर पाँच मिनट भाप। बंद नाक और खराश दोनों में आराम। बहुत पास मत जाओ, भाप जलाती है।",
+    "description": "गरम पानी के बर्तन पर तौलिया डाल कर पाँच मिनट भाप लो, चेहरा एक फुट दूर रखते हुए। गरम नम हवा नाक और गले की सूखी झिल्ली को नम करती है और जमा बलगम को पतला करती है, इसलिए बंद नाक खुलती है और खराश में आराम मिलता है — यह आराम है, इलाज नहीं: भाप से कोई संक्रमण नहीं मरता। बहुत पास चेहरा ले जाना भाप से जलने की आम वजह है। छोटे बच्चों के लिए उबलते पानी का बर्तन कभी मत लगाओ, वो पलटता है। खराश के साथ तेज़ बुखार हो, निगलना मुश्किल हो, या तीन-चार दिन में आराम न आए तो डॉक्टर।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13504,17 +16286,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sardi",
       "home remedy"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T04:00:00Z"
+    "created_at": "2026-07-16T16:00:00Z"
   },
   {
     "id": "2fcaf3fb-85af-036c-486d-032eaaadef84",
     "title": "Haldi wala doodh raat ko",
-    "description": "Garam doodh mein chutki haldi aur kali mirch. Sardi-khansi mein purana aur kaam karne wala nuskha. Dawa ki jagah nahi leta.",
+    "description": "Garam doodh mein chutki haldi aur kali mirch. Garam doodh gale ko aaram deta hai aur raat ko neend aane mein madad karta hai — yeh hissa saaf hai. Haldi ke bare mein imaandari se: uske tatv ka asar prayogshaala mein dikhta hai par pet se khoon mein woh bahut kam pahunchta hai, isliye sardi par iska asar sabit nahi hai aur yeh ek aaramdeh purana nuskha hai, dawa nahi. Kali mirch avshoshan thoda badhati hai, par woh bhi itna nahi ki yeh ilaaj ban jaye. Pitt ki pathri ho ya khoon patla karne ki dawa chalti ho to haldi zyada maatra mein lene se pehle doctor se pooch lo.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13526,17 +16314,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sardi",
       "home remedy"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T10:00:00Z"
+    "created_at": "2026-07-16T22:00:00Z"
   },
   {
     "id": "64ad7d08-5cbf-8ab7-2535-f80993b21a6e",
     "title": "अदरक-शहद खाँसी के लिए",
-    "description": "अदरक का रस और शहद बराबर, दिन में दो बार। एक साल से छोटे बच्चे को शहद कभी नहीं। हफ्ते भर में ठीक न हो तो डॉक्टर।",
+    "description": "अदरक का रस और शहद बराबर मात्रा में, दिन में दो बार। शहद गाढ़ा है इसलिए वो गले की सूजी झिल्ली पर एक परत की तरह बैठता है और खाँसने की खुजली घटाता है; बच्चों की रात की खाँसी पर इसका असर जाँचा गया है और वो दवा वाले सिरप से कम नहीं निकला। एक साल से छोटे बच्चे को शहद कभी नहीं — उसमें वो बीजाणु हो सकते हैं जो शिशु की आँत में ज़हर बनाते हैं, और यह जानलेवा है। खाँसी दो हफ्ते से ज़्यादा चले, खून आए, सांस फूले या बुखार के साथ हो तो यह नुस्खा छोड़ कर डॉक्टर के पास जाओ।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13548,17 +16342,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "shahad",
       "home remedy"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T16:00:00Z"
+    "created_at": "2026-07-17T04:00:00Z"
   },
   {
-    "id": "ae3e2f95-efa4-f752-8ccb-5c4247c9dcb2",
-    "title": "Roz das hazaar nahi, roz chalna",
-    "description": "Ginti bhool jao — roz bees minute tez chalna hi asli faayda deta hai. Jo aankda poora nahi hota woh aadat todta hai.",
+    "id": "b31fb114-f7f9-a740-737f-ede7f779ad0f",
+    "title": "Das hazaar kadam ka aankda chhod do",
+    "description": "Ginti bhool jao — roz bees minute tez chalna hi asli faayda deta hai. Das hazaar ka aankda kisi shodh se nahi aaya: woh 1960 ke dashak mein Japan mein ek pedometer bechne ke liye chuna gaya naam tha, aur baad ke adhyayan batate hain ki faayda us se kaafi kam par shuru hoke dheere-dheere badhta hai. Aankda isliye nuksan karta hai ki jo poora nahi hota woh aadat tod deta hai, aur chhooti aadat ka faayda shunya hai. Tez chalna matlab itna ki baat karte hue saans thodi phoole. Seene mein dard ya chakkar aaye to rukna hai, badhana nahi — aur doctor ko batana hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13570,17 +16370,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "aadat",
       "vyayam"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-16T22:00:00Z"
+    "created_at": "2026-07-17T10:00:00Z"
   },
   {
     "id": "2d65bc62-68f5-4acd-1770-8c83fc67d6ef",
     "title": "खाने की थाली छोटी कर दो",
-    "description": "छोटी थाली में उतना ही खाना भरा लगता है। मात्रा अपने आप कम होती है बिना भूखा महसूस किए।",
+    "description": "छोटी थाली ले लो। हम कितना खाना चाहिए यह भूख से नहीं, दिखने से तय करते हैं — आधी भरी बड़ी थाली कम लगती है और उतनी ही छोटी थाली भरी लगती है, इसलिए परोसा हुआ खाना अपने आप घटता है और भूख का एहसास नहीं बदलता। यह छोटा असर है और सब पर नहीं दिखता: इस पर हुए अध्ययनों के नतीजे मिले-जुले हैं, और दूसरी बार परोस लेने की आदत इसे पूरा मिटा देती है। वज़न या शुगर की दवा चल रही हो तो खाने की मात्रा खुद से घटाने से पहले डॉक्टर से पूछो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13592,17 +16398,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sehat",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T04:00:00Z"
+    "created_at": "2026-07-17T16:00:00Z"
   },
   {
-    "id": "a88f06d1-1ffb-2d12-6697-d7b3b2180795",
-    "title": "Dopahar ki dhoop das minute",
-    "description": "Subah ya shaam ki halki dhoop das minute, hafte mein kai baar. Dopahar bara se teen ke beech nahi — woh jalati hai, deti nahi.",
+    "id": "f8b664fc-770e-bf7f-8836-1b9fc19ea665",
+    "title": "Dhoop subah ya shaam ki, dopahar ki nahi",
+    "description": "Subah ya shaam ki halki dhoop mein das-pandrah minute, hafte mein kai baar. Dhoop ki ek kism ki kirnein tvacha mein vitamin D banane ka kaam shuru karti hain, aur dhoop us vitamin ka sabse sasta zariya hai. Par kitna banta hai yeh tvacha ke rang, mausam, shahar ki hawa aur kapdon par nirbhar hai — isliye das minute ka koi jadui aankda nahi hai. Dopahar bara se teen ke beech ki dhoop faayde se zyada jalan aur tvacha ka nuksan deti hai. Aur kami ka pata khoon ki jaanch se chalta hai, thakan ke andaaze se nahi; kami nikle to goli doctor ke kehne par, dhoop se uska ilaaj nahi hota.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13614,17 +16426,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sehat",
       "subah"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T10:00:00Z"
+    "created_at": "2026-07-17T22:00:00Z"
   },
   {
     "id": "11e6757d-c4e5-36ed-5497-f643ea723fac",
     "title": "फोन बिस्तर से दूर चार्ज करो",
-    "description": "फोन कमरे के दूसरी तरफ चार्ज होगा तो रात को उठा कर देखने की आदत अपने आप टूटती है। अलार्म भी वहीं रखो।",
+    "description": "फोन और अलार्म दोनों कमरे के दूसरी तरफ चार्ज करो। रात को फोन उठाने की वजह नींद न आना नहीं, हाथ की पहुँच में फोन होना है — और एक बार स्क्रीन देख लेने के बाद दिमाग को फिर नींद तक लौटने में बीस-तीस मिनट लगते हैं, इसलिए एक मिनट की आदत आधे घंटे की नींद ले जाती है। दूरी उस आदत को बिना इच्छाशक्ति तोड़ देती है, क्योंकि उठना पड़ता है। अलार्म भी वहीं होना चाहिए, वरना फोन लौट आता है। जिसे रोज़ नींद न आती हो उसके लिए यह काफी नहीं — लगातार अनिद्रा डॉक्टर का विषय है, आदत का नहीं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13636,17 +16454,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "aadat",
       "sehat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T16:00:00Z"
+    "created_at": "2026-07-18T04:00:00Z"
   },
   {
     "id": "b2053878-abef-c198-c4ee-ab2ac90c1d9d",
     "title": "Aankhon ke liye bees-bees-bees",
-    "description": "Har bees minute par bees second ke liye bees foot door dekho. Screen se hone wala aankh ka dard aadha ho jaata hai.",
+    "description": "Har bees minute par bees second ke liye bees foot door dekho. Paas dekhte waqt aankh ke andar ki ek machhli lagataar kasi rehti hai, aur screen par palak jhapakna aadhe se bhi kam ho jaata hai — isliye shaam tak aankh mein jalan, bhaari palkein aur sir dard aata hai. Door dekhna us machhli ko dhila karta hai aur jhapakna apne aap lautta hai. Seema saaf rakho: isse aankh ka number nahi rukta aur chashma nahi hatta — woh aankh ki lambai ka mamla hai, thakan ka nahi. Dhundhla dikhna, dohra dikhna ya lagataar dard aankh ke doctor ka kaam hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13658,17 +16482,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sehat",
       "office"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-17T22:00:00Z"
+    "created_at": "2026-07-18T10:00:00Z"
   },
   {
-    "id": "cfe096de-8f09-c296-0e02-505edb7cd09e",
-    "title": "दवा का कोर्स पूरा करो",
-    "description": "ठीक लगने लगे तब भी एंटीबायोटिक का कोर्स पूरा करना है। बीच में छोड़ना ही अगली बार दवा बेअसर बनाता है।",
+    "id": "852f2f12-37cc-a200-0084-c6977af49714",
+    "title": "दवा का कोर्स जैसा लिखा है, वैसा",
+    "description": "एंटीबायोटिक ठीक उतने दिन लो जितने लिखे हैं — ठीक लगने लगे तब भी अपने मन से बीच में छोड़ो मत, और अपने मन से बढ़ाओ भी मत। बीच में छोड़ने पर जो बैक्टीरिया सबसे मज़बूत थे वही बचते हैं और अगली बार वही दवा उन पर काम नहीं करती; यह सिर्फ आपका नुकसान नहीं है, वो बैक्टीरिया घर और मोहल्ले में फैलते हैं। बची दवा अगली बार के लिए मत रखो और किसी और को मत दो — हर संक्रमण की दवा और अवधि अलग होती है, और यही सबसे आम घरेलू गलती है। कुछ संक्रमणों के लिए डॉक्टर जान कर छोटा कोर्स देते हैं; वही मानो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13680,17 +16510,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sehat",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T04:00:00Z"
+    "created_at": "2026-07-18T16:00:00Z"
   },
   {
-    "id": "5b47d08c-3319-13ea-9c4c-56e6b40d6e3d",
-    "title": "Pani ki bottle hamesha saath",
-    "description": "Pyaas lagne ka intezar mat karo — tab tak thodi kami ho chuki hoti hai. Bottle saamne rahegi to apne aap pee loge.",
+    "id": "9f043672-2cc3-d939-de5b-8a4ff78601e0",
+    "title": "Pani ki bottle saamne rakho",
+    "description": "Bottle mez par saamne rakho, almari mein nahi. Pyaas lagne ka intezar karna der ho jaana hai — pyaas ka ehsaas tab aata hai jab shareer mein thodi kami ho chuki hoti hai, aur garmi aur AC dono us kami ko tez karte hain. Dikhti bottle pee li jaati hai kyunki uske liye uthna nahi padta; yeh ichchhashakti ka mamla nahi, pahunch ka hai. Bahut zyada bhi cheez hai: ginti ke litre jabran peene ki zarurat nahi, peshaab ka halka rang hi kaafi paimana hai. Gurde ya dil ki bimari mein paani ki maatra doctor tay karta hai, aur wahan yeh salah laagu nahi hoti.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13702,17 +16538,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sehat",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T10:00:00Z"
+    "created_at": "2026-07-18T22:00:00Z"
   },
   {
     "id": "ad101ac4-9d3e-82e0-6f6c-44e48e2baf0d",
     "title": "एक कुकर में पूरा खाना",
-    "description": "नीचे चावल, ऊपर अलग कटोरी में दाल और सब्ज़ी। एक सीटी, तीन चीज़ें, एक बर्तन धोना।",
+    "description": "कुकर के नीचे पानी और चावल, ऊपर स्टैंड पर अलग कटोरियों में दाल और सब्ज़ी। कुकर के अंदर भाप हर कटोरी तक एक ही तापमान पर पहुँचती है, इसलिए तीनों चीज़ें एक साथ पकती हैं — एक सीटी, एक गैस, एक बर्तन धोना। हर कटोरी में उसका अपना पानी डालना पड़ेगा, क्योंकि भाप गर्मी देती है, पानी नहीं। नीचे का पानी कभी मत भूलो — सूखे कुकर में चावल जलते हैं और तली खराब होती है। कुकर को तीन-चौथाई से ज़्यादा मत भरो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13724,17 +16566,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "khana",
       "bachelor"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T16:00:00Z"
+    "created_at": "2026-07-19T04:00:00Z"
   },
   {
-    "id": "cfd96309-1a16-7155-71e9-ec443f6170a6",
-    "title": "हीटर रॉड के साथ कभी हाथ मत डालो",
-    "description": "बाल्टी में रॉड हो तो प्लग निकालने से पहले पानी में हाथ कभी नहीं। हर साल यही सबसे आम हॉस्टल हादसा है।",
+    "id": "4a58630e-a265-e923-9f08-b9d551417490",
+    "title": "हीटर रॉड वाली बाल्टी में हाथ कभी नहीं",
+    "description": "पहले प्लग निकालो, फिर पानी को छुओ — हर बार, चाहे जल्दी हो। पानी बिजली चलाता है, और रॉड का गरम हिस्सा उसी पानी में डूबा है; रॉड में कहीं दरार हो या तार छिला हो तो पूरी बाल्टी करंट में आ जाती है, और बाहर से यह दिखता नहीं। हॉस्टल में होने वाली सबसे आम जानलेवा दुर्घटना यही है। रॉड को खाली या आधी खाली बाल्टी में चालू मत करो, वो मिनटों में जल जाती है; और उसे चालू छोड़ कर कमरे से बाहर मत जाओ। गीले फर्श पर नंगे पैर खड़े होकर प्लग मत लगाओ।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13746,17 +16594,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "hostel",
       "bijli"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-18T22:00:00Z"
+    "created_at": "2026-07-19T10:00:00Z"
   },
   {
     "id": "479efa54-39b3-2873-8c03-68bab7c8d2b7",
     "title": "Bread aur anda — teen tarike",
-    "description": "Bread omelette, French toast ya bhurji. Ek tawa, paanch minute, aur mess ka khana skip karne ka bahana.",
+    "description": "Bread omelette, French toast ya bhurji — ek tawa, paanch minute. Anda hostel ka sabse kaam ka khana isliye hai ki usme poora protein hai, woh sasta hai, aur use pakne mein minton se zyada nahi lagta; mess ke khane mein jo kami aksar rehti hai woh yahi protein hai. Anda poora pakao, bahta peela hissa chhodo mat — kachche ande mein woh bacteria bach jaata hai jo pet kharab karta hai, aur hostel mein beemar padna sabse mehnga padta hai. Chhilka todne ke baad haath dho lo, aur ek hi tawe mein uske baad chai mat banao.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13768,17 +16622,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bread",
       "bachelor"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T04:00:00Z"
+    "created_at": "2026-07-19T16:00:00Z"
   },
   {
     "id": "879c6b55-4467-8d15-b0a5-d599d12e0ac5",
     "title": "प्लास्टिक डिब्बे पर नाम और तारीख",
-    "description": "साझा फ्रिज में नाम लिखा डिब्बा ही बचता है। तारीख भी लिखो — हफ्ते भर पुराना खाना खुद दिख जाता है।",
+    "description": "साझा फ्रिज में हर डिब्बे पर नाम और रखने की तारीख लिखो। नाम इसलिए कि बिना नाम वाला डिब्बा सबका और किसी का नहीं होता, और तारीख इसलिए कि फ्रिज में रखी चीज़ दिखती तो ताज़ा ही है — ठंड सड़ना धीमा करती है पर रोकती नहीं, और याद से यह कभी पकड़ में नहीं आता कि यह चार दिन पुराना है। लिखी तारीख वो फैसला आपके लिए कर देती है। महीने में एक बार पूरा फ्रिज खाली करके देखो; साझा फ्रिज में बदबू हमेशा किसी एक भूले हुए डिब्बे से आती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13790,17 +16650,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "naam",
       "organise"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T10:00:00Z"
+    "created_at": "2026-07-19T22:00:00Z"
   },
   {
     "id": "87312ce8-6fe2-6a2a-e7c4-15b39b4d1085",
     "title": "Kapde dhone ka ek fix din",
-    "description": "Ek din tay kar lo, warna ya to sab kapde gande milenge ya machine par line. Aadat sab se aasan hal hai.",
+    "description": "Hafte ka ek din tay kar lo, aur wahi din rakho. Bina tay din ke dhulai us din hoti hai jab saare kapde gande ho chuke hote hain, aur theek usi din baaki sab bhi wahi soch rahe hote hain — isliye machine par line lagti hai aur kaam phir talta hai, jo agle hafte usi haalat mein pahuncha deta hai. Tay din us bheed se bahar nikal jaata hai. Din aisa chuno jiske agle din dhoop ho: hostel ke kamre mein sookhte kapde nami aur boo dono chhodte hain, aur sardi mein woh do din tak geele rehte hain.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13812,17 +16678,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhulai",
       "routine"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T16:00:00Z"
+    "created_at": "2026-07-20T04:00:00Z"
   },
   {
     "id": "002f6bf5-a698-07d7-48c5-e6968a15d36d",
     "title": "मेस का खाना बोर है तो अपना अचार",
-    "description": "घर से एक बरनी अचार या चटनी। वही मेस के उसी खाने को तीन महीने तक सहने लायक बनाती है।",
+    "description": "घर से या बाज़ार से एक बरनी अचार या सूखी चटनी रख लो। मेस का खाना बुरा नहीं होता, वो रोज़ एक जैसा होता है — और जीभ नएपन पर चलती है, इसलिए एक तेज़ स्वाद पूरी थाली की धारणा बदल देता है और वही खाना खाने लायक लगने लगता है। यह सस्ता है और तीन महीने चलता है। गीला चम्मच बरनी में मत डालो, वरना हफ्ते भर में फफूंद आ जाएगी; और अचार को रोज़ का खाना मत बनने दो, उसमें नमक और तेल दोनों बहुत ज़्यादा होते हैं।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13834,17 +16706,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "khana",
       "swaad"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-19T22:00:00Z"
+    "created_at": "2026-07-20T10:00:00Z"
   },
   {
     "id": "747bbda0-750a-ee71-1a64-5ebed0edfb87",
     "title": "Chhoti fridge nahi to matka",
-    "description": "Chhota matka hostel mein fridge se behtar hai — bijli nahi, kharcha ek baar, aur paani galey ke liye sahi thanda.",
+    "description": "Matka le aao — bijli nahi, kharcha ek baar. Matke ki deewar ke baareek chhedon se paani bahar rista hai aur bahar ki garmi se bhaap ban ke ud jaata hai, aur bhaap bante waqt woh garmi paani se hi leta hai — isliye andar ka paani thanda hota hai. Yeh sirf sookhi garmi mein chalta hai: monsoon ki bhari nami mein bhaap banti hi nahi, isliye matka bhi thanda nahi karta. Hafte mein ek baar use khali karke andar se ragad ke dho do, warna uski deewar par kaai aur boo baith jaati hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13856,17 +16734,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thanda",
       "garmi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T04:00:00Z"
+    "created_at": "2026-07-20T16:00:00Z"
   },
   {
     "id": "8654e36c-ed34-5a65-7bc5-0443dbc5b949",
     "title": "किताबों के नीचे अख़बार",
-    "description": "ज़मीन या खिड़की के पास रखी किताबों के नीचे अख़बार। नमी वही सोखता है और किताब के पन्ने लहराते नहीं।",
+    "description": "ज़मीन पर या खिड़की के पास रखी किताबों के नीचे अख़बार की कुछ परतें बिछा दो। फर्श और बाहर की दीवार कमरे से ठंडी होती हैं, और नमी वहीं इकट्ठा होकर ऊपर कागज़ में चढ़ती है — इसीलिए नीचे वाली किताब के पन्ने लहराते हैं और गत्ता फूल जाता है। अख़बार वो नमी पहले सोख लेता है। उसे बदलना पड़ता है: भीगा अख़बार खुद गीला रहकर उलटा काम करता है, इसलिए बारिश के महीनों में महीने में एक बार बदलो। कीमती किताबें ज़मीन पर मत रखो, रैक पर रखो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13878,17 +16762,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "nami",
       "storage"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T10:00:00Z"
+    "created_at": "2026-07-20T22:00:00Z"
   },
   {
     "id": "cd60da8a-c1db-28e0-d4f3-4dc2d3facb28",
     "title": "Ek achhi chappal, ek achhi balti",
-    "description": "Hostel mein zyada saman bekaar hai, par chappal aur balti sasti mat lo — dono roz kaam aate hain aur sasta har do mahine toot ta hai.",
+    "description": "Hostel mein zyada saman bekaar hai, par chappal aur balti sasti mat lo. Hisaab roz ke istemal ka hai: jo cheez din mein kai baar kaam aati hai uski asli keemat uske daam mein nahi, uske chalne ke mahino mein hai — sabse sasti chappal do mahine mein tootti hai aur saal mein chhe baar kharidi jaati hai, isliye woh mehngi padti hai. Jo cheez kabhi-kabhi kaam aati hai usme ulta sach hai — wahan sasta hi theek hai. Chappal mein pakad dekho, sirf daam nahi: geele bathroom ke farsh par phisalna hostel ki aam chot hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13900,17 +16790,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bachat",
       "saman"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T16:00:00Z"
+    "created_at": "2026-07-21T04:00:00Z"
   },
   {
     "id": "96542c6c-47eb-4735-0f74-773d424dfbc5",
     "title": "बटन टूटने से पहले धागे पर नेल पॉलिश",
-    "description": "नए कपड़े के बटन के धागे पर साफ नेल पॉलिश की बूँद। धागा खुलता नहीं और बटन सालों टिकता है।",
+    "description": "नए कपड़े के बटन के धागे पर साफ नेल पॉलिश की एक बूँद। बटन इसलिए गिरता है कि धागे की गाँठ पहनने-धोने की रगड़ से धीरे-धीरे ढीली होती है और एक दिन खुल जाती है; पॉलिश धागे में समा कर रेशों को आपस में जोड़ देती है, इसलिए गाँठ खिसक ही नहीं सकती। साफ पॉलिश ही, रंगीन नहीं। कोट या जींस के उस बटन पर यह काफी नहीं जिस पर खिंचाव पड़ता है — वहाँ धागा दोबारा मोटा सीना ही चलेगा।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13922,17 +16818,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "tip"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-20T22:00:00Z"
+    "created_at": "2026-07-21T10:00:00Z"
   },
   {
     "id": "dd08e121-de6a-cdd6-a7cd-8829ee9e1684",
     "title": "Zip ka slider dheela ho gaya",
-    "description": "Slider ko plier se bahut halke se dabao — dono taraf se barabar. Daant dobara pakadne lagte hain.",
+    "description": "Slider ko plier se bahut halke se dabao, dono taraf se barabar. Zip ke daant apne aap nahi fanste — slider ke andar ki do plates unhe zabran ek doosre mein dhakelti hain, aur ghiste-ghiste woh plates thodi phail jaati hain, isliye zip band hoke peechhe se khul jaati hai. Dabane se woh faasla wapas aa jaata hai. Halke ka matlab halka hai: zyada dabane par slider ya chatak jaata hai ya hamesha ke liye jam ho jaata hai. Aur agar koi daant toot ke gayab hai to slider se kuch nahi hoga, zip badalni padegi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13944,17 +16846,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapde",
       "tip"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T04:00:00Z"
+    "created_at": "2026-07-21T16:00:00Z"
   },
   {
-    "id": "2dae34df-3be4-61ff-b7e1-eafa3b39269a",
-    "title": "कॉलर का मैल पर शैंपू",
-    "description": "कॉलर और कफ पर शैंपू लगा कर दस मिनट छोड़ो, फिर धोओ। शैंपू तेल के लिए बना है और मैल वहीं तेल है।",
+    "id": "9bdc0f1f-7779-14cb-42a9-d24bb35033d2",
+    "title": "कॉलर के मैल पर शैंपू",
+    "description": "कॉलर और कफ पर शैंपू लगा कर दस मिनट छोड़ो, फिर धोओ। कॉलर का मैल धूल नहीं, त्वचा का तेल है जो कपड़े में समा कर धूल पकड़ लेता है — और शैंपू इसी एक काम के लिए बना है, सिर के तेल को पानी में घोलने के लिए, जबकि कपड़े धोने का साबुन उस तेल पर सबसे कमज़ोर पड़ता है। दस मिनट देना ज़रूरी है, तुरंत धोने से कुछ नहीं होता। रेशम और ऊन पर यह मत करो, और कंडीशनर वाला शैंपू भी नहीं — वो कपड़े पर चिकनी परत छोड़ता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13966,17 +16874,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapde",
       "dhulai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T10:00:00Z"
+    "created_at": "2026-07-21T22:00:00Z"
   },
   {
-    "id": "8463676f-0df2-664c-9c24-be4d2700a389",
-    "title": "Naye rangeen kapde ko namak wale paani mein",
-    "description": "Pehli dhulai se pehle namak wale thande paani mein aadha ghanta. Rang pakka hota hai aur doosre kapdon par nahi chhodta.",
+    "id": "7a45979c-4037-2641-7a1e-5dc7e88bb177",
+    "title": "Naye rangeen kapde pehli kuch dhulai alag",
+    "description": "Naye rangeen kapde pehli teen-chaar baar thande paani mein, akele dho. Rang chhodna isliye hota hai ki rangai ke baad ka bina juda rang kapde par baitha reh jaata hai, aur pehli dhulai mein wahi bahta hai — garm paani use tezi se chhudata hai, thanda dheere. Namak wale paani mein bhigone ki purani salah ke bare mein imaandari se: kuch rangon par uska thoda asar bataya jaata hai par yeh har rang par nahi chalta aur iska sabot kamzor hai. Jo pakka kaam karta hai woh yahi hai — thanda paani aur alag dhulai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -13988,17 +16902,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "naya",
       "dhulai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T16:00:00Z"
+    "created_at": "2026-07-22T04:00:00Z"
   },
   {
-    "id": "2c2ad97b-0e06-1a6d-f671-1af58a8a68b4",
-    "title": "ऊनी कपड़े उल्टा करके धोओ",
-    "description": "ऊनी कपड़े उल्टा करके, ठंडे पानी में, हाथ से। मशीन और गरम पानी दोनों उसे सिकोड़ देते हैं।",
+    "id": "f7bc4e0e-1172-2132-e398-e73bca3af8da",
+    "title": "ऊनी कपड़े उल्टा करके, ठंडे पानी में, हाथ से",
+    "description": "ऊनी कपड़े उल्टा करके ठंडे पानी में हाथ से धोओ, निचोड़ो मत — दबा कर पानी निकालो और चपटा सुखाओ। ऊन के रेशे पर बारीक परतें होती हैं जो गर्मी और रगड़ मिलने पर एक-दूसरे में फँस कर जकड़ जाती हैं — यही सिकुड़न है, और वो लौटती नहीं; मशीन में रगड़ और गरम पानी दोनों एक साथ मिलते हैं, इसलिए एक धुलाई स्वेटर दो नाप छोटा कर देती है। लटका कर सुखाने पर गीला स्वेटर अपने वज़न से लंबा हो जाता है, जो उतनी ही पक्की गलती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14010,17 +16930,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhulai",
       "kapde"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-21T22:00:00Z"
+    "created_at": "2026-07-22T10:00:00Z"
   },
   {
     "id": "419f32db-cd28-af02-b766-b33e727001a5",
     "title": "Sweater par goliyan razor se",
-    "description": "Sweater par bani chhoti goliyan sasta razor halke se phera ke utar jaati hain. Kapda naya dikhne lagta hai.",
+    "description": "Kapde ko kisi chapti satah par tan ke rakho aur sasta razor bahut halke se phero. Woh goliyan naya nuksan nahi hain — woh toote hue chhote reshe hain jo ragad se ulajh ke gend ban jaate hain, aur razor unhe satah ke barabar se kaat deta hai. Kapda tana hona zaroori hai: dhile kapde par razor kapde ko hi kaat deta hai, aur ek chhed phir sila nahi jaata. Dhile bune ya naram oon par yeh mat karo. Yeh dikhne ka ilaaj hai — reshe tootna jari rehta hai, isliye goliyan phir aayengi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14032,17 +16958,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapde",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T04:00:00Z"
+    "created_at": "2026-07-22T16:00:00Z"
   },
   {
     "id": "58b0f08a-77d7-fb04-f687-adab3dae15f5",
     "title": "जूते के फीते के सिरे पर नेल पॉलिश",
-    "description": "फीते का प्लास्टिक सिरा निकल जाए तो धागे पर साफ नेल पॉलिश लगा कर मरोड़ दो। सूखने पर वैसा ही सख्त।",
+    "description": "फीते का प्लास्टिक सिरा निकल जाए तो धागों को उँगलियों से कस कर मरोड़ो और उस पर साफ नेल पॉलिश लगा दो। खुला सिरा हर बार छेद में घुसते वक्त और फैलता है, और एक बार फैल जाने पर वो छेद में जाता ही नहीं; पॉलिश सूख कर उसी मरोड़ी शक्ल में सख्त हो जाती है और असली प्लास्टिक की जगह ले लेती है। मरोड़ कर पकड़े रखना ज़रूरी है जब तक वो सूखे। यह कुछ महीने चलता है, फिर दोहराना पड़ता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14054,17 +16986,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "repair",
       "tip"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T10:00:00Z"
+    "created_at": "2026-07-22T22:00:00Z"
   },
   {
-    "id": "fe88df46-00bc-05cd-c28b-09f4bfe7b42d",
-    "title": "Chamde ke joote par nariyal tel",
-    "description": "Polish khatam ho to thoda nariyal tel sooti kapde par laga ke ragdo. Chamak aa jaati hai aur chamda sookhta nahi.",
+    "id": "349cf278-7d55-9a5e-7922-fb1821e1c6e2",
+    "title": "Chamde ke joote par thoda nariyal tel",
+    "description": "Polish khatm ho to bahut thoda nariyal tel sooti kapde par laga ke ragdo. Chamda tvacha hai, aur sookhne par uske resha kadak hoke chatakte hain — tel wahi narmi wapas deta hai jo samay aur dhoop le jaate hain. Do baatein saaf rakho: tel chamde ka rang gehra kar deta hai, isliye pehle ek chhipi jagah par aazmao, aur zyada tel dhool kheenchta hai aur kuch hafton mein boo de sakta hai. Suede aur nubuck par yeh kabhi nahi — unka upar wala roowan tel se chipat ke hamesha ke liye baith jaata hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14076,17 +17014,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "polish",
       "ghar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T16:00:00Z"
+    "created_at": "2026-07-23T04:00:00Z"
   },
   {
-    "id": "6639600d-73d0-dd2a-14ef-e9afb164b206",
-    "title": "अलमारी में कपड़े लटकाओ, तह मत लगाओ",
-    "description": "शर्ट और कुर्ते लटकाओ — सलवटें नहीं पड़तीं और इस्तरी का काम आधा। तह सिर्फ ऊनी और भारी कपड़ों के लिए।",
+    "id": "5c363405-e575-d38e-2e97-43246663686d",
+    "title": "अलमारी में शर्ट लटकाओ, स्वेटर तह करो",
+    "description": "शर्ट, कुर्ते और पैंट लटकाओ; स्वेटर, टी-शर्ट और भारी बुने कपड़े तह करो। सलवट वहाँ पक्की होती है जहाँ कपड़ा अपने ही वज़न के नीचे देर तक मुड़ा रहता है, और लटकने पर वो हल्के बराबर खिंचाव में रहता है इसलिए मुड़ता ही नहीं — इस्तरी का आधा काम इसी से बचता है। उल्टा नियम बुने कपड़ों पर लगता है: लटका स्वेटर कंधों से खिंच कर लंबा हो जाता है और वो लौटता नहीं। हैंगर कपड़े के नाप का हो, छोटा हैंगर कंधे पर नुकीला निशान छोड़ता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14098,17 +17042,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "salwat",
       "tip"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-22T22:00:00Z"
+    "created_at": "2026-07-23T10:00:00Z"
   },
   {
     "id": "6e0776c3-4179-0fdc-09e4-320cfbbc55f2",
     "title": "Istri se pehle halka paani chhidko",
-    "description": "Sookhe kapde par istri kam kaam karti hai. Halka paani chhidko ya bhaap wali istri — salwat aadhe waqt mein jaati hai.",
+    "description": "Sookhe kapde par halka paani chhidko, ya bhaap wali istri istemal karo. Kapde ke resha ke andar ki ladiyan ek doosre se bandhi hoti hain, aur paani un bandhanon ko dhila kar deta hai — tabhi garmi aur dabaav unhe nayi, seedhi shakal mein baitha sakte hain. Sookhe kapde par istri sirf garam karti hai, isliye salwat kuch minton mein wapas aa jaati hai. Resham par paani ki boond apna dhabba chhod jaati hai, isliye wahan sirf bhaap; aur synthetic par paani zyada mat daalo, woh garmi mein pighalta hai aur geela hissa chipak jaata hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14120,17 +17070,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "salwat",
       "tip"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T04:00:00Z"
+    "created_at": "2026-07-23T16:00:00Z"
   },
   {
     "id": "f588f6ed-ac2e-759e-a35d-3b87afb9e529",
     "title": "पुरानी टी-शर्ट सबसे अच्छा पोंछा",
-    "description": "सूती पुरानी टी-शर्ट बाज़ार के डस्टर से बेहतर सोखती है और मुफ्त है। बटन और ज़िप पहले काट देना।",
+    "description": "पुरानी सूती टी-शर्ट बटन, ज़िप और छपाई काट कर पोंछे के टुकड़ों में काट लो। सूती रेशा पानी को अपने अंदर खींचता है, इसलिए वो सोखता है; बाज़ार के कई सस्ते डस्टर सिंथेटिक होते हैं और पानी को फैलाते हैं, सोखते नहीं — यही फर्क बरतन पोंछने में साफ दिखता है। छपाई वाला हिस्सा काटना ज़रूरी है: वो प्लास्टिक की परत है, सोखती नहीं और काँच पर खरोंच देती है। तेल पोंछने वाला टुकड़ा अलग रखो, वो धुल कर भी चिकना रहता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14142,17 +17098,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "pochha",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T10:00:00Z"
+    "created_at": "2026-07-23T22:00:00Z"
   },
   {
     "id": "0a949332-9d5e-c702-efcf-babc74245b2b",
     "title": "Jeans ko har baar mat dho",
-    "description": "Jeans ko teen-chaar pehanne par ek baar dhona kaafi hai. Har baar dhone se rang aur fitting dono jaate hain.",
+    "description": "Jeans ko teen-chaar baar pehanne par ek baar dhona kaafi hai, aur beech mein use hawa mein latka do. Dhulai mein paani aur ragad denim ke resha ki satah se rang ragad ke le jaate hain, aur garam paani usme mila elastic dhaaga dhila kar deta hai — isliye baar-baar dhoyi jeans ka rang uthta hai aur fitting dheeli padti hai. Yeh niyam swachhta se zyada nahi hai: pasine wala din, dhool ya kisi daag ke baad jeans dhoni hi hai, aur boo aane lage to use sunghte rehne ka koi faayda nahi — dho do. Andar ke kapdon par yeh niyam bilkul laagu nahi hota.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14164,17 +17126,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kapde",
       "rang"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T16:00:00Z"
+    "created_at": "2026-07-24T04:00:00Z"
   },
   {
     "id": "b86f8e6a-f51b-368c-7711-5448cf3eae39",
     "title": "सब्ज़ी खरीदने से पहले एक चक्कर",
-    "description": "पहले पूरी मंडी का एक चक्कर, फिर खरीदो। पहले ठेले का दाम अक्सर सबसे ज़्यादा होता है।",
+    "description": "पहले पूरी मंडी का एक चक्कर लगाओ, फिर खरीदो। मंडी के मुहाने का ठेला अक्सर सबसे महँगा होता है, और यह बेईमानी नहीं — वो सबसे सुविधाजनक जगह पर है और जल्दी में आए खरीदार वहीं रुक जाते हैं, इसलिए उसे कम दाम रखने की ज़रूरत ही नहीं पड़ती। एक चक्कर में उस दिन का सही दाम पता चल जाता है, और मोलभाव भी तभी हो पाता है जब आपको दाम मालूम हो। यह सब्ज़ी और फल में काम करता है जहाँ हर ठेले पर वही चीज़ है; जो चीज़ एक ही दुकान पर मिलती है, वहाँ चक्कर से कुछ नहीं बदलता।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14186,17 +17154,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "daam",
       "bazaar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-23T22:00:00Z"
+    "created_at": "2026-07-24T10:00:00Z"
   },
   {
     "id": "f2617396-b867-000e-859f-f12a7135c3de",
     "title": "Tarazu ka kaanta dekho",
-    "description": "Digital tarazu zero par hai ya nahi, pehle dekho. Puराने tarazu mein pallа kis taraf jhuka hai. Dono paanch second lete hain.",
+    "description": "Digital tarazu zero par hai ya nahi, saman rakhne se pehle dekho; purane tarazu mein palla kis taraf jhuka hai. Digital tarazu par pehle se rakhi katori, thaili ya akhbaar uska zero badal deti hai, aur phir aapka saman us jhoothe zero se napa jaata hai — woh ek baar galti ho sakti hai, par usi dukaan par baar-baar ho to woh galti nahi, tareeka hai. Paanch second lagte hain. Jis dukaan par kaanta dekhne par dukandaar chidhe wahi jawab hai: dukaan badal lo.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14208,17 +17182,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhokha",
       "kharidari"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T04:00:00Z"
+    "created_at": "2026-07-24T16:00:00Z"
   },
   {
     "id": "e9cf07bc-47d8-4fb3-bff9-22e28735f10e",
     "title": "फल दबा कर नहीं, सूँघ कर देखो",
-    "description": "दबाने से फल खराब होता है और दुकानदार भी चिढ़ता है। डंठल की तरफ से सूँघो — पका फल वहीं से महकता है।",
+    "description": "फल को डंठल वाले सिरे से सूँघो, दबाओ मत। पकने पर फल सुगंध वाले अणु छोड़ता है, और वो सबसे ज़्यादा डंठल के सिरे से निकलते हैं क्योंकि वहीं से पौधा उसे पालता था — आम, पपीता, खरबूजा और अनानास इसी से सबसे सही पकड़ में आते हैं। दबाना दो तरह से उलटा है: वो गूदे की कोशिकाएँ तोड़ देता है इसलिए फल वहीं से सड़ना शुरू करता है, और उस फल को आपके बाद कोई और खरीदेगा। सेब और संतरा महक कम देते हैं — वहाँ वज़न देखो, अपने नाप से भारी फल में रस ज़्यादा होता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14230,17 +17210,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "taza",
       "kharidari"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T10:00:00Z"
+    "created_at": "2026-07-24T22:00:00Z"
   },
   {
     "id": "b3f55628-4aa5-35c3-a47a-3bc019586722",
     "title": "Thaila ghar se, warna plastic ka paisa",
-    "description": "Ab plastic ka alag paisa lagta hai aur woh ek baar mein phat ta hai. Kapde ka thaila ek baar ka kharcha hai.",
+    "description": "Kapde ka thaila ghar se le jao. Ab dukaan par plastic ki thaili ka alag paisa lagta hai, aur woh thaili ek hi safar mein kinaron se phat jaati hai — isliye uska paisa roz dena padta hai, jabki kapde ka thaila ek baar ka kharcha hai aur saalon chalta hai. Hisaab mahine mein saaf dikhta hai. Asli dikkat thaila hona nahi, use saath le jaana hai: almari mein rakha thaila kabhi saath nahi jaata, isliye use darwaze ke handle par ya gaadi mein rakho — jo raste mein hai woh uth jaata hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14252,17 +17238,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "plastic",
       "bachat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T16:00:00Z"
+    "created_at": "2026-07-25T04:00:00Z"
   },
   {
     "id": "10661f60-b039-92ae-9131-0f5578c0e4d1",
     "title": "मौसम की सब्ज़ी ही सस्ती और अच्छी",
-    "description": "बेमौसम सब्ज़ी महँगी भी है और फीकी भी। जो ढेर सबसे बड़ा है, वही उस हफ्ते का सबसे अच्छा सौदा है।",
+    "description": "उस हफ्ते जिसके ढेर सबसे बड़े हैं, वही खरीदो। बेमौसम सब्ज़ी दूर से या ठंडे गोदाम से आती है, और उसकी ढुलाई और भंडारण सीधे दाम में जुड़ते हैं; साथ ही तोड़ने के बाद बीता वक्त उसका स्वाद और पोषण दोनों कम करता है — इसलिए बेमौसम चीज़ महँगी भी होती है और फीकी भी, यानी दोनों तरफ नुकसान। मौसम की चीज़ उस दिन के सबसे ताज़े ढेर में होती है। एक सावधानी: सबसे बड़ा ढेर सस्ता तो है पर कभी-कभी सबसे पुराना भी — ऊपर की परत हटा कर नीचे देखो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14274,17 +17266,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "daam",
       "kharidari"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-24T22:00:00Z"
+    "created_at": "2026-07-25T10:00:00Z"
   },
   {
     "id": "32695200-d866-b98b-5d8f-5b6443223c74",
     "title": "Anda khareedte waqt dabba khol ke dekho",
-    "description": "Har anda uthake dekho — chatka hua ek poore dabbe ko ganda karta hai. Dukaan par tees second, ghar par aadha ghanta bachta hai.",
+    "description": "Dabba khol ke har anda halke se uthake dekho. Chhilka khud ek rok hai jo andar ke hisse ko bacteria se bachata hai, aur chatka anda woh rok kho chuka hai — upar se bahta hua anda baaki andon ke chhilke par phail jaata hai, isliye ek chatka anda poore dabbe ko shak ke daayre mein le aata hai. Dukaan par tees second lagte hain. Ande ko ghar laake dhoke mat rakho: chhilke par ek kudrati parat hoti hai jo use band rakhti hai, aur dhone se woh parat hat jaati hai — dhona pakane se pehle hai, rakhne se pehle nahi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14296,17 +17294,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "taza",
       "kharidari"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T04:00:00Z"
+    "created_at": "2026-07-25T16:00:00Z"
   },
   {
     "id": "4ce07b8c-6c2e-1600-3e1e-b72e94197d46",
     "title": "मसाला साबुत खरीदो, पिसा नहीं",
-    "description": "साबुत मसाला सस्ता पड़ता है, ज़्यादा चलता है और मिलावट की गुंजाइश कम होती है। घर पर पीसना दो मिनट का काम है।",
+    "description": "धनिया, जीरा, मिर्च और गरम मसाला साबुत खरीदो और घर पर पीसो। पिसे मसाले में मिलावट पकड़ी ही नहीं जा सकती, क्योंकि रंग और बारीकी एक जैसी बना दी जाती है — मिर्च में ईंट का चूरा और धनिया में लकड़ी का बुरादा इसी वजह से चलता है; साबुत मसाला दिखता है और उसकी खुशबू भी हाथ में मसलने पर पता चल जाती है। वो ज़्यादा चलता भी है, क्योंकि पिसा मसाला हवा में खुशबू खोता है। सीमा साफ है: इसके लिए मिक्सी और दो मिनट चाहिए, और हल्दी साबुत मिलना ही मुश्किल है — वहाँ भरोसे की दुकान ही रास्ता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14318,17 +17322,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "milawat",
       "kharidari"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T10:00:00Z"
+    "created_at": "2026-07-25T22:00:00Z"
   },
   {
-    "id": "eb5d177f-0b46-8c46-6c26-dded0ab199be",
-    "title": "Online lene se pehle local daam dekho",
-    "description": "Bahut si rozmarra cheezein paas ki dukaan par online se sasti hain, aur turant milti hain. Discount ka matlab sasta nahi hota.",
+    "id": "a9db6d16-2565-ad29-fd5e-f9e630f8b89c",
+    "title": "Online lene se pehle paas ki dukaan ka daam",
+    "description": "Rozmarra ki cheez online lene se pehle paas ki dukaan ka daam ek baar dekh lo. Jo chhoot dikhti hai woh aksar us daam par hoti hai jo pehle badha diya gaya tha, aur delivery ka kharcha kisi ke jeb se jaata hai — isliye chhoot ka matlab sasta hona nahi hai, aur chhoot ka badshabd dimaag ko hisaab karne se rok deta hai. Daam dekhna das second ka kaam hai. Doosri taraf bhi sach hai: bade, bhaari aur kam bikne wale saman mein online sachmuch sasta hota hai, kyunki paas ki dukaan use rakhti hi nahi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14340,12 +17350,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kharidari",
       "bachat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T16:00:00Z"
+    "created_at": "2026-07-26T04:00:00Z"
   },
   {
     "id": "2bc13206-7418-a6f1-7a51-649cc4129659",
@@ -14362,12 +17378,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "yaad",
       "sehat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-25T22:00:00Z"
+    "created_at": "2026-07-26T10:00:00Z"
   },
   {
     "id": "03089b31-31cb-2eb2-8786-649bc485b0dd",
@@ -14384,12 +17406,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "girna",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T04:00:00Z"
+    "created_at": "2026-07-26T16:00:00Z"
   },
   {
     "id": "67145826-0582-32f1-d626-35e215eb9a79",
@@ -14406,12 +17434,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "light",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T10:00:00Z"
+    "created_at": "2026-07-26T22:00:00Z"
   },
   {
     "id": "6a518da9-1479-0205-644d-7dbf2b9e53a3",
@@ -14428,12 +17462,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "emergency",
       "phone"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T16:00:00Z"
+    "created_at": "2026-07-27T04:00:00Z"
   },
   {
     "id": "fd970f9a-80cd-099d-9cd9-50c81d95eec3",
@@ -14450,12 +17490,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "budhape",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-26T22:00:00Z"
+    "created_at": "2026-07-27T10:00:00Z"
   },
   {
     "id": "f2c68a4e-0068-08eb-be49-38513f5bd552",
@@ -14472,12 +17518,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "parivar",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T04:00:00Z"
+    "created_at": "2026-07-27T16:00:00Z"
   },
   {
     "id": "3bb57072-aadc-11a4-f6d8-7c152d8d3471",
@@ -14494,12 +17546,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "freezer",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T10:00:00Z"
+    "created_at": "2026-07-27T22:00:00Z"
   },
   {
     "id": "beeb768d-371c-b4d9-4458-ddb566d79fc7",
@@ -14516,12 +17574,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "mehmaan",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T16:00:00Z"
+    "created_at": "2026-07-28T04:00:00Z"
   },
   {
     "id": "685df9d5-ad80-d5b2-bf9d-485936d4004d",
@@ -14538,12 +17602,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "ghar",
       "tayyari"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-27T22:00:00Z"
+    "created_at": "2026-07-28T10:00:00Z"
   },
   {
     "id": "f58f0b8d-fc48-5dd7-72b8-aa031ef5e19a",
@@ -14560,12 +17630,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "ghar",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T04:00:00Z"
+    "created_at": "2026-07-28T16:00:00Z"
   },
   {
     "id": "b0eeee7c-2bed-f068-7400-3fd692fe09fc",
@@ -14582,12 +17658,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paltu",
       "summer"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T10:00:00Z"
+    "created_at": "2026-07-28T22:00:00Z"
   },
   {
     "id": "2182aedb-328c-516b-214b-b52825b9f4fa",
@@ -14604,12 +17686,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "garmi",
       "chhat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T16:00:00Z"
+    "created_at": "2026-07-29T04:00:00Z"
   },
   {
     "id": "e820c811-0a57-8dd7-1984-04237df9e03e",
@@ -14626,12 +17714,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sofa",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-28T22:00:00Z"
+    "created_at": "2026-07-29T10:00:00Z"
   },
   {
     "id": "cb4d3c80-f7aa-9fc1-76c7-875005beda56",
@@ -14648,12 +17742,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paltu",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T04:00:00Z"
+    "created_at": "2026-07-29T16:00:00Z"
   },
   {
     "id": "ba1d2d3c-4ffd-af32-88b7-36623ceceb1f",
@@ -14670,12 +17770,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "paltu"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T10:00:00Z"
+    "created_at": "2026-07-29T22:00:00Z"
   },
   {
     "id": "3cab7cca-ba85-67d0-df5d-909c1151aadd",
@@ -14692,12 +17798,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tag",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T16:00:00Z"
+    "created_at": "2026-07-30T04:00:00Z"
   },
   {
     "id": "4bc24133-581f-c110-a4be-d06eeced2f8d",
@@ -14714,12 +17826,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "phoolna",
       "repair"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-29T22:00:00Z"
+    "created_at": "2026-07-30T10:00:00Z"
   },
   {
     "id": "c915033a-8f1c-c548-0542-5a2c093f6d4c",
@@ -14736,12 +17854,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "nami",
       "kapde"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T04:00:00Z"
+    "created_at": "2026-07-30T16:00:00Z"
   },
   {
     "id": "078478f0-f684-640f-0e4a-00d748a20115",
@@ -14758,12 +17882,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "monsoon",
       "silica"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T10:00:00Z"
+    "created_at": "2026-07-30T22:00:00Z"
   },
   {
     "id": "3008c7da-975b-2b44-000f-e88eaa9b2a1c",
@@ -14780,34 +17910,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "nami",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T16:00:00Z"
-  },
-  {
-    "id": "daa71773-c618-0b32-730a-460e94732f78",
-    "title": "मच्छर के लिए रुका पानी हटाओ",
-    "description": "गमले की तश्तरी, कूलर, पुराने टायर और छत की बाल्टी हफ्ते में एक बार खाली करो। डेंगू वाला मच्छर साफ, ठहरे पानी में अंडे देता है और उसे पूरा होने में लगभग एक हफ्ता लगता है — इसलिए साप्ताहिक खाली करना चक्र ही तोड़ देता है। स्प्रे उड़ते मच्छर मारता है, पैदा होना नहीं रोकता।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "macchar",
-      "dengue",
-      "monsoon",
-      "paani"
-    ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-30T22:00:00Z"
+    "created_at": "2026-07-31T04:00:00Z"
   },
   {
     "id": "55763bf7-4dd8-6cdd-1aeb-16b6567e05d2",
@@ -14824,17 +17938,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "barish",
       "bijli"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T04:00:00Z"
+    "created_at": "2026-07-31T10:00:00Z"
   },
   {
     "id": "e7496fe5-2dbb-dab2-37ec-1a3e4f95ba62",
     "title": "मटका गीले कपड़े पर रखो",
-    "description": "मटके के नीचे गीला कपड़ा और ऊपर भी — वाष्पीकरण से पानी और ठंडा होता है। हर तीसरे दिन धो लो।",
+    "description": "मटके को गीले कपड़े से घेर दो — बिना बिजली के पानी कई डिग्री ठंडा रहता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14846,17 +17966,34 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thanda",
       "paani"
     ],
+    "kahan": "सूखी गर्मी में, जहाँ फ्रिज नहीं है या बिजली जाती रहती है। उत्तर और मध्य भारत में अप्रैल से जून तक सबसे अच्छा चलता है।",
+    "saman": [
+      "मिट्टी का मटका",
+      "दो सूती कपड़े",
+      "पानी",
+      "एक तश्तरी"
+    ],
+    "kaise": [
+      "मटके को तश्तरी पर रखो और नीचे एक गीला सूती कपड़ा बिछा दो।",
+      "दूसरा कपड़ा भिगो कर निचोड़ो — टपकता नहीं, बस गीला — और मटके के चारों तरफ लपेट दो।",
+      "मटके को छाँव में, हवा चलने वाली जगह पर रखो। बंद कोने में नहीं।",
+      "कपड़ा दिन में एक-दो बार फिर भिगो दो।",
+      "हर तीसरे दिन मटका और कपड़ा दोनों धो लो।"
+    ],
+    "kyun": "मटके का पानी ठंडा इसलिए होता है कि उसकी दीवार के बारीक छेदों से रिसा पानी बाहर भाप बनता है, और भाप बनते वक्त वो गर्मी पानी से ही लेता है। बाहर लपेटा गीला कपड़ा भाप बनने की सतह कई गुना बढ़ा देता है, इसलिए ठंडक और बढ़ जाती है — यही वजह है कि हवा चलने वाली जगह ज़रूरी है, क्योंकि रुकी हवा भाप को वहीं जमा रखती है।",
+    "kab_nahi": "उमस वाले शहरों — मुंबई, चेन्नई, कोलकाता — में हवा पहले से नमी से भरी है, भाप बनती ही नहीं और मटका ठंडा नहीं करता। बंद कमरे में भी यही होता है। और धोना छोड़ दिया तो अंदर काई और बाहर बदबू बैठ जाती है, जो ठंडे पानी से बुरी चीज़ है।",
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T10:00:00Z"
+    "created_at": "2026-07-31T16:00:00Z"
   },
   {
     "id": "05741812-f89b-2e24-9d08-5bddc388dee8",
     "title": "Sattu ka sharbat dopahar mein",
-    "description": "Sattu, paani, namak, nimbu. Pet bhi bharta hai aur garmi bhi katti hai — thande drink se kahin behtar.",
+    "description": "Sattu, paani, namak aur nimbu — mithe cold drink se sasta aur kaam ka.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14868,17 +18005,33 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "drink",
       "thanda"
     ],
+    "kahan": "Dopahar mein bahar nikalna ho, ya dhoop mein kaam karna ho. Un logon ke liye jo mithe bottle wale drink par roz paisa kharch karte hain.",
+    "saman": [
+      "Sattu (bhune chane ka aata) do chammach",
+      "Ek glass paani",
+      "Chutki namak",
+      "Aadha nimbu"
+    ],
+    "kaise": [
+      "Glass mein do chammach sattu daalo.",
+      "Thoda paani daal ke pehle gaadha ghol banao — gaanth tabhi nahi padti.",
+      "Baaki paani, chutki namak aur nimbu ka ras milao.",
+      "Turant pee lo. Banake rakha sattu aadhe ghante mein gaadha aur khatta ho jaata hai."
+    ],
+    "kyun": "Sattu bhune chane ka aata hai, isliye usme protein aur resha dono hain aur woh dheere pachta hai — pet der tak bhara rehta hai. Mithe cold drink mein sirf shakkar hai, jo tezi se chadhti aur utni hi tezi se girti hai, isliye pyaas aur sust pan dono phir lautte hain. Namak isliye ki pasine ke saath paani ke alawa namak bhi jaata hai, aur sirf paani se woh kami poori nahi hoti.",
+    "kab_nahi": "Imaandari se: yeh koi jaadui thanda karne wali cheez nahi hai, yeh ek sasta pet bharne wala peya hai jo bottle wale drink se behtar hai. Shugar ho to nimbu-namak wala sattu theek hai par gud ya chini wala nahi. Aur yeh loo lagne ka ilaaj nahi — uske lakshan dikhein to yeh nahi, ORS aur aspataal.",
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T16:00:00Z"
+    "created_at": "2026-07-31T22:00:00Z"
   },
   {
     "id": "9b273f1d-23fb-b297-05a1-11f6ea13eda5",
     "title": "दोपहर में खिड़की बंद, शाम को खोलो",
-    "description": "ग्यारह से चार तक बंद और पर्दे खींचे हुए। सूरज ढलते ही खोलो — रात की ठंडी हवा अंदर आने दो।",
+    "description": "ग्यारह से चार तक बंद और पर्दे खींचे हुए; सूरज ढलते ही सब खोल दो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14890,17 +18043,31 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thanda",
       "summer"
     ],
+    "kahan": "सूखी गर्मी वाले शहरों में, पंखे वाले कमरे में। एसी वाले कमरे में भी यही नियम बिजली बचाता है।",
+    "saman": [
+      "पर्दे या चादर",
+      "कुछ नहीं खरीदना पड़ता"
+    ],
+    "kaise": [
+      "सुबह दस-ग्यारह बजे तक कमरे की ठंडी हवा अंदर आने दो।",
+      "ग्यारह बजे खिड़कियाँ बंद करो और धूप वाली तरफ के पर्दे पूरे खींच दो।",
+      "चार बजे तक ऐसे ही रहने दो।",
+      "सूरज ढलने पर सामने-पीछे दोनों तरफ की खिड़कियाँ खोल दो, ताकि हवा आड़े-तिरछे बहे।"
+    ],
+    "kyun": "दोपहर में बाहर की हवा कमरे के अंदर की हवा से गरम होती है, इसलिए खिड़की खोलना असल में गर्मी अंदर बुलाना है — और शाम को यह उल्टा हो जाता है, जब बाहर की हवा ठंडी होती है और दीवारें दिन भर की जमा गर्मी छोड़ रही होती हैं। पर्दे इसलिए कि खिड़की बंद होने पर भी काँच से धूप अंदर आकर फर्श और दीवार गरम करती रहती है।",
+    "kab_nahi": "उमस वाले शहर में पूरा दिन बंद कमरा पसीना और घुटन देता है — वहाँ पंखे के साथ थोड़ा बहाव ज़रूरी है। और रसोई में खाना बनाते वक्त खिड़की हमेशा खुली रहनी चाहिए, चाहे कितनी गर्मी हो: गैस जलने पर बंद रसोई में हवा सचमुच खराब होती है।",
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-07-31T22:00:00Z"
+    "created_at": "2026-08-01T04:00:00Z"
   },
   {
-    "id": "3ab03acf-6061-4040-44d7-acb53c64a79b",
-    "title": "पानी में थोड़ा नमक और चीनी",
-    "description": "पसीने से नमक भी जाता है। घर का ORS — एक लीटर पानी, छह चम्मच चीनी, आधा चम्मच नमक। उल्टी-दस्त में तुरंत काम आता है।",
+    "id": "338e32b8-7baa-7428-7f27-8d04a3d3a836",
+    "title": "घर का ओआरएस — एक लीटर, छह चम्मच चीनी, आधा चम्मच नमक",
+    "description": "पसीने और दस्त में सिर्फ पानी काफी नहीं होता — नमक और चीनी दोनों चाहिए।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14912,17 +18079,34 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paani",
       "health"
     ],
+    "kahan": "गर्मी में बहुत पसीना आने पर, दस्त या उल्टी में, और जहाँ दुकान का ओआरएस पैकेट उस वक्त उपलब्ध नहीं है।",
+    "saman": [
+      "एक लीटर साफ या उबला पानी",
+      "छह छोटे चम्मच चीनी",
+      "आधा छोटा चम्मच नमक",
+      "नापने वाला चम्मच"
+    ],
+    "kaise": [
+      "एक लीटर साफ पानी लो। शक हो तो उबाल कर ठंडा किया हुआ।",
+      "छह छोटे चम्मच चीनी डाल कर पूरी घोलो।",
+      "आधा छोटा चम्मच नमक डालो — इससे ज़्यादा नहीं, अंदाज़े से नहीं।",
+      "घोल कर थोड़ा-थोड़ा, घूँट-घूँट पिलाओ। एक बार में पूरा गिलास नहीं।",
+      "बना घोल चौबीस घंटे में इस्तेमाल करो, उसके बाद नया बनाओ।"
+    ],
+    "kyun": "पसीने और दस्त में शरीर से पानी के साथ नमक भी जाता है, इसलिए सिर्फ पानी पीने से कमज़ोरी नहीं जाती। चीनी इसमें स्वाद के लिए नहीं है: आँत की दीवार पर एक रास्ता है जो शक्कर और नमक को साथ-साथ ही अंदर लेता है, और पानी उनके पीछे खुद खिंच आता है — इसीलिए यह मिश्रण सादे नमक-पानी से कई गुना तेज़ काम करता है, और यही पूरे ओआरएस की असली खोज है।",
+    "kab_nahi": "यह शरीर में पानी और नमक लौटाता है — दस्त की वजह नहीं ठीक करता। संक्रमण, खाने की गड़बड़ी या किसी बीमारी का इलाज इससे नहीं होता, और उसे मान लेना ही खतरनाक हिस्सा है। जिस बच्चे ने कुछ घंटों से पेशाब न किया हो, या जो सुस्त पड़ा हो, उस पर घर का घोल आज़माने में वक्त मत गँवाओ।",
+    "saavdhani": "नाप से ज़्यादा नमक वाला घोल नुकसान करता है, और छोटे बच्चों में यह खतरनाक हो सकता है — इसीलिए दुकान का ओआरएस पैकेट हमेशा सबसे सुरक्षित है और घर का घोल उसका विकल्प नहीं, उसकी गैरमौजूदगी में सहारा है। खून वाले दस्त, पेशाब बंद हो जाना, धँसी आँखें, लगातार उल्टी या सुस्ती और बेहोशी में घोल पिलाते हुए अस्पताल पहुँचो। यह इलाज नहीं है, इलाज तक पहुँचने का सहारा है।",
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T04:00:00Z"
+    "created_at": "2026-08-01T10:00:00Z"
   },
   {
     "id": "951f788c-892c-aeb3-1aa8-bf328a60d1d4",
     "title": "Sir dhak ke hi bahar niklo",
-    "description": "Geela gamcha ya topi, aur paani ki bottle. Dopahar bara se teen ka waqt tal sako to taalo — yahi sabse asardaar hissa hai.",
+    "description": "Geela gamcha ya chhata, paani ki bottle, aur bara se teen ka waqt taalo.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14934,17 +18118,34 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhoop",
       "safety"
     ],
+    "kahan": "Loo wale dinon mein bahar ka kaam — site, khet, delivery, bazaar. Bachchon aur budhon ke liye sabse zyada zaroori.",
+    "saman": [
+      "Sooti gamcha ya topi",
+      "Chhata",
+      "Paani ki bottle",
+      "Thoda namak ya ORS"
+    ],
+    "kaise": [
+      "Nikalne se pehle ek glass paani pee lo, pyaas ka intezar nahi.",
+      "Gamcha bhigo ke sir aur gardan par daalo, ya topi aur chhata lo.",
+      "Dhoop mein kaam karte waqt har aadhe ghante paani piyo, thoda-thoda.",
+      "Har ghanta kuch minute chhaya mein baitho — thakan badhne se pehle.",
+      "Bara se teen ka waqt tal sako to taal do. Yahi sabse asardaar hissa hai."
+    ],
+    "kyun": "Garmi mein shareer apne aap ko pasine ke bhaap banne se thanda rakhta hai. Sir par seedhi padti dhoop us poori vyavastha par itna bojh daal deti hai ki woh haar jaati hai, aur dimaag ka taapman sabse pehle badhta hai — isi liye chakkar aur sir dard loo ke pehle sanket hain. Geela kapda dohra kaam karta hai: woh dhoop rokta hai, aur khud bhaap bann ke sir ko thanda bhi karta hai.",
+    "kab_nahi": "Yeh bachav hai, ilaaj nahi — jo aadmi pehle se loo mein aa chuka hai uske liye gamcha kuch nahi karega. Umas wali garmi mein geela kapda bhi kam kaam karta hai, kyunki hawa mein nami pehle se bhari hai; wahan chhaya aur aaram hi bachate hain. Aur dil ya gurde ki bimari mein bahut paani peene ki maatra doctor tay karta hai.",
+    "saavdhani": "Pasina bilkul band ho jaana, garam aur sookhi tvacha, uljhan, bakwaas karna ya behoshi — yeh loo ka hamla hai aur yeh paani pilane se theek nahi hota. Us waqt aadmi ko chhaya mein lita do, kapde dheele karo, shareer par thanda paani daalte raho aur pankha karo, aur usi haalat mein aspataal le jao. Der karna is mamle mein jaanlewa hai.",
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T10:00:00Z"
+    "created_at": "2026-08-01T16:00:00Z"
   },
   {
-    "id": "f4749860-a655-c2ca-7d2c-e73fa55188eb",
-    "title": "फ्रिज का ठंडा पानी गले के लिए नहीं",
-    "description": "बहुत ठंडा पानी पसीने से तपे शरीर पर गले में खराश कर देता है। मटके का पानी वही तापमान देता है जो गला चाहता है।",
+    "id": "c48542e4-b920-1486-66c5-2104fcbf3216",
+    "title": "फ्रिज के बहुत ठंडे पानी के बारे में सच",
+    "description": "ठंडा पानी गला खराब नहीं करता — पर मटके का पानी एक ठोस वजह से बेहतर है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14956,17 +18157,30 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "gala",
       "health"
     ],
+    "kahan": "उन घरों में जहाँ यह बहस होती है कि फ्रिज का पानी नुकसान करता है या नहीं।",
+    "saman": [
+      "मटका या सुराही",
+      "कुछ और नहीं"
+    ],
+    "kaise": [
+      "पीने का पानी मटके या सुराही में रखो, फ्रिज में नहीं।",
+      "तपे हुए शरीर से आकर तुरंत बहुत ठंडा पानी एक साँस में मत पियो — थोड़ा रुक कर, घूँट-घूँट।",
+      "मटका हफ्ते में एक बार अंदर से रगड़ कर धो लो।"
+    ],
+    "kyun": "तपे हुए शरीर पर बहुत ठंडा पानी कुछ लोगों को गले में खराश और खाँसी देता है, और वो अनुभव सच है — पर वजह वो नहीं जो बताई जाती है: ठंडा पानी अपने आप कोई संक्रमण नहीं करता, वो गले की मांसपेशियों और झिल्ली को अचानक सिकोड़ता है, और संवेदनशील लोगों में वही खराश जैसा लगता है। मटके के पानी का असली फायदा दूसरा और ठोस है: वो उस तापमान पर होता है जिस पर आदमी एक बार में ज़्यादा पीता है, और गर्मी में कुल कितना पानी पिया गया यही सबसे ज़्यादा मायने रखता है।",
+    "kab_nahi": "यह सब पर नहीं होता और इसका सबूत उतना पक्का नहीं जितनी यह धारणा घरों में पक्की है — इसलिए जिसे ठंडे पानी से कोई दिक्कत नहीं होती उसे डराने की ज़रूरत नहीं। और गले की खराश जो तीन-चार दिन में न जाए, या बुखार के साथ हो, वो पानी का मामला नहीं है।",
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T16:00:00Z"
+    "created_at": "2026-08-01T22:00:00Z"
   },
   {
     "id": "442fea83-e26f-024b-aa96-cf528987dd74",
     "title": "Khidki par geeli chaadar",
-    "description": "Sookhi garmi mein khidki par halki geeli chaadar — andar aati hawa thandi ho jaati hai. Umas wale shehron mein ulta asar karta hai.",
+    "description": "Hawa aane wali khidki par geeli chaadar — bina bijli ka cooler.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -14978,28 +18192,21 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "thanda",
       "summer"
     ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-01T22:00:00Z"
-  },
-  {
-    "id": "0e62b046-7349-9f57-49b5-9c382cda2d13",
-    "title": "मटके का पानी खेत में भी ठंडा",
-    "description": "मटके को गीली बोरी में लपेट कर छाँव में रखो। खेत में दोपहर तक पानी ठंडा रहता है, बिना बर्फ के।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "mausam",
-    "suggested_category": null,
-    "problem_tags": [
-      "matka",
-      "khet",
-      "paani",
-      "garmi"
+    "kahan": "Sookhi garmi mein, us khidki par jahan se hawa andar aati hai. Raat ko sabse achha chalta hai.",
+    "saman": [
+      "Patli sooti chaadar",
+      "Paani",
+      "Taar ya rassi"
     ],
+    "kaise": [
+      "Pehle dekho ki hawa kis khidki se andar aa rahi hai — doosri par lagane se kuch nahi hoga.",
+      "Chaadar bhigo ke nichod lo. Teekti nahi, bas geeli.",
+      "Use khidki par taang do, poori khidki dhakte hue.",
+      "Chaadar sookhne par phir bhigo do — sookhi chaadar sirf hawa rokti hai."
+    ],
+    "kyun": "Andar aati hawa chaadar se guzarte waqt uska paani bhaap bana deti hai, aur bhaap bante waqt woh garmi hawa se hi leti hai — isliye andar pahunchne tak hawa kai digree thandi ho jaati hai. Yeh theek wahi tarika hai jis par desert cooler chalta hai, bas bijli aur pump ke bina.",
+    "kab_nahi": "Umas wale shehron mein yeh ulta asar karta hai: hawa pehle se nami se bhari hai, paani udta nahi, aur kamra sirf chipchipa ho jaata hai. Bina hawa wale din bhi kuch nahi hota, kyunki thandi hawa ko andar laane wali cheez hawa hi hai. Aur chaadar ko din bhar geela chhodne par khidki ki lakdi ya loha kharab hota hai.",
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -15008,9 +18215,37 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "created_at": "2026-08-02T04:00:00Z"
   },
   {
+    "id": "29351969-1157-0b3b-e9ae-9da999ad9850",
+    "title": "अनाज के डिब्बे में नीम के सूखे पत्ते",
+    "description": "गेहूँ, चावल या दाल के डिब्बे में कुछ सूखे नीम के पत्ते डाल दो, और ऊपर की परत पर भी। नीम के पत्ते में वो कड़वे यौगिक होते हैं जिनसे घुन और सुसरी दूर रहती हैं — वो उन्हें मारते नहीं, अंडे देने से रोकते हैं, और भरे डिब्बे में बचाव इसी से होता है। इसकी सीमा यही है: जिस अनाज में घुन पहले से लग चुका है उसमें नीम कुछ नहीं करेगा — उसे धूप में फैलाना और छानना पड़ेगा। पत्ते सूखे होने चाहिए, हरे पत्ते नमी छोड़ कर उलटा नुकसान करते हैं।",
+    "image_url": null,
+    "image_urls": [],
+    "video_url": null,
+    "category": "rasoi",
+    "suggested_category": null,
+    "problem_tags": [
+      "anaj",
+      "neem",
+      "keeda",
+      "storage"
+    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
+    "upvotes": 0,
+    "tried_count": 0,
+    "status": "approved",
+    "user_id": null,
+    "submitter_name": "Jugaad.fyi",
+    "created_at": "2026-08-02T10:00:00Z"
+  },
+  {
     "id": "2c32c239-5474-e06c-95db-a2d2b0aef157",
     "title": "Beej ko boone se pehle paani mein",
-    "description": "Beej ko paani mein daalo — jo doob jaye woh boone layak, jo tair jaye woh khokhla. Paanch minute mein aadhi mehnat bach jaati hai.",
+    "description": "Beej ko paani ke katore mein daalo: jo doob jaye woh boone layak, jo tair jaye woh khokhla. Bhara, jeeta beej thos aur bhaari hota hai, par jis beej ka andar ka hissa sookh ya marr chuka hai usme hawa ki jagah ban jaati hai aur wahi use tairata hai — paanch minute ka test aadhi mehnat aur poora season bacha leta hai. Yeh sab beejon par nahi chalta: dhaniya aur gajar jaise kudrati taur par halke beej theek hote hue bhi tair jaate hain. Bhige beej ko usi din bo dena padta hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15022,17 +18257,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "ugana",
       "bagicha"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-02T10:00:00Z"
+    "created_at": "2026-08-02T16:00:00Z"
   },
   {
-    "id": "f25a6c37-dbb5-b120-00d2-7947fcf2faf0",
-    "title": "गोबर की खाद गमले में भी",
-    "description": "सूखी गोबर की खाद मिट्टी में मिला दो — शहर के गमले में भी उतनी ही काम करती है जितनी खेत में। ताज़ी मत डालो, जड़ जला देती है।",
+    "id": "e6c73a31-63f8-8820-2f4a-acc28ccbeee5",
+    "title": "गोबर की खाद सूखी ही, ताज़ी कभी नहीं",
+    "description": "पूरी सड़ी-सूखी गोबर की खाद मिट्टी में मिलाओ — शहर के गमले में भी यह उतनी ही काम करती है जितनी खेत में। ताज़ा गोबर सड़ते वक्त गर्मी और अमोनिया छोड़ता है, और वही जड़ के बारीक बालों को जला देता है; सड़ चुकी खाद में वो प्रक्रिया पूरी हो गई है, इसलिए उसमें से पोषण बचता है और जलन नहीं। एक बात साफ रखो: ताज़े गोबर में वो बैक्टीरिया भी होते हैं जो ज़मीन से लगी सब्ज़ी पर आ जाते हैं। धनिया, पालक या मूली जैसी सीधे खाई जाने वाली चीज़ पर पूरी सड़ी खाद ही डालो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15044,17 +18285,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paudhe",
       "bagicha"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-02T16:00:00Z"
+    "created_at": "2026-08-02T22:00:00Z"
   },
   {
     "id": "5d9e15cf-e554-daeb-d720-25c78cb40b9c",
     "title": "Chhat par sukhane ke liye saaf chaadar",
-    "description": "Anaj ya papad chhat par sukhane se pehle saaf chaadar bichhao, seedha farsh par nahi. Dhool aur pakshi dono se bachta hai.",
+    "description": "Anaj, papad ya badiyan chhat par sukhane se pehle saaf chaadar bichhao, seedha farsh par nahi. Chhat ki satah par dhool, pakshi ki beet aur kai jagah tar ya coal ki parat hoti hai, aur sookhti cheez usi se seedha chipakti hai — dhona us chhilke wali cheez par mumkin bhi nahi hota. Chaadar use upar rakhti hai aur shaam ko uthana aasan ho jaata hai. Ek baat dhyan mein: chaadar ke neeche ki chhat bhi tapti hai, isliye achar aur papad ko dopahar ki sabse tez dhoop se hata lo, warna woh kinaron se kadak ho jaate hain.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15066,17 +18313,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "chhat",
       "storage"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-02T22:00:00Z"
+    "created_at": "2026-08-03T04:00:00Z"
   },
   {
     "id": "8fe1c5db-31d8-8009-39fa-1b10b70b913a",
     "title": "लालटेन की बत्ती ऊँची मत करो",
-    "description": "बत्ती ज़्यादा ऊँची करोगे तो काजल बनेगा और शीशा काला होगा। थोड़ी नीची रखो — रोशनी साफ और तेल कम लगता है।",
+    "description": "बत्ती को थोड़ी नीची रखो — रोशनी ज़्यादा साफ मिलती है और तेल कम लगता है। बत्ती ऊँची होने पर तेल ज़्यादा ऊपर खिंचता है, और उसे पूरा जलाने लायक हवा नहीं मिलती; अधूरा जलना ही काजल बनाता है, जो शीशा काला करके रोशनी और घटा देता है — यानी ऊँची बत्ती ज़्यादा तेल जला कर कम रोशनी देती है। लालटेन को परदे, पुआल और लकड़ी से दूर रखो, और बंद कमरे में उसे रात भर मत जलाओ: हर जलने वाली चीज़ कमरे की ऑक्सीजन खाती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15088,17 +18341,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "roshni",
       "bijli"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T04:00:00Z"
+    "created_at": "2026-08-03T10:00:00Z"
   },
   {
-    "id": "5257208c-c04c-a62e-eb0c-fc0c53206532",
-    "title": "Bailgadi ya thele par reflector",
-    "description": "Raat mein thele ya gaadi ke peeche sasta reflector tape laga do. Gaon ki sadak par sabse aam haadsa yahi roka ja sakta hai.",
+    "id": "dcbe6dba-4502-a7e1-35b8-e82372d3b221",
+    "title": "Thele aur bailgadi par reflector tape",
+    "description": "Raat mein thele, bailgadi ya cycle ke peeche aur dono kinaron par sasta reflector tape laga do. Reflector apni roshni nahi deta — woh aati headlight ko wapas usi dishaa mein lautata hai, isliye woh gaadi wale ko sau metre pehle dikhta hai, jabki bina reflector wala kaala thela bees metre par dikhta hai, aur bees metre par brake kaam nahi karta. Gaon ki sadak par raat ka sabse aam haadsa theek yahi hai. Tape dhool se dhak jaane par kaam karna band kar deti hai, isliye use hafte mein ek baar poonch do.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15110,17 +18369,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "sadak"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T10:00:00Z"
+    "created_at": "2026-08-03T16:00:00Z"
   },
   {
-    "id": "91c7f545-94ed-f0ce-b2a9-83a0e04f7575",
-    "title": "कुएँ या बोरवेल का पानी उबाल कर",
-    "description": "बोरवेल का पानी साफ दिखता है पर बरसात के बाद उसमें मिलावट आ सकती है। मानसून में उबाल कर पीना सबसे सस्ती सावधानी है।",
+    "id": "f5af3d54-251e-6776-09a8-3e7377cbf96f",
+    "title": "कुएँ और बोरवेल का पानी मानसून में उबाल कर",
+    "description": "बरसात और उसके बाद के महीनों में कुएँ या बोरवेल का पानी उबाल कर पियो। बारिश का पानी ज़मीन में उतरते वक्त ऊपर की गंदगी — नाली, शौच, मरे जानवर — अपने साथ नीचे ले जाता है, इसलिए पानी साफ दिखते हुए भी दूषित हो सकता है; साफ दिखना कोई पैमाना नहीं है। उबालना बैक्टीरिया और वायरस मार देता है। जो यह नहीं करता वो भी जान लो: फ्लोराइड, आर्सेनिक और नमक उबालने से नहीं जाते, बल्कि पानी भाप बनने पर वो थोड़े बढ़ जाते हैं। उनके लिए पानी की जाँच करानी पड़ती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15132,17 +18397,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "health",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T16:00:00Z"
+    "created_at": "2026-08-03T22:00:00Z"
   },
   {
-    "id": "f709a750-65d3-71a4-232c-63d6baa3be70",
-    "title": "Neem ka ped ghar ke paas",
-    "description": "Neem ka ped aangan mein macchar aur makkhi dono kam karta hai, aur garmi mein chhaya deta hai. Ek baar lagao, saalon chalta hai.",
+    "id": "070cf3ac-2baf-b382-67a6-125958639057",
+    "title": "Neem ka ped aangan mein, par deewar se door",
+    "description": "Neem ka ped aangan mein lagao, par ghar ki deewar se kam se kam das-pandrah foot door. Jo cheez pakki hai woh chhaya hai: neem tezi se badhta hai, garmi mein uske neeche ka taapman khuli jagah se kaafi kam rehta hai, aur woh saal bhar patte rakhta hai. Macchar aur makkhi kam karne ki jo baat uske saath kahi jaati hai woh itni pakki nahi — neem ke patte ka ras keedon par asar karta hai, par khada ped hawa mein woh kaam nahi karta, aur yeh maan lena ki neem hai to macchar nahi honge galat bharosa hai. Door isliye ki uski jadein neev aur nali dono todti hain.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15150,16 +18421,22 @@ export const DEMO_JUGAADS: Jugaad[] = [
     "suggested_category": null,
     "problem_tags": [
       "neem",
-      "macchar",
       "ped",
+      "chhaya",
       "ghar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-03T22:00:00Z"
+    "created_at": "2026-08-04T04:00:00Z"
   },
   {
     "id": "2def7d03-4aa1-0ee5-8fe4-247af9b0b3b4",
@@ -15176,12 +18453,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paisa",
       "business"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T04:00:00Z"
+    "created_at": "2026-08-04T10:00:00Z"
   },
   {
     "id": "59075d5f-5bc9-44cf-5427-559a2012c355",
@@ -15198,12 +18481,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "payment",
       "business"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T10:00:00Z"
+    "created_at": "2026-08-04T16:00:00Z"
   },
   {
     "id": "6a9e0a94-f3f4-b0ed-96f3-a1e06fbece39",
@@ -15220,12 +18509,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bikri",
       "business"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T16:00:00Z"
+    "created_at": "2026-08-04T22:00:00Z"
   },
   {
     "id": "23318011-0b46-05cb-6ba9-71515a32c3e7",
@@ -15242,12 +18537,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "order",
       "business"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-04T22:00:00Z"
+    "created_at": "2026-08-05T04:00:00Z"
   },
   {
     "id": "5840aec4-6e8e-2cc6-ccd3-8b9a6c608a99",
@@ -15264,12 +18565,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "phone",
       "business"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T04:00:00Z"
+    "created_at": "2026-08-05T10:00:00Z"
   },
   {
     "id": "e641337c-0f24-ba02-adfd-e069ac239314",
@@ -15286,17 +18593,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "cash",
       "business"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T10:00:00Z"
+    "created_at": "2026-08-05T16:00:00Z"
   },
   {
     "id": "52dcb9ef-7eee-5f3b-90c7-4803caf50301",
     "title": "रज़ाई से पहले एक पतली चादर",
-    "description": "शरीर और रज़ाई के बीच एक पतली चादर गर्मी को रोक कर रखती है। एक भारी रज़ाई से दो हल्की परतें बेहतर काम करती हैं।",
+    "description": "शरीर और रज़ाई के बीच एक पतली चादर डाल लो। गर्मी रोकने वाला कपड़ा नहीं होता, कपड़े में फँसी हवा होती है — और दो परतें के बीच हवा की एक और परत बन जाती है, इसलिए एक भारी रज़ाई से दो हल्की परतें ज़्यादा गरम रहती हैं। परतें ढीली होनी चाहिए: कस कर लपेटी परतें बीच की हवा निचोड़ देती हैं और उसी वजह से ठंडी लगती हैं। और यह तब बेकार है जब नीचे से ठंड आ रही हो — ज़मीन या खिड़की के पास गद्दे के नीचे एक परत डालना ऊपर की दो परतों से ज़्यादा काम करता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15308,17 +18621,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "garmi",
       "winter"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T16:00:00Z"
+    "created_at": "2026-08-05T22:00:00Z"
   },
   {
     "id": "82b314cb-d7eb-76ff-cc3f-97d18e0948c2",
     "title": "Geyser ka paani poora garam mat karo",
-    "description": "Poora garam karke thanda milana do baar bijli jalana hai. Beech ke taapman par rakho — seedha nahane layak.",
+    "description": "Geyser ka thermostat beech ke taapman par rakho, poore par nahi. Poora garam karke thanda paani milana do baar nuksan hai: us garmi ke liye bijli lagi, aur phir us garmi ko aap phenk rahe ho — upar se jitna garam tank hoga utni garmi uski deewar se bina istemal bahar jaayegi. Beech ka taapman seedha nahane layak nikalta hai. Bilkul neeche bhi mat rakho: tank mein baithe gungune paani mein kuch aise bacteria panapte hain jinhe sirf garmi maarti hai, isliye use theek thanda rakhna bhi theek nahi. Bachchon ke nahane se pehle paani haath se chakh lo.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15330,17 +18649,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bijli",
       "bachat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-05T22:00:00Z"
+    "created_at": "2026-08-06T04:00:00Z"
   },
   {
-    "id": "2d8d7089-a804-f546-e96c-ea1606b72318",
-    "title": "सर्दी में त्वचा के लिए नहाने के बाद तेल",
-    "description": "गीली त्वचा पर ही नारियल या सरसों का तेल लगाओ, पोंछने के बाद नहीं। नमी अंदर बंद हो जाती है और रूखापन नहीं आता।",
+    "id": "c0a406c5-8ebe-823f-baaa-6c1a920466ce",
+    "title": "सर्दी में तेल गीली त्वचा पर, पोंछने के बाद नहीं",
+    "description": "नहाने के बाद त्वचा गीली रहते ही नारियल या सरसों का तेल लगाओ, तौलिये से पूरा पोंछने के बाद नहीं। तेल त्वचा को नमी देता नहीं — वो सिर्फ एक परत बना कर मौजूद नमी को बाहर जाने से रोकता है; इसलिए गीली त्वचा पर लगा तेल पानी को अंदर बंद कर देता है, और सूखी त्वचा पर लगा तेल सूखेपन को ही सील कर देता है। गरम पानी से बहुत देर नहाना सर्दी में रूखेपन की सबसे बड़ी वजह है। जो रूखापन खुजली, लाल चकत्ते या फटी-रिसती त्वचा तक पहुँच जाए वो तेल का मामला नहीं, डॉक्टर का है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15352,17 +18677,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "tel",
       "winter"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T04:00:00Z"
+    "created_at": "2026-08-06T10:00:00Z"
   },
   {
-    "id": "e0615a68-3734-2bd6-f473-7c27f11042a6",
-    "title": "Kamre mein paani ka bartan",
-    "description": "Heater hawa sukha deta hai, jisse gala aur aankh dono chubhte hain. Kamre mein paani se bhara khula bartan rakh do.",
+    "id": "a3f6e42a-9a2c-57ca-a56b-8baaffa76451",
+    "title": "Heater wale kamre mein paani ka bartan",
+    "description": "Heater chalu ho to kamre mein paani se bhara khula bartan rakh do. Heater hawa mein nami nahi ghatata, par garam hawa utni hi nami ko bahut kam mehsoos karati hai — isliye kamra sookha lagta hai, aur gala, naak aur aankh teenon chubhne lagte hain, khaas kar raat bhar chalne wale heater mein. Khula paani dheere-dheere bhaap ban ke us kami ko poora karta hai. Yeh dheema upaay hai, turant asar nahi dikhta. Us paani ko do din se zyada mat chhodo: ruka paani machchar aur boo dono bulata hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15374,17 +18705,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "nami",
       "winter"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T10:00:00Z"
+    "created_at": "2026-08-06T16:00:00Z"
   },
   {
-    "id": "da1287f7-1b75-359f-fb57-e554ce058458",
-    "title": "हीटर के साथ कमरा पूरा बंद मत करो",
-    "description": "कोयले या गैस वाला हीटर बंद कमरे में कभी नहीं — कार्बन मोनोऑक्साइड दिखता नहीं और जान लेता है। खिड़की थोड़ी खुली रखो।",
+    "id": "3ada7504-ca72-1c3c-f421-1d85d1b87c93",
+    "title": "कोयले या गैस का हीटर बंद कमरे में कभी नहीं",
+    "description": "अंगीठी, कोयला या गैस का हीटर बंद कमरे में कभी मत जलाओ — खिड़की या रोशनदान खुला रखो, और सोते वक्त उसे बुझा दो। बंद कमरे में ऑक्सीजन घटने लगती है और तब जलना अधूरा होता है, जिससे कार्बन मोनोऑक्साइड बनती है: वो रंगहीन और गंधहीन है और खून में ऑक्सीजन की जगह ले लेती है, इसलिए सोया आदमी कुछ महसूस किए बिना मर जाता है — हर सर्दी में यह होता है। सिरदर्द, उबकाई, चक्कर और सुस्ती एक साथ हों तो बहस मत करो: सबको बाहर खुली हवा में निकालो और अस्पताल जाओ।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15396,17 +18733,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "sardi",
       "winter"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T16:00:00Z"
+    "created_at": "2026-08-06T22:00:00Z"
   },
   {
-    "id": "ef64419d-5541-55be-c463-8c1f5b3459a1",
-    "title": "Paer thande to neend nahi",
-    "description": "Sardi mein moze pehan ke soyo. Sharir ki garmi sabse tez pairon se jaati hai — ek jodi moze do razai se zyada kaam karta hai.",
+    "id": "b256d027-4534-22c7-048b-b42c68f820d7",
+    "title": "Thande pair neend nahi aane dete",
+    "description": "Sardi mein ek jodi dhile moze pehan ke soyo. Pair aur haath mein khoon ki naliyan tvacha ke bahut paas hoti hain, aur thand mein sharir unhe sankuchit karke garmi andar bachata hai — par neend aane ka sanket sharir ke kinaron se garmi nikalne par shuru hota hai, isliye thande pair us poore sanket ko rok dete hain. Moze unhe garam karke woh raasta khol dete hain. Moze dhile hone chahiye: kase moze khoon ka behaav rok dete hain aur ulta kaam karte hain. Shugar ho to pair ka ehsaas kam hota hai — wahan garam paani ki bottle se jalne ka asli khatra hai, moze hi theek hain.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15418,17 +18761,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "moze",
       "winter"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-06T22:00:00Z"
+    "created_at": "2026-08-07T04:00:00Z"
   },
   {
-    "id": "a508663d-c949-e0b0-f35c-6dd4303187f7",
-    "title": "सर्दी में गाड़ी स्टार्ट करके एक मिनट रुको",
-    "description": "ठंडे इंजन को तेल पूरे में फैलने के लिए एक मिनट चाहिए। तुरंत चला देना इंजन घिसाता है।",
+    "id": "43545dfa-e2ea-391b-7974-6562b5a83401",
+    "title": "सर्दी में गाड़ी स्टार्ट करके तीस सेकंड",
+    "description": "ठंडी गाड़ी स्टार्ट करके तीस सेकंड रुको, फिर पहले दो-तीन किलोमीटर धीरे चलाओ। ठंड में इंजन का तेल गाढ़ा हो जाता है और पंप को उसे पूरे इंजन तक पहुँचाने में कुछ सेकंड लगते हैं; उससे पहले तेज़ चलाना धातु पर धातु घिसाना है। जो बात अक्सर गलत कही जाती है वो यह: आज की गाड़ियों में मिनटों तक खड़े-खड़े इंजन चलाना फायदा नहीं करता — वो ईंधन जलाता है और इंजन को गरम भी नहीं करता, क्योंकि इंजन चलने से गरम होता है, खड़े रहने से नहीं। बंद जगह या गैराज में इंजन चालू मत छोड़ो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15440,17 +18789,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "engine",
       "winter"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T04:00:00Z"
+    "created_at": "2026-08-07T10:00:00Z"
   },
   {
-    "id": "61ce3329-68cd-fe91-34a8-61122755fe8d",
-    "title": "Honth phatne se pehle ghee",
-    "description": "Raat ko honth par thoda ghee ya malai. Phatne ke baad lagane se behtar hai phatne se pehle lagana.",
+    "id": "03c5b1ea-7dcf-24c3-c39d-cff151c770c3",
+    "title": "Honth phatne se pehle lagao, phatne ke baad nahi",
+    "description": "Raat ko honth par thoda ghee, malai ya koi saada balm laga lo — phatne ka intezar mat karo. Honth sabse pehle phatte hain kyunki unme tel banane wali granthiyan hoti hi nahi, isliye unke paas apni koi parat nahi hoti aur sookhi hawa unse nami seedha le jaati hai; bahar se lagayi parat us kaam ki jagah leti hai. Honth chaatna ulta kaam karta hai: thook sookh ke aur nami kheench le jaata hai, aur yahi phatne ka chakra chalata hai. Jo honth kinaron se phata rahe aur hafton theek na ho woh vitamin ki kami ya fungus ho sakta hai — woh doctor ka mamla hai, balm ka nahi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15462,17 +18817,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "winter",
       "twacha"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T10:00:00Z"
+    "created_at": "2026-08-07T16:00:00Z"
   },
   {
     "id": "2b71bb0a-8821-d08a-c337-91bf6dc9b242",
     "title": "बची दाल से पराठे",
-    "description": "गाढ़ी बची दाल आटे में गूंध दो — पराठे नरम बनते हैं और दाल दोबारा खाने जैसा नहीं लगता।",
+    "description": "ठंडी गाढ़ी बची दाल को आटे में गूंध दो, पानी कम लगेगा। दाल में पानी के साथ प्रोटीन भी है, और वो आटे के लस के जाल को ढीला रखता है — इसलिए पराठे नरम बनते हैं और ठंडे होने पर भी कड़े नहीं पड़ते, साथ ही दाल दोबारा खाने जैसी नहीं लगती। दाल गाढ़ी होनी चाहिए: पतली दाल से आटा चिपचिपा हो जाता है और बेलना मुश्किल। और यह उसी दिन या फ्रिज में रखी दाल पर है — पकी दाल कमरे के तापमान पर एक रात में खराब हो जाती है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15484,17 +18845,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paratha",
       "waste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T16:00:00Z"
+    "created_at": "2026-08-07T22:00:00Z"
   },
   {
-    "id": "2a54afe5-8f74-e0b8-5c8c-0b1371458408",
-    "title": "Bache chawal se pulao ya tikki",
-    "description": "Baasi chawal pulao ke liye taze se behtar hai — daane alag rehte hain. Ya ubla aloo aur besan milake tikki.",
+    "id": "491a652a-8c61-2188-ab0c-818fadf55d23",
+    "title": "Baasi chawal se pulao, par fridge ka",
+    "description": "Fridge mein rakha baasi chawal pulao ke liye taze se behtar hai: thanda hone par uska starch phir se kas jaata hai, isliye daane alag rehte hain aur tel mein bhurte waqt lei nahi bante. Ek baat safety ki hai aur use halke mein mat lo — pake chawal ko kamre ke taapman par raat bhar chhodna theek nahi. Us par ek bacteria panapta hai jo aisa zehar banata hai jo dobara garam karne par bhi nahi marta, aur wahi 'chawal se pet kharab' ki sabse aam wajah hai. Chawal pakne ke ek-do ghante mein fridge mein, aur ek din ke andar istemal.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15506,17 +18873,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "waste",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-07T22:00:00Z"
+    "created_at": "2026-08-08T04:00:00Z"
   },
   {
-    "id": "151b9255-3b57-8ed6-1937-9fc447efcee8",
-    "title": "सब्ज़ी के छिलके से स्टॉक",
-    "description": "प्याज़, गाजर और धनिया के डंठल एक थैली में फ्रीज़र में जमा करो। भर जाए तो उबाल कर छान लो — मुफ्त सब्ज़ी स्टॉक।",
+    "id": "7c996cea-c039-2915-5323-7a2ed094c5ed",
+    "title": "सब्ज़ी के छिलके से मुफ्त स्टॉक",
+    "description": "प्याज़ का सूखा छिलका, गाजर के सिरे और धनिया के डंठल एक थैली में फ्रीज़र में जमा करो; भर जाए तो आधा घंटा उबाल कर छान लो। सब्ज़ी का स्वाद देने वाले अणु पानी में घुलनशील हैं, और वो गूदे से ज़्यादा छिलके और डंठल में होते हैं — इसलिए जो हिस्सा फेंका जाता है वही स्वाद का हिस्सा है। सब कुछ नहीं डालना: आलू का छिलका पानी को गँदला करता है, और गोभी-ब्रोकली उबलने पर तेज़ गंध छोड़ती हैं। मिट्टी वाले छिलके पहले धो लो, और थैली तीन महीने से ज़्यादा फ्रीज़र में मत रखो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15528,17 +18901,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "waste",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T04:00:00Z"
+    "created_at": "2026-08-08T10:00:00Z"
   },
   {
     "id": "9978369f-ee43-2fd2-454c-34fd4f74dfa3",
     "title": "Bachi roti ka churma ya papdi",
-    "description": "Sookhi roti tod ke ghee-gud se churma, ya tawe par sek ke namak-mirchi laga ke papdi. Dono mein roti phenkni nahi padti.",
+    "description": "Sookhi roti tod ke ghee-gud ke saath churma, ya tawe par sek ke namak-mirchi laga ke papdi. Baasi roti ka starch nami chhod ke kas chuka hai, isliye woh naram nahi hoti par usi karan tawe par woh kurkuri sekti hai — jo taazi roti nahi hoti; yani woh kharab nahi hui, uska istemal badal gaya hai. Seema saaf hai: hare, safed ya kaale dhabbe dikhein to woh fungus hai aur use sek ke theek nahi kiya jaata, phenk do. Garmi mein khuli rakhi roti do din se zyada nahi.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15550,17 +18929,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "waste",
       "nashta"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T10:00:00Z"
+    "created_at": "2026-08-08T16:00:00Z"
   },
   {
-    "id": "5b84ce64-4f72-9e27-4b97-1b34441e872a",
-    "title": "दूध ज़्यादा है तो खीर या पनीर",
-    "description": "दूध खराब होने वाला हो तो उसी दिन खीर बना लो या नींबू डाल कर पनीर। फ्रिज में रख कर उम्मीद करना काम नहीं आता।",
+    "id": "d0d98169-397a-7d5f-d4f9-17e0ca7fa7da",
+    "title": "दूध खराब होने वाला हो तो उसी दिन",
+    "description": "दूध की तारीख निकल रही हो तो उसी दिन खीर बना लो या नींबू डाल कर पनीर — फ्रिज में रख कर उम्मीद करना काम नहीं आता, क्योंकि ठंड बैक्टीरिया को धीमा करती है, रोकती नहीं। खीर में दूध देर तक उबलता है और पनीर में वो ठोस होकर पानी छोड़ देता है; दोनों में वो शक्ल बदल कर ज़्यादा दिन टिकने लायक हो जाता है। पर जो दूध पहले से फट चुका है या खट्टी बास दे रहा है वो खीर के लायक नहीं — वो सिर्फ पनीर के काम आ सकता है, और बहुत खट्टा हो तो उसे भी फेंक दो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15572,17 +18957,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "waste",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T16:00:00Z"
+    "created_at": "2026-08-08T22:00:00Z"
   },
   {
-    "id": "f520e8f0-952d-efcb-3773-ade40907654a",
-    "title": "Kele ke zyada pak jaane par shake",
-    "description": "Kaale pad rahe kele chheel ke freezer mein. Baad mein shake ya banana bread — pakka kela unke liye behtar hai.",
+    "id": "8e6b79b0-5cf4-08fe-f953-c116f99200df",
+    "title": "Kaale pad rahe kele chheel ke freezer mein",
+    "description": "Kele chheel ke, tukdon mein, thaili mein freezer mein. Pakne ke saath kele ka starch shakkar mein badalta jaata hai, isliye zyada paka kela shake aur cake ke liye taze se behtar hai — woh mitha bhi zyada hai aur mash bhi aasani se hota hai; uska kaala dikhna kharab hona nahi hai. Chheelna zaroori hai: chhilke ke saath jama kela baad mein chheelne layak nahi rehta aur chhilka chipak jaata hai. Jo kela ras chhod raha ho, boo de raha ho ya jisme fungus ho woh is list mein nahi aata.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15594,17 +18985,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "waste",
       "drink"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-08T22:00:00Z"
+    "created_at": "2026-08-09T04:00:00Z"
   },
   {
-    "id": "47f6eabe-8bef-3ec7-1512-eff58572978d",
-    "title": "निचुड़े नींबू को फ्रिज में",
-    "description": "रस निकाला नींबू फ्रिज में रख दो — बदबू खींचता है। फिर सिंक रगड़ने के काम आता है।",
+    "id": "e8afbd5c-1eeb-fc8b-3ca4-ad5c596259f8",
+    "title": "निचुड़ा नींबू फेंको मत",
+    "description": "रस निकाला नींबू सिंक और स्टील के बर्तन रगड़ने के काम आता है। छिलके में जो तेल है वो चिकनाई को घोलता है, और उसका एसिड स्टील पर जमी पानी की सफेद परत को हटाता है — इसलिए वो सचमुच साफ करता है। फ्रिज में रखे नींबू के बारे में ईमानदारी से: वो बदबू खींचता नहीं, उसे ढँक देता है। बदबू की असल वजह कहीं रखी खराब चीज़ होती है, और नींबू उसे छिपा कर आपको ढूँढने से रोक देता है। संगमरमर या पत्थर पर नींबू मत रगड़ो, एसिड उसकी चमक खा जाता है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15616,17 +19013,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "reuse",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T04:00:00Z"
+    "created_at": "2026-08-09T10:00:00Z"
   },
   {
     "id": "5dbe0589-1fb0-d58f-a520-5195126fb45e",
     "title": "Purane akhbaar ki teen jagah",
-    "description": "Shisha pochhna, gile joote sukhana, aur daraaz mein bichhana. Bechne se pehle ye teen kaam nikal lo.",
+    "description": "Bechne se pehle teen kaam nikal lo: shisha pochhna, gile joote ke andar bharna, aur daraaz mein bichhana. Akhbaar ka kaagaz soakhta hai aur kapde ki tarah reshe nahi chhodta, isliye shisha pochhne par woh lakeerein nahi chhodta — aur joote ke andar woh nami kheench ke shakal bhi bani rakhta hai, jo dhoop mein sukhane se nahi hota. Ek seema hai: syaahi haath aur gili satah par utar aati hai. Safed deewar, halke rang ke kapde aur khane ke seedhe sampark mein akhbaar mat lagao.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15638,17 +19041,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "waste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T10:00:00Z"
+    "created_at": "2026-08-09T16:00:00Z"
   },
   {
     "id": "e9181731-05a0-785c-4e6b-193522e938bd",
     "title": "कपड़े की तीन ज़िंदगी",
-    "description": "पहले पहनो, फिर घर के कपड़े, फिर पोंछा। एक कमीज़ तीन बार काम आती है और कुछ खरीदना नहीं पड़ता।",
+    "description": "एक क्रम तय कर लो: पहले बाहर पहनने के कपड़े, फिर घर के, फिर पोंछा। कमीज़ बाहर पहनने लायक तब नहीं रहती जब उसका रंग या कॉलर जाता है — पर कपड़ा खुद तब भी पूरा मज़बूत होता है, और वही एक कमीज़ तीन बार काम देती है जिससे हर बार कुछ खरीदना नहीं पड़ता। क्रम तय होना ज़रूरी है, वरना कपड़ा अलमारी में पड़ा रहता है और पोंछे के लिए नया खरीदा जाता है। जो फट चुका है या जिसमें फंगस है वो इस क्रम में नहीं आता।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15660,17 +19069,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "pochha",
       "waste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T16:00:00Z"
+    "created_at": "2026-08-09T22:00:00Z"
   },
   {
     "id": "6da70c8c-6930-944b-6e28-f6fe03da82a9",
     "title": "Kanch ki barni ko dobara istemal",
-    "description": "Achar aur jam ki barni garam paani-soda se dho ke dhoop mein sukhao. Label hat jaata hai aur masala rakhne ke liye sabse achhi hai.",
+    "description": "Achar aur jam ki khali barni garam paani aur soda mein aadha ghanta rakho, phir dhoop mein sukhao. Garam paani label ka gond ghol deta hai isliye woh poora utar jaata hai, aur dhoop andar bachi boo aur nami dono khatm kar deti hai — plastic ke dabbe se yeh barni behtar hai kyunki kanch na boo pakadta hai na masale ka tel soakhta hai. Dhakkan ki rubber mein purani boo baith jaati hai, isliye achar ki barni mein chai patti rakhne par woh boo aayegi — dhakkan badal lo. Aur barni mein ubalta garam saman seedha mat daalo, kanch chatak jaata hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -15682,12 +19097,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "storage",
       "rasoi"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-09T22:00:00Z"
+    "created_at": "2026-08-10T04:00:00Z"
   },
   {
     "id": "7aede1cd-32cf-e98a-9cf1-e47b1d62c6e3",
@@ -15704,12 +19125,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhyan",
       "study"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T04:00:00Z"
+    "created_at": "2026-08-10T10:00:00Z"
   },
   {
     "id": "d6fa82af-b8f1-5b01-94f7-faaed5c46fd6",
@@ -15726,12 +19153,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "study",
       "tarika"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T10:00:00Z"
+    "created_at": "2026-08-10T16:00:00Z"
   },
   {
     "id": "b0b784b4-4790-ed0f-03fe-e6096197e741",
@@ -15748,12 +19181,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "study",
       "tarika"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T16:00:00Z"
+    "created_at": "2026-08-10T22:00:00Z"
   },
   {
     "id": "024312a7-98ff-f96d-72ab-1a5fa0e397a5",
@@ -15770,12 +19209,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "padhai",
       "tayyari"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-10T22:00:00Z"
+    "created_at": "2026-08-11T04:00:00Z"
   },
   {
     "id": "6c911806-be38-22f2-ebfc-8024dcbbe611",
@@ -15792,12 +19237,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "padhai",
       "tayyari"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T04:00:00Z"
+    "created_at": "2026-08-11T10:00:00Z"
   },
   {
     "id": "7e5a63aa-0b02-cd39-e33e-6e3d6a296ce8",
@@ -15814,12 +19265,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "study",
       "tarika"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T10:00:00Z"
+    "created_at": "2026-08-11T16:00:00Z"
   },
   {
     "id": "a7dcd9e5-6b42-3a29-128b-6bbb50151767",
@@ -15836,12 +19293,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "paidal"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T16:00:00Z"
+    "created_at": "2026-08-11T22:00:00Z"
   },
   {
     "id": "58bdd623-ff3d-107d-e9c5-b034efab6787",
@@ -15858,12 +19321,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bheed",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-11T22:00:00Z"
+    "created_at": "2026-08-12T04:00:00Z"
   },
   {
     "id": "218742c8-c6ec-0071-d2c2-21e8263d4ca9",
@@ -15880,12 +19349,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bike",
       "strap"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T04:00:00Z"
+    "created_at": "2026-08-12T10:00:00Z"
   },
   {
     "id": "a53e3913-46b5-7153-40eb-dee062b4800f",
@@ -15902,12 +19377,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "sadak"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T10:00:00Z"
+    "created_at": "2026-08-12T16:00:00Z"
   },
   {
     "id": "a1b41afa-060c-fafd-afdd-c58642d7b942",
@@ -15924,12 +19405,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "traffic",
       "sadak"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T16:00:00Z"
+    "created_at": "2026-08-12T22:00:00Z"
   },
   {
     "id": "6d8a9491-c55d-b403-a6fa-a13ba2f5fbfe",
@@ -15946,12 +19433,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "gaadi",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-12T22:00:00Z"
+    "created_at": "2026-08-13T04:00:00Z"
   },
   {
     "id": "7d8f1e96-cdb2-f8a1-b85f-ae744b5ae45b",
@@ -15968,12 +19461,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "document",
       "ghar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T04:00:00Z"
+    "created_at": "2026-08-13T10:00:00Z"
   },
   {
     "id": "385f5ced-a9bc-a1d8-f6ee-adffb695b69c",
@@ -15990,12 +19489,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "phone",
       "sarkar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T10:00:00Z"
+    "created_at": "2026-08-13T16:00:00Z"
   },
   {
     "id": "e017a906-5014-8985-ac6f-02d9035e08c9",
@@ -16012,12 +19517,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kaagaz",
       "office"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T16:00:00Z"
+    "created_at": "2026-08-13T22:00:00Z"
   },
   {
     "id": "2adfab1a-f5ce-4703-db3b-184792e1afee",
@@ -16034,12 +19545,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "paisa",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-13T22:00:00Z"
+    "created_at": "2026-08-14T04:00:00Z"
   },
   {
     "id": "ca8d891d-146f-0ab6-7598-23df1cd8302d",
@@ -16056,12 +19573,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "bank",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T04:00:00Z"
+    "created_at": "2026-08-14T10:00:00Z"
   },
   {
     "id": "2f7c00e9-db5b-0f06-c560-cb2849d4db37",
@@ -16078,12 +19601,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "kaagaz",
       "paisa"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T10:00:00Z"
+    "created_at": "2026-08-14T16:00:00Z"
   },
   {
     "id": "b40a4df7-9a8c-71fd-1efd-0adcdaaddcb6",
@@ -16100,12 +19629,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "puja",
       "tel"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T16:00:00Z"
+    "created_at": "2026-08-14T22:00:00Z"
   },
   {
     "id": "5d1c6946-d1a6-b8d4-8faf-7f25e8c6f839",
@@ -16122,12 +19657,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "khaad",
       "waste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-14T22:00:00Z"
+    "created_at": "2026-08-15T04:00:00Z"
   },
   {
     "id": "4aa885c3-d736-2887-6fa1-b1b5f0d34eba",
@@ -16144,12 +19685,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "chamak",
       "safai"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T04:00:00Z"
+    "created_at": "2026-08-15T10:00:00Z"
   },
   {
     "id": "2407e1bc-2ed4-57c5-1c69-570c4b785bf3",
@@ -16166,12 +19713,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "ghar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T10:00:00Z"
+    "created_at": "2026-08-15T16:00:00Z"
   },
   {
     "id": "04e7b2b3-2cc3-765f-893b-4574ec1da2a0",
@@ -16188,12 +19741,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "dhulai",
       "twacha"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T16:00:00Z"
+    "created_at": "2026-08-15T22:00:00Z"
   },
   {
     "id": "cbe91bbe-540f-27b8-4083-9e86b269ce83",
@@ -16210,12 +19769,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "health"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-15T22:00:00Z"
+    "created_at": "2026-08-16T04:00:00Z"
   },
   {
     "id": "cfd731ab-f071-cfde-58a4-b779d381923a",
@@ -16232,12 +19797,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safety",
       "palna"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T04:00:00Z"
+    "created_at": "2026-08-16T10:00:00Z"
   },
   {
     "id": "20437a34-a3ad-07ef-080d-cae876c62bdc",
@@ -16254,12 +19825,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "rona",
       "health"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T10:00:00Z"
+    "created_at": "2026-08-16T16:00:00Z"
   },
   {
     "id": "957e1087-4649-269f-8e76-2e3f5a684833",
@@ -16276,12 +19853,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "padosi",
       "ghar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T16:00:00Z"
+    "created_at": "2026-08-16T22:00:00Z"
   },
   {
     "id": "ad1c6d93-68c3-26a7-2560-47997ab7092e",
@@ -16298,12 +19881,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "padosi",
       "paani"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-16T22:00:00Z"
+    "created_at": "2026-08-17T04:00:00Z"
   },
   {
     "id": "ef24badc-d7ed-1a6a-77c9-0c56d7ddc417",
@@ -16320,12 +19909,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "safai",
       "waste"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T04:00:00Z"
+    "created_at": "2026-08-17T10:00:00Z"
   },
   {
     "id": "d68dabc9-a490-e708-d018-3856d5171eb9",
@@ -16342,12 +19937,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "society",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T10:00:00Z"
+    "created_at": "2026-08-17T16:00:00Z"
   },
   {
     "id": "b3faa071-ec1c-4544-d135-8490a2dcc299",
@@ -16364,12 +19965,18 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "padosi",
       "ghar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T16:00:00Z"
+    "created_at": "2026-08-17T22:00:00Z"
   },
   {
     "id": "ec12d372-352a-f301-085f-8a274fbc2b41",
@@ -16386,17 +19993,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "gaadi",
       "jhagda"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-17T22:00:00Z"
+    "created_at": "2026-08-18T04:00:00Z"
   },
   {
     "id": "74daf100-9bd4-e7ff-6dea-b118e91948ee",
     "title": "सीढ़ी चढ़ो, लिफ्ट छोड़ो",
-    "description": "दिन में तीन-चार बार सीढ़ी — किसी जिम से ज़्यादा टिकाऊ आदत है क्योंकि इसके लिए अलग से वक्त नहीं निकालना पड़ता।",
+    "description": "दिन में तीन-चार बार सीढ़ी चढ़ो। यह किसी जिम से टिकाऊ आदत है क्योंकि इसके लिए अलग वक्त, कपड़े या जगह नहीं चाहिए — और जो कसरत रोज़ के रास्ते में पड़ती है वो छूटती नहीं, जबकि अलग से निकाला वक्त सबसे पहले कटता है। चढ़ना दिल और टाँगों दोनों पर अच्छा ज़ोर डालता है। घुटने में दर्द हो तो उतरना ज़्यादा भारी पड़ता है, चढ़ना नहीं — उतरने के लिए लिफ्ट लेना समझदारी है, हार नहीं। दिल की बीमारी, बहुत ज़्यादा वज़न या चढ़ते वक्त सांस फूलने पर डॉक्टर से पूछ कर शुरू करो।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -16408,17 +20021,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "seedhi",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T04:00:00Z"
+    "created_at": "2026-08-18T10:00:00Z"
   },
   {
     "id": "1bb9d367-6f3f-abea-3db8-cb8e95d90c3e",
     "title": "Khana khane ke baad das minut tahalo",
-    "description": "Khane ke baad das minut dheere chalna shakkar ke star ko sambhalta hai. Lambi walk se zyada ye aasan hai aur rozana hota hai.",
+    "description": "Khane ke baad das-pandrah minut dheere chalo. Chalte waqt taangon ki machhliyan khoon se shakkar seedhi uthati hain, isliye khane ke baad shakkar ka woh ubhaar jo aksar sabse tez hota hai thoda sapaat ho jaata hai — aur yeh asar baad mein ki gayi lambi walk se nahi milta, kyunki waqt wahi hai jo mayne rakhta hai. Das minut isliye bhi behtar hai ki woh roz hota hai. Yeh madad hai, ilaaj nahi: shugar ki dawa, khana aur jaanch ki jagah yeh nahi le sakta, aur dawa ki maatra khud se badalna khatarnaak hai. Bhaari khane ke baad tez daudna nahi, dheere chalna.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -16430,17 +20049,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "chalna",
       "aadat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T10:00:00Z"
+    "created_at": "2026-08-18T16:00:00Z"
   },
   {
     "id": "5fa5b660-3246-b20c-73c3-bfecf4225103",
     "title": "बैठने का हर घंटा तोड़ो",
-    "description": "हर घंटे दो मिनट खड़े हो जाओ। लगातार बैठना कमर और गर्दन दोनों के लिए सबसे बड़ी वजह है।",
+    "description": "हर घंटे दो मिनट खड़े हो जाओ, थोड़ा चल लो। एक ही मुद्रा में घंटों बैठने पर कमर और गर्दन की वही मांसपेशियाँ और कड़ियाँ लगातार दबाव में रहती हैं, और रक्त का बहाव भी टाँगों में सुस्त पड़ता है — दर्द गलत कुर्सी से उतना नहीं आता जितना एक ही हालत में न हिलने से। दो मिनट उस दबाव को बाँट देते हैं। महँगी कुर्सी इसका विकल्प नहीं है; सबसे अच्छी मुद्रा भी घंटों टिकाए रखने पर दर्द देती है। टाँग में झुनझुनी, सुन्नपन या कमर से पैर तक जाता दर्द डॉक्टर को दिखाने की बात है।",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -16452,17 +20077,23 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "office",
       "kamar"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
     "user_id": null,
     "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T16:00:00Z"
+    "created_at": "2026-08-18T22:00:00Z"
   },
   {
-    "id": "3fba1203-bbc9-8182-e3c8-7ed078020b37",
-    "title": "Neend ka samay fix, uthne ka bhi",
-    "description": "Sone se zyada uthne ka samay fix karo — sharir khud us hisaab se sone lagta hai. Weekend par bhi wahi, warna somwar bhaari lagta hai.",
+    "id": "8103f067-9e43-5fa1-8f8e-68dee58c05a3",
+    "title": "Uthne ka samay fix karo, sone ka nahi",
+    "description": "Sone se zyada uthne ka samay fix karo. Shareer ki andar ki ghadi subah ki roshni aur uthne ke waqt se set hoti hai, sone ke iraade se nahi — isliye uthne ka waqt pakda rakhne par neend apne aap us hisaab se aane lagti hai, jabki bistar par jaldi jaa ke lete rehna neend nahi laata, bas bechaini badhata hai. Weekend par do-teen ghante zyada sona usi ghadi ko peechhe khiska deta hai, aur somwar ki subah bhaari isi liye lagti hai. Hafton tak neend na aana, ya din bhar neend aana, aadat ka mamla nahi — woh jaanch ka mamla hai.",
     "image_url": null,
     "image_urls": [],
     "video_url": null,
@@ -16474,28 +20105,12 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "aadat",
       "routine"
     ],
-    "upvotes": 0,
-    "tried_count": 0,
-    "status": "approved",
-    "user_id": null,
-    "submitter_name": "Jugaad.fyi",
-    "created_at": "2026-08-18T22:00:00Z"
-  },
-  {
-    "id": "3dc24ab6-cbb3-4dc9-3e5f-b988718cf2a9",
-    "title": "पानी की बोतल सामने रखो",
-    "description": "दिखती बोतल पी ली जाती है, अलमारी में रखी नहीं। प्यास लगने का इंतज़ार मत करो — तब तक थोड़ी कमी हो चुकी होती है।",
-    "image_url": null,
-    "image_urls": [],
-    "video_url": null,
-    "category": "safety",
-    "suggested_category": null,
-    "problem_tags": [
-      "paani",
-      "sehat",
-      "aadat",
-      "office"
-    ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -16518,6 +20133,12 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "phone",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -16540,6 +20161,12 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "privacy",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -16562,6 +20189,12 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "account",
       "phone"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -16584,6 +20217,12 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "phone",
       "bachat"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",
@@ -16606,6 +20245,12 @@ export const DEMO_JUGAADS: Jugaad[] = [
       "data",
       "safety"
     ],
+    "kahan": null,
+    "saman": [],
+    "kaise": [],
+    "kyun": null,
+    "kab_nahi": null,
+    "saavdhani": null,
     "upvotes": 0,
     "tried_count": 0,
     "status": "approved",

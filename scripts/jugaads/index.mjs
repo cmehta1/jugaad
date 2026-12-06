@@ -59,11 +59,25 @@ const CROSS_CUTTING = [SAFAR, TYOHAR, BACHCHE, BAGICHA, DAFTAR,
   SEHAT, HOSTEL, KAPDE, BAZAAR, BUDHAPE, MEHMAAN, PALTU, MONSOON, GARMI,
   GAON, DUKAAN, SARDI, BACHAT2, PADHAI, SADAK, KAAGAZ, PUJA, BACHCHA2, SOCIETY, SEHAT2, PHONE];
 
+/**
+ * `d` is the summary that goes on the card. The recipe fields are optional:
+ * entries not yet converted to the structured format carry only `d`, and the
+ * detail page renders that paragraph instead of empty headings.
+ */
+const shape = (r, category) => ({
+  title: r.t,
+  description: r.d,
+  category,
+  tags: r.g,
+  kahan: r.kahan,
+  saman: r.saman,
+  kaise: r.kaise,
+  kyun: r.kyun,
+  kabNahi: r.kabNahi,
+  saavdhani: r.saavdhani,
+});
+
 export const BATCHED_JUGAADS = [
-  ...BY_CATEGORY.flatMap(([category, rows]) =>
-    rows.map((r) => ({ title: r.t, description: r.d, category, tags: r.g }))
-  ),
-  ...CROSS_CUTTING.flatMap((rows) =>
-    rows.map((r) => ({ title: r.t, description: r.d, category: r.c, tags: r.g }))
-  ),
+  ...BY_CATEGORY.flatMap(([category, rows]) => rows.map((r) => shape(r, category))),
+  ...CROSS_CUTTING.flatMap((rows) => rows.map((r) => shape(r, r.c))),
 ];

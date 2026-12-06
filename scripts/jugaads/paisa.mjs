@@ -1,15 +1,11 @@
 /** Paisa — spending less without living worse. */
 export const PAISA = [
-  { t: "Prati kilo ka daam dekho, kul daam nahi", g: ["daam","bachat","kharidari","packet"], d: "Packet par per kg ya per litre ka daam dekho. Kai baar chhota pack offer mein sasta padta hai — dukaandar maan ke chalta hai ki aap nahi dekhoge." },
-  { t: "रिफिल लो, नई बोतल नहीं", g: ["refill","bachat","plastic","grocery"], d: "हैंडवॉश, फिनाइल, तेल और डिटर्जेंट सब रिफिल पाउच में आधे दाम पर मिलते हैं। एक बोतल सालों चलती है और प्लास्टिक भी बचता है।" },
-  
-  
-  { t: "Mochi ko tala ukhadte hi dikhao", g: ["mochi","chappal","repair","bachat"], d: "Tala ukhadna shuru ho tabhi silwa lo — bahut kam paise mein. Poora phat jaane ke baad poori jodi bekaar." },
-  
-  { t: "मोबाइल प्लान हर तीन महीने देखो", g: ["recharge","plan","bachat","mobile"], d: "नए प्लान आते रहते हैं और पुराना वही पैसा लेकर कम देता रहता है। तीन महीने में एक बार दो मिनट का काम है।" },
-  
-  { t: "Ek card, ek UPI app", g: ["paisa","budget","upi","tracking"], d: "Sab kuch ek app aur ek card se — statement poori kahani ban jaati hai. Itwaar ko paanch minute dekhna kisi budgeting app se zyada kaam karta hai." },
-  { t: "मरम्मत बनाम नया — आधे का नियम", g: ["repair","naya","kharch","bachat"], d: "मरम्मत का खर्च नई चीज़ के आधे से ज़्यादा हो और चीज़ आधी उम्र जी चुकी हो, तो नई लो। वरना मरम्मत।" },
-  { t: "सीज़न के बाद खरीदो", g: ["kharidari","season","bachat","kapde"], d: "स्वेटर फरवरी में, कूलर सितंबर में, छाता अक्टूबर में। दाम आधे होते हैं और चीज़ वही रहती है।" },
-  { t: "Dukaan par cash, online par wishlist", g: ["kharidari","bachat","online","aadat"], d: "Online jo chahiye woh wishlist mein daalo aur hafte baad dekho. Bahut kam cheezein doosri baar bhi chahiye hoti hain." },
+  { t: "तीन दिन का नियम", g: ["kharch","bachat","shopping","aadat"], d: "अचानक खरीदने का मन करे तो कार्ट में डाल कर तीन दिन छोड़ दो। खरीदने की इच्छा एक लहर है जो उठती और गिरती है, और दुकानें तथा ऐप उसी उठान पर पकड़ने के लिए बने हैं — टाइमर, 'सिर्फ दो बचे', एक-क्लिक। देरी उस लहर को गिरने देती है। जो चीज़ तीन दिन बाद भी चाहिए वो सचमुच चाहिए, और वो तब भी मिल जाएगी।" },
+  { t: "Prati kilo ka daam dekho, kul daam nahi", g: ["daam","bachat","kharidari","packet"], d: "Packet par per kg ya per litre ka daam dekho. Bade pack hamesha saste nahi hote — kai baar chhota pack offer mein kam padta hai, aur 'family pack' ka bharosa hi woh cheez hai jiska daam liya jaata hai. Kanoon se yeh daam likha hona zaroori hai, aksar sabse chhote akshar mein. Dus second ka kaam hai." },
+  { t: "रिफिल लो, नई बोतल नहीं", g: ["refill","bachat","plastic","grocery"], d: "हैंडवॉश, फिनाइल, तेल और डिटर्जेंट सब रिफिल पाउच में काफी सस्ते मिलते हैं। आप असल में साबुन का दाम नहीं चुका रहे होते — पंप, मोटी बोतल और उसकी ढुलाई उसमें बड़ा हिस्सा है, और वो हर बार दोबारा चुकाना बेवकूफी है। एक बोतल सालों चलती है। पाउच काटते वक्त ऊपर से, वरना आधा बाहर जाता है।" },
+  { t: "Autopay ki list saal mein ek baar", g: ["subscription","autopay","bachat","paisa"], d: "Bank SMS mein 'autopay' aur 'recurring' search karo. Subscription isliye chalti rehti hai kyunki use rokne ke liye kuch karna padta hai aur chalne ke liye kuch nahi — har ghar mein kam se kam ek aisi cheez hai jo koi khol ke nahi dekhta. Saal mein ek baar bees minute, aur woh har mahine wapas deta hai." },
+  { t: "सब्ज़ी शाम को सस्ती", g: ["sabzi","mandi","sasta","bachat"], d: "बंद होने से पहले दाम गिरते हैं क्योंकि बचा माल वापस ले जाना ढुलाई का खर्च है और कल तक वो और खराब होगा — विक्रेता के लिए आधा दाम शून्य से बेहतर है। उसी रात पकाने के लिए यह बढ़िया है। हफ्ते भर रखने के लिए नहीं, और यही वजह है कि वो सस्ता था।" },
+  { t: "Mochi ko tala ukhadte hi dikhao", g: ["mochi","chappal","repair","bachat"], d: "Tala ukhadna kinare se shuru hota hai aur har kadam us darar ko thoda aur kholta hai — ek hafte ki der poora tala alag kar deti hai. Shuru mein mochi use silke jod deta hai, bahut kam paise mein. Poora khulne ke baad silai ke liye kuch bachta hi nahi aur poori jodi jaati hai." },
+  { t: "काम शुरू होने से पहले दाम पूछो", g: ["mistri","daam","repair","bachat"], d: "बिजली वाले, प्लंबर और मैकेनिक से काम से पहले रेट पूछ लो। काम हो जाने के बाद आपकी मोलभाव की ताकत शून्य होती है — गाड़ी खुली पड़ी है, नल निकल चुका है, और दोनों पक्ष यह जानते हैं। पहले पूछना बदतमीज़ी नहीं, आम बात है और सब इसकी उम्मीद करते हैं। पुर्जे का दाम अलग से पूछो, वो अक्सर अलग होता है।" },
+  { t: "AC ka filter garmi se pehle", g: ["ac","filter","bijli","bachat"], d: "Ganda filter hawa ka rasta rok deta hai, isliye machine utni hi der chalti hai par kamre se kam garmi nikaal pati hai — bijli poori lagti hai aur thandak aadhi milti hai. March mein saaf karao, season shuru hone se pehle. Kharcha aksar ek mahine ke bill mein nikal aata hai, aur filter ghar par bhi dhoya ja sakta hai." },
 ];

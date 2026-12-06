@@ -90,8 +90,6 @@ export const DESI_JUGAADS_2 = [
     desc: "डिक्की में एक पुराना जूता या चप्पल रखो। पंक्चर, कीचड़ या रास्ते में गाड़ी धक्का लगाने की नौबत आए तो अच्छे जूते बच जाते हैं।" },
   { title: "Bike ki seat par bhi dhoop lagti hai", category: "gaadi", tags: ["bike","seat","dhoop","garmi"],
     desc: "Garmi mein bike ki seat par akhbaar ya kapda daal do. Baithne layak rehti hai aur seat ka cover phatta nahi." },
-  { title: "पेट्रोल पंप पर मीटर ज़ीरो देखो", category: "gaadi", tags: ["petrol","pump","meter","dhokha"],
-    desc: "भरने से पहले मीटर को ज़ीरो होते देखो और गोल आंकड़े की जगह अजीब रकम बोलो — जैसे 340 नहीं, 337। दोनों में तीन सेकंड लगते हैं।" },
   { title: "Gaadi ke kaagaz ki photo phone mein", category: "gaadi", tags: ["kaagaz","rc","insurance","gaadi"],
     desc: "RC, insurance aur licence ki photo phone mein aur DigiLocker mein rakho. Asli kaagaz gaadi mein chhodne se behtar hai — chori ho to sab ek saath jaata hai." },
 
@@ -100,8 +98,7 @@ export const DESI_JUGAADS_2 = [
     desc: "मिर्ची की जलन पानी से नहीं जाती — वो तेल में घुलती है। हाथ पर सरसों तेल या दूध मलो फिर साबुन से धोओ। आँख मत मलना।" },
   { title: "Chhat par jaate waqt chappal utaar do", category: "safety", tags: ["chhat","phisalna","barish","safety"],
     desc: "Geeli chhat par ghisi chappal sabse bada khatra hai. Nange paon ya achhi grip wale joote — girne ke baad pachhtane se behtar hai." },
-  { title: "गरम तेल में पानी की बूँद नहीं", category: "safety", tags: ["tel","garam","rasoi","safety"],
-    desc: "गरम तेल में गीली सब्ज़ी या पानी डालोगे तो तेल उछलेगा। सब्ज़ी पोंछ कर डालो और कड़ाही का ढक्कन पास रखो — आग लगे तो ढक कर बुझाओ, पानी कभी मत डालो।" },
+  
   { title: "Ghar ka pata bachche ko ratao", category: "safety", tags: ["bachcha","pata","safety","emergency"],
     desc: "Bachche ko ghar ka pata aur ek mobile number zabani yaad karao, gaane ki tarah. Phone kho jaane par yahi kaam aata hai." },
 
@@ -118,8 +115,6 @@ export const DESI_JUGAADS_2 = [
   // ---------------------------------------------------------------- rozmarra
   { title: "चश्मा साफ करने के लिए साबुन", category: "rozmarra", tags: ["chashma","safai","glasses","tip"],
     desc: "चश्मे पर एक बूँद साबुन और गुनगुना पानी, फिर सूती कपड़े से सुखाओ। कमीज़ के कोने से पोंछना ही उसे खुरचता है।" },
-  { title: "Naya number save karte hi kaam likho", category: "rozmarra", tags: ["contact","phone","organise","yaad"],
-    desc: "Naam ke saath 'plumber', 'Rohit ka bhai' ya 'gaadi wala' likh do. Chhe mahine baad naam se koi pehchan nahi aati." },
   { title: "दवा खत्म होने से हफ्ता पहले याद", category: "rozmarra", tags: ["dawa","reminder","medicine","routine"],
     desc: "जब दवा हफ्ते भर की बचे, उसी दिन फोन में रिमाइंडर लगा दो। खत्म होने के दिन दौड़ने की नौबत नहीं आती।" },
   { title: "Ek jagah, ek kaam", category: "rozmarra", tags: ["aadat","organise","ghar","routine"],

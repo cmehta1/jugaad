@@ -4,10 +4,13 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, Clock } from "lucide-react";
 import { JugaadGrid } from "@/components/jugaad-grid";
 import { JugaadMedia } from "@/components/jugaad-media";
+import { JugaadRecipe } from "@/components/jugaad-recipe";
 import { ShareButton } from "@/components/share-button";
 import { VoteButtons } from "@/components/vote-buttons";
 import Image from "next/image";
 import { categoryOf } from "@/lib/categories";
+import { getDict } from "@/lib/i18n";
+import { hasRecipe } from "@/lib/recipe";
 import { getFeed, getJugaad } from "@/lib/supabase/queries";
 import { timeAgo } from "@/lib/utils";
 
@@ -38,6 +41,7 @@ export default async function JugaadPage({ params }: { params: Params }) {
   const jugaad = await getJugaad(id);
   if (!jugaad || jugaad.status !== "approved") notFound();
 
+  const t = await getDict();
   const category = categoryOf(jugaad.category);
   // image_urls holds every photo including the cover; rows created before the
   // gallery existed have an empty array and only image_url.
@@ -109,9 +113,17 @@ export default async function JugaadPage({ params }: { params: Params }) {
         <ShareButton id={jugaad.id} title={jugaad.title} />
       </div>
 
-      <div className="mt-7 border-l-4 border-saffron pl-5">
-        <p className="text-lg leading-relaxed whitespace-pre-line">{jugaad.description}</p>
-      </div>
+      {hasRecipe(jugaad) ? (
+        <>
+          <p className="mt-7 text-xl leading-relaxed font-semibold">{jugaad.description}</p>
+          <JugaadRecipe jugaad={jugaad} t={t} />
+        </>
+      ) : (
+        /* Rows written before the structured format: one paragraph, as before. */
+        <div className="mt-7 border-l-4 border-saffron pl-5">
+          <p className="text-lg leading-relaxed whitespace-pre-line">{jugaad.description}</p>
+        </div>
+      )}
 
       {jugaad.problem_tags.length > 0 && (
         <div className="mt-7">

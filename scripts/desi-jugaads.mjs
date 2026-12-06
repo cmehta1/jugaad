@@ -118,8 +118,6 @@ export const DESI_JUGAADS = [
     desc: "Geyser, iron aur heater — in mein se ek hi board par. Board ka plug garam lag raha ho to turant band karo. Garam plug hi pehla warning hai." },
   { title: "पुराना फोन बना दो घड़ी और स्पीकर", category: "bijli", tags: ["phone","reuse","purana","gadget"],
     desc: "पुराने फोन को चार्जर पर लगा कर रसोई में रखो — घड़ी, टाइमर, रेसिपी और गाने सब उसी पर। नया स्पीकर खरीदने की जरूरत नहीं पड़ी।" },
-  { title: "Tube light jhilmila rahi hai? Starter", category: "bijli", tags: ["tubelight","starter","repair","bijli"],
-    desc: "Purani tube light jhilmilane lage to aksar starter kharab hota hai, tube nahi. Starter bahut sasta aata hai — switch band karke badal do, tube bach jaati hai." },
   { title: "फ्रिज दीवार से थोड़ा दूर रखो", category: "bijli", tags: ["fridge","bijli","bachat","cooling"],
     desc: "फ्रिज के पीछे कुछ इंच जगह छोड़ो ताकि गरम हवा निकल सके। चिपका कर रखने से कंप्रेसर ज़्यादा चलता है और बिल बढ़ता है।" },
   { title: "Charger ki taar tootne se pehle spring", category: "bijli", tags: ["charger","taar","repair","cable"],
@@ -150,8 +148,6 @@ export const DESI_JUGAADS = [
     desc: "Barf se thandak minton ki hoti hai. Khus ki paddi geeli rakho aur hawa ka rasta khula rakho — asar poori raat rehta hai aur kharcha kuch nahi." },
   { title: "पर्दे गीले करके खिड़की पर", category: "mausam", tags: ["garmi","parda","thanda","summer"],
     desc: "सूखी गर्मी में हल्के गीले पर्दे खिड़की पर टाँग दो। अंदर आती हवा ठंडी हो जाती है। उमस वाले शहरों में यह उल्टा असर करता है — चिपचिपाहट बढ़ जाती है।" },
-  { title: "Sardi mein kaanch par akhbaar", category: "mausam", tags: ["sardi","khidki","thand","winter"],
-    desc: "Raat ko khidki ke kaanch par akhbaar tape kar do. Kaanch se hi sabse zyada thand aati hai. Subah nikaal do, dhoop andar aane do." },
   { title: "बारिश में जूते सुखाने का तरीका", category: "mausam", tags: ["barish","joote","sukhana","monsoon"],
     desc: "गीले जूतों में अख़बार ठूँस दो और हर दो घंटे में बदलो। अख़बार नमी खींचता है और जूते का आकार भी बना रहता है। हीटर के सामने मत रखना, चमड़ा फट जाता है।" },
   { title: "Chhata sukhaye bina band mat karo", category: "mausam", tags: ["chhata","umbrella","monsoon","zang"],
@@ -168,8 +164,6 @@ export const DESI_JUGAADS = [
     desc: "Helmet ki andar ki padding nikaal ke dho lo, aur helmet ko ulta karke dhoop mein rakh do. Pasine ki boo chali jaati hai. Hafte mein ek baar dhoop kaafi hai." },
   { title: "गाड़ी के शीशे पर बारिश में आलू", category: "gaadi", tags: ["gaadi","barish","shisha","monsoon"],
     desc: "कटे आलू या शैंपू की हल्की परत शीशे पर रगड़ो और पोंछ दो। बारिश की बूँदें फिसल जाती हैं और दिखाई देता रहता है। वाइपर की जगह नहीं लेता।" },
-  { title: "Petrol khatam? Gaadi ko tedha karo", category: "gaadi", tags: ["petrol","scooter","reserve","bike"],
-    desc: "Scooter ko ek taraf jhuka ke thoda ruko — tanki ke kone ka petrol pipe tak aa jaata hai. Ek-do kilometre nikal jaate hain, pump tak pahunchne ke liye kaafi." },
   
   { title: "Number plate saaf rakhna kanoon hai", category: "gaadi", tags: ["number plate","challan","kanoon","gaadi"],
     desc: "Dhool se dhaki ya tedhi number plate par challan katta hai. Ek geela kapda hafte mein ek baar — sabse aasan bacha hua paisa." },
@@ -179,12 +173,10 @@ export const DESI_JUGAADS = [
   // ---------------------------------------------------------------- safety
   { title: "मच्छर भगाने के लिए नीम का धुआँ", category: "safety", tags: ["macchar","neem","dhuan","mosquito"],
     desc: "सूखे नीम के पत्ते और थोड़ा कपूर जला के कमरे में दस मिनट रखो, फिर हवा आने दो। जलते हुए कमरे में सोना नहीं है और बच्चों से दूर रखना है।" },
-  { title: "Chhoti chot par haldi, gehri par doctor", category: "safety", tags: ["haldi","chot","first aid","health"],
-    desc: "Saaf paani se dho ke chutki bhar haldi — chhoti chot ke liye theek hai. Gehri, gandi ya das minute baad bhi bahti chot par yeh nahi, seedha doctor." },
+  
   { title: "गैस की गंध आए तो स्विच मत छुओ", category: "safety", tags: ["gas","leak","safety","rasoi"],
     desc: "गैस की बू आए तो रेगुलेटर बंद करो, खिड़कियाँ खोलो और बाहर निकलो। कोई भी स्विच मत दबाओ — न चालू, न बंद। चिंगारी वहीं से बनती है।" },
-  { title: "First aid box wahin rakho jahan sab jaante hain", category: "safety", tags: ["first aid","emergency","ghar","safety"],
-    desc: "Jo dabba sirf aapko milta hai woh first aid box nahi hai. Ek hi shelf, kabhi na badle, aur ghar ke sabhi log jaante hon. Saal mein ek baar expiry check kar lo." },
+  
   { title: "बुजुर्गों के कमरे में रात की रोशनी", category: "safety", tags: ["budhape","raat","light","safety"],
     desc: "बिस्तर से बाथरूम के रास्ते में एक छोटी नाइट लाइट लगा दो। गिरने से बचाने का इससे सस्ता उपाय कोई नहीं। बिजली भी न के बराबर लगती है।" },
   { title: "Bachche ke naam ka tag jeb mein", category: "safety", tags: ["bachcha","kho jana","mela","safety"],
@@ -193,20 +185,12 @@ export const DESI_JUGAADS = [
     desc: "जिस दिन दवा का पत्ता खोलो, मार्कर से तारीख लिख दो। छह महीने पुरानी खुली दवा फेंक देना बेहतर है — याद रखने के भरोसे मत रहो।" },
 
   // ---------------------------------------------------------------- paisa
-  { title: "सब्ज़ी शाम को सस्ती मिलती है", category: "paisa", tags: ["sabzi","mandi","sasta","bachat"],
-    desc: "बंद होने से पहले सब्ज़ी वाला दाम गिरा देता है क्योंकि माल वापस ले जाना नहीं चाहता। उसी रात पकाने के लिए बढ़िया, हफ्ते भर रखने के लिए नहीं।" },
   { title: "Refill lo, nayi bottle nahi", category: "paisa", tags: ["refill","bachat","plastic","grocery"],
     desc: "Handwash, phenyl, tel aur detergent — sab refill pouch mein aadhe daam par milte hain. Ek bottle saalon chalti hai aur plastic bhi bachta hai." },
-  { title: "तीन दिन का नियम", category: "paisa", tags: ["kharch","bachat","shopping","aadat"],
-    desc: "जो चीज़ अचानक खरीदने का मन करे, उसे कार्ट में डाल कर तीन दिन छोड़ दो। ज़्यादातर चीज़ों की याद ही नहीं आती — और पैसा बिना कुछ किए बच जाता है।" },
-  { title: "Autopay ki list saal mein ek baar dekho", category: "paisa", tags: ["subscription","autopay","bachat","paisa"],
-    desc: "Bank SMS mein 'autopay' aur 'recurring' search karo. Har ghar mein kam se kam ek aisi cheez chalti rehti hai jo koi use hi nahi karta." },
   { title: "मोची से पहले ही सिलवा लो", category: "paisa", tags: ["mochi","chappal","repair","bachat"],
     desc: "तला उखड़ना शुरू हो तभी मोची को दिखा दो — बहुत कम पैसे में सिल जाता है। पूरा फट जाने के बाद पूरी जोड़ी बेकार हो जाती है।" },
   { title: "Thok mein sirf woh lo jo kharab na ho", category: "paisa", tags: ["bulk","grocery","bachat","waste"],
     desc: "Daal, chawal aur atta thok mein sasta padta hai. Tel wali cheezein — meva, besan, masala — chhota lo, warna kharab hoke poora paisa doob jaata hai." },
-  { title: "काम शुरू होने से पहले दाम पूछो", category: "paisa", tags: ["mistri","daam","bachat","repair"],
-    desc: "बिजली वाले, प्लंबर और मैकेनिक — सबसे काम से पहले रेट पूछ लो। यह बदतमीज़ी नहीं, आम बात है और सब इसकी उम्मीद करते हैं।" },
 
   // ---------------------------------------------------------------- rozmarra
   { title: "गाड़ी कहाँ खड़ी की — फोटो खींच लो", category: "rozmarra", tags: ["parking","yaad","mall","phone"],
@@ -219,10 +203,6 @@ export const DESI_JUGAADS = [
     desc: "Do alag dabbe — ek subah ka, ek raat ka. Khali dabba dekh ke pata chal jaata hai ki dawa li ya nahi. Yaad rakhne ki koshish se kaafi behtar." },
   { title: "अलार्म कमरे के दूसरे कोने में", category: "rozmarra", tags: ["alarm","subah","neend","aadat"],
     desc: "दूसरा अलार्म कमरे के उस पार रखो। बंद करने के लिए उठना पड़ेगा — और यही पूरा तरीका है। सिर के पास वाले फोन से कोई नहीं उठता।" },
-  { title: "Bill ki photo kheench lo", category: "rozmarra", tags: ["bill","warranty","receipt","kharidari"],
-    desc: "Thermal paper ka bill saal bhar mein mit jaata hai — aur aksar tab jab warranty claim karni ho. Kharidte hi photo kheench lo." },
-  { title: "थैला दरवाज़े पर टाँगो", category: "rozmarra", tags: ["thaila","plastic","bazaar","aadat"],
-    desc: "कपड़े का थैला अलमारी में रखा रह जाता है, दरवाज़े के हैंडल पर टँगा हुआ हमेशा साथ जाता है। थैला रखने और इस्तेमाल करने में यही फर्क है।" },
   { title: "Ek jeb, ek cheez", category: "rozmarra", tags: ["chaabi","phone","kho jana","aadat"],
     desc: "Phone baayein, chaabi daayein, purse peeche. Sunne mein mamooli lagta hai, par roz ka dhoondhna lagbhag khatam ho jaata hai — haath dimaag se pehle wahin jaata hai." },
 ];

@@ -53,6 +53,14 @@ export type Dict = {
   readFull: string;
   by: string;
 
+  // the recipe sections on a jugaad page
+  kahan: string;
+  saman: string;
+  kaise: string;
+  kyun: string;
+  kabNahi: string;
+  saavdhani: string;
+
   // footer
   builtBy: string;
   footerLine: string;

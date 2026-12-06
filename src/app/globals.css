@@ -21,6 +21,7 @@
   --color-muted: var(--text-muted);
   --color-line: var(--line);
   --color-line-strong: var(--line-strong);
+  --color-mirchi: var(--mirchi);
   --color-surface: var(--surface);
   --color-surface-raised: var(--surface-raised);
   --color-surface-sunken: var(--surface-sunken);
@@ -59,6 +60,8 @@
   --text-muted: var(--color-ink-2);
   --line: color-mix(in oklab, var(--color-ink) 12%, transparent);
   --line-strong: color-mix(in oklab, var(--color-ink) 22%, transparent);
+  /* Dark enough to read as a warning on paper. */
+  --mirchi: #c62a1b;
 }
 
 .dark {
@@ -69,6 +72,8 @@
   --text-muted: #a89ec9;
   --line: color-mix(in oklab, #ffffff 14%, transparent);
   --line-strong: color-mix(in oklab, #ffffff 26%, transparent);
+  /* The same red on the night background is almost black, so lift it. */
+  --mirchi: #ff7a6b;
 }
 
 /* Each script gets a face that actually has its glyphs. data-locale is set on

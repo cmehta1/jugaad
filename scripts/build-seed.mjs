@@ -66,6 +66,14 @@ const all = SOURCE.map((j, i) => {
     category: j.category,
     suggested_category: null,
     problem_tags: j.tags,
+    // The structured recipe. Null/empty on entries not yet converted, and the
+    // page falls back to `description` for those.
+    kahan: j.kahan ?? null,
+    saman: j.saman ?? [],
+    kaise: j.kaise ?? [],
+    kyun: j.kyun ?? null,
+    kab_nahi: j.kabNahi ?? null,
+    saavdhani: j.saavdhani ?? null,
     // Seed content starts at zero. The `up`/`tried` numbers in the source
     // lists are ignored on purpose: inventing engagement to look busy is a
     // small lie, and it also makes the trending sort rank fiction above the
@@ -88,6 +96,13 @@ for (const j of all) {
   if (j.title.length < 5 || j.title.length > 90) problems.push(`title length ${j.title.length}: ${j.title}`);
   if (j.description.length < 10 || j.description.length > 1500) problems.push(`description length: ${j.title}`);
   if (!j.problem_tags?.length) problems.push(`no tags: ${j.title}`);
+  // A half-filled recipe renders as labelled headings around nothing, so the
+  // three load-bearing parts arrive together or not at all.
+  const parts = [j.kaise.length > 0, Boolean(j.kyun), Boolean(j.kab_nahi)];
+  if (parts.some(Boolean) && !parts.every(Boolean)) {
+    problems.push(`partial recipe (needs kaise + kyun + kabNahi): ${j.title}`);
+  }
+  if (j.kaise.length && !j.kahan) problems.push(`recipe without kahan: ${j.title}`);
   if (j.upvotes !== 0 || j.tried_count !== 0) problems.push(`seeded with fake counts: ${j.title}`);
 }
 // Two jugaads that say the same thing in different words are worse than one:
@@ -96,7 +111,11 @@ for (const j of all) {
 {
   const words = (t) =>
     t.toLowerCase().replace(/[^\p{L}\p{N}\p{M}\s]/gu, " ").split(/\s+/).filter((w) => w.length > 2);
-  const sigs = all.map((j) => new Set([...words(j.title), ...words(j.description)]));
+  const prose = (j) =>
+    [j.title, j.description, j.kahan, ...j.saman, ...j.kaise, j.kyun, j.kab_nahi]
+      .filter(Boolean)
+      .join(" ");
+  const sigs = all.map((j) => new Set(words(prose(j))));
   for (let i = 0; i < all.length; i++) {
     for (let j = i + 1; j < all.length; j++) {
       let shared = 0;
@@ -131,9 +150,11 @@ export const DEMO_JUGAADS: Jugaad[] = ${JSON.stringify(all, null, 2)};
 // ---- seed.sql
 const q = (s) => `'${String(s).replace(/'/g, "''")}'`;
 const arr = (a) => `array[${a.map(q).join(",")}]`;
+const nq = (s) => (s ? q(s) : "null");
 const val = (j) =>
   `(${q(j.title)},\n ${q(j.description)},\n ${j.image_url ? q(j.image_url) : "null"},\n ` +
-  `${q(j.category)}, ${arr(j.problem_tags)}, ${j.upvotes}, ${j.tried_count}, 'approved', 'Jugaad.fyi', ` +
+  `${q(j.category)}, ${arr(j.problem_tags)}, ${j.upvotes}, ${j.tried_count}, 'approved', 'Jugaad.fyi',\n ` +
+  `${nq(j.kahan)}, ${arr(j.saman)}, ${arr(j.kaise)},\n ${nq(j.kyun)},\n ${nq(j.kab_nahi)}, ${nq(j.saavdhani)},\n ` +
   `${q(j.created_at)})`;
 
 writeFileSync(
@@ -148,12 +169,15 @@ writeFileSync(
 delete from public.jugaads where user_id is null and submitter_name = 'Jugaad.fyi';
 
 insert into public.jugaads
-  (title, description, image_url, category, problem_tags, upvotes, tried_count, status, submitter_name, created_at)
+  (title, description, image_url, category, problem_tags, upvotes, tried_count, status, submitter_name,
+   kahan, saman, kaise, kyun, kab_nahi, saavdhani, created_at)
 values
 ${all.map(val).join(",\n\n")};
 `
 );
 
 const withArt = all.filter((j) => j.image_url).length;
+const withRecipe = all.filter((j) => j.kaise.length).length;
 console.log(`${all.length} jugaads  (${withArt} with artwork, ${all.length - withArt} on category panels)`);
+console.log(`${withRecipe} in the structured format, ${all.length - withRecipe} still prose-only`);
 console.log("wrote src/lib/demo-data.ts and supabase/seed.sql");

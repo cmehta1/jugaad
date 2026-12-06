@@ -39,6 +39,13 @@ export const en: Dict = {
   readFull: "Read the full jugaad",
   by: "by",
 
+  kahan: "Where it helps",
+  saman: "What you need",
+  kaise: "How to do it",
+  kyun: "Why it works",
+  kabNahi: "When it will not work",
+  saavdhani: "Careful",
+
   builtBy: "Built by",
   footerLine: "built by people who have fixed things with a rubber band.",
 };

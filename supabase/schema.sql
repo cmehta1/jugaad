@@ -39,6 +39,17 @@ create table if not exists public.jugaads (
   created_at     timestamptz not null default now()
 );
 
+-- The structured recipe: where it applies, what you need, the steps, the
+-- mechanism, the limit, and a warning where there is a real danger. All
+-- nullable — rows written before this format have only `description`, and the
+-- page falls back to that rather than rendering empty headings.
+alter table public.jugaads add column if not exists kahan     text;
+alter table public.jugaads add column if not exists saman     text[] not null default '{}';
+alter table public.jugaads add column if not exists kaise     text[] not null default '{}';
+alter table public.jugaads add column if not exists kyun      text;
+alter table public.jugaads add column if not exists kab_nahi  text;
+alter table public.jugaads add column if not exists saavdhani text;
+
 create index if not exists jugaads_status_created_idx on public.jugaads (status, created_at desc);
 create index if not exists jugaads_category_idx       on public.jugaads (category) where status = 'approved';
 create index if not exists jugaads_upvotes_idx        on public.jugaads (upvotes desc) where status = 'approved';
@@ -315,12 +326,17 @@ returns table (txt text, doc tsvector)
 language sql stable set search_path = public, extensions as $$
   select
     concat_ws(' ', j.title, array_to_string(j.problem_tags, ' '), j.category,
-              c.label, array_to_string(c.synonyms, ' '), j.description),
+              c.label, array_to_string(c.synonyms, ' '), j.description,
+              j.kahan, array_to_string(j.saman, ' '), array_to_string(j.kaise, ' '),
+              j.kyun, j.kab_nahi),
     setweight(to_tsvector('english', coalesce(j.title, '')), 'A')
     || setweight(to_tsvector('english', array_to_string(j.problem_tags, ' ')), 'B')
     || setweight(to_tsvector('english',
          concat_ws(' ', j.category, c.label, c.hindi, array_to_string(c.synonyms, ' '))), 'C')
-    || setweight(to_tsvector('english', coalesce(j.description, '')), 'D')
+    || setweight(to_tsvector('english', array_to_string(j.saman, ' ')), 'B')
+    || setweight(to_tsvector('english',
+         concat_ws(' ', j.description, j.kahan, array_to_string(j.kaise, ' '),
+                   j.kyun, j.kab_nahi)), 'D')
   from (select 1) one
   left join public.categories c on c.id = j.category;
 $$;
