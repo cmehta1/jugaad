@@ -207,6 +207,31 @@ export async function getMyJugaads(): Promise<{
   };
 }
 
+/**
+ * Every approved jugaad's id and last-changed date, for the sitemap.
+ *
+ * Deliberately not `select("*")`: the sitemap needs two columns out of several
+ * hundred rows, and pulling the full recipe text for each one would be most of
+ * a megabyte of egress on a free tier, every time a crawler refreshes it.
+ */
+export async function getSitemapRows(): Promise<{ id: string; created_at: string }[]> {
+  if (isDemoMode()) {
+    return DEMO_JUGAADS.map((j) => ({ id: j.id, created_at: j.created_at }));
+  }
+
+  const supabase = await supabaseServer();
+  const { data, error } = await supabase
+    .from("jugaads")
+    .select("id, created_at")
+    .eq("status", "approved")
+    .order("created_at", { ascending: false })
+    .limit(10000);
+  // A sitemap that throws takes the whole route down; an incomplete one just
+  // means the homepage and categories still get crawled.
+  if (error) return [];
+  return (data ?? []) as { id: string; created_at: string }[];
+}
+
 export async function getLeaderboard(): Promise<LeaderboardRow[]> {
   if (isDemoMode()) return [];
 

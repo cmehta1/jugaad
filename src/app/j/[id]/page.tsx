@@ -12,7 +12,7 @@ import { categoryOf } from "@/lib/categories";
 import { getDict } from "@/lib/i18n";
 import { hasRecipe } from "@/lib/recipe";
 import { getFeed, getJugaad } from "@/lib/supabase/queries";
-import { timeAgo } from "@/lib/utils";
+import { cn, scriptFont, timeAgo } from "@/lib/utils";
 
 export const revalidate = 120;
 
@@ -115,13 +115,17 @@ export default async function JugaadPage({ params }: { params: Params }) {
 
       {hasRecipe(jugaad) ? (
         <>
-          <p className="mt-7 text-xl leading-relaxed font-semibold">{jugaad.description}</p>
+          <p className={cn("mt-7 text-xl leading-relaxed font-semibold", scriptFont(jugaad.description))}>
+            {jugaad.description}
+          </p>
           <JugaadRecipe jugaad={jugaad} t={t} />
         </>
       ) : (
         /* Rows written before the structured format: one paragraph, as before. */
         <div className="mt-7 border-l-4 border-saffron pl-5">
-          <p className="text-lg leading-relaxed whitespace-pre-line">{jugaad.description}</p>
+          <p className={cn("text-lg leading-relaxed whitespace-pre-line", scriptFont(jugaad.description))}>
+            {jugaad.description}
+          </p>
         </div>
       )}
 

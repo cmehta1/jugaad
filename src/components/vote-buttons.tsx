@@ -17,7 +17,10 @@ export function VoteButtons({
   /** Optional: cards inside server components pass it; others fall back. */
   t?: Pick<Dict, "upvote" | "tried" | "triedIt">;
 }) {
-  const { has, toggle } = useVotes();
+  const { ready, has, toggle } = useVotes();
+  // One vote in flight at a time. Without this a double click counts twice
+  // locally while the second write is a no-op, and the number drifts.
+  const [busy, setBusy] = useState(false);
   const [upvotes, setUpvotes] = useState(jugaad.upvotes);
   const [tried, setTried] = useState(jugaad.tried_count);
   const [stamped, setStamped] = useState(false);
@@ -29,6 +32,7 @@ export function VoteButtons({
   // a second line and shove the count past the card's edge.
   const base = cn(
     "inline-flex shrink-0 items-center gap-1.5 rounded-full border font-bold whitespace-nowrap transition-colors",
+    "disabled:cursor-not-allowed disabled:opacity-60",
     size === "sm" ? "h-8 px-3 text-xs" : "h-9 px-3.5 text-sm"
   );
 
@@ -41,11 +45,17 @@ export function VoteButtons({
         type="button"
         aria-pressed={upvoted}
         aria-label={upvoted ? "Remove your vote" : (t?.upvote ?? "Kaam karta hai")}
+        disabled={!ready || busy}
         onClick={async (e) => {
           e.preventDefault();
           e.stopPropagation();
-          const delta = await toggle(jugaad.id, "upvote");
-          setUpvotes((n) => n + delta);
+          setBusy(true);
+          try {
+            const delta = await toggle(jugaad.id, "upvote");
+            setUpvotes((n) => n + delta);
+          } finally {
+            setBusy(false);
+          }
         }}
         className={cn(
           base,
@@ -62,14 +72,20 @@ export function VoteButtons({
         type="button"
         aria-pressed={triedIt}
         aria-label={triedIt ? "You tried this jugaad" : "Mark that you tried this jugaad"}
+        disabled={!ready || busy}
         onClick={async (e) => {
           e.preventDefault();
           e.stopPropagation();
-          const delta = await toggle(jugaad.id, "tried");
-          setTried((n) => n + delta);
-          if (delta > 0) {
-            setStamped(true);
-            setTimeout(() => setStamped(false), 1400);
+          setBusy(true);
+          try {
+            const delta = await toggle(jugaad.id, "tried");
+            setTried((n) => n + delta);
+            if (delta > 0) {
+              setStamped(true);
+              setTimeout(() => setStamped(false), 1400);
+            }
+          } finally {
+            setBusy(false);
           }
         }}
         className={cn(

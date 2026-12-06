@@ -68,9 +68,17 @@ export function VotesProvider({ children }: { children: React.ReactNode }) {
         const session = await ensureSession();
         if (!session) throw new Error("no session");
 
+        // upsert, not insert: (jugaad_id, user_id, kind) is the primary key, so
+        // a second insert of the same vote raises 23505 and the visitor is told
+        // their vote failed when it is actually already saved.
         const { error } = active
           ? await supabase.from("votes").delete().match({ jugaad_id: id, kind, user_id: session.user.id })
-          : await supabase.from("votes").insert({ jugaad_id: id, kind, user_id: session.user.id });
+          : await supabase
+              .from("votes")
+              .upsert(
+                { jugaad_id: id, kind, user_id: session.user.id },
+                { onConflict: "jugaad_id,user_id,kind", ignoreDuplicates: true }
+              );
         if (error) throw error;
         return active ? -1 : 1;
       } catch {

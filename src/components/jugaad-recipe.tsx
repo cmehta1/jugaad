@@ -1,4 +1,5 @@
 import { AlertTriangle, CircleCheck, Lightbulb, MapPin, Package } from "lucide-react";
+import { cn, scriptFont } from "@/lib/utils";
 import type { Dict } from "@/lib/i18n/types";
 import type { Jugaad } from "@/lib/types";
 
@@ -39,7 +40,7 @@ export function JugaadRecipe({ jugaad: j, t }: { jugaad: Jugaad; t: Labels }) {
     <div className="mt-7 flex flex-col gap-7">
       {j.kahan && (
         <Section icon={MapPin} label={t.kahan}>
-          <p>{j.kahan}</p>
+          <p className={scriptFont(j.kahan)}>{j.kahan}</p>
         </Section>
       )}
 
@@ -49,7 +50,10 @@ export function JugaadRecipe({ jugaad: j, t }: { jugaad: Jugaad; t: Labels }) {
             {j.saman.map((item) => (
               <li
                 key={item}
-                className="surface-sunken rounded-full border border-line px-3 py-1 text-base font-semibold"
+                className={cn(
+                  "surface-sunken rounded-full border border-line px-3 py-1 text-base font-semibold",
+                  scriptFont(item)
+                )}
               >
                 {item}
               </li>
@@ -63,7 +67,9 @@ export function JugaadRecipe({ jugaad: j, t }: { jugaad: Jugaad; t: Labels }) {
           <h2 className="flex items-center gap-2 text-xs font-bold tracking-wide text-mirchi uppercase">
             <AlertTriangle className="size-4 shrink-0" aria-hidden /> {t.saavdhani}
           </h2>
-          <p className="mt-2 leading-relaxed font-semibold">{j.saavdhani}</p>
+          <p className={cn("mt-2 leading-relaxed font-semibold", scriptFont(j.saavdhani))}>
+            {j.saavdhani}
+          </p>
         </aside>
       )}
 
@@ -78,7 +84,7 @@ export function JugaadRecipe({ jugaad: j, t }: { jugaad: Jugaad; t: Labels }) {
                 >
                   {n + 1}
                 </span>
-                <span>{step}</span>
+                <span className={scriptFont(step)}>{step}</span>
               </li>
             ))}
           </ol>
@@ -88,7 +94,7 @@ export function JugaadRecipe({ jugaad: j, t }: { jugaad: Jugaad; t: Labels }) {
       {j.kyun && (
         <Section icon={Lightbulb} label={t.kyun}>
           <div className="border-l-4 border-saffron pl-5">
-            <p>{j.kyun}</p>
+            <p className={scriptFont(j.kyun)}>{j.kyun}</p>
           </div>
         </Section>
       )}
@@ -96,7 +102,7 @@ export function JugaadRecipe({ jugaad: j, t }: { jugaad: Jugaad; t: Labels }) {
       {j.kab_nahi && (
         <Section icon={AlertTriangle} label={t.kabNahi}>
           <div className="border-l-4 border-mirchi pl-5">
-            <p>{j.kab_nahi}</p>
+            <p className={scriptFont(j.kab_nahi)}>{j.kab_nahi}</p>
           </div>
         </Section>
       )}

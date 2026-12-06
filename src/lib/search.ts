@@ -10,14 +10,23 @@ import type { Jugaad } from "@/lib/types";
  * trigram similarity for typos.
  */
 
-/** The same four fields the SQL trigger concatenates, in the same order. */
+/**
+ * The same fields the SQL trigger concatenates, at the same weights.
+ *
+ * `saman` sits with the tags rather than the body because "balti", "nimbu",
+ * "akhbaar" is what people type into the box — matching the SQL side, which
+ * gives it weight B.
+ */
 function documentFor(j: Jugaad): { title: string; tags: string; category: string; body: string } {
   const c = categoryOf(j.category);
   return {
     title: j.title.toLowerCase(),
-    tags: j.problem_tags.join(" ").toLowerCase(),
+    tags: [...j.problem_tags, ...(j.saman ?? [])].join(" ").toLowerCase(),
     category: [j.category, c.label, c.hindi, ...c.synonyms].join(" ").toLowerCase(),
-    body: j.description.toLowerCase(),
+    body: [j.description, j.kahan, ...(j.kaise ?? []), j.kyun, j.kab_nahi]
+      .filter(Boolean)
+      .join(" ")
+      .toLowerCase(),
   };
 }
 
