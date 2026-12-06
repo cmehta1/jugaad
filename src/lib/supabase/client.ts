@@ -55,7 +55,11 @@ export async function signInWithGoogle(next = "/") {
     const { error } = await supabase.auth.linkIdentity({ provider: "google", options });
     if (!error) return;
     // Manual linking disabled, or this Google account is already a user here.
-    await supabase.auth.signOut();
+    // Deliberately NOT signing out here: signInWithOAuth replaces the session
+    // at the callback anyway, and signing out first means a visitor who backs
+    // out on Google's page returns with no session at all — their anonymous
+    // identity and every vote marked as theirs, gone, for a sign-in they
+    // cancelled.
   }
 
   const { error } = await supabase.auth.signInWithOAuth({ provider: "google", options });
